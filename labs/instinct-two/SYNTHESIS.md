@@ -21,16 +21,18 @@ The page-association statistic that both earlier labs used as evidence of topica
 is confounded: it is dominated by how much vocabulary pages share, and it cannot be nulled by
 permutation without destroying the structure the null is meant to hold fixed.
 
-The section layer looked like the one positive result about content, and then the layout
-control took it apart. Real pages separate by section at 0.817 on a held-out-quire split
-where a section-free generator reaches 0.561, and the gap survives restricting to one hand
-(0.905 against 0.714). But page geometry alone, eight transcription-level features with no
-words in them, classifies sections at 0.905, exactly what the fifteen word features reach,
-and once the geometry component is regressed out of the word features the real pages fall to
-the majority baseline (0.500) while the control falls to 0.262. So the Hand-2 section
-separation is layout, not content, unless the geometry proxies are carrying lexical
-information of their own. That is the open question the branch hands on, and the test that
-settles it is a physical measurement of margins from the page images.
+The section layer looked like the one positive result about content, and then it took two
+controls to place. Real pages separate by section at 0.817 on a held-out-quire split where a
+section-free generator reaches 0.561, and the gap survives restricting to one hand (0.905
+against 0.714). A layout control built on transcription-level line geometry wiped that out
+(geometry alone 0.905, and words with the geometry regressed out fall to the baseline), but a
+second control built on physical page geometry measured from the images does not: margins,
+headroom, text-block size and ink density classify sections at 0.351, below chance, and the
+split survives their removal (0.973 against a control at 0.730). So the split is not page
+layout in Kummervold's sense. What separates sections is the pattern of the written lines,
+which is partly a function of the words, and that is the intermediate case the branch hands
+on: content in the weak sense, with the line-pattern layer still to be separated from the
+word layer.
 
 ---
 
@@ -157,8 +159,9 @@ from the IIIF images, which the branch already pins, is the test that settles it
 - The "topical source sheet" reading of bifolio symmetry: the halves of a sheet share
   orthography, not content.
 - The generator target: below 0.65 on both protocols, in four rounds.
-- The section result as evidence of content: the layout control removes it (EXP-65), and the
-  remaining question is whether the geometry proxies are carrying lexical information.
+- The section result as pure content: the transcription-level layout control removes it
+  (EXP-65) while the physical one does not (EXP-67), so what stands is content in the weak
+  sense, confounded with the line-pattern layer.
 - The earlier labs' ExMI of 0.374, which this branch's definition puts at 0.248.
 
 ---
@@ -186,14 +189,17 @@ sharing with no table at all, so the branch compared two producers where there a
 data: run all three through the same measure and see which reproduces the -0.052 slope and
 the near/distant asymmetry.
 
-**The bifolio result is a production statistic, not Voynich evidence.** Greshko finds the
-conjugate-adjacency signal in gibberish as well as in meaningful text, which supports the
-production reading and simultaneously means the statistic cannot argue for mis-binding. And
-Rodríguez Morales's preregistered estimate in twelve known nested Castilian volumes is
-+0.048 with an interval of -0.087 to +0.165, which contains our +0.080. Until the same
-measure is run on known nested codices at our power, +0.080 is what ordinary nested
-manuscripts may well do. What remains Voynich-specific is the collation recovery, not the
-coefficient.
+**The bifolio result survives a control codex, and comes back sharper.** Run on the Aberdeen
+Bestiary, whose nesting is not in doubt, the branch's own estimator returns +0.008 (90%
+interval -0.009 to +0.025, 11 quires, 247 pairs) against the Voynich's +0.080, and the design
+had 80% power to detect 0.029. So the sheet effect is not ordinary nested-manuscript
+behaviour. But the control turned up something better: in Aberdeen the relation that carries
+continuity is the opening (adjacent leaves, +0.083, Z = 8.19), while in the Voynich the two
+swap over (sheets +0.106, openings +0.023 and not significant). So +0.080 is roughly an
+opening's worth of continuity attached to a sheet, which is what a singulion collation
+predicts. That is consistent with the mis-binding hypothesis rather than proof of it, on one
+control codex, and the calibration carries about +/-0.03 of implementation noise. A second and
+third codex would turn a demonstration into an estimate.
 
 One more, smaller: if Jeffares is right that Voynichese has no short function words in the
 linguistic sense, then the branch's "function-word profile" is a convenience bucket of
