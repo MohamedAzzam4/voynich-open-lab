@@ -88,6 +88,22 @@ pushing mean length out of band. That is a coupling between two constraints, not
 mechanism, and it is the family's boundary. (`EXP-44`, `EXP-53`, `EXP-54`, `EXP-55`,
 `EXP-56`)
 
+**The content test could not be run cleanly, and that is itself a result.** E3 asked
+whether the real text carries topic structure a matched generator cannot. The generator
+could not be brought inside the line-fill gate (it reached -0.054 to -0.108 against a
+required -0.20 to -0.16) and the sandhi gap failed with it, so under the pre-registered rule
+there is no verdict. The trend, reported as a trend: real excess topic information is 0.2483
+bits against a matched generator at 0.2222, a difference of +0.026 bits, half the
+pre-registered margin and inside the generator's own seed spread of 0.051. (`EXP-59`)
+
+**The topic metric is sharing-dominated, which blocks the sharper null.** E4 tried to build
+a null that keeps within-page repeats and destroys only page association, by swapping word
+classes between pages. It cannot be built that way: the swap leaves count profiles intact
+but makes the vocabularies disjoint, so the null overshoots to 0.41 bits against the real
+0.248 and its boundary MI collapses. Between-page vocabulary sharing is therefore a named
+confound in every excess-topic-MI number on this branch, including the residual word-order
+result. (`EXP-60`)
+
 **The nulls are what make the AUC band meaningful.** An i.i.d. draw from each page's own
 word frequencies is separable from the real text at AUC 1.000, and a global i.i.d. draw at
 0.952 / 0.879, so 0.72 to 0.78 is genuine distance from a trivial process, not a
@@ -133,7 +149,7 @@ mechanism over a fixed word table.
 | Sheet = production state, no shared content | the same scribe encoded unrelated content on the two halves of one sheet while holding orthography constant | natural |
 | Shared inventory with local drift | natural: one codebook, with per-scribe or per-section variation | natural if the table is fixed; the drift is not required |
 | Labels isolated, object-bound | natural: names | natural: a separate channel |
-| 0.30 bits/word residual order | this is where the meaning would be; it is small (11% of Latin) but not zero | the hardest item: a hoax generator must produce that residue as noise |
+| 0.30 bits/word residual order | this is where the meaning would be; it is small (11% of Latin) but not zero | the hardest item: a hoax generator must produce that residue as noise. Note that the topic metric built on this residue is sharing-dominated, so it cannot yet separate topic from vocabulary reuse (`EXP-59`, `EXP-60`) |
 
 After `EXP-49`, `EXP-57` and `EXP-58`, one shape survives both tests: a syllabary-like code
 with local variation in its word table, applied by a boundary rule that stops at line ends
@@ -164,7 +180,7 @@ the prediction directly.
 *Threshold:* type overlap between distant page pairs at or above 90% of the closed-codebook
 prediction supports (A); overlap tracking a per-page process supports (B).
 
-**E3. The content-residue test.** Meaning, if it exists, lives in the 0.30 bits/word that
+**E3. The content-residue test. RUN, `EXP-59`: no verdict, the generator cannot reach the match gates, and the trend is +0.026 bits against a 0.05 margin.** Meaning, if it exists, lives in the 0.30 bits/word that
 survive the junction and the line position. Measure excess word-to-folio topic information
 for the real text and for the best generator, matched on boundary MI, sandhi, line fill and
 H2. If the real text carries topic structure the generator does not, there is content.
@@ -188,6 +204,9 @@ structure is a property of the mechanism.
   (49.7% against 78.1%). Anything claimed here may be a Currier B statement.
 - The label results rest on 40 jar loci, 194 root labels and 299 nymph labels. They are
   real effects on small samples.
+- The excess-topic-information figure on this branch (0.248 bits on the 87-page Currier B
+  prose set) is not the figure the earlier labs published (+0.374). Any comparison against
+  their number has to be recomputed, not carried over.
 - Every visual claim now rests on Yale's 2026 IIIF rendering, not the 2014 multispectral
   set, and the two differ in colour. The star result is the one that suffers most from this.
 
