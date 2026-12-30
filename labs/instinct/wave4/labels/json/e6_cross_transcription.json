@@ -1,0 +1,349 @@
+{
+ "class_replication": {
+  "L0": {
+   "it": {
+    "in_prose": 66,
+    "loci": 158,
+    "token_in_prose": 132,
+    "token_rate": 0.6471,
+    "type_rate": 0.5238,
+    "types": 126
+   },
+   "zl": {
+    "in_prose": 141,
+    "loci": 297,
+    "token_in_prose": 232,
+    "token_rate": 0.6462,
+    "type_rate": 0.5301,
+    "types": 266
+   }
+  },
+  "La": {
+   "it": {
+    "in_prose": 3,
+    "loci": 5,
+    "token_in_prose": 3,
+    "token_rate": 0.4286,
+    "type_rate": 0.4286,
+    "types": 7
+   },
+   "zl": {
+    "in_prose": 5,
+    "loci": 7,
+    "token_in_prose": 5,
+    "token_rate": 0.5,
+    "type_rate": 0.5,
+    "types": 10
+   }
+  },
+  "Lc": {
+   "it": {
+    "in_prose": 7,
+    "loci": 37,
+    "token_in_prose": 7,
+    "token_rate": 0.175,
+    "type_rate": 0.175,
+    "types": 40
+   },
+   "zl": {
+    "in_prose": 3,
+    "loci": 40,
+    "token_in_prose": 3,
+    "token_rate": 0.075,
+    "type_rate": 0.075,
+    "types": 40
+   }
+  },
+  "Lf": {
+   "it": {
+    "in_prose": 102,
+    "loci": 195,
+    "token_in_prose": 119,
+    "token_rate": 0.5509,
+    "type_rate": 0.5152,
+    "types": 198
+   },
+   "zl": {
+    "in_prose": 102,
+    "loci": 194,
+    "token_in_prose": 114,
+    "token_rate": 0.5429,
+    "type_rate": 0.5178,
+    "types": 197
+   }
+  },
+  "Ln": {
+   "it": {
+    "in_prose": 48,
+    "loci": 63,
+    "token_in_prose": 53,
+    "token_rate": 0.7794,
+    "type_rate": 0.7619,
+    "types": 63
+   },
+   "zl": {
+    "in_prose": 48,
+    "loci": 63,
+    "token_in_prose": 52,
+    "token_rate": 0.8,
+    "type_rate": 0.7869,
+    "types": 61
+   }
+  },
+  "Lp": {
+   "it": {
+    "in_prose": 3,
+    "loci": 2,
+    "token_in_prose": 3,
+    "token_rate": 0.75,
+    "type_rate": 0.75,
+    "types": 4
+   },
+   "zl": {
+    "in_prose": 3,
+    "loci": 3,
+    "token_in_prose": 3,
+    "token_rate": 0.6,
+    "type_rate": 0.6,
+    "types": 5
+   }
+  },
+  "Ls": {
+   "it": {
+    "in_prose": 42,
+    "loci": 76,
+    "token_in_prose": 43,
+    "token_rate": 0.5244,
+    "type_rate": 0.5185,
+    "types": 81
+   },
+   "zl": {
+    "in_prose": 48,
+    "loci": 76,
+    "token_in_prose": 49,
+    "token_rate": 0.5698,
+    "type_rate": 0.5647,
+    "types": 85
+   }
+  },
+  "Lt": {
+   "it": {
+    "in_prose": 31,
+    "loci": 47,
+    "token_in_prose": 34,
+    "token_rate": 0.6182,
+    "type_rate": 0.5962,
+    "types": 52
+   },
+   "zl": {
+    "in_prose": 33,
+    "loci": 47,
+    "token_in_prose": 35,
+    "token_rate": 0.625,
+    "type_rate": 0.6111,
+    "types": 54
+   }
+  },
+  "Lx": {
+   "it": {
+    "in_prose": 1,
+    "loci": 1,
+    "token_in_prose": 1,
+    "token_rate": 0.3333,
+    "type_rate": 0.3333,
+    "types": 3
+   },
+   "zl": {
+    "in_prose": 6,
+    "loci": 3,
+    "token_in_prose": 6,
+    "token_rate": 0.6667,
+    "type_rate": 0.6667,
+    "types": 9
+   }
+  },
+  "Lz": {
+   "it": {
+    "in_prose": 150,
+    "loci": 299,
+    "token_in_prose": 219,
+    "token_rate": 0.5967,
+    "type_rate": 0.5051,
+    "types": 297
+   },
+   "zl": {
+    "in_prose": 143,
+    "loci": 299,
+    "token_in_prose": 201,
+    "token_rate": 0.5743,
+    "type_rate": 0.5,
+    "types": 286
+   }
+  }
+ },
+ "corpus_constants": {
+  "it": {
+   "labels": 883,
+   "prose_o_share": 0.2072,
+   "prose_qo_share": 0.1506,
+   "prose_tokens": 34491,
+   "prose_types": 7142
+  },
+  "zl": {
+   "labels": 1029,
+   "prose_o_share": 0.2053,
+   "prose_qo_share": 0.1482,
+   "prose_tokens": 35067,
+   "prose_types": 7191
+  }
+ },
+ "differ_examples": [
+  {
+   "it": "sofal",
+   "locus": "11",
+   "page": "f100r",
+   "zl": "sofam"
+  },
+  {
+   "it": "osaro",
+   "locus": "6",
+   "page": "f100r",
+   "zl": "oraro"
+  },
+  {
+   "it": "chos cthoral",
+   "locus": "13",
+   "page": "f100v",
+   "zl": "chos ctharal"
+  },
+  {
+   "it": "rolsy",
+   "locus": "4",
+   "page": "f100v",
+   "zl": "solsy"
+  },
+  {
+   "it": "sol eesos",
+   "locus": "5",
+   "page": "f100v",
+   "zl": "soleesos"
+  },
+  {
+   "it": "orar am",
+   "locus": "12",
+   "page": "f101v",
+   "zl": "oraram"
+  },
+  {
+   "it": "or?",
+   "locus": "13",
+   "page": "f101v",
+   "zl": "oraeep"
+  },
+  {
+   "it": "dytoly",
+   "locus": "14",
+   "page": "f101v",
+   "zl": "dytolg"
+  },
+  {
+   "it": "otal",
+   "locus": "3",
+   "page": "f101v",
+   "zl": "otol"
+  },
+  {
+   "it": "yta",
+   "locus": "4",
+   "page": "f101v",
+   "zl": "ytal"
+  },
+  {
+   "it": "otorar",
+   "locus": "7",
+   "page": "f101v",
+   "zl": "otarar"
+  },
+  {
+   "it": "otala",
+   "locus": "8",
+   "page": "f101v",
+   "zl": "otoly"
+  },
+  {
+   "it": "dordod",
+   "locus": "1",
+   "page": "f102r1",
+   "zl": "daarod"
+  },
+  {
+   "it": "dardsh",
+   "locus": "12",
+   "page": "f102r1",
+   "zl": "ddardsh"
+  },
+  {
+   "it": "orolaly",
+   "locus": "7",
+   "page": "f102r1",
+   "zl": "okolaly"
+  }
+ ],
+ "differ_share": 0.3095,
+ "jar_test_it2a": {
+  "fisher_p": 2.7694069955451787e-05,
+  "lc_in_prose": 7,
+  "lc_rate": 0.175,
+  "lc_types": 40,
+  "lf_in_prose": 82,
+  "lf_rate": 0.5467,
+  "lf_types": 150
+ },
+ "label_loci_differ": 273,
+ "label_loci_identical": 609,
+ "label_loci_shared": 882,
+ "o_share_replication": {
+  "L0": {
+   "it": 0.2108,
+   "zl": 0.3983
+  },
+  "La": {
+   "it": 0.5714,
+   "zl": 0.6
+  },
+  "Lc": {
+   "it": 0.45,
+   "zl": 0.525
+  },
+  "Lf": {
+   "it": 0.4907,
+   "zl": 0.4952
+  },
+  "Ln": {
+   "it": 0.5441,
+   "zl": 0.5538
+  },
+  "Lp": {
+   "it": 0.25,
+   "zl": 0.2
+  },
+  "Ls": {
+   "it": 0.5854,
+   "zl": 0.593
+  },
+  "Lt": {
+   "it": 0.6909,
+   "zl": 0.6964
+  },
+  "Lx": {
+   "it": 0.3333,
+   "zl": 0.4444
+  },
+  "Lz": {
+   "it": 0.6567,
+   "zl": 0.6771
+  }
+ },
+ "primary": "/workspace/repo/data/ZL3b-n.txt",
+ "second": "/workspace/repo/data/IT2a-n.txt"
+}

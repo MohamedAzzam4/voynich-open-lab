@@ -1,0 +1,301 @@
+{
+ "class_vs_lc": {
+  "L0": {
+   "fisher_p_vs_Lc": 1.2315509118853448e-08,
+   "in_prose": 141,
+   "odds_ratio": 0.0719,
+   "rate": 0.5301,
+   "types": 266
+  },
+  "La": {
+   "fisher_p_vs_Lc": 0.004951593809886089,
+   "in_prose": 5,
+   "odds_ratio": 0.0811,
+   "rate": 0.5,
+   "types": 10
+  },
+  "Lc": {
+   "fisher_p_vs_Lc": 1.0,
+   "in_prose": 3,
+   "odds_ratio": 1.0,
+   "rate": 0.075,
+   "types": 40
+  },
+  "Lf": {
+   "fisher_p_vs_Lc": 5.201168704976564e-08,
+   "in_prose": 102,
+   "odds_ratio": 0.0755,
+   "rate": 0.5178,
+   "types": 197
+  },
+  "Ln": {
+   "fisher_p_vs_Lc": 3.575578916665198e-13,
+   "in_prose": 48,
+   "odds_ratio": 0.022,
+   "rate": 0.7869,
+   "types": 61
+  },
+  "Lp": {
+   "fisher_p_vs_Lc": 0.012613780622856062,
+   "in_prose": 3,
+   "odds_ratio": 0.0541,
+   "rate": 0.6,
+   "types": 5
+  },
+  "Ls": {
+   "fisher_p_vs_Lc": 5.855968341821164e-08,
+   "in_prose": 48,
+   "odds_ratio": 0.0625,
+   "rate": 0.5647,
+   "types": 85
+  },
+  "Lt": {
+   "fisher_p_vs_Lc": 4.689175301193103e-08,
+   "in_prose": 33,
+   "odds_ratio": 0.0516,
+   "rate": 0.6111,
+   "types": 54
+  },
+  "Lx": {
+   "fisher_p_vs_Lc": 0.0004178045930000356,
+   "in_prose": 6,
+   "odds_ratio": 0.0405,
+   "rate": 0.6667,
+   "types": 9
+  },
+  "Lz": {
+   "fisher_p_vs_Lc": 8.972292050702912e-08,
+   "in_prose": 143,
+   "odds_ratio": 0.0811,
+   "rate": 0.5,
+   "types": 286
+  }
+ },
+ "lc_absent_from_prose": [
+  "choeesy",
+  "d?indy",
+  "daarod",
+  "daramdal",
+  "darolaly",
+  "ddardsh",
+  "keoraiiin",
+  "kodaiig",
+  "koeeorain",
+  "korainy",
+  "loeekadag",
+  "odory",
+  "ofyskydal",
+  "ok?rolda",
+  "okalyd",
+  "okaradag",
+  "okaramy",
+  "okchshy",
+  "okolaly",
+  "okoldody",
+  "okolky",
+  "okoraldy",
+  "opaloiiry",
+  "oparal",
+  "oralas",
+  "oshea??l",
+  "otold",
+  "otoram",
+  "otorchety",
+  "porshols",
+  "so???dch",
+  "soaimy",
+  "tsholdy",
+  "ykocfhy",
+  "ykyd",
+  "yorain",
+  "yteoldy"
+ ],
+ "lc_folios": [
+  "f102r",
+  "f102v",
+  "f88r",
+  "f88v",
+  "f89r",
+  "f89v",
+  "f99r",
+  "f99v"
+ ],
+ "lc_in_prose": [
+  "okain",
+  "otaldy",
+  "otory"
+ ],
+ "lc_loci": 40,
+ "lc_pages": [
+  "f102r1",
+  "f102r2",
+  "f102v1",
+  "f102v2",
+  "f88r",
+  "f88v",
+  "f89r1",
+  "f89r2",
+  "f89v1",
+  "f89v2",
+  "f99r",
+  "f99v"
+ ],
+ "lc_tokens": 40,
+ "lc_types": 40,
+ "lc_vs_lf_same_pages": {
+  "fisher_p": 1.708408880876065e-07,
+  "lf_in_prose": 75,
+  "lf_rate": 0.5102,
+  "lf_types": 147,
+  "odds_ratio": 0.0778
+ },
+ "length_profile": {
+  "Lc": {
+   "4": 0.025,
+   "5": 0.1,
+   "6": 0.25,
+   "7": 0.25,
+   "8": 0.225,
+   "9": 0.15
+  },
+  "Lf": {
+   "1": 0.01,
+   "2": 0.014,
+   "3": 0.057,
+   "4": 0.2,
+   "5": 0.229,
+   "6": 0.214,
+   "7": 0.114,
+   "8": 0.1,
+   "9": 0.029,
+   "10": 0.019,
+   "11": 0.005,
+   "12": 0.01
+  },
+  "Lz": {
+   "1": 0.006,
+   "2": 0.037,
+   "3": 0.054,
+   "4": 0.131,
+   "5": 0.226,
+   "6": 0.243,
+   "7": 0.18,
+   "8": 0.083,
+   "9": 0.029,
+   "10": 0.009,
+   "12": 0.003
+  },
+  "prose": {
+   "1": 0.032,
+   "2": 0.063,
+   "3": 0.093,
+   "4": 0.18,
+   "5": 0.25,
+   "6": 0.196,
+   "7": 0.115,
+   "8": 0.046,
+   "9": 0.017,
+   "10": 0.005,
+   "11": 0.002,
+   "12": 0.001,
+   "13": 0.0,
+   "14": 0.0
+  }
+ },
+ "null_all_non_lc_labels": {
+  "null_mean": 0.47252842760538577,
+  "null_q05": 0.35,
+  "null_q95": 0.6,
+  "null_sd": 0.07839793497389413,
+  "observed": 0.075,
+  "p_le_observed": 0.0,
+  "p_two_sided": 0.0
+ },
+ "null_all_non_lc_length_matched": {
+  "null_mean": 0.30621449990304095,
+  "null_q05": 0.2,
+  "null_q95": 0.42105263157894735,
+  "null_sd": 0.06618303788715728,
+  "observed": 0.075,
+  "p_le_observed": 0.0,
+  "p_two_sided": 0.0
+ },
+ "null_lf_same_pages_length_matched": {
+  "null_mean": 0.29416821587317027,
+  "null_q05": 0.2,
+  "null_q95": 0.3870967741935484,
+  "null_sd": 0.05708599748418712,
+  "observed": 0.075,
+  "p_le_observed": 5e-05,
+  "p_two_sided": 0.0001
+ },
+ "stem_transparency": {
+  "L0": {
+   "n": 359,
+   "prose_prefix_stem": 0.6295,
+   "prose_word_stem": 0.4624
+  },
+  "La": {
+   "n": 10,
+   "prose_prefix_stem": 0.9,
+   "prose_word_stem": 0.8
+  },
+  "Lc": {
+   "n": 40,
+   "prose_prefix_stem": 0.925,
+   "prose_word_stem": 0.825
+  },
+  "Lc_null_length_matched_non_lc": {
+   "null_mean": 0.8075,
+   "null_sd": 0.06047726845683426,
+   "observed": 0.825,
+   "p_le": 0.684
+  },
+  "Lf": {
+   "n": 210,
+   "prose_prefix_stem": 0.9,
+   "prose_word_stem": 0.7524
+  },
+  "Ln": {
+   "n": 65,
+   "prose_prefix_stem": 0.8615,
+   "prose_word_stem": 0.7385
+  },
+  "Lp": {
+   "n": 5,
+   "prose_prefix_stem": 0.8,
+   "prose_word_stem": 0.4
+  },
+  "Ls": {
+   "n": 86,
+   "prose_prefix_stem": 0.8721,
+   "prose_word_stem": 0.686
+  },
+  "Lt": {
+   "n": 56,
+   "prose_prefix_stem": 0.9107,
+   "prose_word_stem": 0.8571
+  },
+  "Lx": {
+   "n": 9,
+   "prose_prefix_stem": 1.0,
+   "prose_word_stem": 0.6667
+  },
+  "Lz": {
+   "n": 350,
+   "prose_prefix_stem": 0.8829,
+   "prose_word_stem": 0.7057
+  },
+  "prose_sample": {
+   "n": 5000,
+   "prose_prefix_stem": 0.821,
+   "prose_word_stem": 0.6666
+  }
+ },
+ "within_page_permutation": {
+  "null_mean": 0.020010102628882295,
+  "null_sd": 0.08504419220725064,
+  "observed_diff": -0.4352,
+  "p_ge": 1.0
+ }
+}

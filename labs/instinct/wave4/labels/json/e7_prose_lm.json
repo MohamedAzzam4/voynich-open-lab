@@ -1,0 +1,370 @@
+{
+ "lc_lm_detail": [
+  {
+   "in_prose": false,
+   "logprob": -3.356,
+   "ppl": 28.67,
+   "word": "ddardsh"
+  },
+  {
+   "in_prose": false,
+   "logprob": -3.284,
+   "ppl": 26.69,
+   "word": "ykyd"
+  },
+  {
+   "in_prose": false,
+   "logprob": -3.28,
+   "ppl": 26.58,
+   "word": "ok?rolda"
+  },
+  {
+   "in_prose": false,
+   "logprob": -3.188,
+   "ppl": 24.23,
+   "word": "d?indy"
+  },
+  {
+   "in_prose": false,
+   "logprob": -3.113,
+   "ppl": 22.49,
+   "word": "loeekadag"
+  },
+  {
+   "in_prose": false,
+   "logprob": -3.082,
+   "ppl": 21.8,
+   "word": "ofyskydal"
+  },
+  {
+   "in_prose": false,
+   "logprob": -3.012,
+   "ppl": 20.33,
+   "word": "soaimy"
+  },
+  {
+   "in_prose": false,
+   "logprob": -3.004,
+   "ppl": 20.16,
+   "word": "so???dch"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.973,
+   "ppl": 19.56,
+   "word": "daarod"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.735,
+   "ppl": 15.4,
+   "word": "ykocfhy"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.584,
+   "ppl": 13.25,
+   "word": "oralas"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.561,
+   "ppl": 12.95,
+   "word": "oshea??l"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.486,
+   "ppl": 12.02,
+   "word": "okaradag"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.388,
+   "ppl": 10.89,
+   "word": "porshols"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.383,
+   "ppl": 10.84,
+   "word": "opaloiiry"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.379,
+   "ppl": 10.79,
+   "word": "okalyd"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.332,
+   "ppl": 10.3,
+   "word": "kodaiig"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.233,
+   "ppl": 9.33,
+   "word": "korainy"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.227,
+   "ppl": 9.27,
+   "word": "otold"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.192,
+   "ppl": 8.95,
+   "word": "yorain"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.167,
+   "ppl": 8.74,
+   "word": "odory"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.127,
+   "ppl": 8.39,
+   "word": "choeesy"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.073,
+   "ppl": 7.95,
+   "word": "daramdal"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.041,
+   "ppl": 7.7,
+   "word": "otorchety"
+  },
+  {
+   "in_prose": false,
+   "logprob": -2.027,
+   "ppl": 7.59,
+   "word": "okaramy"
+  },
+  {
+   "in_prose": false,
+   "logprob": -1.984,
+   "ppl": 7.28,
+   "word": "darolaly"
+  },
+  {
+   "in_prose": false,
+   "logprob": -1.954,
+   "ppl": 7.06,
+   "word": "koeeorain"
+  },
+  {
+   "in_prose": false,
+   "logprob": -1.951,
+   "ppl": 7.04,
+   "word": "oparal"
+  },
+  {
+   "in_prose": false,
+   "logprob": -1.931,
+   "ppl": 6.9,
+   "word": "okolaly"
+  },
+  {
+   "in_prose": true,
+   "logprob": -1.93,
+   "ppl": 6.89,
+   "word": "otory"
+  },
+  {
+   "in_prose": false,
+   "logprob": -1.911,
+   "ppl": 6.76,
+   "word": "otoram"
+  },
+  {
+   "in_prose": false,
+   "logprob": -1.879,
+   "ppl": 6.54,
+   "word": "yteoldy"
+  },
+  {
+   "in_prose": false,
+   "logprob": -1.85,
+   "ppl": 6.36,
+   "word": "okoldody"
+  },
+  {
+   "in_prose": false,
+   "logprob": -1.808,
+   "ppl": 6.1,
+   "word": "tsholdy"
+  },
+  {
+   "in_prose": false,
+   "logprob": -1.749,
+   "ppl": 5.75,
+   "word": "okoraldy"
+  },
+  {
+   "in_prose": false,
+   "logprob": -1.735,
+   "ppl": 5.67,
+   "word": "okolky"
+  },
+  {
+   "in_prose": false,
+   "logprob": -1.649,
+   "ppl": 5.2,
+   "word": "okchshy"
+  },
+  {
+   "in_prose": true,
+   "logprob": -1.499,
+   "ppl": 4.48,
+   "word": "otaldy"
+  },
+  {
+   "in_prose": false,
+   "logprob": -1.408,
+   "ppl": 4.09,
+   "word": "keoraiiin"
+  },
+  {
+   "in_prose": true,
+   "logprob": -0.943,
+   "ppl": 2.57,
+   "word": "okain"
+  }
+ ],
+ "prose_lm_by_class": {
+  "L0": {
+   "mean_logprob_per_char": -1.9852,
+   "perplexity": 7.281,
+   "ratio_to_prose": 1.64,
+   "tokens": 285
+  },
+  "La": {
+   "mean_logprob_per_char": -1.8055,
+   "perplexity": 6.083,
+   "ratio_to_prose": 1.37,
+   "tokens": 10
+  },
+  "Lc": {
+   "mean_logprob_per_char": -2.2853,
+   "perplexity": 9.829,
+   "ratio_to_prose": 2.21,
+   "tokens": 40
+  },
+  "Lf": {
+   "mean_logprob_per_char": -1.9298,
+   "perplexity": 6.888,
+   "ratio_to_prose": 1.55,
+   "tokens": 208
+  },
+  "Ln": {
+   "mean_logprob_per_char": -1.6824,
+   "perplexity": 5.378,
+   "ratio_to_prose": 1.21,
+   "tokens": 65
+  },
+  "Lp": {
+   "mean_logprob_per_char": -2.2388,
+   "perplexity": 9.382,
+   "ratio_to_prose": 2.11,
+   "tokens": 5
+  },
+  "Ls": {
+   "mean_logprob_per_char": -1.7794,
+   "perplexity": 5.926,
+   "ratio_to_prose": 1.33,
+   "tokens": 82
+  },
+  "Lt": {
+   "mean_logprob_per_char": -1.691,
+   "perplexity": 5.425,
+   "ratio_to_prose": 1.22,
+   "tokens": 54
+  },
+  "Lx": {
+   "mean_logprob_per_char": -1.8253,
+   "perplexity": 6.204,
+   "ratio_to_prose": 1.4,
+   "tokens": 9
+  },
+  "Lz": {
+   "mean_logprob_per_char": -1.8361,
+   "perplexity": 6.272,
+   "ratio_to_prose": 1.41,
+   "tokens": 348
+  },
+  "heldout_prose_length_matched": {
+   "mean_logprob_per_char": -1.4918,
+   "perplexity": 4.445
+  }
+ },
+ "section_lm_classification": {
+  "confusion": {
+   "B": {
+    "B": 38,
+    "C": 14,
+    "H": 8,
+    "P": 14,
+    "S": 9,
+    "T": 10
+   },
+   "C": {
+    "B": 9,
+    "C": 50,
+    "H": 24,
+    "P": 36,
+    "S": 19,
+    "T": 21
+   },
+   "H": {
+    "C": 3,
+    "H": 3,
+    "S": 2,
+    "T": 2
+   },
+   "P": {
+    "B": 22,
+    "C": 54,
+    "H": 43,
+    "P": 77,
+    "S": 18,
+    "T": 19
+   },
+   "T": {
+    "B": 4,
+    "C": 3,
+    "H": 2,
+    "P": 5,
+    "S": 5,
+    "T": 1
+   }
+  },
+  "label_section_prior": {
+   "B": 0.181,
+   "C": 0.309,
+   "H": 0.019,
+   "P": 0.452,
+   "T": 0.039
+  },
+  "null_mean": 0.2227,
+  "null_sd": 0.0163,
+  "own_section": 169,
+  "own_share": 0.3282,
+  "p": 0.0,
+  "prose_control": {
+   "own_section": 247,
+   "own_share": 0.358,
+   "types": 690
+  },
+  "types": 515
+ }
+}
