@@ -1,0 +1,1491 @@
+{
+  "EXP26_multimodal_herbal_pdf": {
+    "total_herbal_folios_mapped": 109,
+    "currierA_vs_currierB_mean_pigments": {
+      "Currier_A_Hand1": {
+        "green_pct": 9.76,
+        "blue_pct": 0.41,
+        "red_pct": 2.31,
+        "brown_pct": 3.07,
+        "painted_total_pct": 15.56
+      },
+      "Currier_B": {
+        "green_pct": 10.4,
+        "blue_pct": 0.38,
+        "red_pct": 2.89,
+        "brown_pct": 4.29,
+        "painted_total_pct": 17.95
+      }
+    },
+    "mantel_ALL_Herbal": {
+      "label": "ALL Herbal (f1v-f56v)",
+      "n_folios": 109,
+      "mantel_r_all_pairs": 0.0373,
+      "mantel_p_all_pairs": 0.006,
+      "mantel_r_nonadj_gap5plus": 0.0302,
+      "mantel_p_nonadj_gap5plus": 0.026,
+      "top_6_text_similar_nonadj_pairs": [
+        {
+          "pair": "f26r(p.51) <-> f41r(p.81)",
+          "text_tfidf_cos": 0.5103,
+          "vis_pigment_cos": -0.5398,
+          "p1_pigments": {
+            "green_pct": 11.28,
+            "blue_pct": 0.11,
+            "red_pct": 0.82,
+            "brown_pct": 0.29,
+            "painted_total_pct": 12.5
+          },
+          "p2_pigments": {
+            "green_pct": 5.88,
+            "blue_pct": 0.0,
+            "red_pct": 2.02,
+            "brown_pct": 4.97,
+            "painted_total_pct": 12.88
+          },
+          "rarest_shared_words": [
+            "chekedy",
+            "ykeedy",
+            "qokeedy",
+            "ypchedy",
+            "ytedy",
+            "shedy"
+          ]
+        },
+        {
+          "pair": "f33v(p.66) <-> f40r(p.79)",
+          "text_tfidf_cos": 0.3774,
+          "vis_pigment_cos": 0.6117,
+          "p1_pigments": {
+            "green_pct": 12.37,
+            "blue_pct": 0.98,
+            "red_pct": 1.21,
+            "brown_pct": 4.9,
+            "painted_total_pct": 19.46
+          },
+          "p2_pigments": {
+            "green_pct": 12.5,
+            "blue_pct": 0.66,
+            "red_pct": 3.14,
+            "brown_pct": 4.59,
+            "painted_total_pct": 20.89
+          },
+          "rarest_shared_words": [
+            "ykedy",
+            "olaiin",
+            "shdy",
+            "okar",
+            "qokar",
+            "okedy"
+          ]
+        },
+        {
+          "pair": "f31r(p.61) <-> f41r(p.81)",
+          "text_tfidf_cos": 0.3733,
+          "vis_pigment_cos": -0.1829,
+          "p1_pigments": {
+            "green_pct": 13.81,
+            "blue_pct": 0.0,
+            "red_pct": 6.77,
+            "brown_pct": 4.34,
+            "painted_total_pct": 24.92
+          },
+          "p2_pigments": {
+            "green_pct": 5.88,
+            "blue_pct": 0.0,
+            "red_pct": 2.02,
+            "brown_pct": 4.97,
+            "painted_total_pct": 12.88
+          },
+          "rarest_shared_words": [
+            "ykeedy",
+            "ykedy",
+            "qokeedy",
+            "qokey",
+            "otedy",
+            "qokeey"
+          ]
+        },
+        {
+          "pair": "f43v(p.86) <-> f48v(p.96)",
+          "text_tfidf_cos": 0.3719,
+          "vis_pigment_cos": 0.4298,
+          "p1_pigments": {
+            "green_pct": 6.74,
+            "blue_pct": 0.0,
+            "red_pct": 0.47,
+            "brown_pct": 4.93,
+            "painted_total_pct": 12.15
+          },
+          "p2_pigments": {
+            "green_pct": 10.9,
+            "blue_pct": 0.19,
+            "red_pct": 0.69,
+            "brown_pct": 3.16,
+            "painted_total_pct": 14.94
+          },
+          "rarest_shared_words": [
+            "teedy",
+            "qocthedy",
+            "oteody",
+            "dshedy",
+            "keody",
+            "tedy"
+          ]
+        },
+        {
+          "pair": "f34v(p.68) <-> f43v(p.86)",
+          "text_tfidf_cos": 0.3538,
+          "vis_pigment_cos": -0.2737,
+          "p1_pigments": {
+            "green_pct": 5.5,
+            "blue_pct": 0.0,
+            "red_pct": 7.49,
+            "brown_pct": 4.37,
+            "painted_total_pct": 17.36
+          },
+          "p2_pigments": {
+            "green_pct": 6.74,
+            "blue_pct": 0.0,
+            "red_pct": 0.47,
+            "brown_pct": 4.93,
+            "painted_total_pct": 12.15
+          },
+          "rarest_shared_words": [
+            "chcthdy",
+            "tedy",
+            "checkhy",
+            "kedy",
+            "air",
+            "kchdy"
+          ]
+        },
+        {
+          "pair": "f33v(p.66) <-> f39v(p.78)",
+          "text_tfidf_cos": 0.3505,
+          "vis_pigment_cos": 0.2797,
+          "p1_pigments": {
+            "green_pct": 12.37,
+            "blue_pct": 0.98,
+            "red_pct": 1.21,
+            "brown_pct": 4.9,
+            "painted_total_pct": 19.46
+          },
+          "p2_pigments": {
+            "green_pct": 14.66,
+            "blue_pct": 0.36,
+            "red_pct": 2.68,
+            "brown_pct": 4.04,
+            "painted_total_pct": 21.74
+          },
+          "rarest_shared_words": [
+            "sheky",
+            "shd",
+            "ykedy",
+            "tar",
+            "kchdy",
+            "okain"
+          ]
+        }
+      ],
+      "top_pigment_correlated_words": {
+        "blue": [
+          [
+            0.356,
+            "ykchy",
+            15
+          ],
+          [
+            0.273,
+            "chokchy",
+            11
+          ],
+          [
+            0.227,
+            "qoteey",
+            6
+          ],
+          [
+            0.227,
+            "otor",
+            13
+          ],
+          [
+            0.2,
+            "ytchy",
+            10
+          ],
+          [
+            0.197,
+            "olaiin",
+            7
+          ]
+        ],
+        "red": [
+          [
+            0.31,
+            "otchor",
+            12
+          ],
+          [
+            0.273,
+            "saiin",
+            21
+          ],
+          [
+            0.216,
+            "checkhy",
+            8
+          ],
+          [
+            0.215,
+            "chdy",
+            19
+          ],
+          [
+            0.21,
+            "tcho",
+            8
+          ],
+          [
+            0.189,
+            "qokeey",
+            14
+          ]
+        ],
+        "green": [
+          [
+            0.257,
+            "oly",
+            9
+          ],
+          [
+            0.252,
+            "chdy",
+            19
+          ],
+          [
+            0.22,
+            "ckhey",
+            9
+          ],
+          [
+            0.21,
+            "keey",
+            12
+          ],
+          [
+            0.203,
+            "chos",
+            7
+          ],
+          [
+            0.202,
+            "keol",
+            8
+          ]
+        ]
+      }
+    },
+    "mantel_CurrierA_Hand1_ONLY": {
+      "label": "Currier A / Hand 1 ONLY (Dialect & Scribe Controlled!)",
+      "n_folios": 85,
+      "mantel_r_all_pairs": 0.0116,
+      "mantel_p_all_pairs": 0.2607,
+      "mantel_r_nonadj_gap5plus": 0.0113,
+      "mantel_p_nonadj_gap5plus": 0.2737,
+      "top_6_text_similar_nonadj_pairs": [
+        {
+          "pair": "f19v(p.38) <-> f36v(p.72)",
+          "text_tfidf_cos": 0.2915,
+          "vis_pigment_cos": 0.4142,
+          "p1_pigments": {
+            "green_pct": 9.74,
+            "blue_pct": 0.02,
+            "red_pct": 2.44,
+            "brown_pct": 2.61,
+            "painted_total_pct": 14.81
+          },
+          "p2_pigments": {
+            "green_pct": 9.36,
+            "blue_pct": 0.0,
+            "red_pct": 2.28,
+            "brown_pct": 4.61,
+            "painted_total_pct": 16.26
+          },
+          "rarest_shared_words": [
+            "ytar",
+            "dom",
+            "tchey",
+            "ytor",
+            "ytol",
+            "okchor"
+          ]
+        },
+        {
+          "pair": "f44v(p.88) <-> f54v(p.108)",
+          "text_tfidf_cos": 0.2764,
+          "vis_pigment_cos": 0.627,
+          "p1_pigments": {
+            "green_pct": 7.56,
+            "blue_pct": 0.0,
+            "red_pct": 0.89,
+            "brown_pct": 6.42,
+            "painted_total_pct": 14.87
+          },
+          "p2_pigments": {
+            "green_pct": 7.87,
+            "blue_pct": 0.0,
+            "red_pct": 0.01,
+            "brown_pct": 4.14,
+            "painted_total_pct": 12.02
+          },
+          "rarest_shared_words": [
+            "cphaiin",
+            "tol",
+            "okal",
+            "ytaiin",
+            "cheol",
+            "ar"
+          ]
+        },
+        {
+          "pair": "f21r(p.41) <-> f28v(p.56)",
+          "text_tfidf_cos": 0.2559,
+          "vis_pigment_cos": 0.5206,
+          "p1_pigments": {
+            "green_pct": 3.84,
+            "blue_pct": 0.0,
+            "red_pct": 0.25,
+            "brown_pct": 1.15,
+            "painted_total_pct": 5.25
+          },
+          "p2_pigments": {
+            "green_pct": 5.46,
+            "blue_pct": 0.0,
+            "red_pct": 0.5,
+            "brown_pct": 4.41,
+            "painted_total_pct": 10.37
+          },
+          "rarest_shared_words": [
+            "chkaiin",
+            "sheol",
+            "chan",
+            "qotol",
+            "cheor",
+            "otol"
+          ]
+        },
+        {
+          "pair": "f15v(p.30) <-> f23v(p.46)",
+          "text_tfidf_cos": 0.2555,
+          "vis_pigment_cos": -0.292,
+          "p1_pigments": {
+            "green_pct": 11.97,
+            "blue_pct": 0.0,
+            "red_pct": 0.61,
+            "brown_pct": 0.84,
+            "painted_total_pct": 13.42
+          },
+          "p2_pigments": {
+            "green_pct": 9.31,
+            "blue_pct": 0.5,
+            "red_pct": 2.49,
+            "brown_pct": 3.54,
+            "painted_total_pct": 15.84
+          },
+          "rarest_shared_words": [
+            "ols",
+            "oiin",
+            "qokor",
+            "sol",
+            "qokaiin",
+            "otchor"
+          ]
+        },
+        {
+          "pair": "f13r(p.25) <-> f22r(p.43)",
+          "text_tfidf_cos": 0.2403,
+          "vis_pigment_cos": -0.0637,
+          "p1_pigments": {
+            "green_pct": 12.86,
+            "blue_pct": 0.13,
+            "red_pct": 5.84,
+            "brown_pct": 3.16,
+            "painted_total_pct": 21.99
+          },
+          "p2_pigments": {
+            "green_pct": 2.65,
+            "blue_pct": 0.33,
+            "red_pct": 2.62,
+            "brown_pct": 2.4,
+            "painted_total_pct": 8.0
+          },
+          "rarest_shared_words": [
+            "dpchy",
+            "opchy",
+            "oiin",
+            "doiin",
+            "okchy",
+            "dchol"
+          ]
+        },
+        {
+          "pair": "f11r(p.23) <-> f45v(p.90)",
+          "text_tfidf_cos": 0.2402,
+          "vis_pigment_cos": 0.1418,
+          "p1_pigments": {
+            "green_pct": 4.35,
+            "blue_pct": 0.98,
+            "red_pct": 1.44,
+            "brown_pct": 1.33,
+            "painted_total_pct": 8.1
+          },
+          "p2_pigments": {
+            "green_pct": 0.49,
+            "blue_pct": 0.44,
+            "red_pct": 2.64,
+            "brown_pct": 6.22,
+            "painted_total_pct": 9.78
+          },
+          "rarest_shared_words": [
+            "dod",
+            "okchol",
+            "ytchy",
+            "kchol",
+            "dair",
+            "shor"
+          ]
+        }
+      ],
+      "top_pigment_correlated_words": {
+        "blue": [
+          [
+            0.321,
+            "ykchy",
+            13
+          ],
+          [
+            0.298,
+            "chokchy",
+            11
+          ],
+          [
+            0.246,
+            "qoteey",
+            6
+          ],
+          [
+            0.217,
+            "ytchy",
+            10
+          ],
+          [
+            0.213,
+            "qokchy",
+            29
+          ],
+          [
+            0.206,
+            "choy",
+            10
+          ]
+        ],
+        "red": [
+          [
+            0.38,
+            "otchor",
+            12
+          ],
+          [
+            0.253,
+            "tcho",
+            7
+          ],
+          [
+            0.248,
+            "qot",
+            11
+          ],
+          [
+            0.245,
+            "ctho",
+            17
+          ],
+          [
+            0.219,
+            "dal",
+            29
+          ],
+          [
+            0.21,
+            "cthey",
+            15
+          ]
+        ],
+        "green": [
+          [
+            0.287,
+            "ckhey",
+            8
+          ],
+          [
+            0.235,
+            "shy",
+            38
+          ],
+          [
+            0.231,
+            "kchor",
+            16
+          ],
+          [
+            0.23,
+            "keol",
+            8
+          ],
+          [
+            0.217,
+            "otcho",
+            6
+          ],
+          [
+            0.216,
+            "dchey",
+            9
+          ]
+        ]
+      }
+    },
+    "mantel_CurrierB_ONLY": {
+      "label": "Currier B Herbal ONLY",
+      "n_folios": 24,
+      "mantel_r_all_pairs": 0.0883,
+      "mantel_p_all_pairs": 0.0789,
+      "mantel_r_nonadj_gap5plus": 0.043,
+      "mantel_p_nonadj_gap5plus": 0.2408,
+      "top_6_text_similar_nonadj_pairs": [
+        {
+          "pair": "f40r(p.79) <-> f55r(p.109)",
+          "text_tfidf_cos": 0.3113,
+          "vis_pigment_cos": -0.0441,
+          "p1_pigments": {
+            "green_pct": 12.5,
+            "blue_pct": 0.66,
+            "red_pct": 3.14,
+            "brown_pct": 4.59,
+            "painted_total_pct": 20.89
+          },
+          "p2_pigments": {
+            "green_pct": 7.8,
+            "blue_pct": 0.49,
+            "red_pct": 3.42,
+            "brown_pct": 4.67,
+            "painted_total_pct": 16.37
+          },
+          "rarest_shared_words": [
+            "okol",
+            "kaiin",
+            "okair",
+            "qokal",
+            "dain",
+            "shdy"
+          ]
+        },
+        {
+          "pair": "f26r(p.51) <-> f41r(p.81)",
+          "text_tfidf_cos": 0.3069,
+          "vis_pigment_cos": -0.3254,
+          "p1_pigments": {
+            "green_pct": 11.28,
+            "blue_pct": 0.11,
+            "red_pct": 0.82,
+            "brown_pct": 0.29,
+            "painted_total_pct": 12.5
+          },
+          "p2_pigments": {
+            "green_pct": 5.88,
+            "blue_pct": 0.0,
+            "red_pct": 2.02,
+            "brown_pct": 4.97,
+            "painted_total_pct": 12.88
+          },
+          "rarest_shared_words": [
+            "chekedy",
+            "ypchedy",
+            "ykeedy",
+            "qokeedy",
+            "ytedy",
+            "otal"
+          ]
+        },
+        {
+          "pair": "f33v(p.66) <-> f40r(p.79)",
+          "text_tfidf_cos": 0.2909,
+          "vis_pigment_cos": 0.7087,
+          "p1_pigments": {
+            "green_pct": 12.37,
+            "blue_pct": 0.98,
+            "red_pct": 1.21,
+            "brown_pct": 4.9,
+            "painted_total_pct": 19.46
+          },
+          "p2_pigments": {
+            "green_pct": 12.5,
+            "blue_pct": 0.66,
+            "red_pct": 3.14,
+            "brown_pct": 4.59,
+            "painted_total_pct": 20.89
+          },
+          "rarest_shared_words": [
+            "olaiin",
+            "dain",
+            "ykedy",
+            "shdy",
+            "dal",
+            "oky"
+          ]
+        },
+        {
+          "pair": "f50v(p.100) <-> f55r(p.109)",
+          "text_tfidf_cos": 0.2787,
+          "vis_pigment_cos": 0.4247,
+          "p1_pigments": {
+            "green_pct": 6.33,
+            "blue_pct": 3.01,
+            "red_pct": 2.06,
+            "brown_pct": 4.3,
+            "painted_total_pct": 15.69
+          },
+          "p2_pigments": {
+            "green_pct": 7.8,
+            "blue_pct": 0.49,
+            "red_pct": 3.42,
+            "brown_pct": 4.67,
+            "painted_total_pct": 16.37
+          },
+          "rarest_shared_words": [
+            "qotchdy",
+            "odaiin",
+            "key",
+            "okair",
+            "qokchdy",
+            "okain"
+          ]
+        },
+        {
+          "pair": "f43v(p.86) <-> f48v(p.96)",
+          "text_tfidf_cos": 0.2743,
+          "vis_pigment_cos": 0.3321,
+          "p1_pigments": {
+            "green_pct": 6.74,
+            "blue_pct": 0.0,
+            "red_pct": 0.47,
+            "brown_pct": 4.93,
+            "painted_total_pct": 12.15
+          },
+          "p2_pigments": {
+            "green_pct": 10.9,
+            "blue_pct": 0.19,
+            "red_pct": 0.69,
+            "brown_pct": 3.16,
+            "painted_total_pct": 14.94
+          },
+          "rarest_shared_words": [
+            "teedy",
+            "qocthedy",
+            "oteody",
+            "dshedy",
+            "keody",
+            "cthey"
+          ]
+        },
+        {
+          "pair": "f40r(p.79) <-> f50v(p.100)",
+          "text_tfidf_cos": 0.2668,
+          "vis_pigment_cos": 0.5233,
+          "p1_pigments": {
+            "green_pct": 12.5,
+            "blue_pct": 0.66,
+            "red_pct": 3.14,
+            "brown_pct": 4.59,
+            "painted_total_pct": 20.89
+          },
+          "p2_pigments": {
+            "green_pct": 6.33,
+            "blue_pct": 3.01,
+            "red_pct": 2.06,
+            "brown_pct": 4.3,
+            "painted_total_pct": 15.69
+          },
+          "rarest_shared_words": [
+            "otor",
+            "okair",
+            "qokol",
+            "olaiin",
+            "okaiin",
+            "okar"
+          ]
+        }
+      ],
+      "top_pigment_correlated_words": {
+        "blue": [
+          [
+            0.547,
+            "olaiin",
+            6
+          ],
+          [
+            0.432,
+            "okaiin",
+            10
+          ],
+          [
+            0.386,
+            "qokol",
+            6
+          ],
+          [
+            0.384,
+            "okar",
+            10
+          ],
+          [
+            0.325,
+            "oky",
+            10
+          ],
+          [
+            0.316,
+            "chdy",
+            14
+          ]
+        ],
+        "red": [
+          [
+            0.459,
+            "saiin",
+            9
+          ],
+          [
+            0.399,
+            "cheol",
+            6
+          ],
+          [
+            0.298,
+            "checkhy",
+            7
+          ],
+          [
+            0.285,
+            "qokol",
+            6
+          ],
+          [
+            0.264,
+            "qokedy",
+            16
+          ],
+          [
+            0.257,
+            "qokeedy",
+            7
+          ]
+        ],
+        "green": [
+          [
+            0.377,
+            "dal",
+            9
+          ],
+          [
+            0.33,
+            "saiin",
+            9
+          ],
+          [
+            0.299,
+            "qokal",
+            6
+          ],
+          [
+            0.266,
+            "dar",
+            17
+          ],
+          [
+            0.24,
+            "ykedy",
+            7
+          ],
+          [
+            0.234,
+            "okaiin",
+            10
+          ]
+        ]
+      }
+    }
+  },
+  "EXP27_repeat_forensics": {
+    "total_exact_adjacent_repeats_len2plus": 290,
+    "drawing_gap_dittography_test": {
+      "pairs_across_drawing_gap": 0,
+      "repeats_across_drawing_gap": 0,
+      "repeat_rate_across_gap_pct": 0.0,
+      "repeat_rate_no_gap_pct": 0.938,
+      "gap_enrichment_multiplier": 0.0
+    },
+    "repeat_rate_by_section_pct": {
+      "A": {
+        "repeats": 1,
+        "pairs": 223,
+        "rate_pct": 0.448
+      },
+      "B": {
+        "repeats": 65,
+        "pairs": 5513,
+        "rate_pct": 1.179
+      },
+      "C": {
+        "repeats": 8,
+        "pairs": 596,
+        "rate_pct": 1.342
+      },
+      "H": {
+        "repeats": 96,
+        "pairs": 9923,
+        "rate_pct": 0.967
+      },
+      "P": {
+        "repeats": 18,
+        "pairs": 2115,
+        "rate_pct": 0.851
+      },
+      "S": {
+        "repeats": 84,
+        "pairs": 10478,
+        "rate_pct": 0.802
+      },
+      "T": {
+        "repeats": 18,
+        "pairs": 2068,
+        "rate_pct": 0.87
+      }
+    },
+    "repeat_rate_by_hand_pct": {
+      "1": {
+        "repeats": 93,
+        "pairs": 9087,
+        "rate_pct": 1.023
+      },
+      "2": {
+        "repeats": 100,
+        "pairs": 9615,
+        "rate_pct": 1.04
+      },
+      "3": {
+        "repeats": 84,
+        "pairs": 10575,
+        "rate_pct": 0.794
+      },
+      "4": {
+        "repeats": 4,
+        "pairs": 444,
+        "rate_pct": 0.901
+      },
+      "5": {
+        "repeats": 6,
+        "pairs": 779,
+        "rate_pct": 0.77
+      }
+    },
+    "repeat_rate_by_lang_pct": {
+      "A": {
+        "repeats": 96,
+        "pairs": 9760,
+        "rate_pct": 0.984
+      },
+      "B": {
+        "repeats": 191,
+        "pairs": 20701,
+        "rate_pct": 0.923
+      }
+    },
+    "repeat_by_line_position": {
+      "mid_line": 251,
+      "line_end": 23,
+      "line_start": 16
+    },
+    "mean_len_of_repeated_words": 4.76,
+    "top_15_repeated_words": [
+      [
+        "chol",
+        24
+      ],
+      [
+        "qokeedy",
+        18
+      ],
+      [
+        "qokedy",
+        16
+      ],
+      [
+        "qokeey",
+        12
+      ],
+      [
+        "daiin",
+        11
+      ],
+      [
+        "ol",
+        9
+      ],
+      [
+        "shedy",
+        9
+      ],
+      [
+        "chedy",
+        9
+      ],
+      [
+        "dy",
+        8
+      ],
+      [
+        "ar",
+        8
+      ],
+      [
+        "or",
+        8
+      ],
+      [
+        "chor",
+        7
+      ],
+      [
+        "shol",
+        6
+      ],
+      [
+        "okaiin",
+        6
+      ],
+      [
+        "okeey",
+        5
+      ]
+    ],
+    "top_12_most_repetitive_folios": [
+      [
+        "f108v",
+        11
+      ],
+      [
+        "f76r",
+        8
+      ],
+      [
+        "f75r",
+        7
+      ],
+      [
+        "f77r",
+        7
+      ],
+      [
+        "f103v",
+        7
+      ],
+      [
+        "f104v",
+        7
+      ],
+      [
+        "f108r",
+        7
+      ],
+      [
+        "f75v",
+        6
+      ],
+      [
+        "f111r",
+        6
+      ],
+      [
+        "f79v",
+        5
+      ],
+      [
+        "f77v",
+        4
+      ],
+      [
+        "f80v",
+        4
+      ]
+    ],
+    "exact_TRIPLE_repeats_w_w_w": [
+      [
+        "chol",
+        "f8v",
+        "8",
+        "H",
+        "okcholksh chol chol chol cthaiin"
+      ],
+      [
+        "dy",
+        "f14v",
+        "6",
+        "H",
+        "chokchy dy dy dy chckhy"
+      ],
+      [
+        "okaiin",
+        "f40r",
+        "9",
+        "H",
+        "dain okaiin okaiin okaiin daram"
+      ],
+      [
+        "chol",
+        "f47r",
+        "7",
+        "H",
+        "cthaiin chol chol chol chor"
+      ],
+      [
+        "qokedy",
+        "f75r",
+        "13",
+        "B",
+        "keedy qokedy qokedy qokedy qokedy"
+      ],
+      [
+        "qokedy",
+        "f75r",
+        "13",
+        "B",
+        "qokedy qokedy qokedy qokedy qokain"
+      ],
+      [
+        "or",
+        "f76r",
+        "5",
+        "T",
+        "qokeey or or or chkorol"
+      ],
+      [
+        "qokedy",
+        "f79v",
+        "19",
+        "B",
+        "shey qokedy qokedy qokedy dar"
+      ],
+      [
+        "ytaiin",
+        "f86v3",
+        "3",
+        "C",
+        "taiin ytaiin ytaiin ytaiin or"
+      ],
+      [
+        "sheol",
+        "f104v",
+        "27",
+        "S",
+        "shor sheol sheol sheol qokchedy"
+      ],
+      [
+        "qokeedy",
+        "f108v",
+        "40",
+        "S",
+        "sheeal qokeedy qokeedy qokeedy qotey"
+      ]
+    ],
+    "exact_AB_AB_phrase_repeats": [
+      [
+        "shol kaiin",
+        "f8r",
+        "19",
+        "H",
+        "dar shol kaiin shol kaiin dai"
+      ],
+      [
+        "cheor chey",
+        "f30r",
+        "11",
+        "H",
+        "qotchor cheor chey cheor chey soeeb"
+      ],
+      [
+        "ol shey",
+        "f75v",
+        "41",
+        "B",
+        "qoin ol shey ol shey qoky"
+      ],
+      [
+        "chedy qol",
+        "f75v",
+        "44",
+        "B",
+        "ol chedy qol chedy qol keey"
+      ]
+    ],
+    "total_AB_AB_phrase_repeats": 4,
+    "sample_gap_repeats": []
+  },
+  "EXP28_null_stripping_ablation": {
+    "EXP28A_skeleton_stripping": [
+      [
+        "Level 0: Raw Currier B",
+        {
+          "nonempty_tokens": 23179,
+          "unique_types": 4757,
+          "alphabet_size": 24,
+          "mean_len": 5.07,
+          "H1": 3.869,
+          "H2": 1.993
+        }
+      ],
+      [
+        "Level 1: Ortho Clean (ii->i, ee->e, q-, -m->-l)",
+        {
+          "nonempty_tokens": 23179,
+          "unique_types": 3808,
+          "alphabet_size": 24,
+          "mean_len": 4.62,
+          "H1": 3.782,
+          "H2": 1.939
+        }
+      ],
+      [
+        "Level 2: Collapsed Ligatures + Final -y Stripped",
+        {
+          "nonempty_tokens": 23179,
+          "unique_types": 3512,
+          "alphabet_size": 31,
+          "mean_len": 3.54,
+          "H1": 3.613,
+          "H2": 2.231
+        }
+      ],
+      [
+        "Level 3: Consonant/Core Skeleton Only (strip o,e,y,i,a)",
+        {
+          "nonempty_tokens": 22857,
+          "unique_types": 1292,
+          "alphabet_size": 26,
+          "mean_len": 2.05,
+          "H1": 3.137,
+          "H2": 2.42
+        }
+      ]
+    ],
+    "EXP28B_per_glyph_semantic_ablation": {
+      "baseline_real_MI": 2.5426,
+      "baseline_null_MI": 2.1802,
+      "baseline_excess_topic_MI_bits": 0.3624,
+      "ranked_by_total_semantic_loss": [
+        {
+          "glyph": "d",
+          "char_count": 13214,
+          "excess_MI_after_delete": 0.3466,
+          "delta_excess_MI": -0.0158,
+          "semantic_loss_bits": 0.0158,
+          "semantic_density_per_10k_occ": 0.0119
+        },
+        {
+          "glyph": "o",
+          "char_count": 25616,
+          "excess_MI_after_delete": 0.3585,
+          "delta_excess_MI": -0.004,
+          "semantic_loss_bits": 0.004,
+          "semantic_density_per_10k_occ": 0.0016
+        },
+        {
+          "glyph": "a",
+          "char_count": 14816,
+          "excess_MI_after_delete": 0.3586,
+          "delta_excess_MI": -0.0038,
+          "semantic_loss_bits": 0.0038,
+          "semantic_density_per_10k_occ": 0.0026
+        },
+        {
+          "glyph": "r",
+          "char_count": 7594,
+          "excess_MI_after_delete": 0.3599,
+          "delta_excess_MI": -0.0025,
+          "semantic_loss_bits": 0.0025,
+          "semantic_density_per_10k_occ": 0.0033
+        },
+        {
+          "glyph": "h",
+          "char_count": 17627,
+          "excess_MI_after_delete": 0.3606,
+          "delta_excess_MI": -0.0019,
+          "semantic_loss_bits": 0.0019,
+          "semantic_density_per_10k_occ": 0.0011
+        },
+        {
+          "glyph": "k",
+          "char_count": 10974,
+          "excess_MI_after_delete": 0.3614,
+          "delta_excess_MI": -0.001,
+          "semantic_loss_bits": 0.001,
+          "semantic_density_per_10k_occ": 0.0009
+        },
+        {
+          "glyph": "m",
+          "char_count": 1068,
+          "excess_MI_after_delete": 0.3615,
+          "delta_excess_MI": -0.0009,
+          "semantic_loss_bits": 0.0009,
+          "semantic_density_per_10k_occ": 0.0085
+        },
+        {
+          "glyph": "f",
+          "char_count": 483,
+          "excess_MI_after_delete": 0.3619,
+          "delta_excess_MI": -0.0006,
+          "semantic_loss_bits": 0.0006,
+          "semantic_density_per_10k_occ": 0.012
+        },
+        {
+          "glyph": "s",
+          "char_count": 7357,
+          "excess_MI_after_delete": 0.3622,
+          "delta_excess_MI": -0.0002,
+          "semantic_loss_bits": 0.0002,
+          "semantic_density_per_10k_occ": 0.0003
+        },
+        {
+          "glyph": "n",
+          "char_count": 6186,
+          "excess_MI_after_delete": 0.3624,
+          "delta_excess_MI": 0.0,
+          "semantic_loss_bits": -0.0,
+          "semantic_density_per_10k_occ": -0.0
+        },
+        {
+          "glyph": "c",
+          "char_count": 13102,
+          "excess_MI_after_delete": 0.3626,
+          "delta_excess_MI": 0.0001,
+          "semantic_loss_bits": -0.0001,
+          "semantic_density_per_10k_occ": -0.0001
+        },
+        {
+          "glyph": "p",
+          "char_count": 1644,
+          "excess_MI_after_delete": 0.3637,
+          "delta_excess_MI": 0.0013,
+          "semantic_loss_bits": -0.0013,
+          "semantic_density_per_10k_occ": -0.008
+        },
+        {
+          "glyph": "i",
+          "char_count": 11872,
+          "excess_MI_after_delete": 0.3651,
+          "delta_excess_MI": 0.0027,
+          "semantic_loss_bits": -0.0027,
+          "semantic_density_per_10k_occ": -0.0022
+        },
+        {
+          "glyph": "t",
+          "char_count": 6911,
+          "excess_MI_after_delete": 0.3653,
+          "delta_excess_MI": 0.0028,
+          "semantic_loss_bits": -0.0028,
+          "semantic_density_per_10k_occ": -0.0041
+        },
+        {
+          "glyph": "l",
+          "char_count": 10657,
+          "excess_MI_after_delete": 0.3693,
+          "delta_excess_MI": 0.0069,
+          "semantic_loss_bits": -0.0069,
+          "semantic_density_per_10k_occ": -0.0064
+        },
+        {
+          "glyph": "y",
+          "char_count": 17882,
+          "excess_MI_after_delete": 0.3771,
+          "delta_excess_MI": 0.0147,
+          "semantic_loss_bits": -0.0147,
+          "semantic_density_per_10k_occ": -0.0082
+        },
+        {
+          "glyph": "e",
+          "char_count": 20426,
+          "excess_MI_after_delete": 0.3794,
+          "delta_excess_MI": 0.017,
+          "semantic_loss_bits": -0.017,
+          "semantic_density_per_10k_occ": -0.0083
+        },
+        {
+          "glyph": "q",
+          "char_count": 5435,
+          "excess_MI_after_delete": 0.3803,
+          "delta_excess_MI": 0.0178,
+          "semantic_loss_bits": -0.0178,
+          "semantic_density_per_10k_occ": -0.0328
+        }
+      ],
+      "ranked_by_semantic_density_per_10k": [
+        {
+          "glyph": "f",
+          "char_count": 483,
+          "excess_MI_after_delete": 0.3619,
+          "delta_excess_MI": -0.0006,
+          "semantic_loss_bits": 0.0006,
+          "semantic_density_per_10k_occ": 0.012
+        },
+        {
+          "glyph": "d",
+          "char_count": 13214,
+          "excess_MI_after_delete": 0.3466,
+          "delta_excess_MI": -0.0158,
+          "semantic_loss_bits": 0.0158,
+          "semantic_density_per_10k_occ": 0.0119
+        },
+        {
+          "glyph": "m",
+          "char_count": 1068,
+          "excess_MI_after_delete": 0.3615,
+          "delta_excess_MI": -0.0009,
+          "semantic_loss_bits": 0.0009,
+          "semantic_density_per_10k_occ": 0.0085
+        },
+        {
+          "glyph": "r",
+          "char_count": 7594,
+          "excess_MI_after_delete": 0.3599,
+          "delta_excess_MI": -0.0025,
+          "semantic_loss_bits": 0.0025,
+          "semantic_density_per_10k_occ": 0.0033
+        },
+        {
+          "glyph": "a",
+          "char_count": 14816,
+          "excess_MI_after_delete": 0.3586,
+          "delta_excess_MI": -0.0038,
+          "semantic_loss_bits": 0.0038,
+          "semantic_density_per_10k_occ": 0.0026
+        },
+        {
+          "glyph": "o",
+          "char_count": 25616,
+          "excess_MI_after_delete": 0.3585,
+          "delta_excess_MI": -0.004,
+          "semantic_loss_bits": 0.004,
+          "semantic_density_per_10k_occ": 0.0016
+        },
+        {
+          "glyph": "h",
+          "char_count": 17627,
+          "excess_MI_after_delete": 0.3606,
+          "delta_excess_MI": -0.0019,
+          "semantic_loss_bits": 0.0019,
+          "semantic_density_per_10k_occ": 0.0011
+        },
+        {
+          "glyph": "k",
+          "char_count": 10974,
+          "excess_MI_after_delete": 0.3614,
+          "delta_excess_MI": -0.001,
+          "semantic_loss_bits": 0.001,
+          "semantic_density_per_10k_occ": 0.0009
+        },
+        {
+          "glyph": "s",
+          "char_count": 7357,
+          "excess_MI_after_delete": 0.3622,
+          "delta_excess_MI": -0.0002,
+          "semantic_loss_bits": 0.0002,
+          "semantic_density_per_10k_occ": 0.0003
+        },
+        {
+          "glyph": "n",
+          "char_count": 6186,
+          "excess_MI_after_delete": 0.3624,
+          "delta_excess_MI": 0.0,
+          "semantic_loss_bits": -0.0,
+          "semantic_density_per_10k_occ": -0.0
+        },
+        {
+          "glyph": "c",
+          "char_count": 13102,
+          "excess_MI_after_delete": 0.3626,
+          "delta_excess_MI": 0.0001,
+          "semantic_loss_bits": -0.0001,
+          "semantic_density_per_10k_occ": -0.0001
+        },
+        {
+          "glyph": "i",
+          "char_count": 11872,
+          "excess_MI_after_delete": 0.3651,
+          "delta_excess_MI": 0.0027,
+          "semantic_loss_bits": -0.0027,
+          "semantic_density_per_10k_occ": -0.0022
+        },
+        {
+          "glyph": "t",
+          "char_count": 6911,
+          "excess_MI_after_delete": 0.3653,
+          "delta_excess_MI": 0.0028,
+          "semantic_loss_bits": -0.0028,
+          "semantic_density_per_10k_occ": -0.0041
+        },
+        {
+          "glyph": "l",
+          "char_count": 10657,
+          "excess_MI_after_delete": 0.3693,
+          "delta_excess_MI": 0.0069,
+          "semantic_loss_bits": -0.0069,
+          "semantic_density_per_10k_occ": -0.0064
+        },
+        {
+          "glyph": "p",
+          "char_count": 1644,
+          "excess_MI_after_delete": 0.3637,
+          "delta_excess_MI": 0.0013,
+          "semantic_loss_bits": -0.0013,
+          "semantic_density_per_10k_occ": -0.008
+        },
+        {
+          "glyph": "y",
+          "char_count": 17882,
+          "excess_MI_after_delete": 0.3771,
+          "delta_excess_MI": 0.0147,
+          "semantic_loss_bits": -0.0147,
+          "semantic_density_per_10k_occ": -0.0082
+        },
+        {
+          "glyph": "e",
+          "char_count": 20426,
+          "excess_MI_after_delete": 0.3794,
+          "delta_excess_MI": 0.017,
+          "semantic_loss_bits": -0.017,
+          "semantic_density_per_10k_occ": -0.0083
+        },
+        {
+          "glyph": "q",
+          "char_count": 5435,
+          "excess_MI_after_delete": 0.3803,
+          "delta_excess_MI": 0.0178,
+          "semantic_loss_bits": -0.0178,
+          "semantic_density_per_10k_occ": -0.0328
+        }
+      ]
+    }
+  }
+}

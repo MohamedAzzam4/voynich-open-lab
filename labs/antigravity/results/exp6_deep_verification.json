@@ -1,0 +1,1164 @@
+{
+  "TEST_1B_q_detachment": {
+    "unique_o_labels_len3plus": 443,
+    "pct_with_exact_qoX_twin_in_prose": 33.2,
+    "pct_with_exact_bare_oX_in_prose": 44.5,
+    "top_20_label_oX_vs_prose_qoX_twins": [
+      {
+        "label_oX": "okeey",
+        "label_count": 6,
+        "prose_qoX": "qokeey",
+        "prose_qoX_count": 303,
+        "prose_bare_oX_count": 160
+      },
+      {
+        "label_oX": "okeedy",
+        "label_count": 1,
+        "prose_qoX": "qokeedy",
+        "prose_qoX_count": 307,
+        "prose_bare_oX_count": 105
+      },
+      {
+        "label_oX": "okain",
+        "label_count": 4,
+        "prose_qoX": "qokain",
+        "prose_qoX_count": 279,
+        "prose_bare_oX_count": 136
+      },
+      {
+        "label_oX": "okedy",
+        "label_count": 4,
+        "prose_qoX": "qokedy",
+        "prose_qoX_count": 277,
+        "prose_bare_oX_count": 109
+      },
+      {
+        "label_oX": "okaiin",
+        "label_count": 4,
+        "prose_qoX": "qokaiin",
+        "prose_qoX_count": 265,
+        "prose_bare_oX_count": 204
+      },
+      {
+        "label_oX": "okal",
+        "label_count": 7,
+        "prose_qoX": "qokal",
+        "prose_qoX_count": 191,
+        "prose_bare_oX_count": 134
+      },
+      {
+        "label_oX": "okar",
+        "label_count": 5,
+        "prose_qoX": "qokar",
+        "prose_qoX_count": 157,
+        "prose_bare_oX_count": 123
+      },
+      {
+        "label_oX": "oky",
+        "label_count": 8,
+        "prose_qoX": "qoky",
+        "prose_qoX_count": 147,
+        "prose_bare_oX_count": 93
+      },
+      {
+        "label_oX": "okey",
+        "label_count": 1,
+        "prose_qoX": "qokey",
+        "prose_qoX_count": 108,
+        "prose_bare_oX_count": 55
+      },
+      {
+        "label_oX": "okol",
+        "label_count": 7,
+        "prose_qoX": "qokol",
+        "prose_qoX_count": 96,
+        "prose_bare_oX_count": 64
+      },
+      {
+        "label_oX": "otedy",
+        "label_count": 10,
+        "prose_qoX": "qotedy",
+        "prose_qoX_count": 87,
+        "prose_bare_oX_count": 140
+      },
+      {
+        "label_oX": "oty",
+        "label_count": 3,
+        "prose_qoX": "qoty",
+        "prose_qoX_count": 87,
+        "prose_bare_oX_count": 103
+      },
+      {
+        "label_oX": "otaiin",
+        "label_count": 2,
+        "prose_qoX": "qotaiin",
+        "prose_qoX_count": 79,
+        "prose_bare_oX_count": 141
+      },
+      {
+        "label_oX": "oteedy",
+        "label_count": 4,
+        "prose_qoX": "qoteedy",
+        "prose_qoX_count": 76,
+        "prose_bare_oX_count": 90
+      },
+      {
+        "label_oX": "otar",
+        "label_count": 8,
+        "prose_qoX": "qotar",
+        "prose_qoX_count": 63,
+        "prose_bare_oX_count": 126
+      },
+      {
+        "label_oX": "okchy",
+        "label_count": 2,
+        "prose_qoX": "qokchy",
+        "prose_qoX_count": 66,
+        "prose_bare_oX_count": 24
+      },
+      {
+        "label_oX": "otal",
+        "label_count": 7,
+        "prose_qoX": "qotal",
+        "prose_qoX_count": 59,
+        "prose_bare_oX_count": 125
+      },
+      {
+        "label_oX": "otain",
+        "label_count": 2,
+        "prose_qoX": "qotain",
+        "prose_qoX_count": 60,
+        "prose_bare_oX_count": 94
+      },
+      {
+        "label_oX": "okchdy",
+        "label_count": 4,
+        "prose_qoX": "qokchdy",
+        "prose_qoX_count": 49,
+        "prose_bare_oX_count": 17
+      },
+      {
+        "label_oX": "okeol",
+        "label_count": 1,
+        "prose_qoX": "qokeol",
+        "prose_qoX_count": 50,
+        "prose_bare_oX_count": 57
+      }
+    ],
+    "pharma_same_folio_after_q_strip_pct": 7.76,
+    "pharma_other_folio_after_q_strip_pct": 6.67,
+    "pharma_enrichment_after_q_strip": 1.16,
+    "newly_matched_via_q_strip": [
+      [
+        "okol",
+        "qokol",
+        "f89r2",
+        "10"
+      ],
+      [
+        "opol",
+        "qopol",
+        "f89v1",
+        "23"
+      ],
+      [
+        "okol",
+        "qokol",
+        "f101v",
+        "10"
+      ],
+      [
+        "okeos",
+        "qokeos",
+        "f102v2",
+        "6"
+      ]
+    ]
+  },
+  "TEST_4B_strict_len5_bax_control": {
+    "n_labels_len5plus": 485,
+    "n_lexicon_len5plus": 215,
+    "bax_len5_exact": [],
+    "bax_len5_close": [],
+    "bax_len5_total": 0,
+    "class_matched_null_300_mean": 0.85,
+    "class_matched_null_300_max": 10,
+    "bax_len5_p_value": 1.0,
+    "prev_bax_close_matches": [
+      [
+        "darar",
+        "tarar",
+        "arar"
+      ],
+      [
+        "orara",
+        "arara",
+        "arar"
+      ],
+      [
+        "oraro",
+        "arara",
+        "arar"
+      ],
+      [
+        "orary",
+        "arara",
+        "arar"
+      ]
+    ]
+  },
+  "TEST_3D_gallows_p_bias_control": {
+    "baseline_herbal_word_in_line1_pct": 9.24,
+    "p_containing_herbal_word_in_line1_pct": 52.01,
+    "p_line1_bias_multiplier": 5.63,
+    "unbiased_non_p_pharma_herbal_links": [
+      {
+        "word": "otoldy",
+        "global_freq": 11,
+        "pharma_locs": [
+          "f89r1.4(@Lf)",
+          "f89r2.9(@Lc)",
+          "f99r.14(@Lf)",
+          "f99v.2(@Lf)"
+        ],
+        "herbal_folios": [
+          [
+            "f22r",
+            1,
+            false
+          ],
+          [
+            "f28r",
+            1,
+            false
+          ],
+          [
+            "f44v",
+            1,
+            true
+          ],
+          [
+            "f48v",
+            1,
+            false
+          ],
+          [
+            "f53v",
+            1,
+            false
+          ]
+        ],
+        "herbal_line1_hit": true,
+        "recipe_count": 0,
+        "recipe_sample_locs": [],
+        "bio_count": 1
+      },
+      {
+        "word": "oldar",
+        "global_freq": 7,
+        "pharma_locs": [
+          "f88r.4(@Lf)"
+        ],
+        "herbal_folios": [
+          [
+            "f23v",
+            1,
+            false
+          ],
+          [
+            "f33r",
+            1,
+            false
+          ],
+          [
+            "f34v",
+            2,
+            false
+          ],
+          [
+            "f87v",
+            1,
+            true
+          ]
+        ],
+        "herbal_line1_hit": true,
+        "recipe_count": 0,
+        "recipe_sample_locs": [],
+        "bio_count": 0
+      },
+      {
+        "word": "sary",
+        "global_freq": 10,
+        "pharma_locs": [
+          "f99v.17(@Lf)"
+        ],
+        "herbal_folios": [
+          [
+            "f9r",
+            1,
+            true
+          ],
+          [
+            "f47v",
+            2,
+            true
+          ],
+          [
+            "f48v",
+            1,
+            false
+          ],
+          [
+            "f90r1",
+            1,
+            false
+          ]
+        ],
+        "herbal_line1_hit": true,
+        "recipe_count": 0,
+        "recipe_sample_locs": [],
+        "bio_count": 0
+      },
+      {
+        "word": "ykchdy",
+        "global_freq": 8,
+        "pharma_locs": [
+          "f100v.7(@Lf)"
+        ],
+        "herbal_folios": [
+          [
+            "f34r",
+            1,
+            false
+          ],
+          [
+            "f46v",
+            1,
+            true
+          ],
+          [
+            "f53r",
+            1,
+            false
+          ]
+        ],
+        "herbal_line1_hit": true,
+        "recipe_count": 1,
+        "recipe_sample_locs": [
+          "f104r.43"
+        ],
+        "bio_count": 0
+      },
+      {
+        "word": "chols",
+        "global_freq": 4,
+        "pharma_locs": [
+          "f100v.2(@Lf)"
+        ],
+        "herbal_folios": [
+          [
+            "f5v",
+            1,
+            true
+          ],
+          [
+            "f27r",
+            1,
+            false
+          ]
+        ],
+        "herbal_line1_hit": true,
+        "recipe_count": 1,
+        "recipe_sample_locs": [
+          "f115r.45"
+        ],
+        "bio_count": 0
+      },
+      {
+        "word": "olsy",
+        "global_freq": 2,
+        "pharma_locs": [
+          "f99v.7(@Lf)"
+        ],
+        "herbal_folios": [
+          [
+            "f5r",
+            1,
+            true
+          ]
+        ],
+        "herbal_line1_hit": true,
+        "recipe_count": 0,
+        "recipe_sample_locs": [],
+        "bio_count": 0
+      },
+      {
+        "word": "doly",
+        "global_freq": 6,
+        "pharma_locs": [
+          "f89r2.2(@Lf)"
+        ],
+        "herbal_folios": [
+          [
+            "f43v",
+            1,
+            true
+          ]
+        ],
+        "herbal_line1_hit": true,
+        "recipe_count": 0,
+        "recipe_sample_locs": [],
+        "bio_count": 1
+      },
+      {
+        "word": "ytal",
+        "global_freq": 15,
+        "pharma_locs": [
+          "f101v.4(@Lf)"
+        ],
+        "herbal_folios": [
+          [
+            "f13v",
+            1,
+            false
+          ],
+          [
+            "f22v",
+            1,
+            false
+          ],
+          [
+            "f34v",
+            1,
+            false
+          ],
+          [
+            "f54v",
+            1,
+            false
+          ],
+          [
+            "f65v",
+            1,
+            false
+          ]
+        ],
+        "herbal_line1_hit": false,
+        "recipe_count": 3,
+        "recipe_sample_locs": [
+          "f58r.2",
+          "f58v.8",
+          "f58v.13"
+        ],
+        "bio_count": 1
+      },
+      {
+        "word": "dchdy",
+        "global_freq": 9,
+        "pharma_locs": [
+          "f100v.8(@Lf)"
+        ],
+        "herbal_folios": [
+          [
+            "f26r",
+            1,
+            false
+          ],
+          [
+            "f39r",
+            1,
+            false
+          ],
+          [
+            "f94v",
+            1,
+            false
+          ],
+          [
+            "f95v1",
+            1,
+            false
+          ]
+        ],
+        "herbal_line1_hit": false,
+        "recipe_count": 0,
+        "recipe_sample_locs": [],
+        "bio_count": 4
+      },
+      {
+        "word": "okary",
+        "global_freq": 12,
+        "pharma_locs": [
+          "f99r.11(@Lf)"
+        ],
+        "herbal_folios": [
+          [
+            "f3v",
+            1,
+            false
+          ],
+          [
+            "f33v",
+            1,
+            false
+          ],
+          [
+            "f40v",
+            1,
+            false
+          ]
+        ],
+        "herbal_line1_hit": false,
+        "recipe_count": 2,
+        "recipe_sample_locs": [
+          "f112r.45",
+          "f114v.17"
+        ],
+        "bio_count": 1
+      },
+      {
+        "word": "odor",
+        "global_freq": 8,
+        "pharma_locs": [
+          "f101v.17(@Lf)"
+        ],
+        "herbal_folios": [
+          [
+            "f24v",
+            1,
+            false
+          ],
+          [
+            "f53r",
+            1,
+            false
+          ],
+          [
+            "f94r",
+            1,
+            false
+          ]
+        ],
+        "herbal_line1_hit": false,
+        "recipe_count": 1,
+        "recipe_sample_locs": [
+          "f105v.28"
+        ],
+        "bio_count": 0
+      },
+      {
+        "word": "oldam",
+        "global_freq": 5,
+        "pharma_locs": [
+          "f89r1.3(@Lf)"
+        ],
+        "herbal_folios": [
+          [
+            "f22r",
+            1,
+            false
+          ],
+          [
+            "f34r",
+            1,
+            false
+          ],
+          [
+            "f34v",
+            1,
+            false
+          ]
+        ],
+        "herbal_line1_hit": false,
+        "recipe_count": 0,
+        "recipe_sample_locs": [],
+        "bio_count": 0
+      }
+    ]
+  },
+  "EXP2_zodiac_repeated_labels_top12": [
+    [
+      "otaly",
+      4,
+      6,
+      [
+        "f70v1",
+        "f70v2",
+        "f72v3",
+        "f73r"
+      ]
+    ],
+    [
+      "ar",
+      4,
+      5,
+      [
+        "f70v2",
+        "f71v",
+        "f72r1",
+        "f73r"
+      ]
+    ],
+    [
+      "otal",
+      4,
+      5,
+      [
+        "f70v1",
+        "f70v2",
+        "f72r2",
+        "f73r"
+      ]
+    ],
+    [
+      "oky",
+      4,
+      4,
+      [
+        "f70v2",
+        "f72v3",
+        "f73r",
+        "f73v"
+      ]
+    ],
+    [
+      "okeey",
+      4,
+      4,
+      [
+        "f72r1",
+        "f72r2",
+        "f72v1",
+        "f73r"
+      ]
+    ],
+    [
+      "otar",
+      3,
+      6,
+      [
+        "f70v2",
+        "f71v",
+        "f72r2"
+      ]
+    ],
+    [
+      "okal",
+      3,
+      4,
+      [
+        "f72r2",
+        "f72v1",
+        "f73v"
+      ]
+    ],
+    [
+      "am",
+      3,
+      3,
+      [
+        "f70v1",
+        "f70v2",
+        "f71v"
+      ]
+    ],
+    [
+      "okeody",
+      3,
+      3,
+      [
+        "f72v2",
+        "f73r",
+        "f73v"
+      ]
+    ],
+    [
+      "okaly",
+      2,
+      4,
+      [
+        "f72r2",
+        "f72v3"
+      ]
+    ],
+    [
+      "ary",
+      2,
+      3,
+      [
+        "f72r1",
+        "f72r2"
+      ]
+    ],
+    [
+      "otaldar",
+      2,
+      2,
+      [
+        "f70v2",
+        "f71r"
+      ]
+    ]
+  ],
+  "EXP2_f68r3_pleiades_labels": [
+    [
+      "1",
+      "@Cc",
+      [
+        "odeed",
+        "oteedy",
+        "cheoteey",
+        "oshchey",
+        "chokol",
+        "cheody",
+        "chedy",
+        "oteodaiin",
+        "otchodal",
+        "sol",
+        "cheor",
+        "oteo",
+        "choteey",
+        "oeteody",
+        "opcheody",
+        "dchedy",
+        "daiin",
+        "oteeody",
+        "dascheedy",
+        "oteeody",
+        "qoeeeg",
+        "dcheeo",
+        "okeodly",
+        "do",
+        "ls",
+        "oschaiin",
+        "cheockhedchy",
+        "chodal",
+        "cheoda",
+        "chol",
+        "al",
+        "oteodched",
+        "okedy",
+        "qokeey",
+        "shoky",
+        "dol",
+        "daleeed",
+        "okeoeiiir"
+      ]
+    ],
+    [
+      "2",
+      "@Ri",
+      [
+        "toees",
+        "ykeo",
+        "she",
+        "qokolchey",
+        "qokchdy"
+      ]
+    ],
+    [
+      "3",
+      "@Ri",
+      [
+        "tochedy",
+        "chocphy",
+        "qokchdy",
+        "dyl",
+        "okald"
+      ]
+    ],
+    [
+      "4",
+      "@Ri",
+      [
+        "dchy",
+        "kchy",
+        "daiir",
+        "chok",
+        "ockhydar"
+      ]
+    ],
+    [
+      "5",
+      "@Ri",
+      [
+        "qokol",
+        "chdchol",
+        "qoteey",
+        "che",
+        "kechy",
+        "okchdy"
+      ]
+    ],
+    [
+      "6",
+      "@Ri",
+      [
+        "dchokchy",
+        "y",
+        "okey",
+        "oteos",
+        "okolshy"
+      ]
+    ],
+    [
+      "7",
+      "@Ri",
+      [
+        "pchody",
+        "qokchy",
+        "dshol",
+        "d",
+        "o",
+        "tgolg"
+      ]
+    ],
+    [
+      "8",
+      "@Ri",
+      [
+        "keeoty",
+        "oteey",
+        "daiin",
+        "dcheeody",
+        "oteey"
+      ]
+    ],
+    [
+      "9",
+      "@Ri",
+      [
+        "dchey",
+        "qokeey",
+        "dcheey",
+        "daiir",
+        "otchal"
+      ]
+    ],
+    [
+      "10",
+      "@Ls",
+      [
+        "dchol",
+        "day"
+      ]
+    ],
+    [
+      "11",
+      "@Ls",
+      [
+        "doaro"
+      ]
+    ],
+    [
+      "12",
+      "@La",
+      [
+        "oalcheol"
+      ]
+    ],
+    [
+      "13",
+      "@Ls",
+      [
+        "okos"
+      ]
+    ],
+    [
+      "14",
+      "=Ls",
+      [
+        "otary"
+      ]
+    ],
+    [
+      "15",
+      "@Ls",
+      [
+        "chky",
+        "oky"
+      ]
+    ],
+    [
+      "16",
+      "+Ls",
+      [
+        "e",
+        "cphy"
+      ]
+    ],
+    [
+      "17",
+      "+Ls",
+      [
+        "okolchy"
+      ]
+    ],
+    [
+      "18",
+      "@Ls",
+      [
+        "o",
+        "cthyd"
+      ]
+    ],
+    [
+      "19",
+      "+Ls",
+      [
+        "otydg"
+      ]
+    ],
+    [
+      "20",
+      "=Ls",
+      [
+        "darall"
+      ]
+    ],
+    [
+      "21",
+      "*Ls",
+      [
+        "okchody"
+      ]
+    ],
+    [
+      "22",
+      "@Cc",
+      [
+        "otcheody",
+        "chokchy",
+        "okol",
+        "cheol",
+        "dar",
+        "cho",
+        "keol",
+        "dolaiin",
+        "okeol",
+        "oly"
+      ]
+    ]
+  ],
+  "EXP5_cross_section_minimal_pairs": [
+    [
+      5,
+      "ary",
+      {
+        "C": {
+          "s": 1,
+          "ok": 1,
+          "k": 1
+        },
+        "A": {
+          "ot": 1
+        },
+        "Z": {
+          "ok": 2,
+          "yk": 1,
+          "r": 1
+        },
+        "B": {
+          "d": 1,
+          "ok": 1
+        },
+        "P": {
+          "d": 1,
+          "ok": 1,
+          "s": 1
+        }
+      }
+    ],
+    [
+      5,
+      "aly",
+      {
+        "A": {
+          "yk": 1
+        },
+        "Z": {
+          "ot": 6,
+          "ok": 4,
+          "l": 1
+        },
+        "B": {
+          "ok": 1,
+          "ot": 1
+        },
+        "C": {
+          "d": 1
+        },
+        "P": {
+          "ot": 2
+        }
+      }
+    ],
+    [
+      5,
+      "ain",
+      {
+        "A": {
+          "ok": 1
+        },
+        "Z": {
+          "ot": 1
+        },
+        "B": {
+          "ok": 2,
+          "ot": 1
+        },
+        "C": {
+          "op": 1
+        },
+        "P": {
+          "ok": 1
+        }
+      }
+    ],
+    [
+      5,
+      "aiin",
+      {
+        "A": {
+          "d": 1
+        },
+        "C": {
+          "d": 1,
+          "op": 1
+        },
+        "Z": {
+          "ot": 2,
+          "d": 2,
+          "o": 1
+        },
+        "B": {
+          "ok": 1
+        },
+        "P": {
+          "ok": 2
+        }
+      }
+    ],
+    [
+      4,
+      "oly",
+      {
+        "Z": {
+          "ok": 1,
+          "ot": 1
+        },
+        "B": {
+          "ot": 2,
+          "l": 1
+        },
+        "C": {
+          "o": 1
+        },
+        "P": {
+          "d": 1,
+          "ot": 1
+        }
+      }
+    ],
+    [
+      4,
+      "oldy",
+      {
+        "A": {
+          "ok": 1
+        },
+        "B": {
+          "ok": 1
+        },
+        "C": {
+          "ot": 1
+        },
+        "P": {
+          "ot": 4
+        }
+      }
+    ],
+    [
+      4,
+      "eey",
+      {
+        "A": {
+          "sh": 1
+        },
+        "C": {
+          "ok": 1,
+          "yt": 1,
+          "ot": 1
+        },
+        "Z": {
+          "ok": 4,
+          "ot": 2,
+          "o": 1
+        },
+        "B": {
+          "ok": 1,
+          "ot": 1
+        }
+      }
+    ],
+    [
+      4,
+      "chy",
+      {
+        "A": {
+          "ok": 1,
+          "yk": 1,
+          "k": 1
+        },
+        "B": {
+          "l": 1
+        },
+        "C": {
+          "ok": 1
+        },
+        "P": {
+          "op": 1
+        }
+      }
+    ],
+    [
+      4,
+      "chdy",
+      {
+        "C": {
+          "ot": 4,
+          "ok": 2,
+          "op": 2
+        },
+        "A": {
+          "ot": 1,
+          "yk": 1
+        },
+        "B": {
+          "ok": 2,
+          "d": 1,
+          "ot": 1
+        },
+        "P": {
+          "yk": 1,
+          "d": 1
+        }
+      }
+    ],
+    [
+      3,
+      "shy",
+      {
+        "A": {
+          "yk": 1
+        },
+        "B": {
+          "ok": 1
+        },
+        "C": {
+          "r": 1
+        }
+      }
+    ]
+  ]
+}

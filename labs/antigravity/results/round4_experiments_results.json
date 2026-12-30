@@ -1,0 +1,5243 @@
+{
+  "EXP11_resegmentation": {
+    "EXP11A_resegmentation_currierB": {
+      "raw_currierB": {
+        "tokens": 23179,
+        "types": 4757,
+        "ttr": 0.2052,
+        "mean_len": 5.066,
+        "std_len": 1.779,
+        "skew": -0.01,
+        "H1": 3.8691,
+        "H2": 1.9934,
+        "boundary_MI_bits": 0.2233,
+        "H_word": 9.788
+      },
+      "merged_y_plus_qo": {
+        "tokens": 20632,
+        "types": 6171,
+        "ttr": 0.2991,
+        "mean_len": 5.692,
+        "std_len": 2.922,
+        "skew": 1.153,
+        "H1": 3.8912,
+        "H2": 2.0354,
+        "boundary_MI_bits": 0.1822,
+        "H_word": 10.474
+      },
+      "merged_y_plus_qo_or_lk": {
+        "tokens": 20455,
+        "types": 6276,
+        "ttr": 0.3068,
+        "mean_len": 5.741,
+        "std_len": 2.976,
+        "skew": 1.12,
+        "H1": 3.8927,
+        "H2": 2.0415,
+        "boundary_MI_bits": 0.1779,
+        "H_word": 10.508
+      },
+      "n_y_qo_merges": 2547,
+      "y_qo_unique_types": 1910,
+      "y_qo_null_indep_types_mean": 1977.0,
+      "y_qo_repeat_token_pct": 35.41,
+      "y_qo_null_repeat_token_pct": 32.3,
+      "top_15_merged_y_qo_compounds": [
+        [
+          "shedy+qokedy",
+          21
+        ],
+        [
+          "chedy+qokeey",
+          19
+        ],
+        [
+          "chedy+qokain",
+          18
+        ],
+        [
+          "shedy+qokaiin",
+          17
+        ],
+        [
+          "shey+qokain",
+          17
+        ],
+        [
+          "shedy+qokeedy",
+          15
+        ],
+        [
+          "chedy+qokedy",
+          14
+        ],
+        [
+          "chedy+qol",
+          13
+        ],
+        [
+          "shedy+qokeey",
+          13
+        ],
+        [
+          "qokeedy+qokeedy",
+          12
+        ],
+        [
+          "shedy+qokain",
+          11
+        ],
+        [
+          "chedy+qokar",
+          10
+        ],
+        [
+          "chedy+qokaiin",
+          10
+        ],
+        [
+          "chedy+qokeedy",
+          10
+        ],
+        [
+          "sheedy+qokeedy",
+          9
+        ]
+      ]
+    },
+    "EXP11B_jar_compound_splitter": {
+      "total_jar_labels_Lc": 40,
+      "unseen_verbatim_outside_Lc_pct": 90.0,
+      "cleanly_split_into_2_known_words_cnt": 22,
+      "cleanly_split_into_2_known_words_pct": 55.0,
+      "both_parts_in_Herbal_or_Recipes_pct": 55.0,
+      "length_matched_prose_control_split_pct": 71.0,
+      "all_40_jar_decompositions": [
+        {
+          "folio": "f88r",
+          "loc": "1",
+          "jar_label": "otorchety",
+          "len": 9,
+          "exact_in_corpus": 0,
+          "best_split": "otor + chety",
+          "part_counts": [
+            40,
+            22
+          ],
+          "herbal_sum": 29,
+          "recipe_sum": 11,
+          "log_prob": -14.36
+        },
+        {
+          "folio": "f88r",
+          "loc": "12",
+          "jar_label": "otaldy",
+          "len": 6,
+          "exact_in_corpus": 7,
+          "best_split": "otal + dy",
+          "part_counts": [
+            137,
+            279
+          ],
+          "herbal_sum": 174,
+          "recipe_sum": 76,
+          "log_prob": -10.59
+        },
+        {
+          "folio": "f88r",
+          "loc": "23",
+          "jar_label": "ofyskydal",
+          "len": 9,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f88v",
+          "loc": "1",
+          "jar_label": "okalyd",
+          "len": 6,
+          "exact_in_corpus": 0,
+          "best_split": "okal + yd",
+          "part_counts": [
+            156,
+            3
+          ],
+          "herbal_sum": 42,
+          "recipe_sum": 58,
+          "log_prob": -14.99
+        },
+        {
+          "folio": "f88v",
+          "loc": "11",
+          "jar_label": "otoram",
+          "len": 6,
+          "exact_in_corpus": 0,
+          "best_split": "otor + am",
+          "part_counts": [
+            40,
+            87
+          ],
+          "herbal_sum": 37,
+          "recipe_sum": 39,
+          "log_prob": -12.98
+        },
+        {
+          "folio": "f88v",
+          "loc": "27",
+          "jar_label": "daramdal",
+          "len": 8,
+          "exact_in_corpus": 0,
+          "best_split": "daram + dal",
+          "part_counts": [
+            9,
+            242
+          ],
+          "herbal_sum": 68,
+          "recipe_sum": 38,
+          "log_prob": -13.45
+        },
+        {
+          "folio": "f89r1",
+          "loc": "1",
+          "jar_label": "okchshy",
+          "len": 7,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f89r1",
+          "loc": "11",
+          "jar_label": "ykyd",
+          "len": 4,
+          "exact_in_corpus": 0,
+          "best_split": "yk + yd",
+          "part_counts": [
+            9,
+            3
+          ],
+          "herbal_sum": 8,
+          "recipe_sum": 2,
+          "log_prob": -17.84
+        },
+        {
+          "folio": "f89r1",
+          "loc": "24",
+          "jar_label": "ykocfhy",
+          "len": 7,
+          "exact_in_corpus": 0,
+          "best_split": "yko + cfhy",
+          "part_counts": [
+            3,
+            7
+          ],
+          "herbal_sum": 7,
+          "recipe_sum": 1,
+          "log_prob": -18.09
+        },
+        {
+          "folio": "f89r2",
+          "loc": "1",
+          "jar_label": "odory",
+          "len": 5,
+          "exact_in_corpus": 0,
+          "best_split": "od + ory",
+          "part_counts": [
+            9,
+            17
+          ],
+          "herbal_sum": 9,
+          "recipe_sum": 4,
+          "log_prob": -16.11
+        },
+        {
+          "folio": "f89r2",
+          "loc": "9",
+          "jar_label": "otoldy",
+          "len": 6,
+          "exact_in_corpus": 10,
+          "best_split": "otol + dy",
+          "part_counts": [
+            82,
+            279
+          ],
+          "herbal_sum": 180,
+          "recipe_sum": 27,
+          "log_prob": -11.1
+        },
+        {
+          "folio": "f89r2",
+          "loc": "16",
+          "jar_label": "korainy",
+          "len": 7,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f89r2",
+          "loc": "29",
+          "jar_label": "okain",
+          "len": 5,
+          "exact_in_corpus": 140,
+          "best_split": "ok + ain",
+          "part_counts": [
+            10,
+            117
+          ],
+          "herbal_sum": 20,
+          "recipe_sum": 59,
+          "log_prob": -14.07
+        },
+        {
+          "folio": "f89r2",
+          "loc": "30",
+          "jar_label": "yorain",
+          "len": 6,
+          "exact_in_corpus": 0,
+          "best_split": "yor + ain",
+          "part_counts": [
+            3,
+            117
+          ],
+          "herbal_sum": 18,
+          "recipe_sum": 59,
+          "log_prob": -15.28
+        },
+        {
+          "folio": "f89v2",
+          "loc": "1",
+          "jar_label": "choeesy",
+          "len": 7,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f89v2",
+          "loc": "11",
+          "jar_label": "otory",
+          "len": 5,
+          "exact_in_corpus": 2,
+          "best_split": "ot + ory",
+          "part_counts": [
+            15,
+            17
+          ],
+          "herbal_sum": 5,
+          "recipe_sum": 10,
+          "log_prob": -15.6
+        },
+        {
+          "folio": "f89v2",
+          "loc": "23",
+          "jar_label": "opaloiiry",
+          "len": 9,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f89v1",
+          "loc": "1",
+          "jar_label": "okoraldy",
+          "len": 8,
+          "exact_in_corpus": 0,
+          "best_split": "okor + aldy",
+          "part_counts": [
+            35,
+            14
+          ],
+          "herbal_sum": 18,
+          "recipe_sum": 7,
+          "log_prob": -14.94
+        },
+        {
+          "folio": "f89v1",
+          "loc": "21",
+          "jar_label": "koeeorain",
+          "len": 9,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f99r",
+          "loc": "1",
+          "jar_label": "okaradag",
+          "len": 8,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f99r",
+          "loc": "19",
+          "jar_label": "oparal",
+          "len": 6,
+          "exact_in_corpus": 0,
+          "best_split": "opar + al",
+          "part_counts": [
+            13,
+            263
+          ],
+          "herbal_sum": 28,
+          "recipe_sum": 148,
+          "log_prob": -13.0
+        },
+        {
+          "folio": "f99r",
+          "loc": "32",
+          "jar_label": "tsholdy",
+          "len": 7,
+          "exact_in_corpus": 0,
+          "best_split": "tshol + dy",
+          "part_counts": [
+            6,
+            279
+          ],
+          "herbal_sum": 154,
+          "recipe_sum": 16,
+          "log_prob": -13.72
+        },
+        {
+          "folio": "f99r",
+          "loc": "45",
+          "jar_label": "yteoldy",
+          "len": 7,
+          "exact_in_corpus": 0,
+          "best_split": "yteol + dy",
+          "part_counts": [
+            5,
+            279
+          ],
+          "herbal_sum": 151,
+          "recipe_sum": 16,
+          "log_prob": -13.9
+        },
+        {
+          "folio": "f99v",
+          "loc": "1",
+          "jar_label": "okaramy",
+          "len": 7,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f99v",
+          "loc": "14",
+          "jar_label": "okoldody",
+          "len": 8,
+          "exact_in_corpus": 0,
+          "best_split": "okol + dody",
+          "part_counts": [
+            78,
+            8
+          ],
+          "herbal_sum": 29,
+          "recipe_sum": 10,
+          "log_prob": -14.7
+        },
+        {
+          "folio": "f99v",
+          "loc": "25",
+          "jar_label": "darolaly",
+          "len": 8,
+          "exact_in_corpus": 0,
+          "best_split": "dar + olaly",
+          "part_counts": [
+            323,
+            3
+          ],
+          "herbal_sum": 117,
+          "recipe_sum": 50,
+          "log_prob": -14.26
+        },
+        {
+          "folio": "f99v",
+          "loc": "36",
+          "jar_label": "oralas",
+          "len": 6,
+          "exact_in_corpus": 0,
+          "best_split": "oral + as",
+          "part_counts": [
+            11,
+            12
+          ],
+          "herbal_sum": 4,
+          "recipe_sum": 10,
+          "log_prob": -16.26
+        },
+        {
+          "folio": "f102r1",
+          "loc": "1",
+          "jar_label": "daarod",
+          "len": 6,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f102r1",
+          "loc": "7",
+          "jar_label": "okolaly",
+          "len": 7,
+          "exact_in_corpus": 0,
+          "best_split": "okol + aly",
+          "part_counts": [
+            78,
+            26
+          ],
+          "herbal_sum": 28,
+          "recipe_sum": 16,
+          "log_prob": -13.52
+        },
+        {
+          "folio": "f102r1",
+          "loc": "12",
+          "jar_label": "ddardsh",
+          "len": 7,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f102r2",
+          "loc": "1",
+          "jar_label": "kodaiig",
+          "len": 7,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f102r2",
+          "loc": "7",
+          "jar_label": "okrolda",
+          "len": 7,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f102r2",
+          "loc": "13",
+          "jar_label": "loeekadag",
+          "len": 9,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f102r2",
+          "loc": "14",
+          "jar_label": "osheal",
+          "len": 6,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f102r2",
+          "loc": "15",
+          "jar_label": "sodch",
+          "len": 5,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f102v2",
+          "loc": "1",
+          "jar_label": "porshols",
+          "len": 8,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f102v2",
+          "loc": "2",
+          "jar_label": "soaimy",
+          "len": 6,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        },
+        {
+          "folio": "f102v2",
+          "loc": "24",
+          "jar_label": "okolky",
+          "len": 6,
+          "exact_in_corpus": 0,
+          "best_split": "okol + ky",
+          "part_counts": [
+            78,
+            32
+          ],
+          "herbal_sum": 44,
+          "recipe_sum": 15,
+          "log_prob": -13.32
+        },
+        {
+          "folio": "f102v1",
+          "loc": "1",
+          "jar_label": "keoraiiin",
+          "len": 9,
+          "exact_in_corpus": 0,
+          "best_split": "keor + aiiin",
+          "part_counts": [
+            7,
+            47
+          ],
+          "herbal_sum": 11,
+          "recipe_sum": 20,
+          "log_prob": -15.34
+        },
+        {
+          "folio": "f102v1",
+          "loc": "15",
+          "jar_label": "dindy",
+          "len": 5,
+          "exact_in_corpus": 0,
+          "best_split": null,
+          "part_counts": null,
+          "herbal_sum": 0,
+          "recipe_sum": 0,
+          "log_prob": null
+        }
+      ]
+    }
+  },
+  "EXP12_scribe_isolation": {
+    "Hand_1_ALL": {
+      "folios": 113,
+      "prose_tokens": 10564,
+      "within_y_before_qo_pct": 50.2,
+      "within_qo_n": 793,
+      "within_y_before_o_pct": 26.7,
+      "within_o_n": 1464,
+      "within_gap_pct": 23.5,
+      "cross_y_before_qo_pct": 31.2,
+      "cross_qo_n": 186,
+      "cross_y_before_o_pct": 30.3,
+      "cross_o_n": 251,
+      "cross_gap_pct": 0.9,
+      "boundary_MI_bits": 0.145,
+      "line_final_m_pct": 10.2,
+      "medial_m_pct": 1.63
+    },
+    "Hand_2_ALL": {
+      "folios": 46,
+      "prose_tokens": 10843,
+      "within_y_before_qo_pct": 82.8,
+      "within_qo_n": 1848,
+      "within_y_before_o_pct": 39.8,
+      "within_o_n": 2298,
+      "within_gap_pct": 43.0,
+      "cross_y_before_qo_pct": 47.9,
+      "cross_qo_n": 213,
+      "cross_y_before_o_pct": 45.2,
+      "cross_o_n": 104,
+      "cross_gap_pct": 2.7,
+      "boundary_MI_bits": 0.2674,
+      "line_final_m_pct": 13.6,
+      "medial_m_pct": 0.52
+    },
+    "Hand_2_B": {
+      "folios": 19,
+      "prose_tokens": 6258,
+      "within_y_before_qo_pct": 87.1,
+      "within_qo_n": 1336,
+      "within_y_before_o_pct": 40.3,
+      "within_o_n": 1266,
+      "within_gap_pct": 46.8,
+      "cross_y_before_qo_pct": 48.8,
+      "cross_qo_n": 172,
+      "cross_y_before_o_pct": 54.4,
+      "cross_o_n": 57,
+      "cross_gap_pct": -5.6,
+      "boundary_MI_bits": 0.2953,
+      "line_final_m_pct": 8.0,
+      "medial_m_pct": 0.02
+    },
+    "Hand_2_H": {
+      "folios": 20,
+      "prose_tokens": 2360,
+      "within_y_before_qo_pct": 66.3,
+      "within_qo_n": 193,
+      "within_y_before_o_pct": 40.6,
+      "within_o_n": 524,
+      "within_gap_pct": 25.7,
+      "cross_y_before_qo_pct": 35.3,
+      "cross_qo_n": 17,
+      "cross_y_before_o_pct": 27.3,
+      "cross_o_n": 22,
+      "cross_gap_pct": 8.0,
+      "boundary_MI_bits": 0.2835,
+      "line_final_m_pct": 20.7,
+      "medial_m_pct": 1.57
+    },
+    "Hand_3_ALL": {
+      "folios": 33,
+      "prose_tokens": 11761,
+      "within_y_before_qo_pct": 72.2,
+      "within_qo_n": 1822,
+      "within_y_before_o_pct": 36.2,
+      "within_o_n": 2591,
+      "within_gap_pct": 36.0,
+      "cross_y_before_qo_pct": 37.3,
+      "cross_qo_n": 67,
+      "cross_y_before_o_pct": 29.9,
+      "cross_o_n": 154,
+      "cross_gap_pct": 7.4,
+      "boundary_MI_bits": 0.2507,
+      "line_final_m_pct": 23.7,
+      "medial_m_pct": 0.78
+    },
+    "Hand_3_H": {
+      "folios": 8,
+      "prose_tokens": 580,
+      "within_y_before_qo_pct": 68.5,
+      "within_qo_n": 73,
+      "within_y_before_o_pct": 35.1,
+      "within_o_n": 151,
+      "within_gap_pct": 33.4,
+      "cross_y_before_qo_pct": 100.0,
+      "cross_qo_n": 2,
+      "cross_y_before_o_pct": 28.6,
+      "cross_o_n": 7,
+      "cross_gap_pct": 71.4,
+      "boundary_MI_bits": 0.2841,
+      "line_final_m_pct": 19.4,
+      "medial_m_pct": 0.0
+    },
+    "Hand_3_S": {
+      "folios": 24,
+      "prose_tokens": 11181,
+      "within_y_before_qo_pct": 72.3,
+      "within_qo_n": 1749,
+      "within_y_before_o_pct": 36.3,
+      "within_o_n": 2440,
+      "within_gap_pct": 36.0,
+      "cross_y_before_qo_pct": 35.4,
+      "cross_qo_n": 65,
+      "cross_y_before_o_pct": 29.9,
+      "cross_o_n": 147,
+      "cross_gap_pct": 5.5,
+      "boundary_MI_bits": 0.2572,
+      "line_final_m_pct": 23.9,
+      "medial_m_pct": 0.82
+    },
+    "Hand_4_ALL": {
+      "folios": 27,
+      "prose_tokens": 544,
+      "within_y_before_qo_pct": 71.4,
+      "within_qo_n": 28,
+      "within_y_before_o_pct": 32.3,
+      "within_o_n": 96,
+      "within_gap_pct": 39.1,
+      "cross_y_before_qo_pct": 75.0,
+      "cross_qo_n": 4,
+      "cross_y_before_o_pct": 27.3,
+      "cross_o_n": 11,
+      "cross_gap_pct": 47.7,
+      "boundary_MI_bits": 0.3213,
+      "line_final_m_pct": 18.8,
+      "medial_m_pct": 1.72
+    },
+    "Hand_5_ALL": {
+      "folios": 7,
+      "prose_tokens": 873,
+      "within_y_before_qo_pct": 80.2,
+      "within_qo_n": 86,
+      "within_y_before_o_pct": 41.6,
+      "within_o_n": 154,
+      "within_gap_pct": 38.6,
+      "cross_y_before_qo_pct": 41.7,
+      "cross_qo_n": 12,
+      "cross_y_before_o_pct": 33.3,
+      "cross_o_n": 3,
+      "cross_gap_pct": 8.4,
+      "boundary_MI_bits": 0.2721,
+      "line_final_m_pct": 19.1,
+      "medial_m_pct": 0.88
+    }
+  },
+  "EXP13_distributional_syntax": {
+    "voynich_currierB": {
+      "n_docs": 83,
+      "n_tokens": 23179,
+      "top_35_word_roles": [
+        {
+          "word": "chedy",
+          "count": 493,
+          "len": 5,
+          "doc_dispersion_pct": 92.8,
+          "line_init_ratio": 0.11,
+          "line_final_ratio": 0.67,
+          "H_left": 7.25,
+          "H_right": 7.19,
+          "H_right_minus_left": -0.06,
+          "self_rep_pct": 1.83,
+          "top4_syntactic_twins": [
+            "shedy(0.827)",
+            "shey(0.749)",
+            "sheedy(0.734)",
+            "chckhy(0.726)"
+          ]
+        },
+        {
+          "word": "ol",
+          "count": 425,
+          "len": 2,
+          "doc_dispersion_pct": 83.1,
+          "line_init_ratio": 0.42,
+          "line_final_ratio": 0.84,
+          "H_left": 7.39,
+          "H_right": 6.74,
+          "H_right_minus_left": -0.65,
+          "self_rep_pct": 1.65,
+          "top4_syntactic_twins": [
+            "y(0.794)",
+            "al(0.753)",
+            "o(0.72)",
+            "chey(0.666)"
+          ]
+        },
+        {
+          "word": "shedy",
+          "count": 422,
+          "len": 5,
+          "doc_dispersion_pct": 78.3,
+          "line_init_ratio": 0.16,
+          "line_final_ratio": 0.45,
+          "H_left": 7.13,
+          "H_right": 7.02,
+          "H_right_minus_left": -0.11,
+          "self_rep_pct": 2.13,
+          "top4_syntactic_twins": [
+            "chedy(0.827)",
+            "sheedy(0.661)",
+            "sheol(0.621)",
+            "shey(0.597)"
+          ]
+        },
+        {
+          "word": "aiin",
+          "count": 371,
+          "len": 4,
+          "doc_dispersion_pct": 84.3,
+          "line_init_ratio": 0.03,
+          "line_final_ratio": 0.53,
+          "H_left": 6.41,
+          "H_right": 7.34,
+          "H_right_minus_left": 0.93,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ain(0.927)",
+            "ar(0.814)",
+            "or(0.757)",
+            "okaiin(0.688)"
+          ]
+        },
+        {
+          "word": "qokeedy",
+          "count": 307,
+          "len": 7,
+          "doc_dispersion_pct": 66.3,
+          "line_init_ratio": 0.98,
+          "line_final_ratio": 0.12,
+          "H_left": 6.29,
+          "H_right": 6.96,
+          "H_right_minus_left": 0.67,
+          "self_rep_pct": 5.86,
+          "top4_syntactic_twins": [
+            "qokeey(0.896)",
+            "qokey(0.777)",
+            "qokedy(0.764)",
+            "qoky(0.654)"
+          ]
+        },
+        {
+          "word": "daiin",
+          "count": 306,
+          "len": 5,
+          "doc_dispersion_pct": 92.8,
+          "line_init_ratio": 2.8,
+          "line_final_ratio": 0.8,
+          "H_left": 5.75,
+          "H_right": 6.94,
+          "H_right_minus_left": 1.19,
+          "self_rep_pct": 0.98,
+          "top4_syntactic_twins": [
+            "qokaiin(0.874)",
+            "saiin(0.788)",
+            "qokain(0.764)",
+            "qokal(0.727)"
+          ]
+        },
+        {
+          "word": "qokedy",
+          "count": 276,
+          "len": 6,
+          "doc_dispersion_pct": 74.7,
+          "line_init_ratio": 0.68,
+          "line_final_ratio": 0.34,
+          "H_left": 6.4,
+          "H_right": 6.62,
+          "H_right_minus_left": 0.22,
+          "self_rep_pct": 5.8,
+          "top4_syntactic_twins": [
+            "qokeedy(0.764)",
+            "qokey(0.733)",
+            "lchedy(0.707)",
+            "qotedy(0.706)"
+          ]
+        },
+        {
+          "word": "qokain",
+          "count": 275,
+          "len": 6,
+          "doc_dispersion_pct": 53.0,
+          "line_init_ratio": 0.86,
+          "line_final_ratio": 0.31,
+          "H_left": 6.39,
+          "H_right": 6.63,
+          "H_right_minus_left": 0.24,
+          "self_rep_pct": 1.09,
+          "top4_syntactic_twins": [
+            "qokal(0.937)",
+            "qokaiin(0.829)",
+            "saiin(0.781)",
+            "daiin(0.764)"
+          ]
+        },
+        {
+          "word": "ar",
+          "count": 268,
+          "len": 2,
+          "doc_dispersion_pct": 80.7,
+          "line_init_ratio": 0.11,
+          "line_final_ratio": 0.53,
+          "H_left": 6.91,
+          "H_right": 6.6,
+          "H_right_minus_left": -0.32,
+          "self_rep_pct": 2.99,
+          "top4_syntactic_twins": [
+            "ain(0.892)",
+            "or(0.884)",
+            "aiin(0.814)",
+            "al(0.73)"
+          ]
+        },
+        {
+          "word": "qokeey",
+          "count": 262,
+          "len": 6,
+          "doc_dispersion_pct": 62.7,
+          "line_init_ratio": 0.93,
+          "line_final_ratio": 0.36,
+          "H_left": 6.36,
+          "H_right": 6.88,
+          "H_right_minus_left": 0.52,
+          "self_rep_pct": 4.58,
+          "top4_syntactic_twins": [
+            "qokeedy(0.896)",
+            "qokey(0.82)",
+            "qoky(0.716)",
+            "lchedy(0.713)"
+          ]
+        },
+        {
+          "word": "or",
+          "count": 260,
+          "len": 2,
+          "doc_dispersion_pct": 88.0,
+          "line_init_ratio": 0.47,
+          "line_final_ratio": 0.4,
+          "H_left": 7.18,
+          "H_right": 5.99,
+          "H_right_minus_left": -1.19,
+          "self_rep_pct": 2.69,
+          "top4_syntactic_twins": [
+            "ar(0.884)",
+            "s(0.783)",
+            "ain(0.759)",
+            "aiin(0.757)"
+          ]
+        },
+        {
+          "word": "chey",
+          "count": 248,
+          "len": 4,
+          "doc_dispersion_pct": 71.1,
+          "line_init_ratio": 0.19,
+          "line_final_ratio": 0.57,
+          "H_left": 6.82,
+          "H_right": 6.78,
+          "H_right_minus_left": -0.04,
+          "self_rep_pct": 0.4,
+          "top4_syntactic_twins": [
+            "o(0.872)",
+            "shey(0.825)",
+            "cheey(0.788)",
+            "okeey(0.713)"
+          ]
+        },
+        {
+          "word": "qokaiin",
+          "count": 243,
+          "len": 7,
+          "doc_dispersion_pct": 65.1,
+          "line_init_ratio": 0.97,
+          "line_final_ratio": 0.39,
+          "H_left": 6.52,
+          "H_right": 6.76,
+          "H_right_minus_left": 0.24,
+          "self_rep_pct": 0.41,
+          "top4_syntactic_twins": [
+            "daiin(0.874)",
+            "saiin(0.858)",
+            "qokain(0.829)",
+            "qokar(0.801)"
+          ]
+        },
+        {
+          "word": "shey",
+          "count": 202,
+          "len": 4,
+          "doc_dispersion_pct": 55.4,
+          "line_init_ratio": 0.23,
+          "line_final_ratio": 0.42,
+          "H_left": 6.78,
+          "H_right": 6.58,
+          "H_right_minus_left": -0.2,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "chey(0.825)",
+            "sheedy(0.753)",
+            "chedy(0.749)",
+            "sheey(0.647)"
+          ]
+        },
+        {
+          "word": "al",
+          "count": 187,
+          "len": 2,
+          "doc_dispersion_pct": 62.7,
+          "line_init_ratio": 0.0,
+          "line_final_ratio": 1.11,
+          "H_left": 6.54,
+          "H_right": 6.48,
+          "H_right_minus_left": -0.07,
+          "self_rep_pct": 1.07,
+          "top4_syntactic_twins": [
+            "ol(0.753)",
+            "ar(0.73)",
+            "ain(0.682)",
+            "o(0.643)"
+          ]
+        },
+        {
+          "word": "dar",
+          "count": 184,
+          "len": 3,
+          "doc_dispersion_pct": 78.3,
+          "line_init_ratio": 1.18,
+          "line_final_ratio": 0.77,
+          "H_left": 6.4,
+          "H_right": 6.49,
+          "H_right_minus_left": 0.08,
+          "self_rep_pct": 0.54,
+          "top4_syntactic_twins": [
+            "dy(0.843)",
+            "dal(0.718)",
+            "daiin(0.67)",
+            "s(0.586)"
+          ]
+        },
+        {
+          "word": "y",
+          "count": 171,
+          "len": 1,
+          "doc_dispersion_pct": 78.3,
+          "line_init_ratio": 2.75,
+          "line_final_ratio": 1.16,
+          "H_left": 5.36,
+          "H_right": 6.28,
+          "H_right_minus_left": 0.92,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ol(0.794)",
+            "l(0.753)",
+            "o(0.605)",
+            "chey(0.604)"
+          ]
+        },
+        {
+          "word": "qokal",
+          "count": 170,
+          "len": 5,
+          "doc_dispersion_pct": 61.4,
+          "line_init_ratio": 0.66,
+          "line_final_ratio": 0.61,
+          "H_left": 6.41,
+          "H_right": 6.13,
+          "H_right_minus_left": -0.28,
+          "self_rep_pct": 1.76,
+          "top4_syntactic_twins": [
+            "qokain(0.937)",
+            "qol(0.82)",
+            "qoky(0.753)",
+            "daiin(0.727)"
+          ]
+        },
+        {
+          "word": "okaiin",
+          "count": 168,
+          "len": 6,
+          "doc_dispersion_pct": 69.9,
+          "line_init_ratio": 0.5,
+          "line_final_ratio": 0.5,
+          "H_left": 6.57,
+          "H_right": 6.5,
+          "H_right_minus_left": -0.07,
+          "self_rep_pct": 2.98,
+          "top4_syntactic_twins": [
+            "otar(0.787)",
+            "okain(0.763)",
+            "okal(0.715)",
+            "aiin(0.688)"
+          ]
+        },
+        {
+          "word": "qokar",
+          "count": 141,
+          "len": 5,
+          "doc_dispersion_pct": 67.5,
+          "line_init_ratio": 0.27,
+          "line_final_ratio": 0.2,
+          "H_left": 6.34,
+          "H_right": 6.14,
+          "H_right_minus_left": -0.2,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "qokaiin(0.801)",
+            "daiin(0.716)",
+            "qokain(0.642)",
+            "dal(0.615)"
+          ]
+        },
+        {
+          "word": "otedy",
+          "count": 140,
+          "len": 5,
+          "doc_dispersion_pct": 62.7,
+          "line_init_ratio": 0.27,
+          "line_final_ratio": 0.4,
+          "H_left": 6.47,
+          "H_right": 6.47,
+          "H_right_minus_left": 0.0,
+          "self_rep_pct": 0.71,
+          "top4_syntactic_twins": [
+            "okedy(0.79)",
+            "okar(0.686)",
+            "chedy(0.678)",
+            "qokey(0.597)"
+          ]
+        },
+        {
+          "word": "l",
+          "count": 137,
+          "len": 1,
+          "doc_dispersion_pct": 54.2,
+          "line_init_ratio": 0.07,
+          "line_final_ratio": 0.14,
+          "H_left": 6.08,
+          "H_right": 5.9,
+          "H_right_minus_left": -0.18,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "y(0.753)",
+            "qol(0.707)",
+            "ol(0.631)",
+            "qoky(0.577)"
+          ]
+        },
+        {
+          "word": "qol",
+          "count": 136,
+          "len": 3,
+          "doc_dispersion_pct": 38.6,
+          "line_init_ratio": 1.18,
+          "line_final_ratio": 0.62,
+          "H_left": 5.51,
+          "H_right": 5.54,
+          "H_right_minus_left": 0.04,
+          "self_rep_pct": 2.94,
+          "top4_syntactic_twins": [
+            "qokal(0.82)",
+            "l(0.707)",
+            "qokain(0.671)",
+            "qoky(0.652)"
+          ]
+        },
+        {
+          "word": "cheey",
+          "count": 133,
+          "len": 5,
+          "doc_dispersion_pct": 56.6,
+          "line_init_ratio": 0.14,
+          "line_final_ratio": 0.42,
+          "H_left": 6.13,
+          "H_right": 6.4,
+          "H_right_minus_left": 0.27,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "chey(0.788)",
+            "o(0.654)",
+            "okeey(0.649)",
+            "sheey(0.608)"
+          ]
+        },
+        {
+          "word": "chdy",
+          "count": 129,
+          "len": 4,
+          "doc_dispersion_pct": 63.9,
+          "line_init_ratio": 0.0,
+          "line_final_ratio": 0.95,
+          "H_left": 6.41,
+          "H_right": 6.32,
+          "H_right_minus_left": -0.09,
+          "self_rep_pct": 3.1,
+          "top4_syntactic_twins": [
+            "y(0.559)",
+            "dy(0.493)",
+            "shedy(0.474)",
+            "otal(0.444)"
+          ]
+        },
+        {
+          "word": "dal",
+          "count": 128,
+          "len": 3,
+          "doc_dispersion_pct": 62.7,
+          "line_init_ratio": 0.37,
+          "line_final_ratio": 1.62,
+          "H_left": 6.32,
+          "H_right": 5.63,
+          "H_right_minus_left": -0.69,
+          "self_rep_pct": 0.78,
+          "top4_syntactic_twins": [
+            "dy(0.752)",
+            "dar(0.718)",
+            "qokar(0.615)",
+            "qokal(0.594)"
+          ]
+        },
+        {
+          "word": "okain",
+          "count": 128,
+          "len": 5,
+          "doc_dispersion_pct": 51.8,
+          "line_init_ratio": 0.44,
+          "line_final_ratio": 0.66,
+          "H_left": 6.29,
+          "H_right": 6.15,
+          "H_right_minus_left": -0.14,
+          "self_rep_pct": 0.78,
+          "top4_syntactic_twins": [
+            "okaiin(0.763)",
+            "qokain(0.734)",
+            "aiin(0.625)",
+            "qokal(0.62)"
+          ]
+        },
+        {
+          "word": "okeey",
+          "count": 124,
+          "len": 5,
+          "doc_dispersion_pct": 47.0,
+          "line_init_ratio": 0.61,
+          "line_final_ratio": 0.3,
+          "H_left": 6.07,
+          "H_right": 6.36,
+          "H_right_minus_left": 0.29,
+          "self_rep_pct": 3.23,
+          "top4_syntactic_twins": [
+            "oteey(0.76)",
+            "chey(0.713)",
+            "qokeey(0.667)",
+            "cheey(0.649)"
+          ]
+        },
+        {
+          "word": "chckhy",
+          "count": 119,
+          "len": 6,
+          "doc_dispersion_pct": 69.9,
+          "line_init_ratio": 0.08,
+          "line_final_ratio": 0.55,
+          "H_left": 6.06,
+          "H_right": 6.36,
+          "H_right_minus_left": 0.31,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "sheedy(0.772)",
+            "chedy(0.726)",
+            "shey(0.598)",
+            "sheol(0.558)"
+          ]
+        },
+        {
+          "word": "dy",
+          "count": 116,
+          "len": 2,
+          "doc_dispersion_pct": 63.9,
+          "line_init_ratio": 0.0,
+          "line_final_ratio": 2.68,
+          "H_left": 6.38,
+          "H_right": 5.2,
+          "H_right_minus_left": -1.18,
+          "self_rep_pct": 2.59,
+          "top4_syntactic_twins": [
+            "dar(0.843)",
+            "dal(0.752)",
+            "chedy(0.547)",
+            "chckhy(0.503)"
+          ]
+        },
+        {
+          "word": "otar",
+          "count": 115,
+          "len": 4,
+          "doc_dispersion_pct": 62.7,
+          "line_init_ratio": 0.16,
+          "line_final_ratio": 0.33,
+          "H_left": 6.12,
+          "H_right": 6.16,
+          "H_right_minus_left": 0.05,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "okaiin(0.787)",
+            "otal(0.735)",
+            "aiin(0.622)",
+            "ar(0.587)"
+          ]
+        },
+        {
+          "word": "lchedy",
+          "count": 115,
+          "len": 6,
+          "doc_dispersion_pct": 43.4,
+          "line_init_ratio": 0.49,
+          "line_final_ratio": 1.39,
+          "H_left": 6.0,
+          "H_right": 5.7,
+          "H_right_minus_left": -0.3,
+          "self_rep_pct": 0.87,
+          "top4_syntactic_twins": [
+            "qokey(0.758)",
+            "qokeey(0.713)",
+            "qokedy(0.707)",
+            "qoky(0.676)"
+          ]
+        },
+        {
+          "word": "qoky",
+          "count": 112,
+          "len": 4,
+          "doc_dispersion_pct": 51.8,
+          "line_init_ratio": 0.08,
+          "line_final_ratio": 2.02,
+          "H_left": 5.97,
+          "H_right": 5.27,
+          "H_right_minus_left": -0.7,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "qokey(0.842)",
+            "qokal(0.753)",
+            "qokeey(0.716)",
+            "lchedy(0.676)"
+          ]
+        },
+        {
+          "word": "dain",
+          "count": 111,
+          "len": 4,
+          "doc_dispersion_pct": 48.2,
+          "line_init_ratio": 2.97,
+          "line_final_ratio": 0.59,
+          "H_left": 4.89,
+          "H_right": 5.98,
+          "H_right_minus_left": 1.09,
+          "self_rep_pct": 0.9,
+          "top4_syntactic_twins": [
+            "saiin(0.687)",
+            "qokaiin(0.664)",
+            "qokain(0.582)",
+            "qol(0.543)"
+          ]
+        },
+        {
+          "word": "okedy",
+          "count": 109,
+          "len": 5,
+          "doc_dispersion_pct": 55.4,
+          "line_init_ratio": 0.09,
+          "line_final_ratio": 0.52,
+          "H_left": 5.97,
+          "H_right": 6.0,
+          "H_right_minus_left": 0.03,
+          "self_rep_pct": 3.67,
+          "top4_syntactic_twins": [
+            "otedy(0.79)",
+            "qokey(0.612)",
+            "okeedy(0.567)",
+            "oty(0.541)"
+          ]
+        }
+      ],
+      "top_25_tightest_syntactic_pairs": [
+        [
+          0.937,
+          "qokain",
+          "qokal"
+        ],
+        [
+          0.927,
+          "aiin",
+          "ain"
+        ],
+        [
+          0.896,
+          "qokeedy",
+          "qokeey"
+        ],
+        [
+          0.892,
+          "ar",
+          "ain"
+        ],
+        [
+          0.884,
+          "ar",
+          "or"
+        ],
+        [
+          0.874,
+          "daiin",
+          "qokaiin"
+        ],
+        [
+          0.872,
+          "chey",
+          "o"
+        ],
+        [
+          0.858,
+          "qokaiin",
+          "saiin"
+        ],
+        [
+          0.847,
+          "cheol",
+          "sheol"
+        ],
+        [
+          0.843,
+          "dar",
+          "dy"
+        ],
+        [
+          0.842,
+          "qoky",
+          "qokey"
+        ],
+        [
+          0.838,
+          "qotedy",
+          "qoteedy"
+        ],
+        [
+          0.829,
+          "qokain",
+          "qokaiin"
+        ],
+        [
+          0.827,
+          "chedy",
+          "shedy"
+        ],
+        [
+          0.825,
+          "chey",
+          "shey"
+        ],
+        [
+          0.82,
+          "qokeey",
+          "qokey"
+        ],
+        [
+          0.82,
+          "qokal",
+          "qol"
+        ],
+        [
+          0.814,
+          "aiin",
+          "ar"
+        ],
+        [
+          0.812,
+          "sheey",
+          "sheedy"
+        ],
+        [
+          0.801,
+          "qokaiin",
+          "qokar"
+        ],
+        [
+          0.797,
+          "s",
+          "r"
+        ],
+        [
+          0.794,
+          "ol",
+          "y"
+        ],
+        [
+          0.79,
+          "otedy",
+          "okedy"
+        ],
+        [
+          0.788,
+          "daiin",
+          "saiin"
+        ],
+        [
+          0.788,
+          "chey",
+          "cheey"
+        ]
+      ],
+      "top_12_preposition_article_like_candidates": [
+        {
+          "word": "o",
+          "count": 78,
+          "len": 1,
+          "doc_dispersion_pct": 53.0,
+          "line_init_ratio": 1.33,
+          "line_final_ratio": 0.0,
+          "H_left": 5.51,
+          "H_right": 5.44,
+          "H_right_minus_left": -0.06,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "chey(0.872)",
+            "ol(0.72)",
+            "cheey(0.654)",
+            "al(0.643)"
+          ]
+        },
+        {
+          "word": "sheedy",
+          "count": 82,
+          "len": 6,
+          "doc_dispersion_pct": 50.6,
+          "line_init_ratio": 0.34,
+          "line_final_ratio": 0.0,
+          "H_left": 5.77,
+          "H_right": 5.53,
+          "H_right_minus_left": -0.24,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "sheey(0.812)",
+            "chckhy(0.772)",
+            "shey(0.753)",
+            "chedy(0.734)"
+          ]
+        },
+        {
+          "word": "qokeedy",
+          "count": 307,
+          "len": 7,
+          "doc_dispersion_pct": 66.3,
+          "line_init_ratio": 0.98,
+          "line_final_ratio": 0.12,
+          "H_left": 6.29,
+          "H_right": 6.96,
+          "H_right_minus_left": 0.67,
+          "self_rep_pct": 5.86,
+          "top4_syntactic_twins": [
+            "qokeey(0.896)",
+            "qokey(0.777)",
+            "qokedy(0.764)",
+            "qoky(0.654)"
+          ]
+        },
+        {
+          "word": "l",
+          "count": 137,
+          "len": 1,
+          "doc_dispersion_pct": 54.2,
+          "line_init_ratio": 0.07,
+          "line_final_ratio": 0.14,
+          "H_left": 6.08,
+          "H_right": 5.9,
+          "H_right_minus_left": -0.18,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "y(0.753)",
+            "qol(0.707)",
+            "ol(0.631)",
+            "qoky(0.577)"
+          ]
+        },
+        {
+          "word": "cheol",
+          "count": 98,
+          "len": 5,
+          "doc_dispersion_pct": 53.0,
+          "line_init_ratio": 0.67,
+          "line_final_ratio": 0.19,
+          "H_left": 5.89,
+          "H_right": 6.38,
+          "H_right_minus_left": 0.5,
+          "self_rep_pct": 1.02,
+          "top4_syntactic_twins": [
+            "sheol(0.847)",
+            "y(0.599)",
+            "chckhy(0.538)",
+            "dain(0.453)"
+          ]
+        },
+        {
+          "word": "sheey",
+          "count": 98,
+          "len": 5,
+          "doc_dispersion_pct": 51.8,
+          "line_init_ratio": 0.29,
+          "line_final_ratio": 0.19,
+          "H_left": 5.95,
+          "H_right": 6.05,
+          "H_right_minus_left": 0.1,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "sheedy(0.812)",
+            "shey(0.647)",
+            "cheey(0.608)",
+            "chedy(0.591)"
+          ]
+        },
+        {
+          "word": "qokar",
+          "count": 141,
+          "len": 5,
+          "doc_dispersion_pct": 67.5,
+          "line_init_ratio": 0.27,
+          "line_final_ratio": 0.2,
+          "H_left": 6.34,
+          "H_right": 6.14,
+          "H_right_minus_left": -0.2,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "qokaiin(0.801)",
+            "daiin(0.716)",
+            "qokain(0.642)",
+            "dal(0.615)"
+          ]
+        },
+        {
+          "word": "okar",
+          "count": 109,
+          "len": 4,
+          "doc_dispersion_pct": 56.6,
+          "line_init_ratio": 0.17,
+          "line_final_ratio": 0.26,
+          "H_left": 6.14,
+          "H_right": 5.99,
+          "H_right_minus_left": -0.16,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "otedy(0.686)",
+            "otain(0.547)",
+            "okedy(0.504)",
+            "dar(0.479)"
+          ]
+        },
+        {
+          "word": "chol",
+          "count": 100,
+          "len": 4,
+          "doc_dispersion_pct": 50.6,
+          "line_init_ratio": 0.56,
+          "line_final_ratio": 0.28,
+          "H_left": 6.21,
+          "H_right": 6.32,
+          "H_right_minus_left": 0.11,
+          "self_rep_pct": 1.0,
+          "top4_syntactic_twins": [
+            "keedy(0.539)",
+            "cheey(0.526)",
+            "ol(0.49)",
+            "o(0.465)"
+          ]
+        },
+        {
+          "word": "qokain",
+          "count": 275,
+          "len": 6,
+          "doc_dispersion_pct": 53.0,
+          "line_init_ratio": 0.86,
+          "line_final_ratio": 0.31,
+          "H_left": 6.39,
+          "H_right": 6.63,
+          "H_right_minus_left": 0.24,
+          "self_rep_pct": 1.09,
+          "top4_syntactic_twins": [
+            "qokal(0.937)",
+            "qokaiin(0.829)",
+            "saiin(0.781)",
+            "daiin(0.764)"
+          ]
+        },
+        {
+          "word": "otar",
+          "count": 115,
+          "len": 4,
+          "doc_dispersion_pct": 62.7,
+          "line_init_ratio": 0.16,
+          "line_final_ratio": 0.33,
+          "H_left": 6.12,
+          "H_right": 6.16,
+          "H_right_minus_left": 0.05,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "okaiin(0.787)",
+            "otal(0.735)",
+            "aiin(0.622)",
+            "ar(0.587)"
+          ]
+        },
+        {
+          "word": "qokedy",
+          "count": 276,
+          "len": 6,
+          "doc_dispersion_pct": 74.7,
+          "line_init_ratio": 0.68,
+          "line_final_ratio": 0.34,
+          "H_left": 6.4,
+          "H_right": 6.62,
+          "H_right_minus_left": 0.22,
+          "self_rep_pct": 5.8,
+          "top4_syntactic_twins": [
+            "qokeedy(0.764)",
+            "qokey(0.733)",
+            "lchedy(0.707)",
+            "qotedy(0.706)"
+          ]
+        }
+      ]
+    },
+    "voynich_recipes_S": {
+      "n_docs": 25,
+      "n_tokens": 11642,
+      "top_35_word_roles": [
+        {
+          "word": "aiin",
+          "count": 220,
+          "len": 4,
+          "doc_dispersion_pct": 100.0,
+          "line_init_ratio": 0.05,
+          "line_final_ratio": 0.32,
+          "H_left": 6.55,
+          "H_right": 6.97,
+          "H_right_minus_left": 0.42,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ain(0.647)",
+            "al(0.627)",
+            "dar(0.523)",
+            "dain(0.523)"
+          ]
+        },
+        {
+          "word": "chedy",
+          "count": 198,
+          "len": 5,
+          "doc_dispersion_pct": 92.0,
+          "line_init_ratio": 0.1,
+          "line_final_ratio": 0.81,
+          "H_left": 6.79,
+          "H_right": 6.41,
+          "H_right_minus_left": -0.38,
+          "self_rep_pct": 2.53,
+          "top4_syntactic_twins": [
+            "shedy(0.843)",
+            "sheey(0.71)",
+            "qokedy(0.666)",
+            "okeedy(0.646)"
+          ]
+        },
+        {
+          "word": "ar",
+          "count": 173,
+          "len": 2,
+          "doc_dispersion_pct": 100.0,
+          "line_init_ratio": 0.06,
+          "line_final_ratio": 0.23,
+          "H_left": 6.69,
+          "H_right": 6.49,
+          "H_right_minus_left": -0.2,
+          "self_rep_pct": 3.47,
+          "top4_syntactic_twins": [
+            "ain(0.809)",
+            "or(0.785)",
+            "otar(0.774)",
+            "r(0.585)"
+          ]
+        },
+        {
+          "word": "qokeey",
+          "count": 165,
+          "len": 6,
+          "doc_dispersion_pct": 84.0,
+          "line_init_ratio": 0.49,
+          "line_final_ratio": 0.42,
+          "H_left": 6.02,
+          "H_right": 6.53,
+          "H_right_minus_left": 0.51,
+          "self_rep_pct": 6.06,
+          "top4_syntactic_twins": [
+            "qokeedy(0.754)",
+            "qokey(0.708)",
+            "okeedy(0.687)",
+            "okeey(0.671)"
+          ]
+        },
+        {
+          "word": "al",
+          "count": 146,
+          "len": 2,
+          "doc_dispersion_pct": 96.0,
+          "line_init_ratio": 0.0,
+          "line_final_ratio": 1.1,
+          "H_left": 6.31,
+          "H_right": 6.32,
+          "H_right_minus_left": 0.01,
+          "self_rep_pct": 0.68,
+          "top4_syntactic_twins": [
+            "otal(0.661)",
+            "okain(0.636)",
+            "sheey(0.634)",
+            "aiin(0.627)"
+          ]
+        },
+        {
+          "word": "qokeedy",
+          "count": 136,
+          "len": 7,
+          "doc_dispersion_pct": 92.0,
+          "line_init_ratio": 0.52,
+          "line_final_ratio": 0.07,
+          "H_left": 5.8,
+          "H_right": 6.35,
+          "H_right_minus_left": 0.55,
+          "self_rep_pct": 7.35,
+          "top4_syntactic_twins": [
+            "qokeey(0.754)",
+            "dar(0.587)",
+            "shedy(0.569)",
+            "daiin(0.463)"
+          ]
+        },
+        {
+          "word": "daiin",
+          "count": 129,
+          "len": 5,
+          "doc_dispersion_pct": 92.0,
+          "line_init_ratio": 3.96,
+          "line_final_ratio": 0.47,
+          "H_left": 4.53,
+          "H_right": 6.51,
+          "H_right_minus_left": 1.98,
+          "self_rep_pct": 0.78,
+          "top4_syntactic_twins": [
+            "qokaiin(0.837)",
+            "dain(0.668)",
+            "dar(0.664)",
+            "qokain(0.572)"
+          ]
+        },
+        {
+          "word": "chey",
+          "count": 127,
+          "len": 4,
+          "doc_dispersion_pct": 96.0,
+          "line_init_ratio": 0.08,
+          "line_final_ratio": 0.39,
+          "H_left": 6.25,
+          "H_right": 6.23,
+          "H_right_minus_left": -0.01,
+          "self_rep_pct": 0.79,
+          "top4_syntactic_twins": [
+            "cheey(0.735)",
+            "sheey(0.71)",
+            "y(0.67)",
+            "okeedy(0.598)"
+          ]
+        },
+        {
+          "word": "qokaiin",
+          "count": 125,
+          "len": 7,
+          "doc_dispersion_pct": 96.0,
+          "line_init_ratio": 0.4,
+          "line_final_ratio": 0.32,
+          "H_left": 6.48,
+          "H_right": 6.27,
+          "H_right_minus_left": -0.21,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "daiin(0.837)",
+            "okal(0.551)",
+            "qokain(0.464)",
+            "dain(0.413)"
+          ]
+        },
+        {
+          "word": "shedy",
+          "count": 118,
+          "len": 5,
+          "doc_dispersion_pct": 92.0,
+          "line_init_ratio": 0.08,
+          "line_final_ratio": 0.51,
+          "H_left": 6.35,
+          "H_right": 6.2,
+          "H_right_minus_left": -0.16,
+          "self_rep_pct": 0.85,
+          "top4_syntactic_twins": [
+            "chedy(0.843)",
+            "sheey(0.695)",
+            "qokeedy(0.569)",
+            "qokedy(0.48)"
+          ]
+        },
+        {
+          "word": "ol",
+          "count": 117,
+          "len": 2,
+          "doc_dispersion_pct": 100.0,
+          "line_init_ratio": 0.68,
+          "line_final_ratio": 0.6,
+          "H_left": 6.32,
+          "H_right": 6.01,
+          "H_right_minus_left": -0.31,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "o(0.73)",
+            "y(0.728)",
+            "cheol(0.625)",
+            "r(0.592)"
+          ]
+        },
+        {
+          "word": "l",
+          "count": 103,
+          "len": 1,
+          "doc_dispersion_pct": 88.0,
+          "line_init_ratio": 0.0,
+          "line_final_ratio": 0.1,
+          "H_left": 5.74,
+          "H_right": 5.76,
+          "H_right_minus_left": 0.02,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "o(0.795)",
+            "y(0.787)",
+            "chol(0.679)",
+            "cheol(0.6)"
+          ]
+        },
+        {
+          "word": "qokain",
+          "count": 102,
+          "len": 6,
+          "doc_dispersion_pct": 72.0,
+          "line_init_ratio": 0.39,
+          "line_final_ratio": 0.39,
+          "H_left": 5.93,
+          "H_right": 6.09,
+          "H_right_minus_left": 0.16,
+          "self_rep_pct": 0.98,
+          "top4_syntactic_twins": [
+            "qokey(0.692)",
+            "dar(0.592)",
+            "dain(0.582)",
+            "daiin(0.572)"
+          ]
+        },
+        {
+          "word": "okeey",
+          "count": 99,
+          "len": 5,
+          "doc_dispersion_pct": 92.0,
+          "line_init_ratio": 0.81,
+          "line_final_ratio": 0.3,
+          "H_left": 5.84,
+          "H_right": 6.04,
+          "H_right_minus_left": 0.21,
+          "self_rep_pct": 4.04,
+          "top4_syntactic_twins": [
+            "lchedy(0.723)",
+            "okeedy(0.716)",
+            "qokey(0.707)",
+            "qokeey(0.671)"
+          ]
+        },
+        {
+          "word": "okaiin",
+          "count": 98,
+          "len": 6,
+          "doc_dispersion_pct": 92.0,
+          "line_init_ratio": 0.72,
+          "line_final_ratio": 0.2,
+          "H_left": 6.2,
+          "H_right": 6.06,
+          "H_right_minus_left": -0.15,
+          "self_rep_pct": 2.04,
+          "top4_syntactic_twins": [
+            "okar(0.655)",
+            "otain(0.629)",
+            "okain(0.474)",
+            "qokar(0.398)"
+          ]
+        },
+        {
+          "word": "y",
+          "count": 85,
+          "len": 1,
+          "doc_dispersion_pct": 100.0,
+          "line_init_ratio": 3.65,
+          "line_final_ratio": 1.18,
+          "H_left": 4.43,
+          "H_right": 5.62,
+          "H_right_minus_left": 1.19,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "l(0.787)",
+            "o(0.777)",
+            "chol(0.736)",
+            "ol(0.728)"
+          ]
+        },
+        {
+          "word": "shey",
+          "count": 85,
+          "len": 4,
+          "doc_dispersion_pct": 68.0,
+          "line_init_ratio": 0.12,
+          "line_final_ratio": 0.24,
+          "H_left": 5.98,
+          "H_right": 5.83,
+          "H_right_minus_left": -0.16,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "oteey(0.672)",
+            "cheey(0.557)",
+            "cheol(0.546)",
+            "sheey(0.545)"
+          ]
+        },
+        {
+          "word": "cheey",
+          "count": 82,
+          "len": 5,
+          "doc_dispersion_pct": 92.0,
+          "line_init_ratio": 0.0,
+          "line_final_ratio": 0.49,
+          "H_left": 5.67,
+          "H_right": 5.9,
+          "H_right_minus_left": 0.23,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "chey(0.735)",
+            "sheey(0.578)",
+            "shey(0.557)",
+            "okeey(0.524)"
+          ]
+        },
+        {
+          "word": "otaiin",
+          "count": 79,
+          "len": 6,
+          "doc_dispersion_pct": 76.0,
+          "line_init_ratio": 0.13,
+          "line_final_ratio": 0.63,
+          "H_left": 5.81,
+          "H_right": 5.72,
+          "H_right_minus_left": -0.09,
+          "self_rep_pct": 2.53,
+          "top4_syntactic_twins": [
+            "otain(0.447)",
+            "oteedy(0.429)",
+            "otal(0.369)",
+            "otar(0.356)"
+          ]
+        },
+        {
+          "word": "or",
+          "count": 78,
+          "len": 2,
+          "doc_dispersion_pct": 96.0,
+          "line_init_ratio": 0.9,
+          "line_final_ratio": 0.26,
+          "H_left": 5.84,
+          "H_right": 4.96,
+          "H_right_minus_left": -0.88,
+          "self_rep_pct": 1.28,
+          "top4_syntactic_twins": [
+            "ar(0.785)",
+            "r(0.744)",
+            "otar(0.595)",
+            "ol(0.589)"
+          ]
+        },
+        {
+          "word": "chol",
+          "count": 72,
+          "len": 4,
+          "doc_dispersion_pct": 92.0,
+          "line_init_ratio": 0.7,
+          "line_final_ratio": 0.42,
+          "H_left": 5.71,
+          "H_right": 5.86,
+          "H_right_minus_left": 0.15,
+          "self_rep_pct": 1.39,
+          "top4_syntactic_twins": [
+            "o(0.845)",
+            "y(0.736)",
+            "l(0.679)",
+            "ol(0.567)"
+          ]
+        },
+        {
+          "word": "okain",
+          "count": 71,
+          "len": 5,
+          "doc_dispersion_pct": 68.0,
+          "line_init_ratio": 0.7,
+          "line_final_ratio": 0.42,
+          "H_left": 5.81,
+          "H_right": 5.59,
+          "H_right_minus_left": -0.22,
+          "self_rep_pct": 1.41,
+          "top4_syntactic_twins": [
+            "al(0.636)",
+            "qokain(0.515)",
+            "okaiin(0.474)",
+            "otal(0.441)"
+          ]
+        },
+        {
+          "word": "oteey",
+          "count": 64,
+          "len": 5,
+          "doc_dispersion_pct": 76.0,
+          "line_init_ratio": 0.47,
+          "line_final_ratio": 0.31,
+          "H_left": 5.64,
+          "H_right": 5.8,
+          "H_right_minus_left": 0.16,
+          "self_rep_pct": 1.56,
+          "top4_syntactic_twins": [
+            "shey(0.672)",
+            "cheol(0.455)",
+            "cheey(0.431)",
+            "sheey(0.424)"
+          ]
+        },
+        {
+          "word": "otar",
+          "count": 63,
+          "len": 4,
+          "doc_dispersion_pct": 92.0,
+          "line_init_ratio": 0.16,
+          "line_final_ratio": 0.16,
+          "H_left": 5.65,
+          "H_right": 5.59,
+          "H_right_minus_left": -0.06,
+          "self_rep_pct": 1.59,
+          "top4_syntactic_twins": [
+            "ar(0.774)",
+            "otal(0.724)",
+            "ain(0.644)",
+            "otain(0.605)"
+          ]
+        },
+        {
+          "word": "qokedy",
+          "count": 61,
+          "len": 6,
+          "doc_dispersion_pct": 76.0,
+          "line_init_ratio": 0.33,
+          "line_final_ratio": 0.33,
+          "H_left": 5.24,
+          "H_right": 5.4,
+          "H_right_minus_left": 0.16,
+          "self_rep_pct": 3.28,
+          "top4_syntactic_twins": [
+            "okeedy(0.673)",
+            "chedy(0.666)",
+            "otedy(0.645)",
+            "qokeey(0.613)"
+          ]
+        },
+        {
+          "word": "otal",
+          "count": 60,
+          "len": 4,
+          "doc_dispersion_pct": 84.0,
+          "line_init_ratio": 0.0,
+          "line_final_ratio": 0.5,
+          "H_left": 5.59,
+          "H_right": 5.38,
+          "H_right_minus_left": -0.21,
+          "self_rep_pct": 1.67,
+          "top4_syntactic_twins": [
+            "otar(0.724)",
+            "otain(0.718)",
+            "al(0.661)",
+            "okal(0.571)"
+          ]
+        },
+        {
+          "word": "otedy",
+          "count": 60,
+          "len": 5,
+          "doc_dispersion_pct": 72.0,
+          "line_init_ratio": 0.17,
+          "line_final_ratio": 0.33,
+          "H_left": 5.66,
+          "H_right": 5.45,
+          "H_right_minus_left": -0.21,
+          "self_rep_pct": 1.67,
+          "top4_syntactic_twins": [
+            "oteedy(0.844)",
+            "qokedy(0.645)",
+            "qokey(0.445)",
+            "qokain(0.445)"
+          ]
+        },
+        {
+          "word": "okal",
+          "count": 58,
+          "len": 4,
+          "doc_dispersion_pct": 76.0,
+          "line_init_ratio": 0.0,
+          "line_final_ratio": 0.86,
+          "H_left": 5.35,
+          "H_right": 5.55,
+          "H_right_minus_left": 0.2,
+          "self_rep_pct": 1.72,
+          "top4_syntactic_twins": [
+            "otain(0.636)",
+            "otal(0.571)",
+            "chey(0.562)",
+            "qokaiin(0.551)"
+          ]
+        },
+        {
+          "word": "cheol",
+          "count": 58,
+          "len": 5,
+          "doc_dispersion_pct": 88.0,
+          "line_init_ratio": 0.69,
+          "line_final_ratio": 0.35,
+          "H_left": 5.44,
+          "H_right": 5.75,
+          "H_right_minus_left": 0.31,
+          "self_rep_pct": 1.72,
+          "top4_syntactic_twins": [
+            "ol(0.625)",
+            "l(0.6)",
+            "y(0.548)",
+            "shey(0.546)"
+          ]
+        },
+        {
+          "word": "ain",
+          "count": 58,
+          "len": 3,
+          "doc_dispersion_pct": 76.0,
+          "line_init_ratio": 0.0,
+          "line_final_ratio": 0.35,
+          "H_left": 5.04,
+          "H_right": 5.5,
+          "H_right_minus_left": 0.46,
+          "self_rep_pct": 1.72,
+          "top4_syntactic_twins": [
+            "ar(0.809)",
+            "aiin(0.647)",
+            "otar(0.644)",
+            "shey(0.456)"
+          ]
+        },
+        {
+          "word": "oteedy",
+          "count": 57,
+          "len": 6,
+          "doc_dispersion_pct": 80.0,
+          "line_init_ratio": 0.53,
+          "line_final_ratio": 0.53,
+          "H_left": 5.63,
+          "H_right": 5.32,
+          "H_right_minus_left": -0.31,
+          "self_rep_pct": 1.75,
+          "top4_syntactic_twins": [
+            "otedy(0.844)",
+            "shey(0.508)",
+            "otain(0.453)",
+            "otaiin(0.429)"
+          ]
+        },
+        {
+          "word": "sheey",
+          "count": 53,
+          "len": 5,
+          "doc_dispersion_pct": 88.0,
+          "line_init_ratio": 0.38,
+          "line_final_ratio": 0.38,
+          "H_left": 5.43,
+          "H_right": 5.41,
+          "H_right_minus_left": -0.01,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "chey(0.71)",
+            "chedy(0.71)",
+            "shedy(0.695)",
+            "al(0.634)"
+          ]
+        },
+        {
+          "word": "lchedy",
+          "count": 53,
+          "len": 6,
+          "doc_dispersion_pct": 72.0,
+          "line_init_ratio": 0.0,
+          "line_final_ratio": 1.51,
+          "H_left": 5.38,
+          "H_right": 5.07,
+          "H_right_minus_left": -0.31,
+          "self_rep_pct": 1.89,
+          "top4_syntactic_twins": [
+            "qokey(0.732)",
+            "okeey(0.723)",
+            "qokeey(0.617)",
+            "o(0.534)"
+          ]
+        },
+        {
+          "word": "otain",
+          "count": 53,
+          "len": 5,
+          "doc_dispersion_pct": 72.0,
+          "line_init_ratio": 0.0,
+          "line_final_ratio": 0.76,
+          "H_left": 5.34,
+          "H_right": 5.09,
+          "H_right_minus_left": -0.24,
+          "self_rep_pct": 3.77,
+          "top4_syntactic_twins": [
+            "otal(0.718)",
+            "okal(0.636)",
+            "okaiin(0.629)",
+            "otar(0.605)"
+          ]
+        },
+        {
+          "word": "qokal",
+          "count": 51,
+          "len": 5,
+          "doc_dispersion_pct": 76.0,
+          "line_init_ratio": 0.2,
+          "line_final_ratio": 0.39,
+          "H_left": 5.4,
+          "H_right": 5.4,
+          "H_right_minus_left": 0.0,
+          "self_rep_pct": 1.96,
+          "top4_syntactic_twins": [
+            "chol(0.476)",
+            "otal(0.442)",
+            "shedy(0.41)",
+            "okain(0.291)"
+          ]
+        }
+      ],
+      "top_25_tightest_syntactic_pairs": [
+        [
+          0.845,
+          "chol",
+          "o"
+        ],
+        [
+          0.844,
+          "otedy",
+          "oteedy"
+        ],
+        [
+          0.843,
+          "chedy",
+          "shedy"
+        ],
+        [
+          0.837,
+          "daiin",
+          "qokaiin"
+        ],
+        [
+          0.809,
+          "ar",
+          "ain"
+        ],
+        [
+          0.795,
+          "l",
+          "o"
+        ],
+        [
+          0.787,
+          "l",
+          "y"
+        ],
+        [
+          0.785,
+          "ar",
+          "or"
+        ],
+        [
+          0.777,
+          "y",
+          "o"
+        ],
+        [
+          0.774,
+          "ar",
+          "otar"
+        ],
+        [
+          0.754,
+          "qokeey",
+          "qokeedy"
+        ],
+        [
+          0.744,
+          "or",
+          "r"
+        ],
+        [
+          0.736,
+          "y",
+          "chol"
+        ],
+        [
+          0.735,
+          "chey",
+          "cheey"
+        ],
+        [
+          0.732,
+          "lchedy",
+          "qokey"
+        ],
+        [
+          0.73,
+          "ol",
+          "o"
+        ],
+        [
+          0.729,
+          "dain",
+          "dar"
+        ],
+        [
+          0.728,
+          "ol",
+          "y"
+        ],
+        [
+          0.724,
+          "otar",
+          "otal"
+        ],
+        [
+          0.723,
+          "okeey",
+          "lchedy"
+        ],
+        [
+          0.718,
+          "otal",
+          "otain"
+        ],
+        [
+          0.716,
+          "okeey",
+          "okeedy"
+        ],
+        [
+          0.71,
+          "chey",
+          "sheey"
+        ],
+        [
+          0.71,
+          "chedy",
+          "sheey"
+        ],
+        [
+          0.708,
+          "qokeey",
+          "qokey"
+        ]
+      ],
+      "top_12_preposition_article_like_candidates": [
+        {
+          "word": "o",
+          "count": 43,
+          "len": 1,
+          "doc_dispersion_pct": 88.0,
+          "line_init_ratio": 1.86,
+          "line_final_ratio": 0.0,
+          "H_left": 4.82,
+          "H_right": 4.68,
+          "H_right_minus_left": -0.14,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "chol(0.845)",
+            "l(0.795)",
+            "y(0.777)",
+            "ol(0.73)"
+          ]
+        },
+        {
+          "word": "qokeedy",
+          "count": 136,
+          "len": 7,
+          "doc_dispersion_pct": 92.0,
+          "line_init_ratio": 0.52,
+          "line_final_ratio": 0.07,
+          "H_left": 5.8,
+          "H_right": 6.35,
+          "H_right_minus_left": 0.55,
+          "self_rep_pct": 7.35,
+          "top4_syntactic_twins": [
+            "qokeey(0.754)",
+            "dar(0.587)",
+            "shedy(0.569)",
+            "daiin(0.463)"
+          ]
+        },
+        {
+          "word": "l",
+          "count": 103,
+          "len": 1,
+          "doc_dispersion_pct": 88.0,
+          "line_init_ratio": 0.0,
+          "line_final_ratio": 0.1,
+          "H_left": 5.74,
+          "H_right": 5.76,
+          "H_right_minus_left": 0.02,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "o(0.795)",
+            "y(0.787)",
+            "chol(0.679)",
+            "cheol(0.6)"
+          ]
+        },
+        {
+          "word": "otar",
+          "count": 63,
+          "len": 4,
+          "doc_dispersion_pct": 92.0,
+          "line_init_ratio": 0.16,
+          "line_final_ratio": 0.16,
+          "H_left": 5.65,
+          "H_right": 5.59,
+          "H_right_minus_left": -0.06,
+          "self_rep_pct": 1.59,
+          "top4_syntactic_twins": [
+            "ar(0.774)",
+            "otal(0.724)",
+            "ain(0.644)",
+            "otain(0.605)"
+          ]
+        },
+        {
+          "word": "okaiin",
+          "count": 98,
+          "len": 6,
+          "doc_dispersion_pct": 92.0,
+          "line_init_ratio": 0.72,
+          "line_final_ratio": 0.2,
+          "H_left": 6.2,
+          "H_right": 6.06,
+          "H_right_minus_left": -0.15,
+          "self_rep_pct": 2.04,
+          "top4_syntactic_twins": [
+            "okar(0.655)",
+            "otain(0.629)",
+            "okain(0.474)",
+            "qokar(0.398)"
+          ]
+        },
+        {
+          "word": "okar",
+          "count": 46,
+          "len": 4,
+          "doc_dispersion_pct": 72.0,
+          "line_init_ratio": 0.22,
+          "line_final_ratio": 0.22,
+          "H_left": 5.44,
+          "H_right": 5.31,
+          "H_right_minus_left": -0.13,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "okaiin(0.655)",
+            "r(0.613)",
+            "qokar(0.501)",
+            "otain(0.481)"
+          ]
+        },
+        {
+          "word": "ar",
+          "count": 173,
+          "len": 2,
+          "doc_dispersion_pct": 100.0,
+          "line_init_ratio": 0.06,
+          "line_final_ratio": 0.23,
+          "H_left": 6.69,
+          "H_right": 6.49,
+          "H_right_minus_left": -0.2,
+          "self_rep_pct": 3.47,
+          "top4_syntactic_twins": [
+            "ain(0.809)",
+            "or(0.785)",
+            "otar(0.774)",
+            "r(0.585)"
+          ]
+        },
+        {
+          "word": "r",
+          "count": 41,
+          "len": 1,
+          "doc_dispersion_pct": 76.0,
+          "line_init_ratio": 0.0,
+          "line_final_ratio": 0.24,
+          "H_left": 5.16,
+          "H_right": 3.71,
+          "H_right_minus_left": -1.45,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "or(0.744)",
+            "okar(0.613)",
+            "ol(0.592)",
+            "ar(0.585)"
+          ]
+        },
+        {
+          "word": "raiin",
+          "count": 41,
+          "len": 5,
+          "doc_dispersion_pct": 72.0,
+          "line_init_ratio": 0.0,
+          "line_final_ratio": 0.24,
+          "H_left": 5.1,
+          "H_right": 5.21,
+          "H_right_minus_left": 0.12,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "dain(0.583)",
+            "okeey(0.519)",
+            "aiin(0.44)",
+            "okaiin(0.345)"
+          ]
+        },
+        {
+          "word": "shey",
+          "count": 85,
+          "len": 4,
+          "doc_dispersion_pct": 68.0,
+          "line_init_ratio": 0.12,
+          "line_final_ratio": 0.24,
+          "H_left": 5.98,
+          "H_right": 5.83,
+          "H_right_minus_left": -0.16,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "oteey(0.672)",
+            "cheey(0.557)",
+            "cheol(0.546)",
+            "sheey(0.545)"
+          ]
+        },
+        {
+          "word": "or",
+          "count": 78,
+          "len": 2,
+          "doc_dispersion_pct": 96.0,
+          "line_init_ratio": 0.9,
+          "line_final_ratio": 0.26,
+          "H_left": 5.84,
+          "H_right": 4.96,
+          "H_right_minus_left": -0.88,
+          "self_rep_pct": 1.28,
+          "top4_syntactic_twins": [
+            "ar(0.785)",
+            "r(0.744)",
+            "otar(0.595)",
+            "ol(0.589)"
+          ]
+        },
+        {
+          "word": "okeey",
+          "count": 99,
+          "len": 5,
+          "doc_dispersion_pct": 92.0,
+          "line_init_ratio": 0.81,
+          "line_final_ratio": 0.3,
+          "H_left": 5.84,
+          "H_right": 6.04,
+          "H_right_minus_left": 0.21,
+          "self_rep_pct": 4.04,
+          "top4_syntactic_twins": [
+            "lchedy(0.723)",
+            "okeedy(0.716)",
+            "qokey(0.707)",
+            "qokeey(0.671)"
+          ]
+        }
+      ]
+    },
+    "control_italian_dante": {
+      "n_docs": 80,
+      "n_tokens": 24000,
+      "top_35_word_roles": [
+        {
+          "word": "e",
+          "count": 1010,
+          "len": 1,
+          "doc_dispersion_pct": 100.0,
+          "line_init_ratio": 0.97,
+          "line_final_ratio": 1.07,
+          "H_left": 8.86,
+          "H_right": 7.07,
+          "H_right_minus_left": -1.78,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ma(0.697)",
+            "n(0.69)",
+            "che(0.612)",
+            "disse(0.574)"
+          ]
+        },
+        {
+          "word": "che",
+          "count": 825,
+          "len": 3,
+          "doc_dispersion_pct": 100.0,
+          "line_init_ratio": 1.03,
+          "line_final_ratio": 1.1,
+          "H_left": 7.62,
+          "H_right": 6.56,
+          "H_right_minus_left": -1.05,
+          "self_rep_pct": 0.12,
+          "top4_syntactic_twins": [
+            "se(0.776)",
+            "ch(0.613)",
+            "e(0.612)",
+            "come(0.57)"
+          ]
+        },
+        {
+          "word": "l",
+          "count": 720,
+          "len": 1,
+          "doc_dispersion_pct": 100.0,
+          "line_init_ratio": 0.92,
+          "line_final_ratio": 0.93,
+          "H_left": 6.08,
+          "H_right": 7.34,
+          "H_right_minus_left": 1.26,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "d(0.529)",
+            "li(0.458)",
+            "quel(0.436)",
+            "le(0.409)"
+          ]
+        },
+        {
+          "word": "la",
+          "count": 547,
+          "len": 2,
+          "doc_dispersion_pct": 100.0,
+          "line_init_ratio": 1.19,
+          "line_final_ratio": 0.95,
+          "H_left": 6.02,
+          "H_right": 6.98,
+          "H_right_minus_left": 0.96,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "le(0.758)",
+            "a(0.579)",
+            "li(0.477)",
+            "con(0.439)"
+          ]
+        },
+        {
+          "word": "a",
+          "count": 510,
+          "len": 1,
+          "doc_dispersion_pct": 100.0,
+          "line_init_ratio": 1.02,
+          "line_final_ratio": 1.18,
+          "H_left": 7.45,
+          "H_right": 6.11,
+          "H_right_minus_left": -1.34,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "da(0.663)",
+            "di(0.637)",
+            "per(0.595)",
+            "la(0.579)"
+          ]
+        },
+        {
+          "word": "di",
+          "count": 413,
+          "len": 2,
+          "doc_dispersion_pct": 100.0,
+          "line_init_ratio": 1.07,
+          "line_final_ratio": 1.11,
+          "H_left": 7.12,
+          "H_right": 6.89,
+          "H_right_minus_left": -0.23,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "da(0.845)",
+            "n(0.667)",
+            "a(0.637)",
+            "per(0.593)"
+          ]
+        },
+        {
+          "word": "s",
+          "count": 369,
+          "len": 1,
+          "doc_dispersion_pct": 98.8,
+          "line_init_ratio": 0.91,
+          "line_final_ratio": 0.88,
+          "H_left": 6.94,
+          "H_right": 6.72,
+          "H_right_minus_left": -0.22,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "me(0.786)",
+            "pi(0.691)",
+            "ch(0.668)",
+            "quel(0.608)"
+          ]
+        },
+        {
+          "word": "per",
+          "count": 344,
+          "len": 3,
+          "doc_dispersion_pct": 97.5,
+          "line_init_ratio": 0.95,
+          "line_final_ratio": 1.1,
+          "H_left": 7.1,
+          "H_right": 5.79,
+          "H_right_minus_left": -1.31,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "con(0.789)",
+            "da(0.665)",
+            "a(0.595)",
+            "di(0.593)"
+          ]
+        },
+        {
+          "word": "ch",
+          "count": 339,
+          "len": 2,
+          "doc_dispersion_pct": 98.8,
+          "line_init_ratio": 0.73,
+          "line_final_ratio": 1.07,
+          "H_left": 7.1,
+          "H_right": 5.32,
+          "H_right_minus_left": -1.78,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "s(0.668)",
+            "che(0.613)",
+            "disse(0.486)",
+            "n(0.376)"
+          ]
+        },
+        {
+          "word": "non",
+          "count": 327,
+          "len": 3,
+          "doc_dispersion_pct": 98.8,
+          "line_init_ratio": 1.05,
+          "line_final_ratio": 0.67,
+          "H_left": 6.17,
+          "H_right": 7.09,
+          "H_right_minus_left": 0.92,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "tu(0.773)",
+            "i(0.758)",
+            "ne(0.75)",
+            "se(0.598)"
+          ]
+        },
+        {
+          "word": "io",
+          "count": 237,
+          "len": 2,
+          "doc_dispersion_pct": 93.8,
+          "line_init_ratio": 1.15,
+          "line_final_ratio": 1.04,
+          "H_left": 4.77,
+          "H_right": 6.01,
+          "H_right_minus_left": 1.24,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "tu(0.756)",
+            "i(0.72)",
+            "poi(0.646)",
+            "non(0.552)"
+          ]
+        },
+        {
+          "word": "li",
+          "count": 229,
+          "len": 2,
+          "doc_dispersion_pct": 95.0,
+          "line_init_ratio": 0.96,
+          "line_final_ratio": 0.89,
+          "H_left": 6.18,
+          "H_right": 6.05,
+          "H_right_minus_left": -0.13,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "le(0.872)",
+            "con(0.651)",
+            "per(0.575)",
+            "ne(0.553)"
+          ]
+        },
+        {
+          "word": "le",
+          "count": 225,
+          "len": 2,
+          "doc_dispersion_pct": 83.8,
+          "line_init_ratio": 1.02,
+          "line_final_ratio": 1.22,
+          "H_left": 5.9,
+          "H_right": 6.26,
+          "H_right_minus_left": 0.36,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "li(0.872)",
+            "la(0.758)",
+            "con(0.649)",
+            "per(0.477)"
+          ]
+        },
+        {
+          "word": "in",
+          "count": 216,
+          "len": 2,
+          "doc_dispersion_pct": 95.0,
+          "line_init_ratio": 0.9,
+          "line_final_ratio": 0.94,
+          "H_left": 6.99,
+          "H_right": 5.97,
+          "H_right_minus_left": -1.03,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "n(0.684)",
+            "di(0.506)",
+            "d(0.395)",
+            "da(0.394)"
+          ]
+        },
+        {
+          "word": "si",
+          "count": 207,
+          "len": 2,
+          "doc_dispersion_pct": 92.5,
+          "line_init_ratio": 0.85,
+          "line_final_ratio": 0.77,
+          "H_left": 6.16,
+          "H_right": 6.88,
+          "H_right_minus_left": 0.72,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ne(0.472)",
+            "mi(0.419)",
+            "de(0.346)",
+            "li(0.329)"
+          ]
+        },
+        {
+          "word": "mi",
+          "count": 199,
+          "len": 2,
+          "doc_dispersion_pct": 87.5,
+          "line_init_ratio": 0.75,
+          "line_final_ratio": 1.15,
+          "H_left": 6.25,
+          "H_right": 6.37,
+          "H_right_minus_left": 0.12,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "si(0.419)",
+            "gi(0.383)",
+            "ne(0.308)",
+            "che(0.277)"
+          ]
+        },
+        {
+          "word": "i",
+          "count": 190,
+          "len": 1,
+          "doc_dispersion_pct": 87.5,
+          "line_init_ratio": 1.02,
+          "line_final_ratio": 1.07,
+          "H_left": 5.07,
+          "H_right": 6.23,
+          "H_right_minus_left": 1.16,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "non(0.758)",
+            "io(0.72)",
+            "tu(0.659)",
+            "li(0.549)"
+          ]
+        },
+        {
+          "word": "con",
+          "count": 188,
+          "len": 3,
+          "doc_dispersion_pct": 88.8,
+          "line_init_ratio": 0.84,
+          "line_final_ratio": 1.45,
+          "H_left": 6.45,
+          "H_right": 5.28,
+          "H_right_minus_left": -1.17,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "per(0.789)",
+            "ne(0.654)",
+            "li(0.651)",
+            "le(0.649)"
+          ]
+        },
+        {
+          "word": "de",
+          "count": 165,
+          "len": 2,
+          "doc_dispersion_pct": 86.2,
+          "line_init_ratio": 0.96,
+          "line_final_ratio": 0.96,
+          "H_left": 6.33,
+          "H_right": 2.71,
+          "H_right_minus_left": -3.62,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "fu(0.69)",
+            "con(0.535)",
+            "se(0.514)",
+            "come(0.502)"
+          ]
+        },
+        {
+          "word": "lo",
+          "count": 161,
+          "len": 2,
+          "doc_dispersion_pct": 87.5,
+          "line_init_ratio": 1.64,
+          "line_final_ratio": 0.93,
+          "H_left": 5.64,
+          "H_right": 6.18,
+          "H_right_minus_left": 0.54,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "al(0.751)",
+            "del(0.748)",
+            "il(0.426)",
+            "quel(0.411)"
+          ]
+        },
+        {
+          "word": "pi",
+          "count": 153,
+          "len": 2,
+          "doc_dispersion_pct": 81.2,
+          "line_init_ratio": 1.04,
+          "line_final_ratio": 0.98,
+          "H_left": 5.81,
+          "H_right": 5.32,
+          "H_right_minus_left": -0.49,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "quel(0.695)",
+            "s(0.691)",
+            "un(0.617)",
+            "se(0.505)"
+          ]
+        },
+        {
+          "word": "d",
+          "count": 148,
+          "len": 1,
+          "doc_dispersion_pct": 80.0,
+          "line_init_ratio": 1.31,
+          "line_final_ratio": 0.89,
+          "H_left": 6.13,
+          "H_right": 5.22,
+          "H_right_minus_left": -0.91,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "l(0.529)",
+            "in(0.395)",
+            "ch(0.345)",
+            "n(0.314)"
+          ]
+        },
+        {
+          "word": "tu",
+          "count": 141,
+          "len": 2,
+          "doc_dispersion_pct": 75.0,
+          "line_init_ratio": 1.0,
+          "line_final_ratio": 0.81,
+          "H_left": 4.11,
+          "H_right": 5.69,
+          "H_right_minus_left": 1.58,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "se(0.776)",
+            "non(0.773)",
+            "io(0.756)",
+            "i(0.659)"
+          ]
+        },
+        {
+          "word": "un",
+          "count": 140,
+          "len": 2,
+          "doc_dispersion_pct": 76.2,
+          "line_init_ratio": 0.76,
+          "line_final_ratio": 0.82,
+          "H_left": 5.21,
+          "H_right": 5.5,
+          "H_right_minus_left": 0.29,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "quel(0.835)",
+            "me(0.663)",
+            "pi(0.617)",
+            "s(0.556)"
+          ]
+        },
+        {
+          "word": "al",
+          "count": 139,
+          "len": 2,
+          "doc_dispersion_pct": 85.0,
+          "line_init_ratio": 0.83,
+          "line_final_ratio": 0.76,
+          "H_left": 6.07,
+          "H_right": 6.02,
+          "H_right_minus_left": -0.05,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "lo(0.751)",
+            "io(0.438)",
+            "del(0.407)",
+            "l(0.376)"
+          ]
+        },
+        {
+          "word": "da",
+          "count": 136,
+          "len": 2,
+          "doc_dispersion_pct": 77.5,
+          "line_init_ratio": 0.97,
+          "line_final_ratio": 1.23,
+          "H_left": 6.02,
+          "H_right": 5.3,
+          "H_right_minus_left": -0.72,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "di(0.845)",
+            "per(0.665)",
+            "a(0.663)",
+            "n(0.517)"
+          ]
+        },
+        {
+          "word": "se",
+          "count": 133,
+          "len": 2,
+          "doc_dispersion_pct": 75.0,
+          "line_init_ratio": 0.93,
+          "line_final_ratio": 0.86,
+          "H_left": 5.69,
+          "H_right": 4.72,
+          "H_right_minus_left": -0.97,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "tu(0.776)",
+            "che(0.776)",
+            "fu(0.75)",
+            "non(0.598)"
+          ]
+        },
+        {
+          "word": "il",
+          "count": 122,
+          "len": 2,
+          "doc_dispersion_pct": 76.2,
+          "line_init_ratio": 0.58,
+          "line_final_ratio": 0.8,
+          "H_left": 6.62,
+          "H_right": 5.97,
+          "H_right_minus_left": -0.65,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "lo(0.426)",
+            "del(0.406)",
+            "e(0.349)",
+            "per(0.314)"
+          ]
+        },
+        {
+          "word": "come",
+          "count": 120,
+          "len": 4,
+          "doc_dispersion_pct": 73.8,
+          "line_init_ratio": 0.88,
+          "line_final_ratio": 1.1,
+          "H_left": 6.0,
+          "H_right": 5.32,
+          "H_right_minus_left": -0.68,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "disse(0.791)",
+            "o(0.622)",
+            "fu(0.596)",
+            "che(0.57)"
+          ]
+        },
+        {
+          "word": "ma",
+          "count": 113,
+          "len": 2,
+          "doc_dispersion_pct": 75.0,
+          "line_init_ratio": 1.17,
+          "line_final_ratio": 0.62,
+          "H_left": 6.21,
+          "H_right": 5.67,
+          "H_right_minus_left": -0.54,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "e(0.697)",
+            "n(0.469)",
+            "che(0.434)",
+            "fu(0.42)"
+          ]
+        },
+        {
+          "word": "n",
+          "count": 104,
+          "len": 1,
+          "doc_dispersion_pct": 66.2,
+          "line_init_ratio": 1.02,
+          "line_final_ratio": 1.02,
+          "H_left": 5.27,
+          "H_right": 5.78,
+          "H_right_minus_left": 0.51,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "e(0.69)",
+            "in(0.684)",
+            "di(0.667)",
+            "che(0.566)"
+          ]
+        },
+        {
+          "word": "ne",
+          "count": 104,
+          "len": 2,
+          "doc_dispersion_pct": 71.2,
+          "line_init_ratio": 1.53,
+          "line_final_ratio": 1.02,
+          "H_left": 5.6,
+          "H_right": 4.47,
+          "H_right_minus_left": -1.14,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "non(0.75)",
+            "con(0.654)",
+            "li(0.553)",
+            "per(0.511)"
+          ]
+        },
+        {
+          "word": "gi",
+          "count": 102,
+          "len": 2,
+          "doc_dispersion_pct": 66.2,
+          "line_init_ratio": 0.95,
+          "line_final_ratio": 0.69,
+          "H_left": 5.55,
+          "H_right": 5.46,
+          "H_right_minus_left": -0.09,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "poi(0.83)",
+            "tu(0.583)",
+            "quel(0.554)",
+            "se(0.547)"
+          ]
+        },
+        {
+          "word": "poi",
+          "count": 94,
+          "len": 3,
+          "doc_dispersion_pct": 73.8,
+          "line_init_ratio": 0.94,
+          "line_final_ratio": 0.75,
+          "H_left": 5.07,
+          "H_right": 4.73,
+          "H_right_minus_left": -0.35,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "gi(0.83)",
+            "io(0.646)",
+            "tu(0.618)",
+            "me(0.49)"
+          ]
+        },
+        {
+          "word": "del",
+          "count": 94,
+          "len": 3,
+          "doc_dispersion_pct": 63.8,
+          "line_init_ratio": 0.84,
+          "line_final_ratio": 1.03,
+          "H_left": 5.72,
+          "H_right": 5.76,
+          "H_right_minus_left": 0.04,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "lo(0.748)",
+            "de(0.439)",
+            "al(0.407)",
+            "il(0.406)"
+          ]
+        }
+      ],
+      "top_25_tightest_syntactic_pairs": [
+        [
+          0.872,
+          "li",
+          "le"
+        ],
+        [
+          0.845,
+          "di",
+          "da"
+        ],
+        [
+          0.835,
+          "un",
+          "quel"
+        ],
+        [
+          0.83,
+          "gi",
+          "poi"
+        ],
+        [
+          0.791,
+          "come",
+          "disse"
+        ],
+        [
+          0.789,
+          "per",
+          "con"
+        ],
+        [
+          0.786,
+          "s",
+          "me"
+        ],
+        [
+          0.776,
+          "tu",
+          "se"
+        ],
+        [
+          0.776,
+          "che",
+          "se"
+        ],
+        [
+          0.773,
+          "non",
+          "tu"
+        ],
+        [
+          0.758,
+          "non",
+          "i"
+        ],
+        [
+          0.758,
+          "la",
+          "le"
+        ],
+        [
+          0.756,
+          "io",
+          "tu"
+        ],
+        [
+          0.751,
+          "lo",
+          "al"
+        ],
+        [
+          0.75,
+          "se",
+          "fu"
+        ],
+        [
+          0.75,
+          "non",
+          "ne"
+        ],
+        [
+          0.748,
+          "lo",
+          "del"
+        ],
+        [
+          0.72,
+          "io",
+          "i"
+        ],
+        [
+          0.697,
+          "e",
+          "ma"
+        ],
+        [
+          0.695,
+          "pi",
+          "quel"
+        ],
+        [
+          0.691,
+          "s",
+          "pi"
+        ],
+        [
+          0.69,
+          "e",
+          "n"
+        ],
+        [
+          0.69,
+          "de",
+          "fu"
+        ],
+        [
+          0.684,
+          "in",
+          "n"
+        ],
+        [
+          0.668,
+          "s",
+          "ch"
+        ]
+      ],
+      "top_12_preposition_article_like_candidates": [
+        {
+          "word": "ma",
+          "count": 113,
+          "len": 2,
+          "doc_dispersion_pct": 75.0,
+          "line_init_ratio": 1.17,
+          "line_final_ratio": 0.62,
+          "H_left": 6.21,
+          "H_right": 5.67,
+          "H_right_minus_left": -0.54,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "e(0.697)",
+            "n(0.469)",
+            "che(0.434)",
+            "fu(0.42)"
+          ]
+        },
+        {
+          "word": "non",
+          "count": 327,
+          "len": 3,
+          "doc_dispersion_pct": 98.8,
+          "line_init_ratio": 1.05,
+          "line_final_ratio": 0.67,
+          "H_left": 6.17,
+          "H_right": 7.09,
+          "H_right_minus_left": 0.92,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "tu(0.773)",
+            "i(0.758)",
+            "ne(0.75)",
+            "se(0.598)"
+          ]
+        },
+        {
+          "word": "gi",
+          "count": 102,
+          "len": 2,
+          "doc_dispersion_pct": 66.2,
+          "line_init_ratio": 0.95,
+          "line_final_ratio": 0.69,
+          "H_left": 5.55,
+          "H_right": 5.46,
+          "H_right_minus_left": -0.09,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "poi(0.83)",
+            "tu(0.583)",
+            "quel(0.554)",
+            "se(0.547)"
+          ]
+        },
+        {
+          "word": "poi",
+          "count": 94,
+          "len": 3,
+          "doc_dispersion_pct": 73.8,
+          "line_init_ratio": 0.94,
+          "line_final_ratio": 0.75,
+          "H_left": 5.07,
+          "H_right": 4.73,
+          "H_right_minus_left": -0.35,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "gi(0.83)",
+            "io(0.646)",
+            "tu(0.618)",
+            "me(0.49)"
+          ]
+        },
+        {
+          "word": "al",
+          "count": 139,
+          "len": 2,
+          "doc_dispersion_pct": 85.0,
+          "line_init_ratio": 0.83,
+          "line_final_ratio": 0.76,
+          "H_left": 6.07,
+          "H_right": 6.02,
+          "H_right_minus_left": -0.05,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "lo(0.751)",
+            "io(0.438)",
+            "del(0.407)",
+            "l(0.376)"
+          ]
+        },
+        {
+          "word": "si",
+          "count": 207,
+          "len": 2,
+          "doc_dispersion_pct": 92.5,
+          "line_init_ratio": 0.85,
+          "line_final_ratio": 0.77,
+          "H_left": 6.16,
+          "H_right": 6.88,
+          "H_right_minus_left": 0.72,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ne(0.472)",
+            "mi(0.419)",
+            "de(0.346)",
+            "li(0.329)"
+          ]
+        },
+        {
+          "word": "il",
+          "count": 122,
+          "len": 2,
+          "doc_dispersion_pct": 76.2,
+          "line_init_ratio": 0.58,
+          "line_final_ratio": 0.8,
+          "H_left": 6.62,
+          "H_right": 5.97,
+          "H_right_minus_left": -0.65,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "lo(0.426)",
+            "del(0.406)",
+            "e(0.349)",
+            "per(0.314)"
+          ]
+        },
+        {
+          "word": "o",
+          "count": 88,
+          "len": 1,
+          "doc_dispersion_pct": 63.8,
+          "line_init_ratio": 1.2,
+          "line_final_ratio": 0.8,
+          "H_left": 5.9,
+          "H_right": 5.63,
+          "H_right_minus_left": -0.27,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "come(0.622)",
+            "fu(0.6)",
+            "disse(0.569)",
+            "e(0.547)"
+          ]
+        },
+        {
+          "word": "tu",
+          "count": 141,
+          "len": 2,
+          "doc_dispersion_pct": 75.0,
+          "line_init_ratio": 1.0,
+          "line_final_ratio": 0.81,
+          "H_left": 4.11,
+          "H_right": 5.69,
+          "H_right_minus_left": 1.58,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "se(0.776)",
+            "non(0.773)",
+            "io(0.756)",
+            "i(0.659)"
+          ]
+        },
+        {
+          "word": "un",
+          "count": 140,
+          "len": 2,
+          "doc_dispersion_pct": 76.2,
+          "line_init_ratio": 0.76,
+          "line_final_ratio": 0.82,
+          "H_left": 5.21,
+          "H_right": 5.5,
+          "H_right_minus_left": 0.29,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "quel(0.835)",
+            "me(0.663)",
+            "pi(0.617)",
+            "s(0.556)"
+          ]
+        },
+        {
+          "word": "se",
+          "count": 133,
+          "len": 2,
+          "doc_dispersion_pct": 75.0,
+          "line_init_ratio": 0.93,
+          "line_final_ratio": 0.86,
+          "H_left": 5.69,
+          "H_right": 4.72,
+          "H_right_minus_left": -0.97,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "tu(0.776)",
+            "che(0.776)",
+            "fu(0.75)",
+            "non(0.598)"
+          ]
+        },
+        {
+          "word": "s",
+          "count": 369,
+          "len": 1,
+          "doc_dispersion_pct": 98.8,
+          "line_init_ratio": 0.91,
+          "line_final_ratio": 0.88,
+          "H_left": 6.94,
+          "H_right": 6.72,
+          "H_right_minus_left": -0.22,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "me(0.786)",
+            "pi(0.691)",
+            "ch(0.668)",
+            "quel(0.608)"
+          ]
+        }
+      ]
+    },
+    "control_latin_caesar": {
+      "n_docs": 69,
+      "n_tokens": 20524,
+      "top_35_word_roles": [
+        {
+          "word": "in",
+          "count": 508,
+          "len": 2,
+          "doc_dispersion_pct": 100.0,
+          "line_init_ratio": 1.01,
+          "line_final_ratio": 0.97,
+          "H_left": 7.4,
+          "H_right": 7.06,
+          "H_right_minus_left": -0.35,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ab(0.649)",
+            "ad(0.635)",
+            "ex(0.626)",
+            "per(0.556)"
+          ]
+        },
+        {
+          "word": "et",
+          "count": 479,
+          "len": 2,
+          "doc_dispersion_pct": 100.0,
+          "line_init_ratio": 1.22,
+          "line_final_ratio": 1.14,
+          "H_left": 7.95,
+          "H_right": 7.45,
+          "H_right_minus_left": -0.5,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "qui(0.65)",
+            "atque(0.534)",
+            "quod(0.486)",
+            "caesar(0.486)"
+          ]
+        },
+        {
+          "word": "ad",
+          "count": 317,
+          "len": 2,
+          "doc_dispersion_pct": 95.7,
+          "line_init_ratio": 1.06,
+          "line_final_ratio": 1.0,
+          "H_left": 7.09,
+          "H_right": 6.3,
+          "H_right_minus_left": -0.8,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ab(0.712)",
+            "per(0.707)",
+            "in(0.635)",
+            "cum(0.477)"
+          ]
+        },
+        {
+          "word": "cum",
+          "count": 244,
+          "len": 3,
+          "doc_dispersion_pct": 100.0,
+          "line_init_ratio": 0.8,
+          "line_final_ratio": 0.9,
+          "H_left": 6.83,
+          "H_right": 6.5,
+          "H_right_minus_left": -0.33,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "atque(0.776)",
+            "ea(0.646)",
+            "ex(0.536)",
+            "de(0.523)"
+          ]
+        },
+        {
+          "word": "quod",
+          "count": 224,
+          "len": 4,
+          "doc_dispersion_pct": 94.2,
+          "line_init_ratio": 1.26,
+          "line_final_ratio": 1.14,
+          "H_left": 6.49,
+          "H_right": 6.51,
+          "H_right_minus_left": 0.02,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ut(0.693)",
+            "id(0.652)",
+            "ne(0.614)",
+            "si(0.54)"
+          ]
+        },
+        {
+          "word": "se",
+          "count": 196,
+          "len": 2,
+          "doc_dispersion_pct": 95.7,
+          "line_init_ratio": 1.13,
+          "line_final_ratio": 1.04,
+          "H_left": 6.06,
+          "H_right": 6.53,
+          "H_right_minus_left": 0.47,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "eum(0.878)",
+            "sibi(0.707)",
+            "eos(0.619)",
+            "id(0.575)"
+          ]
+        },
+        {
+          "word": "ex",
+          "count": 194,
+          "len": 2,
+          "doc_dispersion_pct": 94.2,
+          "line_init_ratio": 0.55,
+          "line_final_ratio": 0.96,
+          "H_left": 6.81,
+          "H_right": 5.98,
+          "H_right_minus_left": -0.83,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "in(0.626)",
+            "cum(0.536)",
+            "de(0.511)",
+            "ab(0.472)"
+          ]
+        },
+        {
+          "word": "qui",
+          "count": 172,
+          "len": 3,
+          "doc_dispersion_pct": 85.5,
+          "line_init_ratio": 0.82,
+          "line_final_ratio": 1.13,
+          "H_left": 6.69,
+          "H_right": 6.16,
+          "H_right_minus_left": -0.53,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "et(0.65)",
+            "quae(0.589)",
+            "quod(0.478)",
+            "in(0.453)"
+          ]
+        },
+        {
+          "word": "ut",
+          "count": 171,
+          "len": 2,
+          "doc_dispersion_pct": 88.4,
+          "line_init_ratio": 0.88,
+          "line_final_ratio": 1.03,
+          "H_left": 6.86,
+          "H_right": 6.32,
+          "H_right_minus_left": -0.54,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "quod(0.693)",
+            "neque(0.579)",
+            "id(0.538)",
+            "aut(0.497)"
+          ]
+        },
+        {
+          "word": "non",
+          "count": 170,
+          "len": 3,
+          "doc_dispersion_pct": 82.6,
+          "line_init_ratio": 0.78,
+          "line_final_ratio": 1.35,
+          "H_left": 6.76,
+          "H_right": 5.84,
+          "H_right_minus_left": -0.92,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ac(0.338)",
+            "si(0.321)",
+            "sibi(0.226)",
+            "in(0.208)"
+          ]
+        },
+        {
+          "word": "atque",
+          "count": 163,
+          "len": 5,
+          "doc_dispersion_pct": 88.4,
+          "line_init_ratio": 0.87,
+          "line_final_ratio": 1.03,
+          "H_left": 6.89,
+          "H_right": 6.11,
+          "H_right_minus_left": -0.78,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "cum(0.776)",
+            "caesar(0.552)",
+            "et(0.534)",
+            "eorum(0.471)"
+          ]
+        },
+        {
+          "word": "ab",
+          "count": 138,
+          "len": 2,
+          "doc_dispersion_pct": 76.8,
+          "line_init_ratio": 0.83,
+          "line_final_ratio": 1.15,
+          "H_left": 6.41,
+          "H_right": 5.23,
+          "H_right_minus_left": -1.18,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "per(0.753)",
+            "ad(0.712)",
+            "a(0.69)",
+            "in(0.649)"
+          ]
+        },
+        {
+          "word": "esse",
+          "count": 133,
+          "len": 4,
+          "doc_dispersion_pct": 72.5,
+          "line_init_ratio": 1.06,
+          "line_final_ratio": 1.26,
+          "H_left": 6.29,
+          "H_right": 6.16,
+          "H_right_minus_left": -0.13,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "neque(0.488)",
+            "et(0.485)",
+            "in(0.443)",
+            "eius(0.43)"
+          ]
+        },
+        {
+          "word": "neque",
+          "count": 133,
+          "len": 5,
+          "doc_dispersion_pct": 68.1,
+          "line_init_ratio": 0.8,
+          "line_final_ratio": 1.0,
+          "H_left": 6.56,
+          "H_right": 6.16,
+          "H_right_minus_left": -0.4,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ut(0.579)",
+            "his(0.495)",
+            "omnibus(0.493)",
+            "eo(0.493)"
+          ]
+        },
+        {
+          "word": "a",
+          "count": 117,
+          "len": 1,
+          "doc_dispersion_pct": 79.7,
+          "line_init_ratio": 1.36,
+          "line_final_ratio": 0.83,
+          "H_left": 5.93,
+          "H_right": 5.45,
+          "H_right_minus_left": -0.48,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ab(0.69)",
+            "quam(0.47)",
+            "ad(0.42)",
+            "aut(0.407)"
+          ]
+        },
+        {
+          "word": "caesar",
+          "count": 115,
+          "len": 6,
+          "doc_dispersion_pct": 81.2,
+          "line_init_ratio": 1.53,
+          "line_final_ratio": 1.0,
+          "H_left": 5.87,
+          "H_right": 6.0,
+          "H_right_minus_left": 0.13,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "atque(0.552)",
+            "ac(0.532)",
+            "castra(0.497)",
+            "et(0.486)"
+          ]
+        },
+        {
+          "word": "est",
+          "count": 107,
+          "len": 3,
+          "doc_dispersion_pct": 71.0,
+          "line_init_ratio": 0.91,
+          "line_final_ratio": 1.48,
+          "H_left": 5.85,
+          "H_right": 5.77,
+          "H_right_minus_left": -0.07,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "castra(0.566)",
+            "erat(0.535)",
+            "ad(0.413)",
+            "esse(0.357)"
+          ]
+        },
+        {
+          "word": "his",
+          "count": 103,
+          "len": 3,
+          "doc_dispersion_pct": 82.6,
+          "line_init_ratio": 0.94,
+          "line_final_ratio": 1.11,
+          "H_left": 5.24,
+          "H_right": 5.43,
+          "H_right_minus_left": 0.19,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "quibus(0.901)",
+            "eo(0.851)",
+            "iis(0.836)",
+            "omnibus(0.623)"
+          ]
+        },
+        {
+          "word": "ac",
+          "count": 100,
+          "len": 2,
+          "doc_dispersion_pct": 66.7,
+          "line_init_ratio": 0.88,
+          "line_final_ratio": 0.62,
+          "H_left": 6.29,
+          "H_right": 6.23,
+          "H_right_minus_left": -0.06,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "caesar(0.532)",
+            "ut(0.483)",
+            "atque(0.467)",
+            "quam(0.443)"
+          ]
+        },
+        {
+          "word": "quae",
+          "count": 98,
+          "len": 4,
+          "doc_dispersion_pct": 71.0,
+          "line_init_ratio": 0.72,
+          "line_final_ratio": 1.08,
+          "H_left": 5.77,
+          "H_right": 5.6,
+          "H_right_minus_left": -0.16,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "qui(0.589)",
+            "ea(0.462)",
+            "quod(0.388)",
+            "quibus(0.342)"
+          ]
+        },
+        {
+          "word": "quam",
+          "count": 95,
+          "len": 4,
+          "doc_dispersion_pct": 68.1,
+          "line_init_ratio": 1.11,
+          "line_final_ratio": 0.65,
+          "H_left": 5.76,
+          "H_right": 5.9,
+          "H_right_minus_left": 0.14,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "aut(0.745)",
+            "si(0.55)",
+            "ab(0.503)",
+            "a(0.47)"
+          ]
+        },
+        {
+          "word": "eo",
+          "count": 88,
+          "len": 2,
+          "doc_dispersion_pct": 68.1,
+          "line_init_ratio": 0.9,
+          "line_final_ratio": 1.1,
+          "H_left": 4.85,
+          "H_right": 5.31,
+          "H_right_minus_left": 0.45,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "his(0.851)",
+            "quibus(0.809)",
+            "iis(0.707)",
+            "omnibus(0.642)"
+          ]
+        },
+        {
+          "word": "si",
+          "count": 85,
+          "len": 2,
+          "doc_dispersion_pct": 59.4,
+          "line_init_ratio": 1.56,
+          "line_final_ratio": 1.04,
+          "H_left": 5.29,
+          "H_right": 5.5,
+          "H_right_minus_left": 0.21,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ne(0.762)",
+            "aut(0.591)",
+            "quam(0.55)",
+            "quod(0.54)"
+          ]
+        },
+        {
+          "word": "de",
+          "count": 81,
+          "len": 2,
+          "doc_dispersion_pct": 68.1,
+          "line_init_ratio": 1.09,
+          "line_final_ratio": 0.87,
+          "H_left": 5.4,
+          "H_right": 5.45,
+          "H_right_minus_left": 0.05,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ea(0.6)",
+            "omnibus(0.558)",
+            "cum(0.523)",
+            "ex(0.511)"
+          ]
+        },
+        {
+          "word": "sibi",
+          "count": 78,
+          "len": 4,
+          "doc_dispersion_pct": 56.5,
+          "line_init_ratio": 1.58,
+          "line_final_ratio": 0.57,
+          "H_left": 5.53,
+          "H_right": 5.94,
+          "H_right_minus_left": 0.41,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "id(0.753)",
+            "se(0.707)",
+            "eum(0.555)",
+            "his(0.375)"
+          ]
+        },
+        {
+          "word": "eorum",
+          "count": 65,
+          "len": 5,
+          "doc_dispersion_pct": 55.1,
+          "line_init_ratio": 0.68,
+          "line_final_ratio": 0.27,
+          "H_left": 5.49,
+          "H_right": 5.6,
+          "H_right_minus_left": 0.11,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "iis(0.728)",
+            "ea(0.619)",
+            "quibus(0.512)",
+            "eos(0.506)"
+          ]
+        },
+        {
+          "word": "erat",
+          "count": 63,
+          "len": 4,
+          "doc_dispersion_pct": 53.6,
+          "line_init_ratio": 0.98,
+          "line_final_ratio": 0.84,
+          "H_left": 5.3,
+          "H_right": 5.7,
+          "H_right_minus_left": 0.4,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "est(0.535)",
+            "aut(0.499)",
+            "si(0.387)",
+            "de(0.35)"
+          ]
+        },
+        {
+          "word": "eos",
+          "count": 61,
+          "len": 3,
+          "doc_dispersion_pct": 53.6,
+          "line_init_ratio": 1.01,
+          "line_final_ratio": 1.01,
+          "H_left": 4.3,
+          "H_right": 5.19,
+          "H_right_minus_left": 0.89,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "eum(0.724)",
+            "se(0.619)",
+            "eorum(0.506)",
+            "castra(0.479)"
+          ]
+        },
+        {
+          "word": "aut",
+          "count": 60,
+          "len": 3,
+          "doc_dispersion_pct": 44.9,
+          "line_init_ratio": 1.18,
+          "line_final_ratio": 1.18,
+          "H_left": 5.47,
+          "H_right": 5.44,
+          "H_right_minus_left": -0.03,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "quam(0.745)",
+            "si(0.591)",
+            "erat(0.499)",
+            "ut(0.497)"
+          ]
+        },
+        {
+          "word": "castris",
+          "count": 60,
+          "len": 7,
+          "doc_dispersion_pct": 42.0,
+          "line_init_ratio": 0.59,
+          "line_final_ratio": 1.18,
+          "H_left": 4.65,
+          "H_right": 5.41,
+          "H_right_minus_left": 0.75,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "omnibus(0.704)",
+            "quibus(0.686)",
+            "his(0.609)",
+            "castra(0.542)"
+          ]
+        },
+        {
+          "word": "omnibus",
+          "count": 58,
+          "len": 7,
+          "doc_dispersion_pct": 53.6,
+          "line_init_ratio": 1.37,
+          "line_final_ratio": 0.61,
+          "H_left": 4.9,
+          "H_right": 4.46,
+          "H_right_minus_left": -0.44,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "castris(0.704)",
+            "quibus(0.691)",
+            "eo(0.642)",
+            "iis(0.629)"
+          ]
+        },
+        {
+          "word": "iis",
+          "count": 57,
+          "len": 3,
+          "doc_dispersion_pct": 56.5,
+          "line_init_ratio": 0.93,
+          "line_final_ratio": 0.62,
+          "H_left": 3.66,
+          "H_right": 4.99,
+          "H_right_minus_left": 1.33,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "quibus(0.889)",
+            "his(0.836)",
+            "eorum(0.728)",
+            "eo(0.707)"
+          ]
+        },
+        {
+          "word": "ne",
+          "count": 57,
+          "len": 2,
+          "doc_dispersion_pct": 58.0,
+          "line_init_ratio": 1.24,
+          "line_final_ratio": 1.08,
+          "H_left": 5.29,
+          "H_right": 5.23,
+          "H_right_minus_left": -0.06,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "si(0.762)",
+            "per(0.633)",
+            "quod(0.614)",
+            "ad(0.46)"
+          ]
+        },
+        {
+          "word": "eius",
+          "count": 56,
+          "len": 4,
+          "doc_dispersion_pct": 49.3,
+          "line_init_ratio": 1.1,
+          "line_final_ratio": 0.63,
+          "H_left": 5.06,
+          "H_right": 4.98,
+          "H_right_minus_left": -0.08,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "eorum(0.471)",
+            "eos(0.456)",
+            "esse(0.43)",
+            "qui(0.393)"
+          ]
+        },
+        {
+          "word": "per",
+          "count": 55,
+          "len": 3,
+          "doc_dispersion_pct": 43.5,
+          "line_init_ratio": 1.44,
+          "line_final_ratio": 0.64,
+          "H_left": 4.94,
+          "H_right": 4.63,
+          "H_right_minus_left": -0.31,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ab(0.753)",
+            "ad(0.707)",
+            "ne(0.633)",
+            "in(0.556)"
+          ]
+        }
+      ],
+      "top_25_tightest_syntactic_pairs": [
+        [
+          0.901,
+          "his",
+          "quibus"
+        ],
+        [
+          0.889,
+          "iis",
+          "quibus"
+        ],
+        [
+          0.878,
+          "se",
+          "eum"
+        ],
+        [
+          0.851,
+          "his",
+          "eo"
+        ],
+        [
+          0.836,
+          "his",
+          "iis"
+        ],
+        [
+          0.809,
+          "eo",
+          "quibus"
+        ],
+        [
+          0.776,
+          "cum",
+          "atque"
+        ],
+        [
+          0.762,
+          "si",
+          "ne"
+        ],
+        [
+          0.753,
+          "sibi",
+          "id"
+        ],
+        [
+          0.753,
+          "ab",
+          "per"
+        ],
+        [
+          0.745,
+          "quam",
+          "aut"
+        ],
+        [
+          0.728,
+          "eorum",
+          "iis"
+        ],
+        [
+          0.724,
+          "eos",
+          "eum"
+        ],
+        [
+          0.712,
+          "ad",
+          "ab"
+        ],
+        [
+          0.707,
+          "se",
+          "sibi"
+        ],
+        [
+          0.707,
+          "eo",
+          "iis"
+        ],
+        [
+          0.707,
+          "ad",
+          "per"
+        ],
+        [
+          0.704,
+          "castris",
+          "omnibus"
+        ],
+        [
+          0.693,
+          "quod",
+          "ut"
+        ],
+        [
+          0.691,
+          "omnibus",
+          "quibus"
+        ],
+        [
+          0.69,
+          "ab",
+          "a"
+        ],
+        [
+          0.686,
+          "castris",
+          "quibus"
+        ],
+        [
+          0.664,
+          "ea",
+          "quibus"
+        ],
+        [
+          0.652,
+          "quod",
+          "id"
+        ],
+        [
+          0.65,
+          "et",
+          "qui"
+        ]
+      ],
+      "top_12_preposition_article_like_candidates": [
+        {
+          "word": "eorum",
+          "count": 65,
+          "len": 5,
+          "doc_dispersion_pct": 55.1,
+          "line_init_ratio": 0.68,
+          "line_final_ratio": 0.27,
+          "H_left": 5.49,
+          "H_right": 5.6,
+          "H_right_minus_left": 0.11,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "iis(0.728)",
+            "ea(0.619)",
+            "quibus(0.512)",
+            "eos(0.506)"
+          ]
+        },
+        {
+          "word": "sibi",
+          "count": 78,
+          "len": 4,
+          "doc_dispersion_pct": 56.5,
+          "line_init_ratio": 1.58,
+          "line_final_ratio": 0.57,
+          "H_left": 5.53,
+          "H_right": 5.94,
+          "H_right_minus_left": 0.41,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "id(0.753)",
+            "se(0.707)",
+            "eum(0.555)",
+            "his(0.375)"
+          ]
+        },
+        {
+          "word": "omnibus",
+          "count": 58,
+          "len": 7,
+          "doc_dispersion_pct": 53.6,
+          "line_init_ratio": 1.37,
+          "line_final_ratio": 0.61,
+          "H_left": 4.9,
+          "H_right": 4.46,
+          "H_right_minus_left": -0.44,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "castris(0.704)",
+            "quibus(0.691)",
+            "eo(0.642)",
+            "iis(0.629)"
+          ]
+        },
+        {
+          "word": "ac",
+          "count": 100,
+          "len": 2,
+          "doc_dispersion_pct": 66.7,
+          "line_init_ratio": 0.88,
+          "line_final_ratio": 0.62,
+          "H_left": 6.29,
+          "H_right": 6.23,
+          "H_right_minus_left": -0.06,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "caesar(0.532)",
+            "ut(0.483)",
+            "atque(0.467)",
+            "quam(0.443)"
+          ]
+        },
+        {
+          "word": "iis",
+          "count": 57,
+          "len": 3,
+          "doc_dispersion_pct": 56.5,
+          "line_init_ratio": 0.93,
+          "line_final_ratio": 0.62,
+          "H_left": 3.66,
+          "H_right": 4.99,
+          "H_right_minus_left": 1.33,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "quibus(0.889)",
+            "his(0.836)",
+            "eorum(0.728)",
+            "eo(0.707)"
+          ]
+        },
+        {
+          "word": "quam",
+          "count": 95,
+          "len": 4,
+          "doc_dispersion_pct": 68.1,
+          "line_init_ratio": 1.11,
+          "line_final_ratio": 0.65,
+          "H_left": 5.76,
+          "H_right": 5.9,
+          "H_right_minus_left": 0.14,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "aut(0.745)",
+            "si(0.55)",
+            "ab(0.503)",
+            "a(0.47)"
+          ]
+        },
+        {
+          "word": "ea",
+          "count": 54,
+          "len": 2,
+          "doc_dispersion_pct": 53.6,
+          "line_init_ratio": 1.47,
+          "line_final_ratio": 0.82,
+          "H_left": 4.86,
+          "H_right": 4.17,
+          "H_right_minus_left": -0.7,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "quibus(0.664)",
+            "cum(0.646)",
+            "iis(0.632)",
+            "eo(0.629)"
+          ]
+        },
+        {
+          "word": "a",
+          "count": 117,
+          "len": 1,
+          "doc_dispersion_pct": 79.7,
+          "line_init_ratio": 1.36,
+          "line_final_ratio": 0.83,
+          "H_left": 5.93,
+          "H_right": 5.45,
+          "H_right_minus_left": -0.48,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ab(0.69)",
+            "quam(0.47)",
+            "ad(0.42)",
+            "aut(0.407)"
+          ]
+        },
+        {
+          "word": "erat",
+          "count": 63,
+          "len": 4,
+          "doc_dispersion_pct": 53.6,
+          "line_init_ratio": 0.98,
+          "line_final_ratio": 0.84,
+          "H_left": 5.3,
+          "H_right": 5.7,
+          "H_right_minus_left": 0.4,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "est(0.535)",
+            "aut(0.499)",
+            "si(0.387)",
+            "de(0.35)"
+          ]
+        },
+        {
+          "word": "de",
+          "count": 81,
+          "len": 2,
+          "doc_dispersion_pct": 68.1,
+          "line_init_ratio": 1.09,
+          "line_final_ratio": 0.87,
+          "H_left": 5.4,
+          "H_right": 5.45,
+          "H_right_minus_left": 0.05,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "ea(0.6)",
+            "omnibus(0.558)",
+            "cum(0.523)",
+            "ex(0.511)"
+          ]
+        },
+        {
+          "word": "cum",
+          "count": 244,
+          "len": 3,
+          "doc_dispersion_pct": 100.0,
+          "line_init_ratio": 0.8,
+          "line_final_ratio": 0.9,
+          "H_left": 6.83,
+          "H_right": 6.5,
+          "H_right_minus_left": -0.33,
+          "self_rep_pct": 0.0,
+          "top4_syntactic_twins": [
+            "atque(0.776)",
+            "ea(0.646)",
+            "ex(0.536)",
+            "de(0.523)"
+          ]
+        }
+      ]
+    }
+  },
+  "EXP14_margin_forensics": {
+    "f17r_zl3b_comments": [
+      "<f17r>     <! $Q=C $P=A $F=a $B=1 $I=H $L=A $H=1 $C=1 $X=O>",
+      "# page 31",
+      "# herbal",
+      "# Currier's language A, hand 1",
+      "# has extraneous writing on top of page",
+      "# mull*av alhor lucz hev vellome o ***....",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#"
+    ],
+    "f66r_zl3b_comments": [
+      "<f66r>     <! $Q=H $P=G $F=z $B=1 $I=T $L=B $H=5 $X=O>",
+      "# page 117",
+      "# text only",
+      "# Currier's language B",
+      "# has 'key-like' sequence",
+      "# has non-Voynich writing",
+      "# Brumbaugh Yale Lib Gaz p352",
+      "# Roe, 3 Sept 93",
+      "# Normal text in paragraphs with, to the left, single characters",
+      "# (not exactly one per line) and left of that occasional single words.",
+      "# The text layout of Mike Roe is not used here.",
+      "# Text near the 'dead body' is Lx label, and all other characters",
+      "# and words L0 labels (1-15 for the words, 16-40 for the characters)",
+      "#",
+      "# R In the bottom left hand corner, there is a picture of a woman lying down",
+      "# R (dead?). To the left of the woman are two circles and a cylinder. Above",
+      "# R her are four words in Voynich text. To the far left are four words in",
+      "# R a different hand and a different alphabet.",
+      "# R",
+      "# R In the bottom right hand corner there is a symbol that looks like a number 2",
+      "# R on its side.",
+      "#",
+      "# Now individual characters in next column",
+      "# Now normal text in paragraphs",
+      "#",
+      "#",
+      "#",
+      "#",
+      "# text above female figure",
+      "#",
+      "#"
+    ],
+    "f66r_margin_glyphs": [
+      [
+        "1",
+        "@L0",
+        [
+          "rary"
+        ]
+      ],
+      [
+        "2",
+        "+L0",
+        [
+          "rals"
+        ]
+      ],
+      [
+        "3",
+        "+L0",
+        [
+          "qor"
+        ]
+      ],
+      [
+        "4",
+        "+L0",
+        [
+          "dary"
+        ]
+      ],
+      [
+        "5",
+        "+L0",
+        [
+          "ykeol"
+        ]
+      ],
+      [
+        "6",
+        "+L0",
+        [
+          "saly"
+        ]
+      ],
+      [
+        "7",
+        "+L0",
+        [
+          "salf"
+        ]
+      ],
+      [
+        "8",
+        "+L0",
+        [
+          "fary"
+        ]
+      ],
+      [
+        "9",
+        "+L0",
+        [
+          "qotesy"
+        ]
+      ],
+      [
+        "10",
+        "+L0",
+        [
+          "ykaly"
+        ]
+      ],
+      [
+        "11",
+        "+L0",
+        [
+          "doly"
+        ]
+      ],
+      [
+        "12",
+        "+L0",
+        [
+          "saiin"
+        ]
+      ],
+      [
+        "13",
+        "+L0",
+        [
+          "qokal"
+        ]
+      ],
+      [
+        "14",
+        "+L0",
+        [
+          "qolsa"
+        ]
+      ],
+      [
+        "15",
+        "+L0",
+        [
+          "raral"
+        ]
+      ],
+      [
+        "16",
+        "@L0",
+        [
+          "y"
+        ]
+      ],
+      [
+        "17",
+        "+L0",
+        [
+          "o"
+        ]
+      ],
+      [
+        "18",
+        "+L0",
+        [
+          "s"
+        ]
+      ],
+      [
+        "19",
+        "+L0",
+        [
+          "sh"
+        ]
+      ],
+      [
+        "20",
+        "+L0",
+        [
+          "y"
+        ]
+      ],
+      [
+        "21",
+        "+L0",
+        [
+          "d"
+        ]
+      ],
+      [
+        "22",
+        "+L0",
+        [
+          "o"
+        ]
+      ],
+      [
+        "23",
+        "+L0",
+        [
+          "f"
+        ]
+      ],
+      [
+        "25",
+        "+L0",
+        [
+          "x"
+        ]
+      ],
+      [
+        "26",
+        "+L0",
+        [
+          "air"
+        ]
+      ],
+      [
+        "27",
+        "+L0",
+        [
+          "d"
+        ]
+      ],
+      [
+        "28",
+        "+L0",
+        [
+          "sh"
+        ]
+      ],
+      [
+        "29",
+        "+L0",
+        [
+          "y"
+        ]
+      ],
+      [
+        "30",
+        "+L0",
+        [
+          "f"
+        ]
+      ],
+      [
+        "31",
+        "+L0",
+        [
+          "f"
+        ]
+      ],
+      [
+        "32",
+        "+L0",
+        [
+          "y"
+        ]
+      ],
+      [
+        "33",
+        "+L0",
+        [
+          "o"
+        ]
+      ],
+      [
+        "34",
+        "+L0",
+        [
+          "d"
+        ]
+      ],
+      [
+        "35",
+        "+L0",
+        [
+          "s"
+        ]
+      ],
+      [
+        "36",
+        "+L0",
+        [
+          "f"
+        ]
+      ],
+      [
+        "37",
+        "+L0",
+        [
+          "c"
+        ]
+      ],
+      [
+        "39",
+        "+L0",
+        [
+          "x"
+        ]
+      ],
+      [
+        "40",
+        "+L0",
+        [
+          "t"
+        ]
+      ],
+      [
+        "41",
+        "+L0",
+        [
+          "o"
+        ]
+      ],
+      [
+        "43",
+        "+L0",
+        [
+          "l"
+        ]
+      ],
+      [
+        "44",
+        "+L0",
+        [
+          "r"
+        ]
+      ],
+      [
+        "45",
+        "+L0",
+        [
+          "t"
+        ]
+      ],
+      [
+        "46",
+        "+L0",
+        [
+          "o"
+        ]
+      ],
+      [
+        "47",
+        "+L0",
+        [
+          "x"
+        ]
+      ],
+      [
+        "48",
+        "+L0",
+        [
+          "p"
+        ]
+      ],
+      [
+        "49",
+        "+L0",
+        [
+          "d"
+        ]
+      ],
+      [
+        "82",
+        "@Lx",
+        [
+          "otcheo",
+          "daiin",
+          "chty",
+          "ykees",
+          "cheg"
+        ]
+      ]
+    ],
+    "f66r_n_para_lines": 32,
+    "f76r_zl3b_comments": [
+      "<f76r>     <! $Q=M $P=C $F=b $B=2 $I=T $L=B $H=2 $C=2 $X=S>",
+      "# page 149",
+      "# text only",
+      "# reversed in Brumbaugh p114",
+      "# Currier's language B, hand 2",
+      "# has 'key-like' sequence, here transcribed as L0 labels",
+      "# at approximately the right place reading: sdqsolkrs",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#"
+    ],
+    "f76r_margin_glyphs": [
+      [
+        "4",
+        "*L0",
+        [
+          "s"
+        ]
+      ],
+      [
+        "7",
+        "*L0",
+        [
+          "d"
+        ]
+      ],
+      [
+        "10",
+        "*L0",
+        [
+          "q"
+        ]
+      ],
+      [
+        "14",
+        "*L0",
+        [
+          "s"
+        ]
+      ],
+      [
+        "18",
+        "*L0",
+        [
+          "o"
+        ]
+      ],
+      [
+        "22",
+        "*L0",
+        [
+          "l"
+        ]
+      ],
+      [
+        "27",
+        "*L0",
+        [
+          "k"
+        ]
+      ],
+      [
+        "31",
+        "*L0",
+        [
+          "r"
+        ]
+      ],
+      [
+        "37",
+        "*L0",
+        [
+          "s"
+        ]
+      ]
+    ],
+    "f76r_n_para_lines": 47,
+    "f76r_ordered_match_first_char": 2,
+    "f76r_ordered_match_last_char": 0,
+    "f76r_sample_aligned_pairs": [
+      [
+        "s",
+        "potchokor",
+        "y"
+      ],
+      [
+        "d",
+        "dshedy",
+        "qokeey"
+      ],
+      [
+        "q",
+        "yshey",
+        "aiiny"
+      ],
+      [
+        "s",
+        "qokedy",
+        "chdam"
+      ],
+      [
+        "o",
+        "solchedy",
+        "dar"
+      ],
+      [
+        "l",
+        "qoaiin",
+        "oldy"
+      ],
+      [
+        "k",
+        "shed",
+        "daly"
+      ],
+      [
+        "r",
+        "qotedshedy",
+        "oty"
+      ],
+      [
+        "s",
+        "solshedy",
+        "okeedy"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,627 @@
+{
+  "EXP19_jar_audit_and_cribs": {
+    "EXP19A_paleographic_audit": {
+      "total_Lc_records_raw": 40,
+      "Lc_100pct_certain_count": 35,
+      "Lc_uncertain_pct": 12.5,
+      "Lf_uncertain_pct_for_comparison": 6.7,
+      "certain_Lc_mean_bpc": 3.185,
+      "certain_Lc_perplexity": 9.1,
+      "uncertain_Lc_mean_bpc": 3.586,
+      "uncertain_Lc_perplexity": 12.01,
+      "certain_Lc_list": [
+        [
+          "f88r",
+          "otorchety",
+          2.94
+        ],
+        [
+          "f88r",
+          "otaldy",
+          2.14
+        ],
+        [
+          "f88r",
+          "ofyskydal",
+          4.5
+        ],
+        [
+          "f88v",
+          "okalyd",
+          3.44
+        ],
+        [
+          "f88v",
+          "otoram",
+          2.76
+        ],
+        [
+          "f88v",
+          "daramdal",
+          2.99
+        ],
+        [
+          "f89r1",
+          "okchshy",
+          2.36
+        ],
+        [
+          "f89r1",
+          "ykyd",
+          4.79
+        ],
+        [
+          "f89r1",
+          "ykocfhy",
+          4.0
+        ],
+        [
+          "f89r2",
+          "odory",
+          3.14
+        ],
+        [
+          "f89r2",
+          "korainy",
+          3.3
+        ],
+        [
+          "f89r2",
+          "okain",
+          1.35
+        ],
+        [
+          "f89r2",
+          "yorain",
+          3.11
+        ],
+        [
+          "f89v2",
+          "choeesy",
+          3.09
+        ],
+        [
+          "f89v2",
+          "otory",
+          2.79
+        ],
+        [
+          "f89v2",
+          "opaloiiry",
+          3.44
+        ],
+        [
+          "f89v1",
+          "okoraldy",
+          2.53
+        ],
+        [
+          "f89v1",
+          "koeeorain",
+          2.82
+        ],
+        [
+          "f99r",
+          "okaradag",
+          3.5
+        ],
+        [
+          "f99r",
+          "oparal",
+          2.82
+        ],
+        [
+          "f99r",
+          "tsholdy",
+          2.6
+        ],
+        [
+          "f99r",
+          "yteoldy",
+          2.71
+        ],
+        [
+          "f99v",
+          "okaramy",
+          2.98
+        ],
+        [
+          "f99v",
+          "okoldody",
+          2.68
+        ],
+        [
+          "f99v",
+          "darolaly",
+          2.85
+        ],
+        [
+          "f99v",
+          "oralas",
+          3.73
+        ],
+        [
+          "f102r1",
+          "daarod",
+          4.38
+        ],
+        [
+          "f102r1",
+          "okolaly",
+          2.79
+        ],
+        [
+          "f102r1",
+          "ddardsh",
+          4.82
+        ],
+        [
+          "f102r2",
+          "kodaiig",
+          3.38
+        ],
+        [
+          "f102r2",
+          "loeekadag",
+          4.4
+        ],
+        [
+          "f102v2",
+          "porshols",
+          3.43
+        ],
+        [
+          "f102v2",
+          "soaimy",
+          4.37
+        ],
+        [
+          "f102v2",
+          "okolky",
+          2.52
+        ],
+        [
+          "f102v1",
+          "keoraiiin",
+          2.03
+        ]
+      ],
+      "uncertain_Lc_sample": [
+        [
+          "f89r2",
+          "otold[:y]",
+          "otoldy"
+        ],
+        [
+          "f102r2",
+          "ok[?:o]rolda",
+          "okrolda"
+        ],
+        [
+          "f102r2",
+          "oshea??l<!middle word>",
+          "osheal"
+        ],
+        [
+          "f102r2",
+          "so???dch<!bottom word>",
+          "sodch"
+        ],
+        [
+          "f102v1",
+          "<!239a>d?indy",
+          "dindy"
+        ]
+      ]
+    },
+    "EXP19B_apothecary_cribs": {
+      "n_certain_jar_targets_len5plus": 34,
+      "n_apothecary_lexicon_terms": 212,
+      "bax_jar_hits": [],
+      "null_300_mean_hits": 0.01,
+      "null_300_max_hits": 1,
+      "isomorph_raw_hits": [
+        [
+          "kodaiig",
+          "ABCDEEF",
+          [
+            "cerussa",
+            "melissa",
+            "nigella",
+            "squilla"
+          ]
+        ],
+        [
+          "korainy",
+          "ABCDEFG",
+          [
+            "ginepro",
+            "mastice",
+            "muschio",
+            "sambuco",
+            "spodium"
+          ]
+        ],
+        [
+          "okalyd",
+          "ABCDEF",
+          [
+            "acetum",
+            "anisum",
+            "borace",
+            "cumino",
+            "ingwer"
+          ]
+        ],
+        [
+          "okaramy",
+          "ABCDCEF",
+          [
+            "pilulae"
+          ]
+        ],
+        [
+          "okoraldy",
+          "ABACDEFG",
+          [
+            "agaricus"
+          ]
+        ],
+        [
+          "oparal",
+          "ABCDCE",
+          [
+            "cubeba",
+            "sharab"
+          ]
+        ],
+        [
+          "oralas",
+          "ABCDCE",
+          [
+            "cubeba",
+            "sharab"
+          ]
+        ],
+        [
+          "otaldy",
+          "ABCDEF",
+          [
+            "acetum",
+            "anisum",
+            "borace",
+            "cumino",
+            "ingwer"
+          ]
+        ],
+        [
+          "soaimy",
+          "ABCDEF",
+          [
+            "acetum",
+            "anisum",
+            "borace",
+            "cumino",
+            "ingwer"
+          ]
+        ],
+        [
+          "tsholdy",
+          "ABCDEFG",
+          [
+            "ginepro",
+            "mastice",
+            "muschio",
+            "sambuco",
+            "spodium"
+          ]
+        ],
+        [
+          "yorain",
+          "ABCDEF",
+          [
+            "acetum",
+            "anisum",
+            "borace",
+            "cumino",
+            "ingwer"
+          ]
+        ],
+        [
+          "qotesy",
+          "ABCDEF",
+          [
+            "acetum",
+            "anisum",
+            "borace",
+            "cumino",
+            "ingwer"
+          ]
+        ]
+      ],
+      "isomorph_collapsed_hits": [
+        [
+          "keoraiiin",
+          "k-e-o-r-a-ii-i-n",
+          "ABCDEFGH",
+          [
+            "draconis",
+            "mastiche",
+            "olibanum",
+            "origanum",
+            "pflaster"
+          ]
+        ],
+        [
+          "kodaiig",
+          "k-o-d-a-ii-g",
+          "ABCDEF",
+          [
+            "acetum",
+            "anisum",
+            "borace",
+            "cumino",
+            "ingwer"
+          ]
+        ],
+        [
+          "korainy",
+          "k-o-r-a-i-n-y",
+          "ABCDEFG",
+          [
+            "ginepro",
+            "mastice",
+            "muschio",
+            "sambuco",
+            "spodium"
+          ]
+        ],
+        [
+          "okalyd",
+          "o-k-a-l-y-d",
+          "ABCDEF",
+          [
+            "acetum",
+            "anisum",
+            "borace",
+            "cumino",
+            "ingwer"
+          ]
+        ],
+        [
+          "okaramy",
+          "o-k-a-r-a-m-y",
+          "ABCDCEF",
+          [
+            "pilulae"
+          ]
+        ],
+        [
+          "okoraldy",
+          "o-k-o-r-a-l-d-y",
+          "ABACDEFG",
+          [
+            "agaricus"
+          ]
+        ],
+        [
+          "oparal",
+          "o-p-a-r-a-l",
+          "ABCDCE",
+          [
+            "cubeba",
+            "sharab"
+          ]
+        ],
+        [
+          "oralas",
+          "o-r-a-l-a-s",
+          "ABCDCE",
+          [
+            "cubeba",
+            "sharab"
+          ]
+        ],
+        [
+          "otaldy",
+          "o-t-a-l-d-y",
+          "ABCDEF",
+          [
+            "acetum",
+            "anisum",
+            "borace",
+            "cumino",
+            "ingwer"
+          ]
+        ],
+        [
+          "porshols",
+          "p-o-r-sh-o-l-s",
+          "ABCDBEF",
+          [
+            "balsamo",
+            "incenso",
+            "sandalo",
+            "verbena"
+          ]
+        ],
+        [
+          "soaimy",
+          "s-o-a-i-m-y",
+          "ABCDEF",
+          [
+            "acetum",
+            "anisum",
+            "borace",
+            "cumino",
+            "ingwer"
+          ]
+        ],
+        [
+          "tsholdy",
+          "t-sh-o-l-d-y",
+          "ABCDEF",
+          [
+            "acetum",
+            "anisum",
+            "borace",
+            "cumino",
+            "ingwer"
+          ]
+        ]
+      ]
+    }
+  },
+  "EXP20_constructive_cipher_proof": [
+    {
+      "model": "TARGET: VOYNICH MANUSCRIPT (Currier B)",
+      "tokens": 21412,
+      "types": 4467,
+      "H1": 3.868,
+      "H2": 1.988,
+      "mean_len": 5.06,
+      "std_len": 1.77,
+      "skew": -0.013,
+      "pos_spec_pct": 81.1,
+      "boundary_MI": 0.2506,
+      "within_y_qo_gap_pct": 40.9,
+      "cross_y_qo_gap_pct": 7.4,
+      "H_word": 9.73,
+      "word_bigram_ExMI": 0.1844,
+      "lzma_bits_per_word": 13.38,
+      "seq_gain_bits_per_word": 0.63
+    },
+    {
+      "model": "Model A: 15th-c. Cappelli Latin Shorthand",
+      "tokens": 20000,
+      "types": 5554,
+      "H1": 4.37,
+      "H2": 3.452,
+      "mean_len": 5.18,
+      "std_len": 2.58,
+      "skew": 0.432,
+      "pos_spec_pct": 80.0,
+      "boundary_MI": 0.0947,
+      "within_y_qo_gap_pct": null,
+      "cross_y_qo_gap_pct": null,
+      "H_word": 10.63,
+      "word_bigram_ExMI": 0.2697,
+      "lzma_bits_per_word": 17.33,
+      "seq_gain_bits_per_word": 1.26
+    },
+    {
+      "model": "Model B1: Stateful Slot-Harmonic Cipher (Latin)",
+      "tokens": 20000,
+      "types": 956,
+      "H1": 3.769,
+      "H2": 1.634,
+      "mean_len": 5.52,
+      "std_len": 1.49,
+      "skew": -0.507,
+      "pos_spec_pct": 87.4,
+      "boundary_MI": 0.4869,
+      "within_y_qo_gap_pct": 96.6,
+      "cross_y_qo_gap_pct": null,
+      "H_word": 8.47,
+      "word_bigram_ExMI": 0.318,
+      "lzma_bits_per_word": 11.21,
+      "seq_gain_bits_per_word": 0.9
+    },
+    {
+      "model": "Model B2: Stateful Slot-Harmonic Cipher (Italian)",
+      "tokens": 20000,
+      "types": 759,
+      "H1": 3.697,
+      "H2": 1.594,
+      "mean_len": 4.9,
+      "std_len": 1.53,
+      "skew": -0.408,
+      "pos_spec_pct": 88.4,
+      "boundary_MI": 0.3285,
+      "within_y_qo_gap_pct": 79.3,
+      "cross_y_qo_gap_pct": null,
+      "H_word": 7.79,
+      "word_bigram_ExMI": 0.4807,
+      "lzma_bits_per_word": 10.12,
+      "seq_gain_bits_per_word": 0.83
+    }
+  ],
+  "EXP21_syntax_graph_isomorphism": {
+    "Voynich_B_Raw": {
+      "target_subgraph_cov_pct": 9.26,
+      "target_mean_row_entropy": 3.87,
+      "target_mean_self_loop": 0.0532,
+      "target_top5_sv": [
+        1.139,
+        0.655,
+        0.499,
+        0.363,
+        0.332
+      ],
+      "closest_languages": [
+        {
+          "language": "German_Goethe",
+          "spectral_L2_dist": 0.6116,
+          "spectral_cosine": 0.9826,
+          "subgraph_cov_pct": 7.02,
+          "mean_row_entropy": 3.379,
+          "mean_self_loop": 0.0098
+        },
+        {
+          "language": "Latin_Caesar",
+          "spectral_L2_dist": 1.0275,
+          "spectral_cosine": 0.9826,
+          "subgraph_cov_pct": 3.91,
+          "mean_row_entropy": 2.683,
+          "mean_self_loop": 0.0
+        },
+        {
+          "language": "Italian_Dante",
+          "spectral_L2_dist": 1.5281,
+          "spectral_cosine": 0.945,
+          "subgraph_cov_pct": 9.62,
+          "mean_row_entropy": 2.367,
+          "mean_self_loop": 0.0001
+        }
+      ]
+    },
+    "Voynich_B_CollapsedOrtho": {
+      "target_subgraph_cov_pct": 17.92,
+      "target_mean_row_entropy": 4.022,
+      "target_mean_self_loop": 0.0538,
+      "target_top5_sv": [
+        1.185,
+        0.656,
+        0.512,
+        0.33,
+        0.289
+      ],
+      "closest_languages": [
+        {
+          "language": "German_Goethe",
+          "spectral_L2_dist": 0.7117,
+          "spectral_cosine": 0.9677,
+          "subgraph_cov_pct": 7.02,
+          "mean_row_entropy": 3.379,
+          "mean_self_loop": 0.0098
+        },
+        {
+          "language": "Latin_Caesar",
+          "spectral_L2_dist": 1.1075,
+          "spectral_cosine": 0.9689,
+          "subgraph_cov_pct": 3.91,
+          "mean_row_entropy": 2.683,
+          "mean_self_loop": 0.0
+        },
+        {
+          "language": "Italian_Dante",
+          "spectral_L2_dist": 1.6178,
+          "spectral_cosine": 0.9231,
+          "subgraph_cov_pct": 9.62,
+          "mean_row_entropy": 2.367,
+          "mean_self_loop": 0.0001
+        }
+      ]
+    }
+  }
+}

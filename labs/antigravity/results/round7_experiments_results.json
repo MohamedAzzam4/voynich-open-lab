@@ -1,0 +1,848 @@
+{
+  "EXP23_lossy_calibration": [
+    {
+      "model": "TARGET: VOYNICH Currier B",
+      "tokens": 21412,
+      "types": 4467,
+      "H1": 3.868,
+      "H2": 1.988,
+      "mean_len": 5.06,
+      "std_len": 1.77,
+      "skew": -0.013,
+      "pos_spec_pct": 81.1,
+      "boundary_MI": 0.2506,
+      "within_y_qo_gap_pct": 40.9,
+      "cross_y_qo_gap_pct": 7.4,
+      "H_word": 9.73,
+      "word_bigram_ExMI": 0.1844,
+      "lzma_bits_per_word": 13.38,
+      "seq_gain_bits_per_word": 0.63,
+      "exact_adj_repeat_pct": 0.869,
+      "top30_cov_pct": 9.52,
+      "top30_rowH": 3.847,
+      "top30_selfLoop": 0.0537
+    },
+    {
+      "model": "GermanMed [1core_coarse]",
+      "tokens": 20000,
+      "types": 1180,
+      "H1": 3.804,
+      "H2": 1.73,
+      "mean_len": 5.28,
+      "std_len": 1.55,
+      "skew": -0.436,
+      "pos_spec_pct": 84.8,
+      "boundary_MI": 0.1652,
+      "within_y_qo_gap_pct": 70.1,
+      "cross_y_qo_gap_pct": 2.2,
+      "H_word": 8.45,
+      "word_bigram_ExMI": 0.2758,
+      "lzma_bits_per_word": 11.37,
+      "seq_gain_bits_per_word": 0.72,
+      "exact_adj_repeat_pct": 0.26,
+      "top30_cov_pct": 10.89,
+      "top30_rowH": 3.877,
+      "top30_selfLoop": 0.0147,
+      "ambiguity": {
+        "H_plaintext_given_ciphertext_bits": 2.396,
+        "pct_tokens_unambiguous_1to1": 12.9,
+        "mean_plaintexts_per_cipher_type": 6.25,
+        "token_weighted_competing_plaintexts": 19.4
+      }
+    },
+    {
+      "model": "GermanMed [2core_medium]",
+      "tokens": 20000,
+      "types": 2244,
+      "H1": 3.737,
+      "H2": 1.771,
+      "mean_len": 5.99,
+      "std_len": 2.04,
+      "skew": -0.194,
+      "pos_spec_pct": 85.7,
+      "boundary_MI": 0.1652,
+      "within_y_qo_gap_pct": 70.1,
+      "cross_y_qo_gap_pct": 2.2,
+      "H_word": 9.12,
+      "word_bigram_ExMI": 0.2883,
+      "lzma_bits_per_word": 12.36,
+      "seq_gain_bits_per_word": 0.89,
+      "exact_adj_repeat_pct": 0.215,
+      "top30_cov_pct": 9.07,
+      "top30_rowH": 3.461,
+      "top30_selfLoop": 0.0097,
+      "ambiguity": {
+        "H_plaintext_given_ciphertext_bits": 1.724,
+        "pct_tokens_unambiguous_1to1": 26.9,
+        "mean_plaintexts_per_cipher_type": 3.29,
+        "token_weighted_competing_plaintexts": 11.74
+      }
+    },
+    {
+      "model": "GermanMed [full_low_loss]",
+      "tokens": 20000,
+      "types": 4092,
+      "H1": 3.757,
+      "H2": 1.851,
+      "mean_len": 7.01,
+      "std_len": 2.6,
+      "skew": -0.343,
+      "pos_spec_pct": 86.0,
+      "boundary_MI": 0.1652,
+      "within_y_qo_gap_pct": 70.1,
+      "cross_y_qo_gap_pct": 2.2,
+      "H_word": 10.02,
+      "word_bigram_ExMI": 0.2466,
+      "lzma_bits_per_word": 14.29,
+      "seq_gain_bits_per_word": 1.08,
+      "exact_adj_repeat_pct": 0.115,
+      "top30_cov_pct": 5.43,
+      "top30_rowH": 2.618,
+      "top30_selfLoop": 0.0163,
+      "ambiguity": {
+        "H_plaintext_given_ciphertext_bits": 0.82,
+        "pct_tokens_unambiguous_1to1": 43.3,
+        "mean_plaintexts_per_cipher_type": 1.8,
+        "token_weighted_competing_plaintexts": 3.29
+      }
+    },
+    {
+      "model": "Latin [1core_coarse]",
+      "tokens": 20000,
+      "types": 987,
+      "H1": 3.786,
+      "H2": 1.666,
+      "mean_len": 5.46,
+      "std_len": 1.49,
+      "skew": -0.491,
+      "pos_spec_pct": 85.7,
+      "boundary_MI": 0.2154,
+      "within_y_qo_gap_pct": 70.9,
+      "cross_y_qo_gap_pct": 1.9,
+      "H_word": 8.55,
+      "word_bigram_ExMI": 0.2674,
+      "lzma_bits_per_word": 11.62,
+      "seq_gain_bits_per_word": 0.6,
+      "exact_adj_repeat_pct": 0.265,
+      "top30_cov_pct": 8.63,
+      "top30_rowH": 3.798,
+      "top30_selfLoop": 0.0152,
+      "ambiguity": {
+        "H_plaintext_given_ciphertext_bits": 2.472,
+        "pct_tokens_unambiguous_1to1": 10.9,
+        "mean_plaintexts_per_cipher_type": 6.64,
+        "token_weighted_competing_plaintexts": 18.66
+      }
+    },
+    {
+      "model": "Latin [2core_medium]",
+      "tokens": 20000,
+      "types": 1722,
+      "H1": 3.714,
+      "H2": 1.726,
+      "mean_len": 6.2,
+      "std_len": 1.93,
+      "skew": -0.342,
+      "pos_spec_pct": 86.5,
+      "boundary_MI": 0.2154,
+      "within_y_qo_gap_pct": 70.9,
+      "cross_y_qo_gap_pct": 1.9,
+      "H_word": 9.29,
+      "word_bigram_ExMI": 0.2615,
+      "lzma_bits_per_word": 12.63,
+      "seq_gain_bits_per_word": 0.72,
+      "exact_adj_repeat_pct": 0.16,
+      "top30_cov_pct": 5.35,
+      "top30_rowH": 3.32,
+      "top30_selfLoop": 0.0124,
+      "ambiguity": {
+        "H_plaintext_given_ciphertext_bits": 1.734,
+        "pct_tokens_unambiguous_1to1": 19.8,
+        "mean_plaintexts_per_cipher_type": 3.81,
+        "token_weighted_competing_plaintexts": 8.99
+      }
+    },
+    {
+      "model": "Latin [full_low_loss]",
+      "tokens": 20000,
+      "types": 3538,
+      "H1": 3.748,
+      "H2": 1.842,
+      "mean_len": 7.26,
+      "std_len": 2.44,
+      "skew": -0.5,
+      "pos_spec_pct": 85.4,
+      "boundary_MI": 0.2154,
+      "within_y_qo_gap_pct": 70.9,
+      "cross_y_qo_gap_pct": 1.9,
+      "H_word": 10.22,
+      "word_bigram_ExMI": 0.2352,
+      "lzma_bits_per_word": 14.65,
+      "seq_gain_bits_per_word": 0.88,
+      "exact_adj_repeat_pct": 0.03,
+      "top30_cov_pct": 4.2,
+      "top30_rowH": 2.811,
+      "top30_selfLoop": 0.0,
+      "ambiguity": {
+        "H_plaintext_given_ciphertext_bits": 0.802,
+        "pct_tokens_unambiguous_1to1": 41.4,
+        "mean_plaintexts_per_cipher_type": 1.85,
+        "token_weighted_competing_plaintexts": 2.89
+      }
+    }
+  ],
+  "EXP24_graph_alignment": {
+    "voynich_collapsed_top25": [
+      "okain",
+      "okedy",
+      "okey",
+      "chedy",
+      "ain",
+      "shedy",
+      "dain",
+      "ol",
+      "otedy",
+      "chey",
+      "otain",
+      "okal",
+      "shey",
+      "ar",
+      "or",
+      "okar",
+      "otal",
+      "otey",
+      "al",
+      "dar",
+      "otar",
+      "y",
+      "dal",
+      "oky",
+      "sain"
+    ],
+    "shuffled_words_null_baseline": {
+      "frobenius_dist": 1.168,
+      "edge_correlation": 0.505
+    },
+    "alignments": [
+      {
+        "language": "German_Goethe",
+        "tokens": 20000,
+        "qap_frobenius_dist": 1.3659,
+        "aligned_edge_correlation": 0.5438,
+        "spectral_L2_fullP": 0.4928,
+        "top20_topological_role_mapping": [
+          [
+            "okain",
+            "der",
+            3.54,
+            1.93
+          ],
+          [
+            "okedy",
+            "die",
+            3.48,
+            2.11
+          ],
+          [
+            "okey",
+            "den",
+            2.37,
+            0.94
+          ],
+          [
+            "chedy",
+            "nicht",
+            2.36,
+            1.2
+          ],
+          [
+            "ain",
+            "ist",
+            2.19,
+            1.12
+          ],
+          [
+            "shedy",
+            "in",
+            2.17,
+            0.94
+          ],
+          [
+            "dain",
+            "ich",
+            1.83,
+            1.96
+          ],
+          [
+            "ol",
+            "und",
+            1.83,
+            2.77
+          ],
+          [
+            "otedy",
+            "mir",
+            1.71,
+            0.76
+          ],
+          [
+            "chey",
+            "zu",
+            1.67,
+            1.16
+          ],
+          [
+            "otain",
+            "ein",
+            1.41,
+            1.29
+          ],
+          [
+            "okal",
+            "ihr",
+            1.35,
+            0.82
+          ],
+          [
+            "shey",
+            "mit",
+            1.32,
+            0.92
+          ],
+          [
+            "ar",
+            "es",
+            1.16,
+            0.9
+          ],
+          [
+            "or",
+            "das",
+            1.12,
+            1.23
+          ],
+          [
+            "okar",
+            "t",
+            1.08,
+            0.66
+          ],
+          [
+            "otal",
+            "was",
+            0.87,
+            0.71
+          ],
+          [
+            "otey",
+            "du",
+            0.82,
+            0.91
+          ],
+          [
+            "al",
+            "sie",
+            0.81,
+            0.78
+          ],
+          [
+            "dar",
+            "s",
+            0.79,
+            0.66
+          ]
+        ]
+      },
+      {
+        "language": "Latin_Caesar",
+        "tokens": 20000,
+        "qap_frobenius_dist": 1.9446,
+        "aligned_edge_correlation": 0.5982,
+        "spectral_L2_fullP": 1.1428,
+        "top20_topological_role_mapping": [
+          [
+            "okain",
+            "his",
+            3.54,
+            0.5
+          ],
+          [
+            "okedy",
+            "eo",
+            3.48,
+            0.43
+          ],
+          [
+            "okey",
+            "ex",
+            2.37,
+            0.92
+          ],
+          [
+            "chedy",
+            "cum",
+            2.36,
+            1.2
+          ],
+          [
+            "ain",
+            "se",
+            2.19,
+            0.95
+          ],
+          [
+            "shedy",
+            "in",
+            2.17,
+            2.44
+          ],
+          [
+            "dain",
+            "esse",
+            1.83,
+            0.66
+          ],
+          [
+            "ol",
+            "si",
+            1.83,
+            0.41
+          ],
+          [
+            "otedy",
+            "de",
+            1.71,
+            0.4
+          ],
+          [
+            "chey",
+            "neque",
+            1.67,
+            0.66
+          ],
+          [
+            "otain",
+            "ut",
+            1.41,
+            0.85
+          ],
+          [
+            "okal",
+            "quod",
+            1.35,
+            1.1
+          ],
+          [
+            "shey",
+            "ab",
+            1.32,
+            0.69
+          ],
+          [
+            "ar",
+            "ad",
+            1.16,
+            1.55
+          ],
+          [
+            "or",
+            "a",
+            1.12,
+            0.57
+          ],
+          [
+            "okar",
+            "et",
+            1.08,
+            2.33
+          ],
+          [
+            "otal",
+            "caesar",
+            0.87,
+            0.54
+          ],
+          [
+            "otey",
+            "ac",
+            0.82,
+            0.47
+          ],
+          [
+            "al",
+            "quae",
+            0.81,
+            0.48
+          ],
+          [
+            "dar",
+            "qui",
+            0.79,
+            0.84
+          ]
+        ]
+      },
+      {
+        "language": "Italian_Dante",
+        "tokens": 20000,
+        "qap_frobenius_dist": 2.3534,
+        "aligned_edge_correlation": 0.544,
+        "spectral_L2_fullP": 1.689,
+        "top20_topological_role_mapping": [
+          [
+            "okain",
+            "a",
+            3.54,
+            2.15
+          ],
+          [
+            "okedy",
+            "de",
+            3.48,
+            0.69
+          ],
+          [
+            "okey",
+            "s",
+            2.37,
+            1.48
+          ],
+          [
+            "chedy",
+            "l",
+            2.36,
+            2.88
+          ],
+          [
+            "ain",
+            "i",
+            2.19,
+            0.78
+          ],
+          [
+            "shedy",
+            "la",
+            2.17,
+            2.33
+          ],
+          [
+            "dain",
+            "mi",
+            1.83,
+            0.88
+          ],
+          [
+            "ol",
+            "che",
+            1.83,
+            3.6
+          ],
+          [
+            "otedy",
+            "pi",
+            1.71,
+            0.63
+          ],
+          [
+            "chey",
+            "li",
+            1.67,
+            0.92
+          ],
+          [
+            "otain",
+            "al",
+            1.41,
+            0.58
+          ],
+          [
+            "okal",
+            "e",
+            1.35,
+            4.16
+          ],
+          [
+            "shey",
+            "le",
+            1.32,
+            0.89
+          ],
+          [
+            "ar",
+            "ch",
+            1.16,
+            1.34
+          ],
+          [
+            "or",
+            "d",
+            1.12,
+            0.61
+          ],
+          [
+            "okar",
+            "si",
+            1.08,
+            0.8
+          ],
+          [
+            "otal",
+            "da",
+            0.87,
+            0.56
+          ],
+          [
+            "otey",
+            "di",
+            0.82,
+            1.67
+          ],
+          [
+            "al",
+            "io",
+            0.81,
+            0.97
+          ],
+          [
+            "dar",
+            "per",
+            0.79,
+            1.47
+          ]
+        ]
+      },
+      {
+        "language": "German_Medical_Botanical",
+        "tokens": 20000,
+        "qap_frobenius_dist": 2.402,
+        "aligned_edge_correlation": 0.6053,
+        "spectral_L2_fullP": 1.7616,
+        "top20_topological_role_mapping": [
+          [
+            "okain",
+            "alchemie",
+            3.54,
+            0.57
+          ],
+          [
+            "okedy",
+            "der",
+            3.48,
+            3.97
+          ],
+          [
+            "okey",
+            "von",
+            2.37,
+            1.82
+          ],
+          [
+            "chedy",
+            "die",
+            2.36,
+            2.85
+          ],
+          [
+            "ain",
+            "und",
+            2.19,
+            3.4
+          ],
+          [
+            "shedy",
+            "in",
+            2.17,
+            2.15
+          ],
+          [
+            "dain",
+            "den",
+            1.83,
+            0.82
+          ],
+          [
+            "ol",
+            "ein",
+            1.83,
+            0.51
+          ],
+          [
+            "otedy",
+            "eine",
+            1.71,
+            0.5
+          ],
+          [
+            "chey",
+            "zu",
+            1.67,
+            0.58
+          ],
+          [
+            "otain",
+            "als",
+            1.41,
+            0.8
+          ],
+          [
+            "okal",
+            "sich",
+            1.35,
+            0.53
+          ],
+          [
+            "shey",
+            "zur",
+            1.32,
+            0.4
+          ],
+          [
+            "ar",
+            "des",
+            1.16,
+            0.96
+          ],
+          [
+            "or",
+            "im",
+            1.12,
+            0.83
+          ],
+          [
+            "okar",
+            "aus",
+            1.08,
+            0.48
+          ],
+          [
+            "otal",
+            "auch",
+            0.87,
+            0.69
+          ],
+          [
+            "otey",
+            "oder",
+            0.82,
+            0.53
+          ],
+          [
+            "al",
+            "auf",
+            0.81,
+            0.38
+          ],
+          [
+            "dar",
+            "das",
+            0.79,
+            0.81
+          ]
+        ]
+      }
+    ]
+  },
+  "EXP25_sa_jar_solver": {
+    "n_certain_jars_tested": 34,
+    "n_distinct_glyphs": 21,
+    "n_apothecary_lexicon_len5plus": 212,
+    "REAL_best_of_5_exact_hits": 1,
+    "REAL_best_of_5_close_hits": 3,
+    "REAL_best_of_5_total_hits": 4,
+    "REAL_best_matches": [
+      [
+        "otoram",
+        "mummil",
+        "mummia",
+        1
+      ],
+      [
+        "okchshy",
+        "mirra",
+        "mirra",
+        0
+      ],
+      [
+        "odory",
+        "momma",
+        "gomma",
+        1
+      ],
+      [
+        "otory",
+        "mumma",
+        "mummia",
+        1
+      ]
+    ],
+    "REAL_best_glyph_map": {
+      "a": "i",
+      "cfh": "l",
+      "ch": "r",
+      "d": "o",
+      "e": "p",
+      "ee": "d",
+      "f": "n",
+      "g": "h",
+      "i": "c",
+      "ii": "f",
+      "k": "i",
+      "l": "n",
+      "m": "l",
+      "n": "e",
+      "o": "m",
+      "p": "u",
+      "r": "m",
+      "s": "o",
+      "sh": "r",
+      "t": "u",
+      "y": "a"
+    },
+    "NULL_50_runs_mean_hits": 2.06,
+    "NULL_10_best_of_5_groups_mean": 2.9,
+    "NULL_10_best_of_5_groups_max": 4,
+    "NULL_10_best_of_5_all_scores": [
+      4,
+      3,
+      3,
+      2,
+      3,
+      3,
+      2,
+      4,
+      2,
+      3
+    ],
+    "p_value_vs_best_of_5_null": 0.2,
+    "p_value_vs_50_single_null": 0.04,
+    "HELDOUT_Lf_generalization_n": 130,
+    "HELDOUT_Lf_exact_hits": 0,
+    "HELDOUT_Lf_close_hits": 4,
+    "HELDOUT_Lf_sample_matches": [
+      [
+        "okechy",
+        "mipra",
+        "mirra",
+        1
+      ],
+      [
+        "otoky",
+        "mumia",
+        "mummia",
+        1
+      ],
+      [
+        "otora",
+        "mummi",
+        "gummi",
+        1
+      ],
+      [
+        "otory",
+        "mumma",
+        "mummia",
+        1
+      ]
+    ]
+  }
+}

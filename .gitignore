@@ -1,0 +1,22 @@
+# Large raw manuscript PDFs / archives (keep repo fast)
+*.pdf
+*.tar.gz
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary renders
+tmp/
+scratch/
+*.tmp

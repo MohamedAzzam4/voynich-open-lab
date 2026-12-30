@@ -1,0 +1,1582 @@
+{
+  "EXP7_q_distributional_syntax": {
+    "n_valid_twins_freq20plus": 37,
+    "top_15_twins": [
+      [
+        "ol",
+        142,
+        536
+      ],
+      [
+        "okaiin",
+        265,
+        204
+      ],
+      [
+        "okeey",
+        303,
+        160
+      ],
+      [
+        "okain",
+        279,
+        136
+      ],
+      [
+        "okeedy",
+        307,
+        105
+      ],
+      [
+        "or",
+        21,
+        370
+      ],
+      [
+        "okedy",
+        277,
+        109
+      ],
+      [
+        "okal",
+        191,
+        134
+      ],
+      [
+        "okar",
+        157,
+        123
+      ],
+      [
+        "oky",
+        147,
+        93
+      ],
+      [
+        "otedy",
+        87,
+        140
+      ],
+      [
+        "otaiin",
+        79,
+        141
+      ],
+      [
+        "oty",
+        87,
+        103
+      ],
+      [
+        "otar",
+        63,
+        126
+      ],
+      [
+        "otal",
+        59,
+        125
+      ]
+    ],
+    "pooled_qo_occurrences": 3444,
+    "pooled_bare_o_occurrences": 3630,
+    "prev_neighbor_JSD_real": 0.4096,
+    "prev_neighbor_JSD_null_mean": 0.2912,
+    "prev_neighbor_JSD_Z": 27.8,
+    "next_neighbor_JSD_real": 0.2914,
+    "next_neighbor_JSD_null_mean": 0.2761,
+    "next_neighbor_JSD_Z": 3.78,
+    "top_left_attractors_of_qoX": [
+      [
+        7.32,
+        "shedy",
+        149,
+        48,
+        75.6
+      ],
+      [
+        7.11,
+        "chedy",
+        149,
+        51,
+        74.5
+      ],
+      [
+        6.42,
+        "qokeedy",
+        101,
+        27,
+        78.9
+      ],
+      [
+        5.66,
+        "shey",
+        73,
+        17,
+        81.1
+      ],
+      [
+        4.1,
+        "sheedy",
+        36,
+        7,
+        83.7
+      ],
+      [
+        3.74,
+        "sheey",
+        42,
+        14,
+        75.0
+      ],
+      [
+        3.68,
+        "lchedy",
+        27,
+        4,
+        87.1
+      ],
+      [
+        3.53,
+        "chey",
+        62,
+        30,
+        67.4
+      ],
+      [
+        3.02,
+        "cheedy",
+        20,
+        4,
+        83.3
+      ],
+      [
+        2.77,
+        "qokeey",
+        67,
+        41,
+        62.0
+      ],
+      [
+        2.75,
+        "okeedy",
+        25,
+        9,
+        73.5
+      ],
+      [
+        2.74,
+        "qoteedy",
+        22,
+        7,
+        75.9
+      ]
+    ],
+    "top_left_repellers_of_qoX": [
+      [
+        -3.21,
+        "otain",
+        1,
+        23,
+        4.2
+      ],
+      [
+        -3.32,
+        "s",
+        3,
+        24,
+        11.1
+      ],
+      [
+        -3.53,
+        "qokaiin",
+        13,
+        42,
+        23.6
+      ],
+      [
+        -3.73,
+        "ol",
+        14,
+        46,
+        23.3
+      ],
+      [
+        -3.95,
+        "otaiin",
+        6,
+        36,
+        14.3
+      ],
+      [
+        -3.98,
+        "or",
+        4,
+        34,
+        10.5
+      ],
+      [
+        -4.02,
+        "qokain",
+        13,
+        48,
+        21.3
+      ],
+      [
+        -4.05,
+        "okaiin",
+        9,
+        42,
+        17.6
+      ],
+      [
+        -4.47,
+        "ar",
+        7,
+        45,
+        13.5
+      ],
+      [
+        -6.89,
+        "aiin",
+        12,
+        101,
+        10.6
+      ]
+    ],
+    "top_right_followers_of_qoX": [
+      [
+        3.39,
+        "qokedy",
+        55,
+        26,
+        67.9
+      ],
+      [
+        2.43,
+        "qokal",
+        32,
+        16,
+        66.7
+      ],
+      [
+        2.39,
+        "daiin",
+        80,
+        56,
+        58.8
+      ],
+      [
+        2.37,
+        "qol",
+        22,
+        9,
+        71.0
+      ],
+      [
+        2.35,
+        "qotedy",
+        19,
+        7,
+        73.1
+      ],
+      [
+        2.34,
+        "qokeedy",
+        56,
+        36,
+        60.9
+      ],
+      [
+        2.15,
+        "chckhy",
+        27,
+        14,
+        65.9
+      ],
+      [
+        2.05,
+        "shckhy",
+        14,
+        5,
+        73.7
+      ],
+      [
+        2.04,
+        "chedy",
+        112,
+        89,
+        55.7
+      ],
+      [
+        2.01,
+        "sheedy",
+        18,
+        8,
+        69.2
+      ]
+    ],
+    "top_right_followers_of_bare_oX": [
+      [
+        -2.04,
+        "dain",
+        10,
+        23,
+        30.3
+      ],
+      [
+        -2.3,
+        "kedy",
+        3,
+        14,
+        17.6
+      ],
+      [
+        -2.38,
+        "air",
+        2,
+        13,
+        13.3
+      ],
+      [
+        -2.43,
+        "kaiin",
+        3,
+        15,
+        16.7
+      ],
+      [
+        -2.52,
+        "al",
+        10,
+        27,
+        27.0
+      ],
+      [
+        -2.52,
+        "ain",
+        5,
+        19,
+        20.8
+      ],
+      [
+        -2.59,
+        "dam",
+        1,
+        14,
+        6.7
+      ],
+      [
+        -3.05,
+        "ar",
+        19,
+        46,
+        29.2
+      ],
+      [
+        -3.59,
+        "<EOS>",
+        26,
+        63,
+        29.2
+      ],
+      [
+        -6.06,
+        "aiin",
+        6,
+        79,
+        7.1
+      ]
+    ],
+    "sandhi_prev_word_last_char_diff_qo_minus_o": [
+      [
+        36.85,
+        "y",
+        72.73,
+        35.88
+      ],
+      [
+        0.54,
+        "d",
+        1.92,
+        1.38
+      ],
+      [
+        0.01,
+        "o",
+        1.34,
+        1.32
+      ],
+      [
+        -0.6,
+        "m",
+        1.22,
+        1.82
+      ],
+      [
+        -2.08,
+        "s",
+        0.84,
+        2.93
+      ],
+      [
+        -5.04,
+        "l",
+        8.85,
+        13.88
+      ],
+      [
+        -13.08,
+        "r",
+        4.92,
+        18.0
+      ],
+      [
+        -15.9,
+        "n",
+        7.51,
+        23.41
+      ]
+    ],
+    "consecutive_transitions_all_prose": {
+      "qo_to_qo_obs": 998,
+      "qo_to_qo_exp": 781.5,
+      "qo_to_qo_lift": 1.277,
+      "o_to_o_obs": 1742,
+      "o_to_o_exp": 1470.4,
+      "o_to_o_lift": 1.185,
+      "qo_to_o_lift": 1.048,
+      "o_to_qo_lift": 0.878
+    },
+    "consecutive_qo_to_qo_currierB_only": {
+      "obs": 810,
+      "exp": 697.0,
+      "lift": 1.162
+    }
+  },
+  "EXP8_pharma_jar_vs_root_labels": {
+    "Lc": {
+      "total_tokens": 40,
+      "unique_len4plus": 40,
+      "mean_len": 6.85,
+      "starts_o_pct": 52.5,
+      "starts_d_pct": 12.5,
+      "starts_s_pct": 5.0,
+      "starts_ch_sh_pct": 2.5,
+      "pct_found_in_herbal": 7.5,
+      "pct_found_in_recipes": 5.0,
+      "pct_found_in_bio": 10.0,
+      "pct_found_in_herbal_deq": 7.5,
+      "pct_found_in_recipes_deq": 7.5,
+      "examples": [
+        [
+          "f88r",
+          "1",
+          "@Lc",
+          [
+            "otorchety"
+          ]
+        ],
+        [
+          "f88r",
+          "12",
+          "@Lc",
+          [
+            "otaldy"
+          ]
+        ],
+        [
+          "f88r",
+          "23",
+          "@Lc",
+          [
+            "ofyskydal"
+          ]
+        ],
+        [
+          "f88v",
+          "1",
+          "@Lc",
+          [
+            "okalyd"
+          ]
+        ],
+        [
+          "f88v",
+          "11",
+          "@Lc",
+          [
+            "otoram"
+          ]
+        ],
+        [
+          "f88v",
+          "27",
+          "@Lc",
+          [
+            "daramdal"
+          ]
+        ],
+        [
+          "f89r1",
+          "1",
+          "@Lc",
+          [
+            "okchshy"
+          ]
+        ],
+        [
+          "f89r1",
+          "11",
+          "@Lc",
+          [
+            "ykyd"
+          ]
+        ],
+        [
+          "f89r1",
+          "24",
+          "@Lc",
+          [
+            "ykocfhy"
+          ]
+        ],
+        [
+          "f89r2",
+          "1",
+          "@Lc",
+          [
+            "odory"
+          ]
+        ],
+        [
+          "f89r2",
+          "9",
+          "@Lc",
+          [
+            "otoldy"
+          ]
+        ],
+        [
+          "f89r2",
+          "16",
+          "@Lc",
+          [
+            "korainy"
+          ]
+        ],
+        [
+          "f89r2",
+          "29",
+          "@Lc",
+          [
+            "okain"
+          ]
+        ],
+        [
+          "f89r2",
+          "30",
+          "+Lc",
+          [
+            "yorain"
+          ]
+        ],
+        [
+          "f89v2",
+          "1",
+          "@Lc",
+          [
+            "choeesy"
+          ]
+        ]
+      ]
+    },
+    "Lf": {
+      "total_tokens": 210,
+      "unique_len4plus": 181,
+      "mean_len": 5.59,
+      "starts_o_pct": 49.5,
+      "starts_d_pct": 11.4,
+      "starts_s_pct": 12.4,
+      "starts_ch_sh_pct": 12.9,
+      "pct_found_in_herbal": 34.8,
+      "pct_found_in_recipes": 37.0,
+      "pct_found_in_bio": 22.7,
+      "pct_found_in_herbal_deq": 35.9,
+      "pct_found_in_recipes_deq": 39.2,
+      "examples": [
+        [
+          "f88r",
+          "2",
+          "@Lf",
+          [
+            "osal"
+          ]
+        ],
+        [
+          "f88r",
+          "3",
+          "@Lf",
+          [
+            "orald"
+          ]
+        ],
+        [
+          "f88r",
+          "4",
+          "@Lf",
+          [
+            "oldar"
+          ]
+        ],
+        [
+          "f88r",
+          "5",
+          "@Lf",
+          [
+            "otoky"
+          ]
+        ],
+        [
+          "f88r",
+          "6",
+          "@Lf",
+          [
+            "otaly"
+          ]
+        ],
+        [
+          "f88r",
+          "13",
+          "@Lf",
+          [
+            "oram"
+          ]
+        ],
+        [
+          "f88r",
+          "14",
+          "@Lf",
+          [
+            "dary"
+          ]
+        ],
+        [
+          "f88r",
+          "15",
+          "@Lf",
+          [
+            "okol"
+          ]
+        ],
+        [
+          "f88r",
+          "16",
+          "@Lf",
+          [
+            "sorory"
+          ]
+        ],
+        [
+          "f88r",
+          "17",
+          "@Lf",
+          [
+            "otyda"
+          ]
+        ],
+        [
+          "f88r",
+          "24",
+          "@Lf",
+          [
+            "otor",
+            "am"
+          ]
+        ],
+        [
+          "f88r",
+          "25",
+          "@Lf",
+          [
+            "ofaldo"
+          ]
+        ],
+        [
+          "f88v",
+          "2",
+          "@Lf",
+          [
+            "cheocthy"
+          ]
+        ],
+        [
+          "f88v",
+          "3",
+          "@Lf",
+          [
+            "cpheor"
+          ]
+        ],
+        [
+          "f88v",
+          "4",
+          "@Lf",
+          [
+            "otar",
+            "arody"
+          ]
+        ]
+      ]
+    }
+  },
+  "EXP9_normalized_stem_network": {
+    "n_pharma_label_stems_len3plus": 194,
+    "same_folio_stem_mention_pct": 10.82,
+    "other_folio_stem_mention_pct": 8.25,
+    "stem_enrichment_ratio": 1.31,
+    "permutation_p_value": 0.075,
+    "sample_same_folio_stem_hits": [
+      [
+        "oldar",
+        "old",
+        "f88r",
+        "4",
+        1
+      ],
+      [
+        "dary",
+        "dar",
+        "f88r",
+        "14",
+        2
+      ],
+      [
+        "cpheor",
+        "cphe",
+        "f88v",
+        "3",
+        1
+      ],
+      [
+        "cheosdy",
+        "cheos",
+        "f88v",
+        "13",
+        1
+      ],
+      [
+        "oldam",
+        "old",
+        "f89r1",
+        "3",
+        1
+      ],
+      [
+        "doly",
+        "dol",
+        "f89r2",
+        "2",
+        3
+      ],
+      [
+        "opcheor",
+        "opche",
+        "f89r2",
+        "5",
+        2
+      ],
+      [
+        "cheody",
+        "che",
+        "f89r2",
+        "19",
+        12
+      ],
+      [
+        "sheol",
+        "she",
+        "f89v2",
+        "5",
+        2
+      ],
+      [
+        "otchar",
+        "otch",
+        "f89v1",
+        "3",
+        1
+      ],
+      [
+        "darar",
+        "dar",
+        "f99r",
+        "3",
+        1
+      ],
+      [
+        "okeoly",
+        "okeol",
+        "f99r",
+        "25",
+        1
+      ],
+      [
+        "olsy",
+        "ols",
+        "f99v",
+        "7",
+        1
+      ],
+      [
+        "okeodor",
+        "okeod",
+        "f99v",
+        "29",
+        1
+      ],
+      [
+        "doldam",
+        "dold",
+        "f99v",
+        "31",
+        1
+      ]
+    ],
+    "top_15_rare_normalized_stem_links": [
+      {
+        "stem": "cphe",
+        "global_stem_freq": 10,
+        "pharma_labels": [
+          "cpheor@f88v.3"
+        ],
+        "top_herbal_folios": [
+          [
+            "f96r",
+            2
+          ],
+          [
+            "f17v",
+            1
+          ],
+          [
+            "f51r",
+            1
+          ],
+          [
+            "f55r",
+            1
+          ]
+        ],
+        "recipe_stem_count": 1,
+        "bio_stem_count": 0
+      },
+      {
+        "stem": "dals",
+        "global_stem_freq": 10,
+        "pharma_labels": [
+          "dalsy@f100v.9"
+        ],
+        "top_herbal_folios": [
+          [
+            "f52r",
+            2
+          ],
+          [
+            "f2r",
+            1
+          ],
+          [
+            "f31r",
+            1
+          ],
+          [
+            "f43r",
+            1
+          ]
+        ],
+        "recipe_stem_count": 1,
+        "bio_stem_count": 0
+      },
+      {
+        "stem": "okche",
+        "global_stem_freq": 13,
+        "pharma_labels": [
+          "okcheor@f100v.10"
+        ],
+        "top_herbal_folios": [
+          [
+            "f93r",
+            2
+          ],
+          [
+            "f8r",
+            1
+          ],
+          [
+            "f17r",
+            1
+          ],
+          [
+            "f17v",
+            1
+          ]
+        ],
+        "recipe_stem_count": 3,
+        "bio_stem_count": 0
+      },
+      {
+        "stem": "okeos",
+        "global_stem_freq": 19,
+        "pharma_labels": [
+          "okeos@f102v2.6"
+        ],
+        "top_herbal_folios": [
+          [
+            "f90r1",
+            2
+          ],
+          [
+            "f31v",
+            1
+          ],
+          [
+            "f40v",
+            1
+          ],
+          [
+            "f66v",
+            1
+          ]
+        ],
+        "recipe_stem_count": 1,
+        "bio_stem_count": 0
+      },
+      {
+        "stem": "chtch",
+        "global_stem_freq": 7,
+        "pharma_labels": [
+          "chtchy@f89v2.25"
+        ],
+        "top_herbal_folios": [
+          [
+            "f10r",
+            1
+          ],
+          [
+            "f30r",
+            1
+          ],
+          [
+            "f42v",
+            1
+          ],
+          [
+            "f47r",
+            1
+          ]
+        ],
+        "recipe_stem_count": 2,
+        "bio_stem_count": 0
+      },
+      {
+        "stem": "daiin",
+        "global_stem_freq": 11,
+        "pharma_labels": [
+          "daiindy@f100r.5"
+        ],
+        "top_herbal_folios": [
+          [
+            "f2r",
+            1
+          ],
+          [
+            "f19r",
+            1
+          ],
+          [
+            "f37v",
+            1
+          ],
+          [
+            "f47r",
+            1
+          ]
+        ],
+        "recipe_stem_count": 3,
+        "bio_stem_count": 0
+      },
+      {
+        "stem": "opche",
+        "global_stem_freq": 19,
+        "pharma_labels": [
+          "opcheor@f89r2.5"
+        ],
+        "top_herbal_folios": [
+          [
+            "f8v",
+            1
+          ],
+          [
+            "f21r",
+            1
+          ],
+          [
+            "f51r",
+            1
+          ],
+          [
+            "f54r",
+            1
+          ]
+        ],
+        "recipe_stem_count": 8,
+        "bio_stem_count": 1
+      },
+      {
+        "stem": "okeod",
+        "global_stem_freq": 26,
+        "pharma_labels": [
+          "okeodor@f99v.29"
+        ],
+        "top_herbal_folios": [
+          [
+            "f54r",
+            1
+          ],
+          [
+            "f87v",
+            1
+          ],
+          [
+            "f90r2",
+            1
+          ]
+        ],
+        "recipe_stem_count": 4,
+        "bio_stem_count": 0
+      },
+      {
+        "stem": "chols",
+        "global_stem_freq": 4,
+        "pharma_labels": [
+          "chols@f100v.2"
+        ],
+        "top_herbal_folios": [
+          [
+            "f5v",
+            1
+          ],
+          [
+            "f27r",
+            1
+          ]
+        ],
+        "recipe_stem_count": 1,
+        "bio_stem_count": 0
+      },
+      {
+        "stem": "opor",
+        "global_stem_freq": 6,
+        "pharma_labels": [
+          "oporain@f89r2.20"
+        ],
+        "top_herbal_folios": [
+          [
+            "f3r",
+            1
+          ],
+          [
+            "f9v",
+            1
+          ]
+        ],
+        "recipe_stem_count": 1,
+        "bio_stem_count": 0
+      },
+      {
+        "stem": "cheocth",
+        "global_stem_freq": 7,
+        "pharma_labels": [
+          "cheocthy@f88v.2"
+        ],
+        "top_herbal_folios": [
+          [
+            "f8r",
+            1
+          ],
+          [
+            "f57r",
+            1
+          ]
+        ],
+        "recipe_stem_count": 3,
+        "bio_stem_count": 0
+      },
+      {
+        "stem": "shockh",
+        "global_stem_freq": 9,
+        "pharma_labels": [
+          "shockhey@f100r.17"
+        ],
+        "top_herbal_folios": [
+          [
+            "f28r",
+            1
+          ],
+          [
+            "f96r",
+            1
+          ]
+        ],
+        "recipe_stem_count": 3,
+        "bio_stem_count": 0
+      },
+      {
+        "stem": "cheotch",
+        "global_stem_freq": 3,
+        "pharma_labels": [
+          "cheotchy@f99r.27"
+        ],
+        "top_herbal_folios": [
+          [
+            "f42v",
+            1
+          ]
+        ],
+        "recipe_stem_count": 1,
+        "bio_stem_count": 0
+      },
+      {
+        "stem": "opar",
+        "global_stem_freq": 8,
+        "pharma_labels": [
+          "oparal@f99r.19"
+        ],
+        "top_herbal_folios": [
+          [
+            "f94r",
+            1
+          ]
+        ],
+        "recipe_stem_count": 4,
+        "bio_stem_count": 0
+      },
+      {
+        "stem": "okos",
+        "global_stem_freq": 9,
+        "pharma_labels": [
+          "okos@f99r.33"
+        ],
+        "top_herbal_folios": [
+          [
+            "f13v",
+            1
+          ]
+        ],
+        "recipe_stem_count": 1,
+        "bio_stem_count": 0
+      }
+    ]
+  },
+  "EXP10_shannon_and_recipe_templates": {
+    "shannon_word_information_profiles": [
+      {
+        "name": "VOYNICH (Currier B, N=20k)",
+        "tokens": 20000,
+        "types": 4295,
+        "word_unigram_entropy_bits": 9.713,
+        "word_bigram_excess_MI_bits": 0.1729,
+        "lzma_bits_per_word_real": 13.411,
+        "lzma_bits_per_word_shuffled": 14.066,
+        "sequential_order_gain_bits_per_word": 0.654,
+        "lzma_bits_per_char_real": 2.226
+      },
+      {
+        "name": "VOYNICH (Currier A, N=11.5k)",
+        "tokens": 11594,
+        "types": 3314,
+        "word_unigram_entropy_bits": 9.781,
+        "word_bigram_excess_MI_bits": 0.0807,
+        "lzma_bits_per_word_real": 14.154,
+        "lzma_bits_per_word_shuffled": 14.664,
+        "sequential_order_gain_bits_per_word": 0.511,
+        "lzma_bits_per_char_real": 2.455
+      },
+      {
+        "name": "VOYNICH (Currier B, q- split as separate word)",
+        "tokens": 20000,
+        "types": 3600,
+        "word_unigram_entropy_bits": 8.651,
+        "word_bigram_excess_MI_bits": 0.4797,
+        "lzma_bits_per_word_real": 11.653,
+        "lzma_bits_per_word_shuffled": 12.453,
+        "sequential_order_gain_bits_per_word": 0.8,
+        "lzma_bits_per_char_real": 2.197
+      },
+      {
+        "name": "Genuine Latin (Caesar, N=20k)",
+        "tokens": 20000,
+        "types": 5603,
+        "word_unigram_entropy_bits": 10.67,
+        "word_bigram_excess_MI_bits": 0.2712,
+        "lzma_bits_per_word_real": 17.541,
+        "lzma_bits_per_word_shuffled": 18.778,
+        "sequential_order_gain_bits_per_word": 1.237,
+        "lzma_bits_per_char_real": 2.504
+      },
+      {
+        "name": "Monoalphabetic Latin",
+        "tokens": 20000,
+        "types": 5603,
+        "word_unigram_entropy_bits": 10.67,
+        "word_bigram_excess_MI_bits": 0.2712,
+        "lzma_bits_per_word_real": 17.552,
+        "lzma_bits_per_word_shuffled": 18.779,
+        "sequential_order_gain_bits_per_word": 1.227,
+        "lzma_bits_per_char_real": 2.506
+      },
+      {
+        "name": "Naibbe-Style Verbose Slot Cipher (Latin)",
+        "tokens": 20000,
+        "types": 421,
+        "word_unigram_entropy_bits": 7.715,
+        "word_bigram_excess_MI_bits": 0.0928,
+        "lzma_bits_per_word_real": 10.341,
+        "lzma_bits_per_word_shuffled": 10.478,
+        "sequential_order_gain_bits_per_word": 0.138,
+        "lzma_bits_per_char_real": 2.197
+      },
+      {
+        "name": "Self-Citation Generator (Timm-Schinner)",
+        "tokens": 20000,
+        "types": 5043,
+        "word_unigram_entropy_bits": 10.763,
+        "word_bigram_excess_MI_bits": 0.0071,
+        "lzma_bits_per_word_real": 13.914,
+        "lzma_bits_per_word_shuffled": 15.152,
+        "sequential_order_gain_bits_per_word": 1.238,
+        "lzma_bits_per_char_real": 2.221
+      },
+      {
+        "name": "Italian (Dante 14th c.)",
+        "tokens": 20000,
+        "types": 4560,
+        "word_unigram_entropy_bits": 9.567,
+        "word_bigram_excess_MI_bits": 0.3749,
+        "lzma_bits_per_word_real": 13.944,
+        "lzma_bits_per_word_shuffled": 15.003,
+        "sequential_order_gain_bits_per_word": 1.059,
+        "lzma_bits_per_char_real": 2.851
+      },
+      {
+        "name": "German (Goethe Faust)",
+        "tokens": 20000,
+        "types": 4281,
+        "word_unigram_entropy_bits": 9.772,
+        "word_bigram_excess_MI_bits": 0.3198,
+        "lzma_bits_per_word_real": 14.731,
+        "lzma_bits_per_word_shuffled": 15.84,
+        "sequential_order_gain_bits_per_word": 1.109,
+        "lzma_bits_per_char_real": 2.743
+      }
+    ],
+    "starred_recipe_template_analysis": {
+      "n_starred_recipes": 292,
+      "mean_words_per_recipe": 39.9,
+      "median_words_per_recipe": 32.0,
+      "top_12_recipe_openers_word0": [
+        [
+          "tchedy",
+          6
+        ],
+        [
+          "pol",
+          5
+        ],
+        [
+          "polaiin",
+          5
+        ],
+        [
+          "tol",
+          4
+        ],
+        [
+          "pchedal",
+          4
+        ],
+        [
+          "pcheor",
+          4
+        ],
+        [
+          "polchedy",
+          3
+        ],
+        [
+          "psheody",
+          3
+        ],
+        [
+          "pair",
+          3
+        ],
+        [
+          "tshedy",
+          3
+        ],
+        [
+          "pchodain",
+          3
+        ],
+        [
+          "polal",
+          2
+        ]
+      ],
+      "top_12_recipe_second_words": [
+        [
+          "ar",
+          8
+        ],
+        [
+          "dar",
+          4
+        ],
+        [
+          "cheo",
+          4
+        ],
+        [
+          "shey",
+          4
+        ],
+        [
+          "al",
+          4
+        ],
+        [
+          "sheo",
+          3
+        ],
+        [
+          "sheckhy",
+          3
+        ],
+        [
+          "chedy",
+          3
+        ],
+        [
+          "okain",
+          3
+        ],
+        [
+          "qokaiin",
+          3
+        ],
+        [
+          "l",
+          3
+        ],
+        [
+          "shol",
+          3
+        ]
+      ],
+      "top_12_recipe_closers_last_word": [
+        [
+          "chedy",
+          7
+        ],
+        [
+          "cheody",
+          5
+        ],
+        [
+          "shedy",
+          4
+        ],
+        [
+          "chey",
+          4
+        ],
+        [
+          "aiin",
+          4
+        ],
+        [
+          "qokeey",
+          4
+        ],
+        [
+          "daiin",
+          4
+        ],
+        [
+          "dam",
+          3
+        ],
+        [
+          "otaiin",
+          3
+        ],
+        [
+          "alkam",
+          3
+        ],
+        [
+          "cheey",
+          3
+        ],
+        [
+          "lchedy",
+          3
+        ]
+      ],
+      "lk_family_total_in_recipes": 332,
+      "lk_family_top_12_forms": [
+        [
+          "lkaiin",
+          39
+        ],
+        [
+          "lkeey",
+          34
+        ],
+        [
+          "lkeedy",
+          30
+        ],
+        [
+          "lkain",
+          28
+        ],
+        [
+          "lkar",
+          22
+        ],
+        [
+          "lkedy",
+          17
+        ],
+        [
+          "lky",
+          14
+        ],
+        [
+          "lkchedy",
+          11
+        ],
+        [
+          "lkeeey",
+          7
+        ],
+        [
+          "lkchey",
+          7
+        ],
+        [
+          "lkl",
+          6
+        ],
+        [
+          "lkchdy",
+          5
+        ]
+      ],
+      "lk_position_quartiles_Q1_to_Q4": [
+        81,
+        75,
+        89,
+        87
+      ],
+      "lk_mean_relative_pos_0to1": 0.516,
+      "lk_top_10_prev_words": [
+        [
+          "okeey",
+          10
+        ],
+        [
+          "chey",
+          10
+        ],
+        [
+          "qokeey",
+          8
+        ],
+        [
+          "cheey",
+          7
+        ],
+        [
+          "chedy",
+          6
+        ],
+        [
+          "oteey",
+          5
+        ],
+        [
+          "cheo",
+          5
+        ],
+        [
+          "okeedy",
+          5
+        ],
+        [
+          "cho",
+          5
+        ],
+        [
+          "al",
+          5
+        ]
+      ],
+      "lk_top_10_next_words": [
+        [
+          "qokaiin",
+          7
+        ],
+        [
+          "chedy",
+          7
+        ],
+        [
+          "chey",
+          5
+        ],
+        [
+          "aiin",
+          5
+        ],
+        [
+          "l",
+          5
+        ],
+        [
+          "otaiin",
+          4
+        ],
+        [
+          "or",
+          4
+        ],
+        [
+          "shedy",
+          4
+        ],
+        [
+          "chol",
+          4
+        ],
+        [
+          "ar",
+          4
+        ]
+      ]
+    }
+  }
+}

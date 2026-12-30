@@ -1,0 +1,763 @@
+{
+  "EXP29_qeyi_unification": {
+    "0_Raw_EVA": {
+      "JSD_HerbalA_vs_HerbalB": 0.5375,
+      "JSD_HerbalB_vs_BioB": 0.4053,
+      "JSD_HerbalA_vs_BioB": 0.6143,
+      "JSD_HerbalB_vs_RecipesB": 0.3851,
+      "JSD_HerbalA_vs_RecipesB": 0.5548,
+      "Cosine_HerbalA_vs_HerbalB": 0.5335,
+      "Cosine_HerbalB_vs_BioB": 0.6304,
+      "Cosine_HerbalA_vs_BioB": 0.3074,
+      "LOO_HerbalA_vs_HerbalB_classifier_acc_pct": 100.0,
+      "pharma_same_folio_pct": 6.03,
+      "pharma_other_folio_pct": 5.49,
+      "pharma_enrichment_ratio": 1.1,
+      "global_excess_topic_MI_bits": 0.3604,
+      "top10_HerbalA": [
+        [
+          "daiin",
+          388
+        ],
+        [
+          "chol",
+          219
+        ],
+        [
+          "s",
+          152
+        ],
+        [
+          "chor",
+          150
+        ],
+        [
+          "chy",
+          109
+        ],
+        [
+          "dy",
+          106
+        ],
+        [
+          "shol",
+          102
+        ],
+        [
+          "y",
+          93
+        ]
+      ],
+      "top10_HerbalB": [
+        [
+          "daiin",
+          73
+        ],
+        [
+          "aiin",
+          72
+        ],
+        [
+          "or",
+          70
+        ],
+        [
+          "chedy",
+          66
+        ],
+        [
+          "ar",
+          61
+        ],
+        [
+          "chdy",
+          52
+        ],
+        [
+          "dar",
+          49
+        ],
+        [
+          "dy",
+          41
+        ]
+      ]
+    },
+    "1_Strip_q_only": {
+      "JSD_HerbalA_vs_HerbalB": 0.5246,
+      "JSD_HerbalB_vs_BioB": 0.3729,
+      "JSD_HerbalA_vs_BioB": 0.5996,
+      "JSD_HerbalB_vs_RecipesB": 0.3636,
+      "JSD_HerbalA_vs_RecipesB": 0.5412,
+      "Cosine_HerbalA_vs_HerbalB": 0.5215,
+      "Cosine_HerbalB_vs_BioB": 0.6831,
+      "Cosine_HerbalA_vs_BioB": 0.3111,
+      "LOO_HerbalA_vs_HerbalB_classifier_acc_pct": 100.0,
+      "pharma_same_folio_pct": 7.76,
+      "pharma_other_folio_pct": 6.72,
+      "pharma_enrichment_ratio": 1.15,
+      "global_excess_topic_MI_bits": 0.3764,
+      "top10_HerbalA": [
+        [
+          "daiin",
+          388
+        ],
+        [
+          "chol",
+          219
+        ],
+        [
+          "s",
+          152
+        ],
+        [
+          "chor",
+          150
+        ],
+        [
+          "chy",
+          109
+        ],
+        [
+          "dy",
+          106
+        ],
+        [
+          "shol",
+          102
+        ],
+        [
+          "y",
+          93
+        ]
+      ],
+      "top10_HerbalB": [
+        [
+          "daiin",
+          73
+        ],
+        [
+          "aiin",
+          72
+        ],
+        [
+          "or",
+          70
+        ],
+        [
+          "chedy",
+          66
+        ],
+        [
+          "okedy",
+          66
+        ],
+        [
+          "ar",
+          61
+        ],
+        [
+          "okar",
+          60
+        ],
+        [
+          "chdy",
+          52
+        ]
+      ]
+    },
+    "2_Strip_q_e_y": {
+      "JSD_HerbalA_vs_HerbalB": 0.4294,
+      "JSD_HerbalB_vs_BioB": 0.2857,
+      "JSD_HerbalA_vs_BioB": 0.5185,
+      "JSD_HerbalB_vs_RecipesB": 0.2457,
+      "JSD_HerbalA_vs_RecipesB": 0.4267,
+      "Cosine_HerbalA_vs_HerbalB": 0.5289,
+      "Cosine_HerbalB_vs_BioB": 0.7757,
+      "Cosine_HerbalA_vs_BioB": 0.3616,
+      "LOO_HerbalA_vs_HerbalB_classifier_acc_pct": 100.0,
+      "pharma_same_folio_pct": 14.22,
+      "pharma_other_folio_pct": 14.05,
+      "pharma_enrichment_ratio": 1.01,
+      "global_excess_topic_MI_bits": 0.3987,
+      "top10_HerbalA": [
+        [
+          "daiin",
+          400
+        ],
+        [
+          "chol",
+          267
+        ],
+        [
+          "chor",
+          209
+        ],
+        [
+          "ch",
+          208
+        ],
+        [
+          "s",
+          179
+        ],
+        [
+          "d",
+          155
+        ],
+        [
+          "sh",
+          138
+        ],
+        [
+          "cth",
+          127
+        ]
+      ],
+      "top10_HerbalB": [
+        [
+          "chd",
+          127
+        ],
+        [
+          "okd",
+          101
+        ],
+        [
+          "daiin",
+          75
+        ],
+        [
+          "aiin",
+          73
+        ],
+        [
+          "or",
+          72
+        ],
+        [
+          "shd",
+          67
+        ],
+        [
+          "ok",
+          65
+        ],
+        [
+          "ar",
+          63
+        ]
+      ]
+    },
+    "3_Strip_q_e_y_i": {
+      "JSD_HerbalA_vs_HerbalB": 0.4148,
+      "JSD_HerbalB_vs_BioB": 0.2713,
+      "JSD_HerbalA_vs_BioB": 0.5001,
+      "JSD_HerbalB_vs_RecipesB": 0.2281,
+      "JSD_HerbalA_vs_RecipesB": 0.4089,
+      "Cosine_HerbalA_vs_HerbalB": 0.5437,
+      "Cosine_HerbalB_vs_BioB": 0.7844,
+      "Cosine_HerbalA_vs_BioB": 0.3839,
+      "LOO_HerbalA_vs_HerbalB_classifier_acc_pct": 100.0,
+      "pharma_same_folio_pct": 14.66,
+      "pharma_other_folio_pct": 14.63,
+      "pharma_enrichment_ratio": 1.0,
+      "global_excess_topic_MI_bits": 0.4017,
+      "top10_HerbalA": [
+        [
+          "dan",
+          506
+        ],
+        [
+          "chol",
+          267
+        ],
+        [
+          "chor",
+          209
+        ],
+        [
+          "ch",
+          208
+        ],
+        [
+          "s",
+          179
+        ],
+        [
+          "d",
+          155
+        ],
+        [
+          "sh",
+          138
+        ],
+        [
+          "cth",
+          127
+        ]
+      ],
+      "top10_HerbalB": [
+        [
+          "chd",
+          127
+        ],
+        [
+          "okd",
+          101
+        ],
+        [
+          "dan",
+          91
+        ],
+        [
+          "an",
+          89
+        ],
+        [
+          "ar",
+          79
+        ],
+        [
+          "okan",
+          75
+        ],
+        [
+          "or",
+          72
+        ],
+        [
+          "okar",
+          70
+        ]
+      ]
+    },
+    "4_Strip_q_e_y_i_l": {
+      "JSD_HerbalA_vs_HerbalB": 0.3864,
+      "JSD_HerbalB_vs_BioB": 0.2335,
+      "JSD_HerbalA_vs_BioB": 0.4493,
+      "JSD_HerbalB_vs_RecipesB": 0.1796,
+      "JSD_HerbalA_vs_RecipesB": 0.3657,
+      "Cosine_HerbalA_vs_HerbalB": 0.5517,
+      "Cosine_HerbalB_vs_BioB": 0.8086,
+      "Cosine_HerbalA_vs_BioB": 0.4109,
+      "LOO_HerbalA_vs_HerbalB_classifier_acc_pct": 100.0,
+      "pharma_same_folio_pct": 17.24,
+      "pharma_other_folio_pct": 18.13,
+      "pharma_enrichment_ratio": 0.95,
+      "global_excess_topic_MI_bits": 0.3973,
+      "top10_HerbalA": [
+        [
+          "dan",
+          508
+        ],
+        [
+          "cho",
+          354
+        ],
+        [
+          "sho",
+          236
+        ],
+        [
+          "ch",
+          214
+        ],
+        [
+          "chor",
+          211
+        ],
+        [
+          "s",
+          182
+        ],
+        [
+          "o",
+          163
+        ],
+        [
+          "d",
+          163
+        ]
+      ],
+      "top10_HerbalB": [
+        [
+          "chd",
+          132
+        ],
+        [
+          "okd",
+          105
+        ],
+        [
+          "an",
+          93
+        ],
+        [
+          "dan",
+          91
+        ],
+        [
+          "okan",
+          84
+        ],
+        [
+          "ar",
+          80
+        ],
+        [
+          "ok",
+          75
+        ],
+        [
+          "or",
+          74
+        ]
+      ]
+    },
+    "5_Keep_ONLY_Semantic_Core_d_o_a_r_h_k_m_f": {
+      "JSD_HerbalA_vs_HerbalB": 0.2993,
+      "JSD_HerbalB_vs_BioB": 0.1434,
+      "JSD_HerbalA_vs_BioB": 0.3514,
+      "JSD_HerbalB_vs_RecipesB": 0.1022,
+      "JSD_HerbalA_vs_RecipesB": 0.2685,
+      "Cosine_HerbalA_vs_HerbalB": 0.6013,
+      "Cosine_HerbalB_vs_BioB": 0.8768,
+      "Cosine_HerbalA_vs_BioB": 0.5052,
+      "LOO_HerbalA_vs_HerbalB_classifier_acc_pct": 100.0,
+      "pharma_same_folio_pct": 33.93,
+      "pharma_other_folio_pct": 33.1,
+      "pharma_enrichment_ratio": 1.03,
+      "global_excess_topic_MI_bits": 0.363,
+      "top10_HerbalA": [
+        [
+          "ho",
+          866
+        ],
+        [
+          "h",
+          637
+        ],
+        [
+          "da",
+          583
+        ],
+        [
+          "o",
+          406
+        ],
+        [
+          "hor",
+          389
+        ],
+        [
+          "d",
+          179
+        ],
+        [
+          "oh",
+          176
+        ],
+        [
+          "ha",
+          170
+        ]
+      ],
+      "top10_HerbalB": [
+        [
+          "hd",
+          262
+        ],
+        [
+          "h",
+          157
+        ],
+        [
+          "a",
+          148
+        ],
+        [
+          "oka",
+          130
+        ],
+        [
+          "da",
+          129
+        ],
+        [
+          "o",
+          117
+        ],
+        [
+          "ar",
+          111
+        ],
+        [
+          "okd",
+          105
+        ]
+      ]
+    }
+  },
+  "EXP30_repeat_lag_curve": {
+    "Voynich_ALL_Prose": {
+      "shuffled_random_baseline_pct": 0.257,
+      "lag_rates_pct": {
+        "1": 0.971,
+        "2": 1.127,
+        "3": 1.032,
+        "4": 1.064,
+        "5": 0.789,
+        "6": 0.854,
+        "7": 0.574,
+        "8": 0.622
+      },
+      "lag1_to_lag2_ratio": 0.86,
+      "lag1_to_baseline_ratio": 3.78,
+      "chain_P_2nd_repeat_pct": 0.971,
+      "chain_P_3rd_given_2nd_pct": 4.12,
+      "chain_P_4th_given_3rd_pct": 9.09,
+      "burstiness_multiplier_P3_over_P2": 4.24,
+      "counts_pairs_doubles_triples_quads": [
+        29870,
+        290,
+        11,
+        1
+      ]
+    },
+    "Voynich_Currier_A": {
+      "shuffled_random_baseline_pct": 0.436,
+      "lag_rates_pct": {
+        "1": 1.033,
+        "2": 0.984,
+        "3": 1.035,
+        "4": 1.076,
+        "5": 0.787,
+        "6": 0.833,
+        "7": 0.583,
+        "8": 0.664
+      },
+      "lag1_to_lag2_ratio": 1.05,
+      "lag1_to_baseline_ratio": 2.37,
+      "chain_P_2nd_repeat_pct": 1.033,
+      "chain_P_3rd_given_2nd_pct": 3.45,
+      "chain_P_4th_given_3rd_pct": 0.0,
+      "burstiness_multiplier_P3_over_P2": 3.34,
+      "counts_pairs_doubles_triples_quads": [
+        9294,
+        96,
+        3,
+        0
+      ]
+    },
+    "Voynich_Currier_B": {
+      "shuffled_random_baseline_pct": 0.394,
+      "lag_rates_pct": {
+        "1": 0.948,
+        "2": 1.195,
+        "3": 1.029,
+        "4": 1.054,
+        "5": 0.783,
+        "6": 0.873,
+        "7": 0.579,
+        "8": 0.618
+      },
+      "lag1_to_lag2_ratio": 0.79,
+      "lag1_to_baseline_ratio": 2.41,
+      "chain_P_2nd_repeat_pct": 0.948,
+      "chain_P_3rd_given_2nd_pct": 4.52,
+      "chain_P_4th_given_3rd_pct": 12.5,
+      "burstiness_multiplier_P3_over_P2": 4.77,
+      "counts_pairs_doubles_triples_quads": [
+        20140,
+        191,
+        8,
+        1
+      ]
+    },
+    "Latin_Caesar": {
+      "shuffled_random_baseline_pct": 0.253,
+      "lag_rates_pct": {
+        "1": 0.0,
+        "2": 0.206,
+        "3": 0.404,
+        "4": 0.364,
+        "5": 0.415,
+        "6": 0.535,
+        "7": 0.351,
+        "8": 0.379
+      },
+      "lag1_to_lag2_ratio": 0.0,
+      "lag1_to_baseline_ratio": 0.0,
+      "chain_P_2nd_repeat_pct": 0.0,
+      "chain_P_3rd_given_2nd_pct": 0.0,
+      "chain_P_4th_given_3rd_pct": 0.0,
+      "burstiness_multiplier_P3_over_P2": 0.0,
+      "counts_pairs_doubles_triples_quads": [
+        18142,
+        0,
+        0,
+        0
+      ]
+    },
+    "Italian_Dante": {
+      "shuffled_random_baseline_pct": 0.452,
+      "lag_rates_pct": {
+        "1": 0.051,
+        "2": 0.368,
+        "3": 0.695,
+        "4": 0.495,
+        "5": 0.607,
+        "6": 0.373,
+        "7": 0.575,
+        "8": 0.525
+      },
+      "lag1_to_lag2_ratio": 0.14,
+      "lag1_to_baseline_ratio": 0.11,
+      "chain_P_2nd_repeat_pct": 0.051,
+      "chain_P_3rd_given_2nd_pct": 0.0,
+      "chain_P_4th_given_3rd_pct": 0.0,
+      "burstiness_multiplier_P3_over_P2": 0.0,
+      "counts_pairs_doubles_triples_quads": [
+        15833,
+        8,
+        0,
+        0
+      ]
+    },
+    "German_Goethe": {
+      "shuffled_random_baseline_pct": 0.501,
+      "lag_rates_pct": {
+        "1": 0.132,
+        "2": 0.696,
+        "3": 0.731,
+        "4": 1.06,
+        "5": 0.841,
+        "6": 0.97,
+        "7": 0.734,
+        "8": 0.996
+      },
+      "lag1_to_lag2_ratio": 0.19,
+      "lag1_to_baseline_ratio": 0.26,
+      "chain_P_2nd_repeat_pct": 0.132,
+      "chain_P_3rd_given_2nd_pct": 9.52,
+      "chain_P_4th_given_3rd_pct": 50.0,
+      "burstiness_multiplier_P3_over_P2": 71.96,
+      "counts_pairs_doubles_triples_quads": [
+        17378,
+        23,
+        2,
+        1
+      ]
+    },
+    "Lossy_Slot_Cipher_Latin": {
+      "shuffled_random_baseline_pct": 0.485,
+      "lag_rates_pct": {
+        "1": 0.286,
+        "2": 0.485,
+        "3": 0.579,
+        "4": 0.561,
+        "5": 0.71,
+        "6": 0.646,
+        "7": 0.521,
+        "8": 0.515
+      },
+      "lag1_to_lag2_ratio": 0.59,
+      "lag1_to_baseline_ratio": 0.59,
+      "chain_P_2nd_repeat_pct": 0.286,
+      "chain_P_3rd_given_2nd_pct": 2.22,
+      "chain_P_4th_given_3rd_pct": 0.0,
+      "burstiness_multiplier_P3_over_P2": 7.76,
+      "counts_pairs_doubles_triples_quads": [
+        18151,
+        52,
+        1,
+        0
+      ]
+    },
+    "voynich_repeat_context_top10_prev": [
+      [
+        "qokedy",
+        8
+      ],
+      [
+        "daiin",
+        5
+      ],
+      [
+        "qokar",
+        5
+      ],
+      [
+        "qokain",
+        5
+      ],
+      [
+        "chedy",
+        5
+      ],
+      [
+        "chey",
+        4
+      ],
+      [
+        "chckhy",
+        4
+      ],
+      [
+        "chol",
+        4
+      ],
+      [
+        "s",
+        4
+      ],
+      [
+        "ol",
+        4
+      ]
+    ],
+    "voynich_repeat_context_top10_next": [
+      [
+        "daiin",
+        11
+      ],
+      [
+        "qokedy",
+        8
+      ],
+      [
+        "chedy",
+        7
+      ],
+      [
+        "dal",
+        6
+      ],
+      [
+        "chol",
+        6
+      ],
+      [
+        "dar",
+        5
+      ],
+      [
+        "ol",
+        5
+      ],
+      [
+        "aiin",
+        4
+      ],
+      [
+        "qokar",
+        4
+      ],
+      [
+        "cthol",
+        3
+      ]
+    ]
+  }
+}

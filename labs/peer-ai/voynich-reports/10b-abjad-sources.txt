@@ -1,0 +1,32 @@
+Voynich text
+  ZL interlinear EVA transliteration, file ZL3b-n.txt
+  header: "#=IVTFF Eva- 2.0 M 5", "Version 3b of 13/05/2025"
+  URL: https://www.voynich.nu/data/ZL3b-n.txt
+  index page: https://www.voynich.nu/transcr.html
+  fetched: 2026-12-30, 411671 bytes
+
+Hebrew
+  Open Scriptures Hebrew Bible (OSHB / morphhb), Westminster Leningrad Codex XML
+  https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Gen.xml
+  .../Exod.xml Lev.xml Num.xml Deut.xml Isa.xml Jer.xml Ps.xml Prov.xml Job.xml
+  fetched 2026-12-30; vowel points and cantillation stripped
+
+Arabic
+  Tanzil Quran, simple (imla'i) text
+  https://tanzil.net/pub/download/index.php?quranType=simple&outType=txt
+  fetched 2026-12-30, 1301949 bytes; diacritics stripped
+
+Latin
+  Caesar, Bellum Gallicum I-VII: https://www.thelatinlibrary.com/caesar/gall1..7.shtml
+  Vulgate: Project Gutenberg #2412 https://www.gutenberg.org/cache/epub/2412/pg2412.txt
+
+Italian
+  Dante, La Divina Commedia: Project Gutenberg #1012 https://www.gutenberg.org/cache/epub/1012/pg1012.txt
+
+German
+  Nietzsche, Also sprach Zarathustra: PG #7205 https://www.gutenberg.org/cache/epub/7205/pg7205.txt
+  Goethe, Faust I: PG #2229 https://www.gutenberg.org/cache/epub/2229/pg2229.txt
+
+English
+  Henry James, The Portrait of a Lady vol.2: PG #2834 https://www.gutenberg.org/cache/epub/2834/pg2834.txt
+bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc

@@ -1,0 +1,1813 @@
+{
+  "inventory": {
+    "total_folios": 227,
+    "total_tokens": 38966,
+    "currier_A_tokens": 11594,
+    "currier_B_tokens": 24057,
+    "folios_by_section": {
+      "Text-only": 7,
+      "Herbal": 129,
+      "Cosmological": 11,
+      "Stars/Recipes": 25,
+      "Astronomical": 8,
+      "Zodiac": 12,
+      "Biological": 19,
+      "Pharmaceutical": 16
+    },
+    "tokens_by_section": {
+      "Text-only": 2356,
+      "Herbal": 11562,
+      "Cosmological": 2236,
+      "Stars/Recipes": 11642,
+      "Astronomical": 882,
+      "Zodiac": 1314,
+      "Biological": 6385,
+      "Pharmaceutical": 2589
+    }
+  },
+  "cross_verify_samples": {
+    "f1r_line1": [
+      "fachys",
+      "ykal",
+      "ar",
+      "ataiin",
+      "shol",
+      "shory",
+      "cthres",
+      "y",
+      "kor",
+      "sholdy"
+    ],
+    "f4v_line1": [
+      "pchooiin",
+      "ksheo",
+      "kchoy",
+      "chopchy",
+      "dolds",
+      "dlod"
+    ],
+    "f70v2_pisces_sample_labels": [
+      [
+        "otalalg"
+      ],
+      [
+        "ykary"
+      ],
+      [
+        "otar"
+      ],
+      [
+        "oty"
+      ],
+      [
+        "oky",
+        "ody"
+      ],
+      [
+        "oty",
+        "ar"
+      ],
+      [
+        "okala"
+      ],
+      [
+        "otody"
+      ]
+    ],
+    "f104r_line1": [
+      "pchdar",
+      "chedy",
+      "char",
+      "qopchedy",
+      "ocphedy",
+      "qopchedy",
+      "shedaiin",
+      "oteeochey",
+      "qopchedy",
+      "sain"
+    ]
+  },
+  "entropy_raw_eva_all": {
+    "alphabet_size": 26,
+    "total_symbols": 232108,
+    "H0": 4.7004,
+    "H1": 3.868,
+    "H2": 2.1408,
+    "H3": 1.8859,
+    "H2_within_word": 2.1408
+  },
+  "entropy_collapsed_eva_all": {
+    "alphabet_size": 34,
+    "total_symbols": 202980,
+    "H0": 5.0875,
+    "H1": 3.9377,
+    "H2": 2.3317,
+    "H3": 2.1251,
+    "H2_within_word": 2.3317
+  },
+  "entropy_raw_currier_A": {
+    "alphabet_size": 25,
+    "total_symbols": 66846,
+    "H0": 4.6439,
+    "H1": 3.8337,
+    "H2": 2.1562,
+    "H3": 1.8934,
+    "H2_within_word": 2.1562
+  },
+  "entropy_raw_currier_B": {
+    "alphabet_size": 25,
+    "total_symbols": 145659,
+    "H0": 4.6439,
+    "H1": 3.8709,
+    "H2": 2.01,
+    "H3": 1.752,
+    "H2_within_word": 2.01
+  },
+  "entropy_collapsed_currier_B": {
+    "alphabet_size": 33,
+    "total_symbols": 128328,
+    "H0": 5.0444,
+    "H1": 3.9439,
+    "H2": 2.1682,
+    "H3": 1.9565,
+    "H2_within_word": 2.1682
+  },
+  "zipf_heaps_all": {
+    "tokens": 38966,
+    "types": 7950,
+    "ttr": 0.204,
+    "hapax_ratio_of_types": 0.6857,
+    "hapax_ratio_of_tokens": 0.1399,
+    "zipf_alpha": 1.105,
+    "zipf_r2": 0.9812,
+    "heaps_beta": 0.7488,
+    "word_len_mean": 4.957,
+    "word_len_std": 1.825,
+    "word_len_skew": 0.027,
+    "word_len_kurtosis": 0.149,
+    "word_entropy_bits": 10.369,
+    "top_25_words": [
+      [
+        "daiin",
+        850
+      ],
+      [
+        "ol",
+        566
+      ],
+      [
+        "aiin",
+        511
+      ],
+      [
+        "chedy",
+        508
+      ],
+      [
+        "shedy",
+        435
+      ],
+      [
+        "ar",
+        411
+      ],
+      [
+        "chol",
+        398
+      ],
+      [
+        "or",
+        396
+      ],
+      [
+        "s",
+        358
+      ],
+      [
+        "chey",
+        355
+      ],
+      [
+        "y",
+        335
+      ],
+      [
+        "dar",
+        323
+      ],
+      [
+        "qokeey",
+        307
+      ],
+      [
+        "qokeedy",
+        307
+      ],
+      [
+        "shey",
+        279
+      ],
+      [
+        "dy",
+        279
+      ],
+      [
+        "qokain",
+        279
+      ],
+      [
+        "qokedy",
+        277
+      ],
+      [
+        "qokaiin",
+        265
+      ],
+      [
+        "al",
+        263
+      ],
+      [
+        "dal",
+        242
+      ],
+      [
+        "okaiin",
+        215
+      ],
+      [
+        "dain",
+        214
+      ],
+      [
+        "chor",
+        212
+      ],
+      [
+        "o",
+        211
+      ]
+    ]
+  },
+  "zipf_heaps_currier_A": {
+    "tokens": 11594,
+    "types": 3314,
+    "ttr": 0.2858,
+    "hapax_ratio_of_types": 0.6898,
+    "hapax_ratio_of_tokens": 0.1972,
+    "zipf_alpha": 0.999,
+    "zipf_r2": 0.9699,
+    "heaps_beta": 0.7312,
+    "word_len_mean": 4.766,
+    "word_len_std": 1.804,
+    "word_len_skew": 0.115,
+    "word_len_kurtosis": 0.198,
+    "word_entropy_bits": 9.781,
+    "top_25_words": [
+      [
+        "daiin",
+        500
+      ],
+      [
+        "chol",
+        278
+      ],
+      [
+        "s",
+        206
+      ],
+      [
+        "chor",
+        180
+      ],
+      [
+        "dy",
+        126
+      ],
+      [
+        "chy",
+        121
+      ],
+      [
+        "shol",
+        118
+      ],
+      [
+        "y",
+        114
+      ],
+      [
+        "ol",
+        109
+      ],
+      [
+        "or",
+        107
+      ],
+      [
+        "sho",
+        103
+      ],
+      [
+        "dar",
+        100
+      ],
+      [
+        "dain",
+        99
+      ],
+      [
+        "cthy",
+        94
+      ],
+      [
+        "chey",
+        89
+      ],
+      [
+        "aiin",
+        87
+      ],
+      [
+        "dal",
+        80
+      ],
+      [
+        "o",
+        75
+      ],
+      [
+        "shor",
+        69
+      ],
+      [
+        "cheol",
+        66
+      ],
+      [
+        "shy",
+        65
+      ],
+      [
+        "cho",
+        63
+      ],
+      [
+        "dol",
+        62
+      ],
+      [
+        "shey",
+        59
+      ],
+      [
+        "ar",
+        56
+      ]
+    ]
+  },
+  "zipf_heaps_currier_B": {
+    "tokens": 24057,
+    "types": 4988,
+    "ttr": 0.2073,
+    "hapax_ratio_of_types": 0.6784,
+    "hapax_ratio_of_tokens": 0.1407,
+    "zipf_alpha": 1.1534,
+    "zipf_r2": 0.9705,
+    "heaps_beta": 0.7095,
+    "word_len_mean": 5.055,
+    "word_len_std": 1.791,
+    "word_len_skew": -0.016,
+    "word_len_kurtosis": 0.2,
+    "word_entropy_bits": 9.854,
+    "top_25_words": [
+      [
+        "chedy",
+        498
+      ],
+      [
+        "ol",
+        441
+      ],
+      [
+        "shedy",
+        425
+      ],
+      [
+        "aiin",
+        379
+      ],
+      [
+        "daiin",
+        313
+      ],
+      [
+        "qokeedy",
+        307
+      ],
+      [
+        "ar",
+        285
+      ],
+      [
+        "or",
+        279
+      ],
+      [
+        "qokedy",
+        276
+      ],
+      [
+        "qokain",
+        275
+      ],
+      [
+        "qokeey",
+        262
+      ],
+      [
+        "chey",
+        248
+      ],
+      [
+        "qokaiin",
+        243
+      ],
+      [
+        "shey",
+        202
+      ],
+      [
+        "al",
+        193
+      ],
+      [
+        "dar",
+        190
+      ],
+      [
+        "y",
+        180
+      ],
+      [
+        "qokal",
+        174
+      ],
+      [
+        "okaiin",
+        171
+      ],
+      [
+        "otedy",
+        160
+      ],
+      [
+        "l",
+        143
+      ],
+      [
+        "qokar",
+        141
+      ],
+      [
+        "qol",
+        136
+      ],
+      [
+        "cheey",
+        133
+      ],
+      [
+        "dal",
+        131
+      ]
+    ]
+  },
+  "slot_grammar": {
+    "char_positions": {
+      "a": {
+        "total": 14820,
+        "init_pct": 14.6,
+        "mid_pct": 84.7,
+        "final_pct": 0.6
+      },
+      "c": {
+        "total": 13102,
+        "init_pct": 53.0,
+        "mid_pct": 46.9,
+        "final_pct": 0.0
+      },
+      "d": {
+        "total": 13215,
+        "init_pct": 27.2,
+        "mid_pct": 67.7,
+        "final_pct": 4.5
+      },
+      "e": {
+        "total": 20428,
+        "init_pct": 0.9,
+        "mid_pct": 98.6,
+        "final_pct": 0.5
+      },
+      "f": {
+        "total": 483,
+        "init_pct": 23.0,
+        "mid_pct": 70.8,
+        "final_pct": 4.1
+      },
+      "g": {
+        "total": 154,
+        "init_pct": 1.3,
+        "mid_pct": 6.5,
+        "final_pct": 83.1
+      },
+      "h": {
+        "total": 17628,
+        "init_pct": 0.0,
+        "mid_pct": 99.5,
+        "final_pct": 0.5
+      },
+      "i": {
+        "total": 11873,
+        "init_pct": 0.1,
+        "mid_pct": 99.8,
+        "final_pct": 0.2
+      },
+      "k": {
+        "total": 10974,
+        "init_pct": 11.5,
+        "mid_pct": 87.6,
+        "final_pct": 0.8
+      },
+      "l": {
+        "total": 10658,
+        "init_pct": 11.9,
+        "mid_pct": 31.8,
+        "final_pct": 54.5
+      },
+      "m": {
+        "total": 1071,
+        "init_pct": 0.1,
+        "mid_pct": 3.6,
+        "final_pct": 95.2
+      },
+      "n": {
+        "total": 6186,
+        "init_pct": 0.0,
+        "mid_pct": 1.5,
+        "final_pct": 98.4
+      },
+      "o": {
+        "total": 25619,
+        "init_pct": 34.1,
+        "mid_pct": 60.6,
+        "final_pct": 4.5
+      },
+      "p": {
+        "total": 1644,
+        "init_pct": 32.8,
+        "mid_pct": 65.0,
+        "final_pct": 1.8
+      },
+      "q": {
+        "total": 5435,
+        "init_pct": 99.3,
+        "mid_pct": 0.6,
+        "final_pct": 0.0
+      },
+      "r": {
+        "total": 7596,
+        "init_pct": 4.8,
+        "mid_pct": 18.0,
+        "final_pct": 75.0
+      },
+      "s": {
+        "total": 7358,
+        "init_pct": 57.7,
+        "mid_pct": 22.6,
+        "final_pct": 14.8
+      },
+      "t": {
+        "total": 6912,
+        "init_pct": 14.7,
+        "mid_pct": 84.2,
+        "final_pct": 1.0
+      },
+      "y": {
+        "total": 17883,
+        "init_pct": 9.4,
+        "mid_pct": 2.8,
+        "final_pct": 86.0
+      }
+    },
+    "simple_3slot_coverage_pct": 64.93,
+    "strict_slot_coverage_pct": 87.35,
+    "q_total": 5435,
+    "q_followed_by_o_pct": 97.7,
+    "q_at_word_start_pct": 97.11,
+    "i_next_char_top5": [
+      [
+        "n",
+        6046
+      ],
+      [
+        "i",
+        4763
+      ],
+      [
+        "r",
+        775
+      ],
+      [
+        "m",
+        58
+      ],
+      [
+        "l",
+        53
+      ],
+      [
+        "s",
+        43
+      ]
+    ]
+  },
+  "line_position_anomaly": {
+    "para_init": {
+      "count": 735,
+      "mean_len": 6.284,
+      "starts_gallows_pct": 83.54,
+      "contains_gallows_pct": 91.7,
+      "starts_qo_pct": 3.4,
+      "ends_m_pct": 1.09,
+      "ends_g_pct": 0.0,
+      "ends_y_pct": 33.33,
+      "ends_n_pct": 14.01,
+      "ends_dy_pct": 16.73,
+      "top_5": [
+        [
+          "pol",
+          10
+        ],
+        [
+          "tchedy",
+          10
+        ],
+        [
+          "tol",
+          8
+        ],
+        [
+          "pchedar",
+          7
+        ],
+        [
+          "polaiin",
+          7
+        ]
+      ]
+    },
+    "line_init": {
+      "count": 3310,
+      "mean_len": 5.205,
+      "starts_gallows_pct": 8.82,
+      "contains_gallows_pct": 42.02,
+      "starts_qo_pct": 14.8,
+      "ends_m_pct": 0.33,
+      "ends_g_pct": 0.03,
+      "ends_y_pct": 32.21,
+      "ends_n_pct": 21.39,
+      "ends_dy_pct": 12.42,
+      "top_5": [
+        [
+          "daiin",
+          155
+        ],
+        [
+          "y",
+          63
+        ],
+        [
+          "saiin",
+          54
+        ],
+        [
+          "dain",
+          47
+        ],
+        [
+          "dar",
+          36
+        ]
+      ]
+    },
+    "medial": {
+      "count": 26812,
+      "mean_len": 4.927,
+      "starts_gallows_pct": 6.35,
+      "contains_gallows_pct": 51.0,
+      "starts_qo_pct": 16.23,
+      "ends_m_pct": 0.95,
+      "ends_g_pct": 0.09,
+      "ends_y_pct": 42.23,
+      "ends_n_pct": 16.06,
+      "ends_dy_pct": 19.05,
+      "top_5": [
+        [
+          "daiin",
+          530
+        ],
+        [
+          "ol",
+          460
+        ],
+        [
+          "chedy",
+          454
+        ],
+        [
+          "aiin",
+          426
+        ],
+        [
+          "shedy",
+          397
+        ]
+      ]
+    },
+    "line_final": {
+      "count": 4045,
+      "mean_len": 4.708,
+      "starts_gallows_pct": 5.02,
+      "contains_gallows_pct": 40.91,
+      "starts_qo_pct": 8.23,
+      "ends_m_pct": 15.6,
+      "ends_g_pct": 2.22,
+      "ends_y_pct": 38.84,
+      "ends_n_pct": 15.2,
+      "ends_dy_pct": 15.95,
+      "top_5": [
+        [
+          "daiin",
+          128
+        ],
+        [
+          "dy",
+          87
+        ],
+        [
+          "am",
+          58
+        ],
+        [
+          "dam",
+          54
+        ],
+        [
+          "dal",
+          47
+        ]
+      ]
+    }
+  },
+  "adjacent_similarity": {
+    "total_adjacent_pairs": 30916,
+    "mean_adj_norm_edit_dist": 0.7694,
+    "mean_shuf_norm_edit_dist": 0.7859,
+    "z_score": -9.29,
+    "exact_repeat_pairs": 290,
+    "exact_repeat_rate_pct": 0.938,
+    "near_repeat_rate_pct": 6.634,
+    "shuf_near_repeat_rate_pct": 4.92,
+    "top_exact_repeats": [
+      [
+        "chol",
+        24
+      ],
+      [
+        "qokeedy",
+        18
+      ],
+      [
+        "qokedy",
+        16
+      ],
+      [
+        "qokeey",
+        12
+      ],
+      [
+        "daiin",
+        11
+      ],
+      [
+        "ol",
+        9
+      ],
+      [
+        "shedy",
+        9
+      ],
+      [
+        "chedy",
+        9
+      ],
+      [
+        "dy",
+        8
+      ],
+      [
+        "ar",
+        8
+      ],
+      [
+        "or",
+        8
+      ],
+      [
+        "chor",
+        7
+      ],
+      [
+        "shol",
+        6
+      ],
+      [
+        "okaiin",
+        6
+      ],
+      [
+        "okeey",
+        5
+      ]
+    ],
+    "sample_near_repeats": [
+      [
+        "daiin",
+        "okaiin",
+        "f1r",
+        0.33
+      ],
+      [
+        "okchoy",
+        "otchol",
+        "f1r",
+        0.33
+      ],
+      [
+        "kshy",
+        "kchy",
+        "f1r",
+        0.25
+      ],
+      [
+        "chol",
+        "chok",
+        "f1r",
+        0.25
+      ],
+      [
+        "choty",
+        "chotey",
+        "f1r",
+        0.17
+      ],
+      [
+        "char",
+        "cfhar",
+        "f1v",
+        0.2
+      ],
+      [
+        "chol",
+        "cthol",
+        "f1v",
+        0.2
+      ],
+      [
+        "chody",
+        "schody",
+        "f1v",
+        0.17
+      ],
+      [
+        "saiin",
+        "eaiin",
+        "f2r",
+        0.2
+      ],
+      [
+        "chor",
+        "cthor",
+        "f2r",
+        0.2
+      ],
+      [
+        "otaiin",
+        "odain",
+        "f2v",
+        0.33
+      ],
+      [
+        "kcho",
+        "kchy",
+        "f2v",
+        0.25
+      ],
+      [
+        "chol",
+        "chor",
+        "f2v",
+        0.25
+      ],
+      [
+        "chor",
+        "chol",
+        "f2v",
+        0.25
+      ],
+      [
+        "cheol",
+        "chol",
+        "f2v",
+        0.2
+      ],
+      [
+        "chol",
+        "cthol",
+        "f3r",
+        0.2
+      ],
+      [
+        "ycheor",
+        "chor",
+        "f3r",
+        0.33
+      ],
+      [
+        "ochor",
+        "qocheor",
+        "f3r",
+        0.29
+      ],
+      [
+        "chal",
+        "chag",
+        "f3r",
+        0.25
+      ],
+      [
+        "chag",
+        "cham",
+        "f3r",
+        0.25
+      ]
+    ]
+  },
+  "semantic_topic_test": {
+    "mi_word_folio_real_bits": 2.3159,
+    "mi_word_folio_null_bits": 1.9417,
+    "mi_excess_signal_bits": 0.3742,
+    "mi_currierB_only_real_bits": 1.6862,
+    "mi_currierB_only_null_bits": 1.3739,
+    "mi_currierB_excess_bits": 0.3123,
+    "section_distinctive_keywords": {
+      "A": [
+        [
+          -2.06,
+          "dair",
+          9,
+          102
+        ],
+        [
+          -5.05,
+          "dy",
+          10,
+          269
+        ],
+        [
+          -5.56,
+          "dar",
+          10,
+          313
+        ],
+        [
+          -6.27,
+          "ar",
+          13,
+          398
+        ],
+        [
+          -7.15,
+          "aiin",
+          12,
+          499
+        ],
+        [
+          -8.99,
+          "daiin",
+          11,
+          839
+        ]
+      ],
+      "B": [
+        [
+          11.12,
+          "qokain",
+          160,
+          119
+        ],
+        [
+          11.11,
+          "shedy",
+          219,
+          216
+        ],
+        [
+          11.1,
+          "qokedy",
+          159,
+          118
+        ],
+        [
+          10.86,
+          "qol",
+          104,
+          38
+        ],
+        [
+          8.56,
+          "qokeedy",
+          148,
+          159
+        ],
+        [
+          8.0,
+          "qokal",
+          103,
+          94
+        ],
+        [
+          7.19,
+          "ol",
+          223,
+          343
+        ],
+        [
+          5.56,
+          "olkain",
+          26,
+          8
+        ],
+        [
+          5.28,
+          "qotedy",
+          46,
+          43
+        ],
+        [
+          5.22,
+          "chedy",
+          184,
+          324
+        ]
+      ],
+      "C": [
+        [
+          3.53,
+          "otody",
+          12,
+          14
+        ],
+        [
+          2.84,
+          "okody",
+          8,
+          10
+        ],
+        [
+          1.92,
+          "aiir",
+          9,
+          20
+        ],
+        [
+          1.27,
+          "yteey",
+          8,
+          23
+        ],
+        [
+          -0.96,
+          "sar",
+          11,
+          70
+        ],
+        [
+          -1.17,
+          "odaiin",
+          8,
+          59
+        ],
+        [
+          -1.23,
+          "am",
+          11,
+          76
+        ],
+        [
+          -1.64,
+          "air",
+          9,
+          75
+        ],
+        [
+          -1.91,
+          "dair",
+          12,
+          99
+        ],
+        [
+          -1.97,
+          "oteedy",
+          11,
+          95
+        ]
+      ],
+      "H_A": [
+        [
+          11.8,
+          "chor",
+          150,
+          62
+        ],
+        [
+          10.93,
+          "chol",
+          219,
+          179
+        ],
+        [
+          10.57,
+          "daiin",
+          388,
+          462
+        ],
+        [
+          9.63,
+          "cthy",
+          89,
+          14
+        ],
+        [
+          9.48,
+          "sho",
+          92,
+          33
+        ],
+        [
+          8.03,
+          "chy",
+          109,
+          83
+        ],
+        [
+          7.4,
+          "shol",
+          102,
+          84
+        ],
+        [
+          7.02,
+          "shor",
+          62,
+          34
+        ],
+        [
+          7.0,
+          "cthol",
+          46,
+          10
+        ],
+        [
+          6.89,
+          "qotchy",
+          47,
+          15
+        ]
+      ],
+      "H_B": [
+        [
+          4.35,
+          "chdy",
+          52,
+          95
+        ],
+        [
+          4.28,
+          "kchdy",
+          13,
+          7
+        ],
+        [
+          3.66,
+          "ytedy",
+          13,
+          12
+        ],
+        [
+          2.7,
+          "okam",
+          13,
+          20
+        ],
+        [
+          2.52,
+          "cheky",
+          22,
+          45
+        ],
+        [
+          2.41,
+          "ykedy",
+          9,
+          13
+        ],
+        [
+          2.37,
+          "ykar",
+          13,
+          23
+        ],
+        [
+          2.19,
+          "shdy",
+          15,
+          30
+        ],
+        [
+          1.96,
+          "kar",
+          18,
+          41
+        ],
+        [
+          1.66,
+          "qokchdy",
+          15,
+          36
+        ]
+      ],
+      "P": [
+        [
+          5.6,
+          "okeol",
+          31,
+          33
+        ],
+        [
+          5.19,
+          "qokeol",
+          25,
+          25
+        ],
+        [
+          4.08,
+          "qokeody",
+          16,
+          17
+        ],
+        [
+          2.77,
+          "ckhey",
+          11,
+          17
+        ],
+        [
+          2.33,
+          "qokeor",
+          8,
+          13
+        ],
+        [
+          1.87,
+          "okol",
+          21,
+          57
+        ],
+        [
+          1.2,
+          "okor",
+          9,
+          26
+        ],
+        [
+          0.98,
+          "cheor",
+          21,
+          72
+        ],
+        [
+          0.96,
+          "qokol",
+          22,
+          76
+        ],
+        [
+          0.92,
+          "cheol",
+          37,
+          134
+        ]
+      ],
+      "S": [
+        [
+          6.57,
+          "al",
+          146,
+          117
+        ],
+        [
+          6.5,
+          "qokeey",
+          165,
+          142
+        ],
+        [
+          5.59,
+          "lkaiin",
+          39,
+          9
+        ],
+        [
+          5.33,
+          "lkeey",
+          34,
+          5
+        ],
+        [
+          4.98,
+          "okeey",
+          99,
+          86
+        ],
+        [
+          4.9,
+          "lkeedy",
+          30,
+          7
+        ],
+        [
+          4.77,
+          "lkain",
+          28,
+          6
+        ],
+        [
+          4.63,
+          "qokchedy",
+          30,
+          10
+        ],
+        [
+          4.49,
+          "raiin",
+          41,
+          23
+        ],
+        [
+          3.93,
+          "otaiin",
+          79,
+          76
+        ]
+      ],
+      "T": [
+        [
+          1.46,
+          "ykaiin",
+          12,
+          34
+        ],
+        [
+          1.31,
+          "ytaiin",
+          10,
+          29
+        ],
+        [
+          0.77,
+          "ykar",
+          8,
+          28
+        ],
+        [
+          0.44,
+          "shdy",
+          9,
+          36
+        ],
+        [
+          0.29,
+          "aiiin",
+          9,
+          38
+        ],
+        [
+          -0.14,
+          "otam",
+          8,
+          40
+        ],
+        [
+          -0.34,
+          "qokchdy",
+          8,
+          43
+        ],
+        [
+          -0.46,
+          "shody",
+          8,
+          45
+        ],
+        [
+          -0.54,
+          "shckhy",
+          9,
+          51
+        ],
+        [
+          -1.06,
+          "qokar",
+          24,
+          135
+        ]
+      ],
+      "Z": [
+        [
+          4.22,
+          "oteos",
+          13,
+          13
+        ],
+        [
+          3.4,
+          "oteody",
+          15,
+          26
+        ],
+        [
+          2.7,
+          "otaly",
+          8,
+          13
+        ],
+        [
+          0.86,
+          "otey",
+          12,
+          48
+        ],
+        [
+          -0.62,
+          "oteey",
+          21,
+          124
+        ],
+        [
+          -1.29,
+          "air",
+          9,
+          75
+        ],
+        [
+          -1.41,
+          "am",
+          9,
+          78
+        ],
+        [
+          -2.19,
+          "otar",
+          15,
+          139
+        ],
+        [
+          -2.61,
+          "otaiin",
+          13,
+          142
+        ],
+        [
+          -3.04,
+          "al",
+          25,
+          238
+        ]
+      ]
+    },
+    "label_counts": {
+      "H": 31,
+      "C": 220,
+      "T": 62,
+      "A": 150,
+      "Z": 350,
+      "B": 127,
+      "P": 250
+    },
+    "label_unique_types": {
+      "H": 20,
+      "C": 194,
+      "T": 37,
+      "A": 142,
+      "Z": 282,
+      "B": 114,
+      "P": 234
+    },
+    "pharma_labels_len4_count": 218,
+    "pharma_labels_in_herbal_count": 64,
+    "pharma_labels_in_recipes_count": 68,
+    "pharma_labels_in_both_herbal_and_recipes_count": 50,
+    "top_pharma_labels_shared_herbal_recipes": [
+      "chol",
+      "chor",
+      "okaiin",
+      "shol",
+      "okain",
+      "otar",
+      "otal",
+      "okar",
+      "char",
+      "chody",
+      "cheody",
+      "sheol",
+      "cheor",
+      "otol",
+      "okol",
+      "choky",
+      "okam",
+      "chos",
+      "otor",
+      "olaiin"
+    ],
+    "rare_pharma_label_cross_refs_word_P_H_S_B": [
+      [
+        "opchy",
+        1,
+        7,
+        6,
+        0
+      ],
+      [
+        "dary",
+        1,
+        8,
+        4,
+        3
+      ],
+      [
+        "arody",
+        1,
+        1,
+        7,
+        0
+      ],
+      [
+        "ytal",
+        1,
+        5,
+        3,
+        1
+      ],
+      [
+        "otaly",
+        2,
+        1,
+        5,
+        3
+      ],
+      [
+        "sary",
+        1,
+        5,
+        0,
+        0
+      ],
+      [
+        "oram",
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        "orar",
+        1,
+        0,
+        5,
+        0
+      ],
+      [
+        "otoldy",
+        4,
+        5,
+        0,
+        1
+      ],
+      [
+        "olky",
+        1,
+        4,
+        1,
+        12
+      ],
+      [
+        "oldar",
+        1,
+        5,
+        0,
+        0
+      ],
+      [
+        "okary",
+        1,
+        3,
+        2,
+        0
+      ],
+      [
+        "ykchdy",
+        1,
+        3,
+        1,
+        0
+      ],
+      [
+        "orol",
+        1,
+        2,
+        2,
+        6
+      ],
+      [
+        "dchdy",
+        1,
+        4,
+        0,
+        3
+      ],
+      [
+        "arol",
+        1,
+        1,
+        3,
+        3
+      ],
+      [
+        "odor",
+        1,
+        3,
+        1,
+        0
+      ],
+      [
+        "cheocthy",
+        1,
+        2,
+        2,
+        0
+      ],
+      [
+        "otchar",
+        1,
+        3,
+        1,
+        1
+      ],
+      [
+        "osain",
+        1,
+        2,
+        1,
+        0
+      ]
+    ],
+    "zodiac_labels_len4_count": 258,
+    "zodiac_labels_in_recipes_count": 93,
+    "top_zodiac_labels_in_recipes": [
+      "daiin",
+      "okeey",
+      "okaiin",
+      "otaiin",
+      "otar",
+      "oteey",
+      "otal",
+      "otedy",
+      "okal",
+      "oteedy",
+      "otain",
+      "okeedy",
+      "chdy",
+      "char",
+      "okedy"
+    ]
+  },
+  "currier_ab_analysis": {
+    "currier_A": {
+      "tokens": 11594,
+      "starts_qo_pct": 9.42,
+      "ends_edy_pct": 0.2,
+      "ends_dy_pct": 6.63,
+      "ends_ol_pct": 14.0,
+      "ends_aiin_pct": 11.15,
+      "contains_ch_pct": 32.43,
+      "contains_sh_pct": 11.67,
+      "daiin_pct": 4.31,
+      "chedy_pct": 0.01,
+      "shedy_pct": 0.02
+    },
+    "currier_B": {
+      "tokens": 24057,
+      "starts_qo_pct": 17.07,
+      "ends_edy_pct": 16.96,
+      "ends_dy_pct": 23.56,
+      "ends_ol_pct": 6.99,
+      "ends_aiin_pct": 9.93,
+      "contains_ch_pct": 25.65,
+      "contains_sh_pct": 11.96,
+      "daiin_pct": 1.3,
+      "chedy_pct": 2.07,
+      "shedy_pct": 1.77
+    },
+    "single_feature_edy_classifier_acc_pct": 100.0,
+    "classified_folios": 197,
+    "hands_profile": {
+      "1": {
+        "tokens": 11023,
+        "starts_qo_pct": 9.02,
+        "ends_edy_pct": 0.15,
+        "ends_dy_pct": 6.62,
+        "ends_ol_pct": 14.31,
+        "ends_aiin_pct": 11.25,
+        "contains_ch_pct": 32.66,
+        "contains_sh_pct": 11.6,
+        "daiin_pct": 4.47,
+        "chedy_pct": 0.01,
+        "shedy_pct": 0.01
+      },
+      "2": {
+        "tokens": 11169,
+        "starts_qo_pct": 18.7,
+        "ends_edy_pct": 20.23,
+        "ends_dy_pct": 27.1,
+        "ends_ol_pct": 8.55,
+        "ends_aiin_pct": 8.4,
+        "contains_ch_pct": 22.55,
+        "contains_sh_pct": 13.82,
+        "daiin_pct": 1.47,
+        "chedy_pct": 2.48,
+        "shedy_pct": 2.62
+      },
+      "3": {
+        "tokens": 11766,
+        "starts_qo_pct": 16.12,
+        "ends_edy_pct": 13.34,
+        "ends_dy_pct": 18.86,
+        "ends_ol_pct": 5.63,
+        "ends_aiin_pct": 11.69,
+        "contains_ch_pct": 27.87,
+        "contains_sh_pct": 10.44,
+        "daiin_pct": 1.13,
+        "chedy_pct": 1.67,
+        "shedy_pct": 1.03
+      },
+      "4": {
+        "tokens": 3622,
+        "starts_qo_pct": 2.32,
+        "ends_edy_pct": 3.56,
+        "ends_dy_pct": 12.92,
+        "ends_ol_pct": 6.1,
+        "ends_aiin_pct": 7.21,
+        "contains_ch_pct": 24.08,
+        "contains_sh_pct": 7.76,
+        "daiin_pct": 1.02,
+        "chedy_pct": 0.25,
+        "shedy_pct": 0.19
+      },
+      "5": {
+        "tokens": 925,
+        "starts_qo_pct": 11.03,
+        "ends_edy_pct": 15.57,
+        "ends_dy_pct": 30.05,
+        "ends_ol_pct": 6.05,
+        "ends_aiin_pct": 5.73,
+        "contains_ch_pct": 26.49,
+        "contains_sh_pct": 14.38,
+        "daiin_pct": 1.84,
+        "chedy_pct": 1.51,
+        "shedy_pct": 1.19
+      }
+    }
+  }
+}

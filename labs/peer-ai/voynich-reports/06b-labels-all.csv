@@ -1,0 +1,1030 @@
+page,locus,locator,subtype,section,raw_text,tokens,n_tokens
+f100r,1,@,Lf,P,chosaroshol,chosaroshol,1
+f100r,2,@,Lf,P,sochorcfhy,sochorcfhy,1
+f100r,3,@,Lf,P,otear,otear,1
+f100r,4,@,Lf,P,chofa[r:n]y,chofary,1
+f100r,5,@,Lf,P,"sar,char<->daiindy",sar char   daiindy,3
+f100r,6,@,Lf,P,o[r:s]aro,oraro,1
+f100r,7,@,Lf,P,chalsain,chalsain,1
+f100r,8,@,Lf,P,soity,soity,1
+f100r,9,@,Lf,P,sosam,sosam,1
+f100r,10,@,Lf,P,dakocth,dakocth,1
+f100r,11,@,Lf,P,sofam,sofam,1
+f100r,16,@,Lf,P,okeeos,okeeos,1
+f100r,17,@,Lf,P,shockhey,shockhey,1
+f100r,18,@,Lf,P,orol,orol,1
+f100r,19,@,Lf,P,olcheom,olcheom,1
+f100r,20,@,Lf,P,oteol,oteol,1
+f100r,21,@,Lf,P,okols,okols,1
+f100v,1,@,Lf,P,tolchd,tolchd,1
+f100v,2,@,Lf,P,chols,chols,1
+f100v,3,@,Lf,P,opchor,opchor,1
+f100v,4,@,Lf,P,solsy,solsy,1
+f100v,5,@,Lf,P,soleesos,soleesos,1
+f100v,6,@,Lf,P,ykchochdy,ykchochdy,1
+f100v,7,@,Lf,P,ykchdy,ykchdy,1
+f100v,8,@,Lf,P,dchdy,dchdy,1
+f100v,9,@,Lf,P,dalsy,dalsy,1
+f100v,10,@,Lf,P,okcheor,okcheor,1
+f100v,11,@,Lf,P,ytchol,ytchol,1
+f100v,12,@,Lf,P,dykchal,dykchal,1
+f100v,13,@,Lf,P,chos.ctharal,chos ctharal,2
+f101v,1,@,Lf,P,[s:r]airaly,sairaly,1
+f101v,2,@,Lf,P,otaldy,otaldy,1
+f101v,3,@,Lf,P,otol,otol,1
+f101v,4,@,Lf,P,ytal,ytal,1
+f101v,5,@,Lf,P,dokor,dokor,1
+f101v,6,@,Lf,P,orar,orar,1
+f101v,7,@,Lf,P,otarar,otarar,1
+f101v,8,@,Lf,P,ot[o:a]ly,otoly,1
+f101v,9,@,Lf,P,soraly,soraly,1
+f101v,10,@,Lf,P,okol,okol,1
+f101v,11,@,Lf,P,arom,arom,1
+f101v,12,@,Lf,P,oraram,oraram,1
+f101v,13,@,Lf,P,oraeep,oraeep,1
+f101v,14,@,Lf,P,dytolg,dytolg,1
+f101v,15,@,Lf,P,olkor,olkor,1
+f101v,16,@,Lf,P,dolary,dolary,1
+f101v,17,@,Lf,P,odor,odor,1
+f101v,18,@,Lf,P,olaran,olaran,1
+f102r1,1,@,Lc,P,daarod,daarod,1
+f102r1,2,@,Lf,P,otodeeodor,otodeeodor,1
+f102r1,7,@,Lc,P,okolaly,okolaly,1
+f102r1,12,@,Lc,P,ddardsh,ddardsh,1
+f102r2,1,@,Lc,P,kodaiig,kodaiig,1
+f102r2,7,@,Lc,P,ok[?:o]rolda,okrolda,1
+f102r2,13,@,Lc,P,loeekadag,loeekadag,1
+f102r2,14,+,Lc,P,oshea??l,osheal,1
+f102r2,15,+,Lc,P,so???dch,sodch,1
+f102r2,21,@,Lf,P,koldarod,koldarod,1
+f102r2,22,@,Lf,P,odalydary,odalydary,1
+f102v1,1,@,Lc,P,keoraiiin,keoraiiin,1
+f102v1,2,@,Lf,P,okeody,okeody,1
+f102v1,3,@,Lf,P,okeody,okeody,1
+f102v1,4,@,Lf,P,daiisaly,daiisaly,1
+f102v1,5,@,Lf,P,ypary,ypary,1
+f102v1,6,@,Lf,P,opchyt{cy},opchytcy,1
+f102v1,15,@,Lc,P,d?indy,dindy,1
+f102v1,16,@,Lf,P,ypcholdy,ypcholdy,1
+f102v1,17,@,Lf,P,loralody,loralody,1
+f102v1,18,@,Lf,P,opchdard,opchdard,1
+f102v2,1,@,Lc,P,porshols,porshols,1
+f102v2,2,+,Lc,P,soaimy,soaimy,1
+f102v2,3,@,Lf,P,oror,oror,1
+f102v2,4,@,Lf,P,chor,chor,1
+f102v2,5,@,Lf,P,sachy,sachy,1
+f102v2,6,@,Lf,P,okeo[s:r],okeos,1
+f102v2,7,@,Lf,P,okol,okol,1
+f102v2,8,@,Lf,P,otory,otory,1
+f102v2,9,@,Lf,P,ok?,ok,1
+f102v2,10,@,Lf,P,okody,okody,1
+f102v2,11,@,Lf,P,cheor,cheor,1
+f102v2,12,@,Lf,P,okoroeey,okoroeey,1
+f102v2,13,@,Lf,P,opchy,opchy,1
+f102v2,14,@,Lf,P,sarol,sarol,1
+f102v2,15,@,Lf,P,olrodar,olrodar,1
+f102v2,16,@,Lf,P,to[d:?]?,tod,1
+f102v2,24,@,Lc,P,okolky,okolky,1
+f102v2,25,@,Lf,P,osain,osain,1
+f102v2,26,@,Lf,P,aiky,aiky,1
+f102v2,27,@,Lf,P,okeeoraiin,okeeoraiin,1
+f102v2,28,@,Lf,P,okockhy,okockhy,1
+f102v2,29,@,Lf,P,os,os,1
+f116v,1,@,Lx,T,oror.sheey,oror sheey,2
+f11v,5,*,L0,H,dd,dd,1
+f17r,13,@,Lx,H,oteeeon.oiil,oteeeon oiil,2
+f2r,14,@,Lp,H,ytoail,ytoail,1
+f2r,15,@,L0,H,ios.an.on,ios an on,3
+f41v,1,@,Lp,H,keer[e:o]dal,keeredal,1
+f49v,1,@,L0,H,f,f,1
+f49v,3,*,L0,H,o,o,1
+f49v,5,*,L0,H,r,r,1
+f49v,7,*,L0,H,y,y,1
+f49v,9,*,L0,H,e,e,1
+f49v,11,*,L0,H,@140;,Q,1
+f49v,13,*,L0,H,k,k,1
+f49v,15,*,L0,H,s,s,1
+f49v,17,*,L0,H,p,p,1
+f49v,19,*,L0,H,o,o,1
+f49v,21,*,L0,H,@192;,W,1
+f49v,23,*,L0,H,y,y,1
+f49v,25,*,L0,H,e,e,1
+f49v,27,*,L0,H,@140;,Q,1
+f49v,29,*,L0,H,@164;,W,1
+f49v,31,*,L0,H,p,p,1
+f49v,33,*,L0,H,o,o,1
+f49v,35,*,L0,H,@192;,W,1
+f49v,37,*,L0,H,y,y,1
+f49v,39,*,L0,H,e,e,1
+f49v,41,*,L0,H,@140;,Q,1
+f49v,43,*,L0,H,d,d,1
+f49v,45,*,L0,H,y,y,1
+f49v,47,*,L0,H,e,e,1
+f49v,49,*,L0,H,k,k,1
+f49v,51,*,L0,H,y,y,1
+f57v,1,@,L0,C,dairal,dairal,1
+f57v,6,@,L0,C,otodara[g:m],otodarag,1
+f57v,7,@,L0,C,oparairdly,oparairdly,1
+f57v,8,@,L0,C,olkeedal,olkeedal,1
+f57v,9,@,L0,C,otardaly,otardaly,1
+f65r,1,@,Lp,H,"otaim,dam.alam",otaim dam alam,3
+f66r,1,@,L0,T,rary,rary,1
+f66r,2,+,L0,T,[r:s]als,rals,1
+f66r,3,+,L0,T,qo[r:n],qor,1
+f66r,4,+,L0,T,dary,dary,1
+f66r,5,+,L0,T,ykeol,ykeol,1
+f66r,6,+,L0,T,saly,saly,1
+f66r,7,+,L0,T,salf,salf,1
+f66r,8,+,L0,T,fary,fary,1
+f66r,9,+,L0,T,qotesy,qotesy,1
+f66r,10,+,L0,T,ykaly,ykaly,1
+f66r,11,+,L0,T,doly,doly,1
+f66r,12,+,L0,T,saiin,saiin,1
+f66r,13,+,L0,T,qokal,qokal,1
+f66r,14,+,L0,T,qolsa,qolsa,1
+f66r,15,+,L0,T,raral,raral,1
+f66r,16,@,L0,T,y,y,1
+f66r,17,+,L0,T,o,o,1
+f66r,18,+,L0,T,s,s,1
+f66r,19,+,L0,T,sh,sh,1
+f66r,20,+,L0,T,y,y,1
+f66r,21,+,L0,T,d,d,1
+f66r,22,+,L0,T,o,o,1
+f66r,23,+,L0,T,f,f,1
+f66r,24,+,L0,T,@169;,W,1
+f66r,25,+,L0,T,x,x,1
+f66r,26,+,L0,T,air,air,1
+f66r,27,+,L0,T,d,d,1
+f66r,28,+,L0,T,sh,sh,1
+f66r,29,+,L0,T,y,y,1
+f66r,30,+,L0,T,f,f,1
+f66r,31,+,L0,T,f,f,1
+f66r,32,+,L0,T,y,y,1
+f66r,33,+,L0,T,o,o,1
+f66r,34,+,L0,T,d,d,1
+f66r,35,+,L0,T,s,s,1
+f66r,36,+,L0,T,f,f,1
+f66r,37,+,L0,T,c,c,1
+f66r,38,+,L0,T,@172;,W,1
+f66r,39,+,L0,T,x,x,1
+f66r,40,+,L0,T,t,t,1
+f66r,41,+,L0,T,o,o,1
+f66r,42,+,L0,T,@195;,W,1
+f66r,43,+,L0,T,l,l,1
+f66r,44,+,L0,T,r,r,1
+f66r,45,+,L0,T,t,t,1
+f66r,46,+,L0,T,o,o,1
+f66r,47,+,L0,T,x,x,1
+f66r,48,+,L0,T,p,p,1
+f66r,49,+,L0,T,d,d,1
+f66r,82,@,Lx,T,"otcheo,daiin.chty.ykees,cheg",otcheo daiin chty ykees cheg,5
+f67r2,1,@,L0,A,ykshy.s.aram,ykshy s aram,3
+f67r2,2,&,L0,A,ykecho.ols.eesydy,ykecho ols eesydy,3
+f67r2,3,&,L0,A,[{c'}:@164;]ey.shs.okar,c'ey shs okar,3
+f67r2,4,&,L0,A,shekchy.sykos,shekchy sykos,2
+f67r2,5,&,L0,A,ykeody.okchy,ykeody okchy,2
+f67r2,6,&,L0,A,dchetay,dchetay,1
+f67r2,7,&,L0,A,ykchy.kchey.ykchys,ykchy kchey ykchys,3
+f67r2,8,&,L0,A,chkchdar,chkchdar,1
+f67r2,9,&,L0,A,ykar.ykaly,ykar ykaly,2
+f67r2,10,&,L0,A,"lkshy,kchy.okar",lkshy kchy okar,3
+f67r2,11,&,L0,A,chky.chykchs.chy,chky chykchs chy,3
+f67r2,12,&,L0,A,ykees.ykchos,ykees ykchos,2
+f67r2,15,+,L0,A,dolchsody,dolchsody,1
+f67r2,22,+,L0,A,okal,okal,1
+f67r2,28,+,L0,A,okain.a[m:g],okain am,2
+f67r2,31,+,L0,A,opcholdy,opcholdy,1
+f67r2,34,+,L0,A,ofar.oeoldan,ofar oeoldan,2
+f67r2,37,+,L0,A,ytoaiin,ytoaiin,1
+f67r2,47,+,L0,A,yfain,yfain,1
+f67r2,52,@,Ls,A,qotoear,qotoear,1
+f67r2,53,&,Ls,A,dchdar,dchdar,1
+f67r2,54,&,Ls,A,"y,saldal",y saldal,2
+f67r2,55,&,Ls,A,ytodal,ytodal,1
+f67r2,56,&,Ls,A,tol.daiin,tol daiin,2
+f67r2,57,&,Ls,A,"otar,dy",otar dy,2
+f67r2,58,&,Ls,A,"cho.dal,g",cho dal g,3
+f67r2,59,&,Ls,A,ytchodly,ytchodly,1
+f67r2,60,&,Ls,A,octhys,octhys,1
+f67r2,61,&,Ls,A,ytokar,ytokar,1
+f67r2,62,&,Ls,A,otolor,otolor,1
+f67r2,63,&,Ls,A,okodar,okodar,1
+f67r2,64,@,L0,A,s.air,s air,2
+f67r2,65,&,L0,A,soe[a:o]r,soear,1
+f67r2,66,&,L0,A,cpheey,cpheey,1
+f67r2,67,&,L0,A,okodar,okodar,1
+f67r2,68,&,L0,A,oepchod,oepchod,1
+f67r2,69,&,L0,A,s.a{cthh}y,s acthhy,2
+f67r2,70,&,L0,A,osar,osar,1
+f67r2,71,&,L0,A,oran,oran,1
+f67v1,1,@,L0,A,damamm,damamm,1
+f67v1,2,&,L0,A,dairkal,dairkal,1
+f67v1,3,&,L0,A,okal.ary,okal ary,2
+f67v1,4,&,L0,A,dar.echkalal,dar echkalal,2
+f67v1,5,&,L0,A,okol.aldy,okol aldy,2
+f67v1,6,&,L0,A,dchesykchy,dchesykchy,1
+f67v1,7,&,L0,A,ykeodar,ykeodar,1
+f67v1,8,&,L0,A,deeeoskol,deeeoskol,1
+f67v1,9,&,L0,A,ockhosam,ockhosam,1
+f67v1,10,&,L0,A,kochardy,kochardy,1
+f67v1,11,&,L0,A,ochodare,ochodare,1
+f67v1,12,&,L0,A,"ols,aiiny",ols aiiny,2
+f67v2,1,@,La,C,otchdy,otchdy,1
+f67v2,2,@,La,C,otararain,otararain,1
+f67v2,19,@,La,C,soaiin.dalam,soaiin dalam,2
+f67v2,20,+,La,C,sary.okora[l:n],sary okoral,2
+f67v2,21,@,La,C,oko???,oko,1
+f67v2,22,@,La,C,"okchos,am",okchos am,2
+f68r1,8,@,Ls,A,okodaly,okodaly,1
+f68r1,9,@,Ls,A,odchecthy,odchecthy,1
+f68r1,10,@,Ls,A,otcheody,otcheody,1
+f68r1,11,@,Ls,A,okoaly,okoaly,1
+f68r1,12,@,Ls,A,chocfhy,chocfhy,1
+f68r1,13,@,Ls,A,octhey,octhey,1
+f68r1,14,@,Ls,A,otshey,otshey,1
+f68r1,15,@,Ls,A,otydy,otydy,1
+f68r1,16,@,Ls,A,okear,okear,1
+f68r1,17,@,Ls,A,cphocthy,cphocthy,1
+f68r1,18,@,Ls,A,ytchody,ytchody,1
+f68r1,19,@,Ls,A,otys,otys,1
+f68r1,20,@,Ls,A,olor,olor,1
+f68r1,21,@,Ls,A,ockhy,ockhy,1
+f68r1,22,@,Ls,A,ofcheor,ofcheor,1
+f68r1,23,@,Ls,A,otchdy,otchdy,1
+f68r1,24,@,Ls,A,otykchs,otykchs,1
+f68r1,25,@,Ls,A,otol,otol,1
+f68r1,26,@,Ls,A,otor,otor,1
+f68r1,27,@,Ls,A,oiinar,oiinar,1
+f68r1,28,@,Ls,A,okoldy,okoldy,1
+f68r1,29,@,Ls,A,ykchdy,ykchdy,1
+f68r1,30,@,Ls,A,@167;oeeod{c@196;h}y,Woeeodc196;hy,1
+f68r1,31,@,Ls,A,ocphy,ocphy,1
+f68r1,32,@,Ls,A,okeeodal,okeeodal,1
+f68r1,33,@,Ls,A,okshor,okshor,1
+f68r1,34,@,Ls,A,osdaiin,osdaiin,1
+f68r1,35,@,Ls,A,otochedy,otochedy,1
+f68r1,36,@,Ls,A,dolchedy,dolchedy,1
+f68r2,7,@,Ls,A,o@167;olch{c@133;h}y,oWolchc133;hy,1
+f68r2,8,@,Ls,A,cheorol,cheorol,1
+f68r2,9,@,Ls,A,odaiin,odaiin,1
+f68r2,10,@,Ls,A,ochory,ochory,1
+f68r2,11,@,Ls,A,shdar,shdar,1
+f68r2,12,@,Ls,A,dchol,dchol,1
+f68r2,13,@,Ls,A,todaraiily,todaraiily,1
+f68r2,14,@,Ls,A,olcheesey,olcheesey,1
+f68r2,15,@,Ls,A,okchor,okchor,1
+f68r2,16,@,Ls,A,oteool,oteool,1
+f68r2,17,@,Ls,A,oydchy,oydchy,1
+f68r2,18,@,Ls,A,okeeeody,okeeeody,1
+f68r2,19,@,Ls,A,cholar,cholar,1
+f68r2,20,@,Ls,A,dcheoldy,dcheoldy,1
+f68r2,21,@,Ls,A,oteeear,oteeear,1
+f68r2,22,@,Ls,A,otoeeo,otoeeo,1
+f68r2,23,@,Ls,A,ofcheody,ofcheody,1
+f68r2,24,@,Ls,A,otcheodar,otcheodar,1
+f68r2,25,@,Ls,A,odair.chol,odair chol,2
+f68r2,26,@,Ls,A,opocphor,opocphor,1
+f68r2,27,@,Ls,A,otoshol,otoshol,1
+f68r2,28,@,Ls,A,chodar,chodar,1
+f68r2,29,@,Ls,A,sheey,sheey,1
+f68r2,30,@,Ls,A,ok[eeee:eech]or,okeeeeor,1
+f68r3,10,@,Ls,A,"dchol,day",dchol day,2
+f68r3,11,@,Ls,A,doaro,doaro,1
+f68r3,12,@,La,A,oalcheol,oalcheol,1
+f68r3,13,@,Ls,A,okos,okos,1
+f68r3,14,=,Ls,A,otary,otary,1
+f68r3,15,@,Ls,A,chky.oky,chky oky,2
+f68r3,16,+,Ls,A,e.cphy,e cphy,2
+f68r3,17,+,Ls,A,okolchy,okolchy,1
+f68r3,18,@,Ls,A,o.cthyd,o cthyd,2
+f68r3,19,+,Ls,A,otydg,otydg,1
+f68r3,20,=,Ls,A,darall,darall,1
+f68r3,21,*,Ls,A,okchody,okchody,1
+f68v3,15,@,L0,C,otodol,otodol,1
+f68v3,16,=,L0,C,opcholdg,opcholdg,1
+f69r,5,@,L0,C,oteos.ch[o:?]p.otaike,oteos chop otaike,3
+f69r,6,&,L0,C,ar.odair.chtaly,ar odair chtaly,3
+f69r,7,&,L0,C,oto.dar.archol,oto dar archol,3
+f69r,8,&,L0,C,"okeey.chey,dy",okeey chey dy,3
+f69r,9,&,L0,C,"dcho,char,ar",dcho char ar,3
+f69r,10,&,L0,C,ytal.air.al,ytal air al,3
+f69r,11,&,L0,C,shy.chtairy,shy chtairy,2
+f69r,12,&,L0,C,yt.oetear,yt oetear,2
+f69r,13,&,L0,C,ytey.cholam,ytey cholam,2
+f69r,14,&,L0,C,dair.ar.yteey.chdy,dair ar yteey chdy,4
+f69r,15,&,L0,C,"okair.os,air",okair os air,3
+f69r,16,&,L0,C,chytos.[o:a]ly,chytos oly,2
+f69r,17,&,L0,C,chetar.araly,chetar araly,2
+f69r,18,&,L0,C,"dair,alody",dair alody,2
+f69r,19,&,L0,C,"dal,daiin.otalam",dal daiin otalam,3
+f69r,20,&,L0,C,ytcheodytor,ytcheodytor,1
+f69r,44,@,L0,C,y,y,1
+f69r,45,@,L0,C,d,d,1
+f69r,46,@,L0,C,o,o,1
+f69r,47,@,L0,C,l,l,1
+f69r,48,@,L0,C,s,s,1
+f69r,49,@,L0,C,e[d:g],ed,1
+f70v1,2,@,Lz,Z,otalchy.tar.am.dy,otalchy tar am dy,4
+f70v1,3,&,Lz,Z,opchey.sal,opchey sal,2
+f70v1,4,&,Lz,Z,otakaizan,otakaizan,1
+f70v1,5,&,Lz,Z,okalal,okalal,1
+f70v1,6,&,Lz,Z,otaly,otaly,1
+f70v1,7,&,Lz,Z,oalcheg,oalcheg,1
+f70v1,8,&,Lz,Z,otchodals,otchodals,1
+f70v1,9,&,Lz,Z,okolshy,okolshy,1
+f70v1,10,&,Lz,Z,otshshdy,otshshdy,1
+f70v1,11,&,Lz,Z,otal.ypsharal,otal ypsharal,2
+f70v1,13,@,Lz,Z,okoly,okoly,1
+f70v1,14,&,Lz,Z,otalaiin,otalaiin,1
+f70v1,15,&,Lz,Z,oteo.alals.araly,oteo alals araly,3
+f70v1,16,&,Lz,Z,oteoeey.otal.okealar,oteoeey otal okealar,3
+f70v1,17,&,Lz,Z,otear.araydy,otear araydy,2
+f70v2,2,@,Lz,Z,otalalg,otalalg,1
+f70v2,3,&,Lz,Z,ykary,ykary,1
+f70v2,4,&,Lz,Z,otar?,otar,1
+f70v2,5,&,Lz,Z,oty,oty,1
+f70v2,6,&,Lz,Z,oky.ody,oky ody,2
+f70v2,7,&,Lz,Z,oty.ar,oty ar,2
+f70v2,8,&,Lz,Z,okala,okala,1
+f70v2,9,&,Lz,Z,otody,otody,1
+f70v2,10,&,Lz,Z,otald,otald,1
+f70v2,11,&,Lz,Z,otaldar,otaldar,1
+f70v2,12,&,Lz,Z,okody,okody,1
+f70v2,13,&,Lz,Z,opysam,opysam,1
+f70v2,14,&,Lz,Z,ch{ckhh}y,chckhhy,1
+f70v2,15,&,Lz,Z,otaly,otaly,1
+f70v2,16,&,Lz,Z,otal.arar,otal arar,2
+f70v2,17,&,Lz,Z,otaldy,otaldy,1
+f70v2,18,&,Lz,Z,okeoly,okeoly,1
+f70v2,19,&,Lz,Z,okydy,okydy,1
+f70v2,20,&,Lz,Z,okee[s:r],okees,1
+f70v2,22,@,Lz,Z,otar.am,otar am,2
+f70v2,23,&,Lz,Z,"otar,al",otar al,2
+f70v2,24,&,Lz,Z,otalar,otalar,1
+f70v2,25,&,Lz,Z,otalam,otalam,1
+f70v2,26,&,Lz,Z,dolaram,dolaram,1
+f70v2,27,&,Lz,Z,okaram,okaram,1
+f70v2,28,&,Lz,Z,oteosal,oteosal,1
+f70v2,29,&,Lz,Z,salols,salols,1
+f70v2,30,&,Lz,Z,okaldal,okaldal,1
+f70v2,31,&,Lz,Z,ykolaiin,ykolaiin,1
+f70v2,33,@,Lz,Z,otolal,otolal,1
+f71r,2,@,Lz,Z,oteos.arar,oteos arar,2
+f71r,3,&,Lz,Z,okldam,okldam,1
+f71r,4,&,Lz,Z,oteoaldy,oteoaldy,1
+f71r,5,&,Lz,Z,oteolar,oteolar,1
+f71r,6,&,Lz,Z,okeoaly,okeoaly,1
+f71r,7,&,Lz,Z,otaleky,otaleky,1
+f71r,8,&,Lz,Z,otalsar,otalsar,1
+f71r,9,&,Lz,Z,cheary,cheary,1
+f71r,10,&,Lz,Z,oteotey.rary,oteotey rary,2
+f71r,11,&,Lz,Z,otalaly,otalaly,1
+f71r,13,@,Lz,Z,otolchdy,otolchdy,1
+f71r,14,&,Lz,Z,otoloaram,otoloaram,1
+f71r,15,&,Lz,Z,oteeol,oteeol,1
+f71r,16,&,Lz,Z,otolchd,otolchd,1
+f71r,17,&,Lz,Z,otaldar,otaldar,1
+f71v,2,@,Lz,Z,char.arom,char arom,2
+f71v,3,&,Lz,Z,chfaly,chfaly,1
+f71v,4,&,Lz,Z,okolar,okolar,1
+f71v,5,&,Lz,Z,otchody,otchody,1
+f71v,6,&,Lz,Z,alcphy,alcphy,1
+f71v,7,&,Lz,Z,otaiin,otaiin,1
+f71v,8,&,Lz,Z,okaraiin,okaraiin,1
+f71v,9,&,Lz,Z,"otar.ar,aly",otar ar aly,3
+f71v,10,&,Lz,Z,opalar.am.dan,opalar am dan,3
+f71v,11,&,Lz,Z,opalor.ar,opalor ar,2
+f71v,13,@,Lz,Z,ofa{if}om,ofaifom,1
+f71v,14,&,Lz,Z,otalody,otalody,1
+f71v,15,&,Lz,Z,otalaiin,otalaiin,1
+f71v,16,&,Lz,Z,otar.sh[a:o]r,otar shar,2
+f71v,17,&,Lz,Z,sholshdy,sholshdy,1
+f72r1,2,@,Lz,Z,oshod[a:o]dy,oshodady,1
+f72r1,3,&,Lz,Z,chdaiirdainy,chdaiirdainy,1
+f72r1,4,&,Lz,Z,"oaiin,ar,ary",oaiin ar ary,3
+f72r1,5,&,Lz,Z,okalam,okalam,1
+f72r1,6,&,Lz,Z,ytalshdy,ytalshdy,1
+f72r1,7,&,Lz,Z,char.alif,char alif,2
+f72r1,8,&,Lz,Z,otaraldy,otaraldy,1
+f72r1,9,&,Lz,Z,otaiin.otain,otaiin otain,2
+f72r1,10,&,Lz,Z,"otalef,ys.ainam",otalef ys ainam,3
+f72r1,11,&,Lz,Z,"ochol,sharam",ochol sharam,2
+f72r1,13,@,Lz,Z,ofaralar,ofaralar,1
+f72r1,14,&,Lz,Z,otchoshy,otchoshy,1
+f72r1,15,&,Lz,Z,otchdal,otchdal,1
+f72r1,16,&,Lz,Z,okeey.ary,okeey ary,2
+f72r1,17,&,Lz,Z,otainy,otainy,1
+f72r2,1,@,Lz,Z,ofchdamy,ofchdamy,1
+f72r2,2,&,Lz,Z,oklairdy,oklairdy,1
+f72r2,3,&,Lz,Z,okaram,okaram,1
+f72r2,4,&,Lz,Z,okairy,okairy,1
+f72r2,5,&,Lz,Z,okealar,okealar,1
+f72r2,7,@,Lz,Z,otaraldy,otaraldy,1
+f72r2,8,&,Lz,Z,okalar,okalar,1
+f72r2,9,&,Lz,Z,okal,okal,1
+f72r2,10,&,Lz,Z,okaly,okaly,1
+f72r2,11,&,Lz,Z,okal,okal,1
+f72r2,12,&,Lz,Z,okeey.ary,okeey ary,2
+f72r2,13,&,Lz,Z,oteeary,oteeary,1
+f72r2,14,&,Lz,Z,"otair,dy",otair dy,2
+f72r2,15,&,Lz,Z,okaircham,okaircham,1
+f72r2,16,&,Lz,Z,okeal,okeal,1
+f72r2,17,&,Lz,Z,otar{cr},otarcr,1
+f72r2,18,&,Lz,Z,okaly,okaly,1
+f72r2,19,&,Lz,Z,orary,orary,1
+f72r2,20,&,Lz,Z,okyd,okyd,1
+f72r2,21,&,Lz,Z,otolam,otolam,1
+f72r2,23,@,Lz,Z,otal,otal,1
+f72r2,24,&,Lz,Z,ralal,ralal,1
+f72r2,25,&,Lz,Z,okam,okam,1
+f72r2,26,&,Lz,Z,otalshy,otalshy,1
+f72r2,27,&,Lz,Z,okaldy,okaldy,1
+f72r2,28,&,Lz,Z,chosar,chosar,1
+f72r2,29,&,Lz,Z,otam,otam,1
+f72r2,30,&,Lz,Z,ainaly,ainaly,1
+f72r2,31,&,Lz,Z,okarcham,okarcham,1
+f72r3,2,@,Lz,Z,olkalaiin,olkalaiin,1
+f72r3,3,&,Lz,Z,olalsy,olalsy,1
+f72r3,4,&,Lz,Z,oraiinam,oraiinam,1
+f72r3,5,&,Lz,Z,osarsheeeo,osarsheeeo,1
+f72r3,6,&,Lz,Z,oto@192;aiin,otoWaiin,1
+f72r3,7,&,Lz,Z,"opoiiin[o:?]in.al,[ch:a]es",opoiiinoin al ches,3
+f72r3,8,&,Lz,Z,ypaiin.alaly,ypaiin alaly,2
+f72r3,9,&,Lz,Z,"oteey,daiin",oteey daiin,2
+f72r3,10,&,Lz,Z,oeeodaiin,oeeodaiin,1
+f72r3,11,&,Lz,Z,ofsholdy,ofsholdy,1
+f72r3,12,&,Lz,Z,opoeey.okaiin,opoeey okaiin,2
+f72r3,13,&,Lz,Z,ykolairol,ykolairol,1
+f72r3,15,@,Lz,Z,oralkam,oralkam,1
+f72r3,16,&,Lz,Z,ytairal,ytairal,1
+f72r3,17,&,Lz,Z,oeee[s:r]aiin,oeeesaiin,1
+f72r3,18,&,Lz,Z,ory,ory,1
+f72r3,19,&,Lz,Z,"ochey,fydy",ochey fydy,2
+f72r3,20,&,Lz,Z,of???.o.eeesaly,of o eeesaly,3
+f72r3,21,&,Lz,Z,ykaraiin.airal,ykaraiin airal,2
+f72r3,22,&,Lz,Z,okalar,okalar,1
+f72r3,23,&,Lz,Z,orara,orara,1
+f72r3,24,&,Lz,Z,olaiin.ola{ikh}y,olaiin olaikhy,2
+f72r3,25,&,Lz,Z,olfsheoral,olfsheoral,1
+f72r3,27,@,Lz,Z,opalal,opalal,1
+f72r3,28,&,Lz,Z,yfary,yfary,1
+f72r3,29,&,Lz,Z,oraiiral,oraiiral,1
+f72r3,30,&,Lz,Z,ytoar.shar,ytoar shar,2
+f72r3,31,&,Lz,Z,octho,octho,1
+f72r3,32,&,Lz,Z,aral,aral,1
+f72r3,33,&,Lz,Z,oletal,oletal,1
+f72v1,2,@,Lz,Z,oeeoty,oeeoty,1
+f72v1,3,&,Lz,Z,octhy,octhy,1
+f72v1,4,&,Lz,Z,oteoly,oteoly,1
+f72v1,5,&,Lz,Z,okeoly,okeoly,1
+f72v1,6,&,Lz,Z,oeees,oeees,1
+f72v1,7,&,Lz,Z,o{cfh'h}y,ocfh'hy,1
+f72v1,8,&,Lz,Z,oees,oees,1
+f72v1,9,&,Lz,Z,okeeoly,okeeoly,1
+f72v1,10,&,Lz,Z,odal,odal,1
+f72v1,11,&,Lz,Z,aiinod,aiinod,1
+f72v1,12,&,Lz,Z,od[?:ch]dy,oddy,1
+f72v1,13,&,Lz,Z,oteod,oteod,1
+f72v1,14,&,Lz,Z,yteod,yteod,1
+f72v1,15,&,Lz,Z,ok[?:ch]ody,okody,1
+f72v1,16,&,Lz,Z,okal,okal,1
+f72v1,17,&,Lz,Z,ytaly,ytaly,1
+f72v1,18,&,Lz,Z,oeeeos,oeeeos,1
+f72v1,19,&,Lz,Z,oteofy,oteofy,1
+f72v1,20,&,Lz,Z,cheoepy,cheoepy,1
+f72v1,21,&,Lz,Z,ykeedy,ykeedy,1
+f72v1,23,@,Lz,Z,oeeoly,oeeoly,1
+f72v1,24,&,Lz,Z,okydy,okydy,1
+f72v1,25,&,Lz,Z,okeey,okeey,1
+f72v1,26,&,Lz,Z,oiiny,oiiny,1
+f72v1,27,&,Lz,Z,oeey,oeey,1
+f72v1,28,&,Lz,Z,okedy,okedy,1
+f72v1,29,&,Lz,Z,ypaim,ypaim,1
+f72v1,30,&,Lz,Z,okalair,okalair,1
+f72v1,31,&,Lz,Z,oeeody,oeeody,1
+f72v1,32,&,Lz,Z,okeol,okeol,1
+f72v2,2,@,Lz,Z,oeedey,oeedey,1
+f72v2,3,&,Lz,Z,oeeodaiin,oeeodaiin,1
+f72v2,4,&,Lz,Z,okeoram,okeoram,1
+f72v2,5,&,Lz,Z,"air,aim",air aim,2
+f72v2,6,&,Lz,Z,oshesy,oshesy,1
+f72v2,7,&,Lz,Z,oke[a:o]ry,okeary,1
+f72v2,8,&,Lz,Z,cheoetey,cheoetey,1
+f72v2,9,&,Lz,Z,cheol[d:?]y,cheoldy,1
+f72v2,10,&,Lz,Z,sheoeky,sheoeky,1
+f72v2,11,&,Lz,Z,oteodar,oteodar,1
+f72v2,12,&,Lz,Z,ofchdysd,ofchdysd,1
+f72v2,13,&,Lz,Z,oteoyd,oteoyd,1
+f72v2,14,&,Lz,Z,yteody,yteody,1
+f72v2,15,&,Lz,Z,okeody,okeody,1
+f72v2,16,&,Lz,Z,okeoldy,okeoldy,1
+f72v2,17,&,Lz,Z,ykeeor,ykeeor,1
+f72v2,18,&,Lz,Z,opaiina[m:r],opaiinam,1
+f72v2,19,&,Lz,Z,cheoldy,cheoldy,1
+f72v2,21,@,Lz,Z,okaiin[:y],okaiin,1
+f72v2,22,&,Lz,Z,ockhol,ockhol,1
+f72v2,23,&,Lz,Z,oeedy,oeedy,1
+f72v2,24,&,Lz,Z,opalg,opalg,1
+f72v2,25,&,Lz,Z,okeeom,okeeom,1
+f72v2,26,&,Lz,Z,olkar,olkar,1
+f72v2,27,&,Lz,Z,oeedaly,oeedaly,1
+f72v2,28,&,Lz,Z,cheosy,cheosy,1
+f72v2,29,&,Lz,Z,ofcheay,ofcheay,1
+f72v2,30,&,Lz,Z,yteedy,yteedy,1
+f72v2,31,&,Lz,Z,o[n:r]aiin,onaiin,1
+f72v2,32,&,Lz,Z,okeorar,okeorar,1
+f72v3,2,@,Lz,Z,ocham,ocham,1
+f72v3,3,&,Lz,Z,orchey,orchey,1
+f72v3,4,&,Lz,Z,okam,okam,1
+f72v3,5,&,Lz,Z,okey,okey,1
+f72v3,6,&,Lz,Z,otcheody,otcheody,1
+f72v3,7,&,Lz,Z,okyeeshy,okyeeshy,1
+f72v3,8,&,Lz,Z,[{c'y}:??]ofaiin,c'yofaiin,1
+f72v3,9,&,Lz,Z,okaly,okaly,1
+f72v3,10,&,Lz,Z,ot[o:a]ly,otoly,1
+f72v3,11,&,Lz,Z,ofalals,ofalals,1
+f72v3,12,&,Lz,Z,sheeos.o{cfhh}y,sheeos ocfhhy,2
+f72v3,13,&,Lz,Z,"daiin,chepy",daiin chepy,2
+f72v3,14,&,Lz,Z,oteey.deeal,oteey deeal,2
+f72v3,15,&,Lz,Z,chealpy,chealpy,1
+f72v3,16,&,Lz,Z,okeeol,okeeol,1
+f72v3,17,&,Lz,Z,okaly,okaly,1
+f72v3,18,&,Lz,Z,okaldy,okaldy,1
+f72v3,19,&,Lz,Z,okeolyd,okeolyd,1
+f72v3,21,@,Lz,Z,choleey,choleey,1
+f72v3,22,&,Lz,Z,oky,oky,1
+f72v3,23,&,Lz,Z,ch{cthh}y,chcthhy,1
+f72v3,24,&,Lz,Z,laly,laly,1
+f72v3,25,&,Lz,Z,oeedy,oeedy,1
+f72v3,26,&,Lz,Z,odairan,odairan,1
+f72v3,27,&,Lz,Z,okary,okary,1
+f72v3,28,&,Lz,Z,oeesaiin,oeesaiin,1
+f72v3,29,&,Lz,Z,oteesed,oteesed,1
+f72v3,30,&,Lz,Z,opal,opal,1
+f72v3,31,&,Lz,Z,otaly,otaly,1
+f72v3,32,&,Lz,Z,"otaly,yty",otaly yty,2
+f73r,1,@,Lz,Z,otaly,otaly,1
+f73r,2,&,Lz,Z,chockhy,chockhy,1
+f73r,3,&,Lz,Z,otedy,otedy,1
+f73r,4,&,Lz,Z,yteeody,yteeody,1
+f73r,6,@,Lz,Z,otaly,otaly,1
+f73r,7,&,Lz,Z,okeody,okeody,1
+f73r,8,&,Lz,Z,oteedyl,oteedyl,1
+f73r,9,&,Lz,Z,[y:o]keedy,ykeedy,1
+f73r,10,&,Lz,Z,okeey,okeey,1
+f73r,11,&,Lz,Z,okeedy,okeedy,1
+f73r,12,&,Lz,Z,ykeeory,ykeeory,1
+f73r,13,&,Lz,Z,oteeosy,oteeosy,1
+f73r,14,&,Lz,Z,shekal,shekal,1
+f73r,15,&,Lz,Z,oteedyy,oteedyy,1
+f73r,16,&,Lz,Z,oked[a:o]l,okedal,1
+f73r,17,&,Lz,Z,chdy,chdy,1
+f73r,18,&,Lz,Z,dalshey,dalshey,1
+f73r,19,&,Lz,Z,opaiin,opaiin,1
+f73r,20,&,Lz,Z,okeos,okeos,1
+f73r,21,&,Lz,Z,otey,otey,1
+f73r,23,@,Lz,Z,okary,okary,1
+f73r,24,&,Lz,Z,okeeody,okeeody,1
+f73r,25,&,Lz,Z,oyteedy,oyteedy,1
+f73r,26,&,Lz,Z,oky,oky,1
+f73r,27,&,Lz,Z,chefy,chefy,1
+f73r,28,&,Lz,Z,otal,otal,1
+f73r,29,&,Lz,Z,chek,chek,1
+f73r,30,&,Lz,Z,ar,ar,1
+f73r,31,&,Lz,Z,kar,kar,1
+f73r,32,&,Lz,Z,okeeos,okeeos,1
+f73v,1,@,Lz,Z,okol,okol,1
+f73v,2,&,Lz,Z,oteody,oteody,1
+f73v,3,&,Lz,Z,oteedy,oteedy,1
+f73v,4,&,Lz,Z,eeeody,eeeody,1
+f73v,6,@,Lz,Z,okeody,okeody,1
+f73v,7,&,Lz,Z,sheol,sheol,1
+f73v,8,&,Lz,Z,odees,odees,1
+f73v,9,&,Lz,Z,ee[r:n]y,eery,1
+f73v,10,&,Lz,Z,okeor,okeor,1
+f73v,11,&,Lz,Z,ofals,ofals,1
+f73v,12,&,Lz,Z,ykeody,ykeody,1
+f73v,13,&,Lz,Z,oteody,oteody,1
+f73v,14,&,Lz,Z,ypaiin,ypaiin,1
+f73v,15,&,Lz,Z,"yfaiin,y",yfaiin y,2
+f73v,16,&,Lz,Z,ofcheesy,ofcheesy,1
+f73v,17,&,Lz,Z,oraiiny,oraiiny,1
+f73v,18,&,Lz,Z,ykeeody,ykeeody,1
+f73v,19,&,Lz,Z,okeos,okeos,1
+f73v,20,&,Lz,Z,ykeear,ykeear,1
+f73v,21,&,Lz,Z,qokeoly,qokeoly,1
+f73v,23,@,Lz,Z,otedy,otedy,1
+f73v,24,&,Lz,Z,eeed,eeed,1
+f73v,25,&,Lz,Z,oky,oky,1
+f73v,26,&,Lz,Z,oia?,oia,1
+f73v,27,&,Lz,Z,okal,okal,1
+f73v,28,&,Lz,Z,ykey,ykey,1
+f73v,29,&,Lz,Z,ykeee,ykeee,1
+f73v,30,&,Lz,Z,okeod,okeod,1
+f73v,31,&,Lz,Z,ykey,ykey,1
+f73v,32,&,Lz,Z,ypal,ypal,1
+f75v,2,=,L0,B,s,s,1
+f75v,4,=,L0,B,l,l,1
+f75v,6,=,L0,B,l,l,1
+f75v,8,~,L0,B,o,o,1
+f75v,9,+,L0,B,r,r,1
+f75v,11,=,L0,B,s,s,1
+f75v,18,@,Ln,B,okshy,okshy,1
+f75v,19,+,Ln,B,saral,saral,1
+f75v,20,@,Ln,B,dokal,dokal,1
+f75v,21,+,Ln,B,darol,darol,1
+f75v,22,@,Ln,B,daldy,daldy,1
+f75v,23,+,Ln,B,"dal,shd",dal shd,2
+f75v,24,@,Ln,B,dalkar,dalkar,1
+f75v,25,+,Ln,B,qokal,qokal,1
+f75v,26,@,Ln,B,dly,dly,1
+f75v,27,+,Ln,B,ory,ory,1
+f75v,28,@,Ln,B,oty,oty,1
+f75v,29,+,Ln,B,lchy,lchy,1
+f75v,30,@,Ln,B,dary,dary,1
+f75v,31,+,Ln,B,dal,dal,1
+f75v,32,@,Ln,B,daldy,daldy,1
+f75v,33,+,Ln,B,qoted,qoted,1
+f75v,34,@,Ln,B,rkal,rkal,1
+f75v,35,+,Ln,B,ykedy,ykedy,1
+f75v,36,@,Ln,B,olkchy,olkchy,1
+f75v,37,+,Ln,B,otoly,otoly,1
+f75v,50,@,Lt,B,otal.opal,otal opal,2
+f75v,51,=,Lt,B,okeey.lol,okeey lol,2
+f75v,52,=,Lt,B,olol,olol,1
+f75v,53,*,Lt,B,ytedy,ytedy,1
+f75v,54,+,Lt,B,otedy,otedy,1
+f75v,55,+,Lt,B,oteey,oteey,1
+f75v,56,+,Lt,B,qotedy,qotedy,1
+f76r,4,*,L0,T,s,s,1
+f76r,7,*,L0,T,d,d,1
+f76r,10,*,L0,T,q,q,1
+f76r,14,*,L0,T,s,s,1
+f76r,18,*,L0,T,o,o,1
+f76r,22,*,L0,T,l,l,1
+f76r,27,*,L0,T,k,k,1
+f76r,31,*,L0,T,r,r,1
+f76r,37,*,L0,T,s,s,1
+f77r,1,@,Ln,B,darchdar,darchdar,1
+f77r,2,+,Lt,B,olkchs,olkchs,1
+f77r,3,=,Lt,B,otedy,otedy,1
+f77r,4,~,Lt,B,otork,otork,1
+f77r,5,=,Lt,B,otol,otol,1
+f77r,6,~,Lt,B,dchdy,dchdy,1
+f77r,7,~,Lt,B,soral,soral,1
+f77r,8,~,Ln,B,dotedy,dotedy,1
+f77r,49,@,Ln,B,otchdy,otchdy,1
+f77r,50,@,Lt,B,"otolaiin,o",otolaiin o,2
+f77v,1,@,Lt,B,"okain.y,kal",okain y kal,3
+f77v,2,=,Lt,B,otol.shedy,otol shedy,2
+f77v,3,=,Lt,B,olkeedal,olkeedal,1
+f77v,4,@,Lt,B,otolor,otolor,1
+f77v,5,=,Lt,B,[o:a]rchedal,orchedal,1
+f77v,43,@,Ln,B,saroral,saroral,1
+f77v,44,@,Lt,B,okalo,okalo,1
+f77v,45,@,Ln,B,o?eoedu,oeoedu,1
+f78r,1,@,Lt,B,okchdldlo,okchdldlo,1
+f78r,2,@,Lt,B,okchdy,okchdy,1
+f78r,44,@,Lt,B,"dar,alo{ifh}y",dar aloifhy,2
+f78r,45,@,Lt,B,dchedaly,dchedaly,1
+f78r,46,@,Lt,B,otarodla'y<->orory,otarodla'y   orory,2
+f78r,47,@,Lt,B,okaral,okaral,1
+f80r,1,@,Ln,B,toroly,toroly,1
+f80r,2,=,Ln,B,olchdy,olchdy,1
+f80r,3,=,Ln,B,okaly,okaly,1
+f80r,4,=,Ln,B,okolo,okolo,1
+f80r,5,=,Ln,B,okary,okary,1
+f80r,6,=,Ln,B,opor,opor,1
+f80r,7,~,Ln,B,olky,olky,1
+f80r,8,=,Ln,B,otalshedy,otalshedy,1
+f80r,9,~,Ln,B,okar,okar,1
+f80r,10,+,Ln,B,okan,okan,1
+f81v,28,@,Lt,B,otain.olkal,otain olkal,2
+f82r,10,@,Lt,B,orolda[ir:in],oroldair,1
+f82r,34,@,Ln,B,okor,okor,1
+f82r,35,@,Lt,B,darol,darol,1
+f82r,36,@,Ln,B,okal,okal,1
+f82r,37,@,Ln,B,okaldy,okaldy,1
+f82r,38,@,Lt,B,darary,darary,1
+f82r,39,+,Ln,B,okaira[d:j]y,okairady,1
+f82r,40,*,Ln,B,sororl,sororl,1
+f82r,41,=,Ln,B,olk[o:a]ky,olkoky,1
+f82r,42,=,Ln,B,sokoly,sokoly,1
+f82r,43,=,Ln,B,dolol,dolol,1
+f82r,44,=,Ln,B,olaiin,olaiin,1
+f82r,45,=,Ln,B,okeear,okeear,1
+f82v,1,@,Ln,B,otechdy,otechdy,1
+f82v,2,=,Ln,B,otedy,otedy,1
+f82v,3,@,Lt,B,daiinoty,daiinoty,1
+f82v,4,@,Lt,B,otedal,otedal,1
+f82v,39,@,Ln,B,olkeedy,olkeedy,1
+f82v,40,@,Ln,B,okalchy,okalchy,1
+f82v,41,@,Ln,B,okain,okain,1
+f82v,42,~,Lt,B,ok[a:e]oky,okaoky,1
+f82v,43,~,Lt,B,okedor,okedor,1
+f82v,44,~,Ln,B,okol,okol,1
+f82v,45,@,Lt,B,okoldy,okoldy,1
+f82v,46,@,Lt,B,olkol,olkol,1
+f82v,47,@,Lt,B,otedol,otedol,1
+f82v,48,+,Lt,B,oteedy,oteedy,1
+f83r,45,@,Lt,B,chtorol,chtorol,1
+f83r,46,=,Lt,B,olsaiin,olsaiin,1
+f83r,50,@,Lt,B,sasoldal,sasoldal,1
+f83r,51,+,Lt,B,darolsy,darolsy,1
+f83v,9,@,Lt,B,ololary,ololary,1
+f83v,10,@,Lt,B,okarchy,okarchy,1
+f83v,34,@,Ln,B,okchdy,okchdy,1
+f83v,35,@,Lt,B,okaiin,okaiin,1
+f84r,1,@,Lt,B,ololal,ololal,1
+f84r,2,@,Ln,B,or.shekar,or shekar,2
+f84r,3,+,Ln,B,ydy,ydy,1
+f84r,4,@,Ln,B,okedy,okedy,1
+f84r,5,=,Ln,B,loly,loly,1
+f84r,6,@,Ln,B,doiir,doiir,1
+f84r,7,=,Ln,B,olshy,olshy,1
+f84r,8,@,Ln,B,otedy,otedy,1
+f84r,9,=,Ln,B,lkol,lkol,1
+f84r,10,@,Ln,B,okolshy,okolshy,1
+f84r,11,@,Ln,B,otoly,otoly,1
+f84r,12,@,Ln,B,dshedy,dshedy,1
+f84r,47,@,Lt,B,otaly,otaly,1
+f88r,1,@,Lc,P,otorchety,otorchety,1
+f88r,2,@,Lf,P,osal,osal,1
+f88r,3,@,Lf,P,orald,orald,1
+f88r,4,@,Lf,P,oldar,oldar,1
+f88r,5,@,Lf,P,otoky,otoky,1
+f88r,6,@,Lf,P,otaly,otaly,1
+f88r,12,@,Lc,P,otaldy,otaldy,1
+f88r,13,@,Lf,P,oram,oram,1
+f88r,14,@,Lf,P,dary,dary,1
+f88r,15,@,Lf,P,okol,okol,1
+f88r,16,@,Lf,P,sorory,sorory,1
+f88r,17,@,Lf,P,otyda,otyda,1
+f88r,23,@,Lc,P,ofyskydal,ofyskydal,1
+f88r,24,@,Lf,P,"otor,am",otor am,2
+f88r,25,@,Lf,P,ofaldo,ofaldo,1
+f88v,1,@,Lc,P,okalyd,okalyd,1
+f88v,2,@,Lf,P,cheocthy,cheocthy,1
+f88v,3,@,Lf,P,cpheor,cpheor,1
+f88v,4,@,Lf,P,otar.arody,otar arody,2
+f88v,5,@,Lf,P,otokol,otokol,1
+f88v,11,@,Lc,P,otoram,otoram,1
+f88v,12,@,Lf,P,otor[a:y],otora,1
+f88v,13,@,Lf,P,cheosdy,cheosdy,1
+f88v,14,@,Lf,P,okaiin,okaiin,1
+f88v,27,@,Lc,P,daramdal,daramdal,1
+f88v,28,@,Lf,P,otydary,otydary,1
+f88v,29,@,Lf,P,otdordy,otdordy,1
+f88v,30,@,Lf,P,dararda[?:],dararda,1
+f89r1,1,@,Lc,P,okchshy,okchshy,1
+f89r1,2,@,Lf,P,qkol,qkol,1
+f89r1,3,@,Lf,P,oldam,oldam,1
+f89r1,4,@,Lf,P,otoldy,otoldy,1
+f89r1,5,@,Lf,P,ararchodaiin,ararchodaiin,1
+f89r1,11,@,Lc,P,ykyd,ykyd,1
+f89r1,12,@,Lf,P,"chol,ches",chol ches,2
+f89r1,13,@,Lf,P,otorain,otorain,1
+f89r1,14,@,Lf,P,"okaiin,dan",okaiin dan,2
+f89r1,24,@,Lc,P,ykocfhy,ykocfhy,1
+f89r1,25,@,Lf,P,saldam,saldam,1
+f89r1,26,@,Lf,P,[s:r]ydarary,sydarary,1
+f89r1,27,@,Lf,P,yd{cpo}dy,ydcpody,1
+f89r2,1,@,Lc,P,odory,odory,1
+f89r2,2,@,Lf,P,doly,doly,1
+f89r2,3,@,Lf,P,opchosam,opchosam,1
+f89r2,4,@,Lf,P,saloiinsheol,saloiinsheol,1
+f89r2,5,@,Lf,P,opcheor,opcheor,1
+f89r2,9,@,Lc,P,otold[:y],otold,1
+f89r2,10,@,Lf,P,okol.shol.dy,okol shol dy,3
+f89r2,11,@,Lf,P,opchoroiin,opchoroiin,1
+f89r2,16,@,Lc,P,korainy,korainy,1
+f89r2,17,@,Lf,P,sodar,sodar,1
+f89r2,18,@,Lf,P,cheys,cheys,1
+f89r2,19,@,Lf,P,cheody,cheody,1
+f89r2,20,@,Lf,P,oporain,oporain,1
+f89r2,21,@,Lf,P,okshdchos,okshdchos,1
+f89r2,29,@,Lc,P,okain,okain,1
+f89r2,30,+,Lc,P,yorain,yorain,1
+f89r2,31,@,Lf,P,ofakal,ofakal,1
+f89r2,32,@,Lf,P,otalsy,otalsy,1
+f89r2,33,@,Lf,P,ytarem,ytarem,1
+f89r2,34,@,Lf,P,otolarol,otolarol,1
+f89v1,1,@,Lc,P,okoraldy,okoraldy,1
+f89v1,2,@,Lf,P,oto{ikh}y,otoikhy,1
+f89v1,3,@,Lf,P,otchar,otchar,1
+f89v1,4,@,Lf,P,darshody,darshody,1
+f89v1,21,@,Lc,P,koeeorain,koeeorain,1
+f89v1,22,@,Lf,P,otorshos,otorshos,1
+f89v1,23,@,Lf,P,"opol,olaiin",opol olaiin,2
+f89v1,24,@,Lf,P,opaldaiin,opaldaiin,1
+f89v2,1,@,Lc,P,choeesy,choeesy,1
+f89v2,2,@,Lf,P,okam,okam,1
+f89v2,3,@,Lf,P,darcheor,darcheor,1
+f89v2,4,@,Lf,P,chokaro,chokaro,1
+f89v2,5,@,Lf,P,sheol,sheol,1
+f89v2,6,@,Lf,P,chokam,chokam,1
+f89v2,11,@,Lc,P,otory,otory,1
+f89v2,12,@,Lf,P,otair.chody,otair chody,2
+f89v2,13,@,Lf,P,dykaran,dykaran,1
+f89v2,14,@,Lf,P,opcheedey,opcheedey,1
+f89v2,23,@,Lc,P,opaloiiry,opaloiiry,1
+f89v2,24,@,Lf,P,otaram,otaram,1
+f89v2,25,@,Lf,P,chtchy,chtchy,1
+f89v2,27,@,Lf,P,sada?,sada,1
+f89v2,28,@,Lf,P,daseky,daseky,1
+f99r,1,@,Lc,P,okaradag,okaradag,1
+f99r,2,@,Lf,P,"okar,y",okar y,2
+f99r,3,@,Lf,P,darar,darar,1
+f99r,4,@,Lf,P,oky,oky,1
+f99r,5,@,Lf,P,salo,salo,1
+f99r,6,@,Lf,P,aro,aro,1
+f99r,7,+,Lf,P,ain,ain,1
+f99r,8,@,Lf,P,okor,okor,1
+f99r,9,@,Lf,P,ralol,ralol,1
+f99r,10,@,Lf,P,skeeal,skeeal,1
+f99r,11,@,Lf,P,okary,okary,1
+f99r,12,@,Lf,P,okolo,okolo,1
+f99r,13,@,Lf,P,otalam,otalam,1
+f99r,14,@,Lf,P,otoldy,otoldy,1
+f99r,19,@,Lc,P,oparal,oparal,1
+f99r,20,@,Lf,P,oaro,oaro,1
+f99r,21,@,Lf,P,aloly,aloly,1
+f99r,22,@,Lf,P,aora[?:r],aora,1
+f99r,23,@,Lf,P,choky,choky,1
+f99r,24,@,Lf,P,oky,oky,1
+f99r,25,@,Lf,P,okeoly,okeoly,1
+f99r,26,@,Lf,P,yteold,yteold,1
+f99r,27,@,Lf,P,cheotchy,cheotchy,1
+f99r,32,@,Lc,P,tsholdy,tsholdy,1
+f99r,33,@,Lf,P,okos,okos,1
+f99r,34,@,Lf,P,oekey,oekey,1
+f99r,35,@,Lf,P,dar,dar,1
+f99r,36,@,Lf,P,chockhi[a:y],chockhia,1
+f99r,37,@,Lf,P,"r,cheyet",r cheyet,2
+f99r,38,@,Lf,P,saiiny,saiiny,1
+f99r,39,@,Lf,P,sory,sory,1
+f99r,40,@,Lf,P,dam,dam,1
+f99r,45,@,Lc,P,yteoldy,yteoldy,1
+f99r,46,@,Lf,P,tolsasy,tolsasy,1
+f99v,1,@,Lc,P,okaramy,okaramy,1
+f99v,2,@,Lf,P,otoldy,otoldy,1
+f99v,3,@,Lf,P,otor<->chy,otor   chy,2
+f99v,4,@,Lf,P,oldy,oldy,1
+f99v,5,@,Lf,P,dar<->ary,dar   ary,2
+f99v,6,@,Lf,P,otaly,otaly,1
+f99v,7,@,Lf,P,olsy,olsy,1
+f99v,8,@,Lf,P,arol,arol,1
+f99v,9,@,Lf,P,otoky,otoky,1
+f99v,14,@,Lc,P,okoldody,okoldody,1
+f99v,15,@,Lf,P,oeeesary,oeeesary,1
+f99v,16,@,Lf,P,daiiinc,daiiinc,1
+f99v,17,@,Lf,P,sary,sary,1
+f99v,18,@,Lf,P,saiino,saiino,1
+f99v,19,@,Lf,P,otolsar,otolsar,1
+f99v,20,@,Lf,P,osary,osary,1
+f99v,25,@,Lc,P,darolaly,darolaly,1
+f99v,26,@,Lf,P,okechy,okechy,1
+f99v,27,@,Lf,P,otal,otal,1
+f99v,28,@,Lf,P,chor.olekor,chor olekor,2
+f99v,29,@,Lf,P,okeodor,okeodor,1
+f99v,30,@,Lf,P,olky,olky,1
+f99v,31,@,Lf,P,doldam,doldam,1
+f99v,36,@,Lc,P,oralas,oralas,1
+f99v,44,@,Lf,P,koleearol,koleearol,1
+fRos,1,@,L0,C,saeeasa?,saeeasa,1
+fRos,3,@,L0,C,"ofain,ain",ofain ain,2
+fRos,4,+,L0,C,"ych,?ais",ych ais,2
+fRos,5,+,L0,C,ydekam,ydekam,1
+fRos,6,+,L0,C,darchedy,darchedy,1
+fRos,7,+,L0,C,"otochedy,sy",otochedy sy,2
+fRos,8,+,L0,C,soeedoy.olal,soeedoy olal,2
+fRos,9,+,L0,C,dchor.orary,dchor orary,2
+fRos,10,+,L0,C,sairo[j:d]am,sairojam,1
+fRos,11,@,L0,C,okchdarar,okchdarar,1
+fRos,12,@,L0,C,soiindy,soiindy,1
+fRos,13,@,L0,C,ytedar,ytedar,1
+fRos,14,@,L0,C,[d:?]dsschx,ddsschx,1
+fRos,15,@,L0,C,daldar,daldar,1
+fRos,16,@,L0,C,ofardy,ofardy,1
+fRos,17,@,L0,C,orarol,orarol,1
+fRos,18,@,L0,C,daldal,daldal,1
+fRos,19,@,L0,C,da[r:s]aldy,daraldy,1
+fRos,21,@,L0,C,oko,oko,1
+fRos,22,@,L0,C,daiiny,daiiny,1
+fRos,23,@,L0,C,do{cfhh}y,docfhhy,1
+fRos,24,@,L0,C,okedy,okedy,1
+fRos,25,@,L0,C,o[k:p]ary,okary,1
+fRos,26,@,L0,C,opain,opain,1
+fRos,27,@,L0,C,opar,opar,1
+fRos,28,@,L0,C,adairy,adairy,1
+fRos,29,@,L0,C,dxar,dxar,1
+fRos,30,@,L0,C,okory,okory,1
+fRos,31,@,L0,C,opo[k:t]chosody,opokchosody,1
+fRos,32,@,L0,C,adashgasain,adashgasain,1
+fRos,33,@,L0,C,cfair.o@213;ol{c@133;h}y,cfair oWolc133;hy,2
+fRos,34,@,L0,C,okody,okody,1
+fRos,37,@,L0,C,"opoor,daly",opoor daly,2
+fRos,38,@,L0,C,okas.oedady,okas oedady,2
+fRos,41,@,L0,C,o[s:r]al,osal,1
+fRos,42,@,L0,C,{cp}eey,cpeey,1
+fRos,43,@,L0,C,okor,okor,1
+fRos,44,@,L0,C,sarchcphdy,sarchcphdy,1
+fRos,45,@,L0,C,otchdy.otoldy,otchdy otoldy,2
+fRos,46,@,L0,C,ofchedaiin,ofchedaiin,1
+fRos,48,@,L0,C,otedal,otedal,1
+fRos,49,@,L0,C,"opaiin,o",opaiin o,2
+fRos,50,@,L0,C,otchdy,otchdy,1
+fRos,51,@,L0,C,okchy,okchy,1
+fRos,52,@,L0,C,chkeedy,chkeedy,1
+fRos,53,@,L0,C,opairar,opairar,1
+fRos,54,@,L0,C,odee[?:d]y,odeey,1
+fRos,55,@,L0,C,okody,okody,1
+fRos,56,@,L0,C,depcheky,depcheky,1
+fRos,57,@,L0,C,ot[ch:a],otch,1
+fRos,58,@,L0,C,osy,osy,1
+fRos,59,@,L0,C,[o:a]dl,odl,1
+fRos,60,@,L0,C,"d,dy",d dy,2
+fRos,61,@,L0,C,oteey,oteey,1
+fRos,63,@,L0,C,oteedy,oteedy,1
+fRos,64,@,L0,C,opy,opy,1
+fRos,65,@,L0,C,odal,odal,1
+fRos,66,@,L0,C,shdy,shdy,1
+fRos,67,@,L0,C,opchees,opchees,1
+fRos,68,@,L0,C,opar,opar,1
+fRos,69,@,L0,C,daral,daral,1
+fRos,70,@,L0,C,otdodar.oedy,otdodar oedy,2
+fRos,71,@,L0,C,soshxor.arar,soshxor arar,2
+fRos,72,@,L0,C,otedain.otedy,otedain otedy,2
+fRos,73,@,L0,C,ytedar.ary,ytedar ary,2
+fRos,74,@,L0,C,opcheda[iin:iir],opchedaiin,1
+fRos,75,@,L0,C,ols,ols,1
+fRos,76,@,L0,C,ypal,ypal,1
+fRos,77,@,L0,C,opydsh,opydsh,1
+fRos,78,@,L0,C,rshy,rshy,1
+fRos,79,@,L0,C,olz,olz,1
+fRos,80,@,L0,C,dtedg,dtedg,1
+fRos,81,@,L0,C,opy,opy,1
+fRos,82,@,L0,C,ofdaj,ofdaj,1
+fRos,83,@,L0,C,ddary,ddary,1
+fRos,84,@,L0,C,ot[o:e]dy,otody,1
+fRos,85,@,L0,C,dairdy,dairdy,1
+fRos,86,@,L0,C,rody,rody,1
+fRos,88,@,L0,C,ofary,ofary,1
+fRos,89,@,L0,C,okady,okady,1
+fRos,90,@,L0,C,okchdy.kary,okchdy kary,2
+fRos,91,@,L0,C,"oraiin,eey",oraiin eey,2
+fRos,92,@,L0,C,opodchd[a:?]l,opodchdal,1
+fRos,93,@,L0,C,dar[ch:ee]dy,darchdy,1
+fRos,95,@,L0,C,okaramal,okaramal,1
+fRos,96,@,L0,C,opchdy,opchdy,1
+fRos,97,@,L0,C,ofdora[m:?],ofdoram,1
+fRos,98,@,L0,C,oda,oda,1
+fRos,99,@,L0,C,ofchdar,ofchdar,1
+fRos,100,@,L0,C,otedam,otedam,1
+fRos,101,@,L0,C,lokedshs,lokedshs,1
+fRos,102,@,L0,C,otodar,otodar,1
+fRos,103,@,L0,C,otedaiin,otedaiin,1
+fRos,104,@,L0,C,okedy,okedy,1
+fRos,105,@,L0,C,xoltedy,xoltedy,1
+fRos,106,@,L0,C,op[ch:a]dam,opchdam,1
+fRos,107,@,L0,C,"otedy,oporam",otedy oporam,2
+fRos,108,@,L0,C,ot[ch:?]dy,otchdy,1
+fRos,109,+,L0,C,otody,otody,1
+fRos,110,/,L0,C,chdain,chdain,1
+fRos,111,+,L0,C,oted[y:?],otedy,1
+fRos,112,@,L0,C,opa{i'h}efchdy,opai'hefchdy,1
+fRos,115,=,L0,C,oteoly,oteoly,1
+fRos,116,@,L0,C,ofod[a:y]dy,ofodady,1
+fRos,117,@,L0,C,opd[a:y]dy,opdady,1
+fRos,118,@,L0,C,otodey,otodey,1
+fRos,119,@,L0,C,otodedy,otodedy,1
+fRos,120,@,L0,C,opchdain,opchdain,1
+fRos,121,@,L0,C,otdar.shed,otdar shed,2
+fRos,123,@,L0,C,ofaraiin,ofaraiin,1
+fRos,124,@,L0,C,okolar,okolar,1
+fRos,125,@,L0,C,okchdy,okchdy,1
+fRos,126,@,L0,C,ykedy,ykedy,1
+fRos,127,@,L0,C,oteedy,oteedy,1
+fRos,128,@,L0,C,otosaiin,otosaiin,1
+fRos,129,@,L0,C,otchdam,otchdam,1
+fRos,130,@,L0,C,[o:?]tedy,otedy,1
+fRos,131,@,L0,C,okar,okar,1
+fRos,132,@,L0,C,lashalg,lashalg,1
+fRos,134,@,L0,C,o@214;alda,oWalda,1
+fRos,135,@,L0,C,osaram,osaram,1
+fRos,136,@,L0,C,oparodam,oparodam,1
+fRos,146,@,L0,C,dor,dor,1
+fRos,147,+,L0,C,oky,oky,1
+fRos,148,+,L0,C,roo,roo,1
+fRos,149,@,L0,C,otol,otol,1
+fRos,150,+,L0,C,ardas,ardas,1
+fRos,151,+,L0,C,"l,chdy",l chdy,2
+fRos,152,@,L0,C,oparod,oparod,1
+fRos,153,+,L0,C,shckhdy,shckhdy,1
+fRos,154,+,L0,C,tshda,tshda,1
+fRos,155,@,L0,C,opchd,opchd,1
+fRos,156,+,L0,C,opchdy,opchdy,1
+fRos,157,+,L0,C,qokal,qokal,1
+fRos,158,@,L0,C,shet[?:a],shet,1
+fRos,159,+,L0,C,opchsy,opchsy,1
+fRos,160,+,L0,C,che[?:o]ky,cheky,1

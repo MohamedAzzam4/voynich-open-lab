@@ -1,0 +1,1512 @@
+{
+  "EXP32_currier_ab_rosetta": {
+    "baseline_JSDs": {
+      "HA1_vs_HA2_same_dialect": 0.2918,
+      "HerbalA_vs_HerbalB": 0.5376,
+      "HerbalB_vs_BioB": 0.4064
+    },
+    "EXP32A_char_permutation_full16": {
+      "identity_full_JSD": 0.5376,
+      "best_perm_full_JSD": 0.5376,
+      "JSD_reduction": 0.0,
+      "swaps_found": {}
+    },
+    "EXP32A_char_permutation_core8": {
+      "identity_full_JSD": 0.2996,
+      "best_perm_full_JSD": 0.2996,
+      "JSD_reduction": 0.0,
+      "swaps_found": {}
+    },
+    "EXP32B_stem_only_JSDs": {
+      "Stems_HA1_vs_HA2": 0.1719,
+      "Stems_HerbalA_vs_HerbalB": 0.2973,
+      "Stems_HerbalB_vs_BioB": 0.2547,
+      "top10_stems_HA": [
+        [
+          "d",
+          870
+        ],
+        [
+          "ch",
+          713
+        ],
+        [
+          "sh",
+          345
+        ],
+        [
+          "cth",
+          263
+        ],
+        [
+          "s",
+          257
+        ],
+        [
+          "ot",
+          147
+        ],
+        [
+          "ok",
+          143
+        ],
+        [
+          "qok",
+          111
+        ],
+        [
+          "qot",
+          104
+        ],
+        [
+          "k",
+          101
+        ]
+      ],
+      "top10_stems_HB": [
+        [
+          "d",
+          230
+        ],
+        [
+          "ch",
+          204
+        ],
+        [
+          "ok",
+          197
+        ],
+        [
+          "qok",
+          160
+        ],
+        [
+          "ot",
+          119
+        ],
+        [
+          "sh",
+          118
+        ],
+        [
+          "a",
+          86
+        ],
+        [
+          "or",
+          84
+        ],
+        [
+          "k",
+          79
+        ],
+        [
+          "ar",
+          70
+        ]
+      ],
+      "top10_sufs_HA": [
+        [
+          "",
+          1721
+        ],
+        [
+          "y",
+          1534
+        ],
+        [
+          "ol",
+          1011
+        ],
+        [
+          "aiin",
+          919
+        ],
+        [
+          "or",
+          793
+        ],
+        [
+          "ey",
+          340
+        ],
+        [
+          "ar",
+          300
+        ],
+        [
+          "ody",
+          251
+        ],
+        [
+          "eey",
+          208
+        ],
+        [
+          "al",
+          206
+        ]
+      ],
+      "top10_sufs_HB": [
+        [
+          "",
+          671
+        ],
+        [
+          "y",
+          448
+        ],
+        [
+          "edy",
+          373
+        ],
+        [
+          "aiin",
+          307
+        ],
+        [
+          "ar",
+          290
+        ],
+        [
+          "dy",
+          272
+        ],
+        [
+          "ody",
+          139
+        ],
+        [
+          "al",
+          139
+        ],
+        [
+          "ey",
+          138
+        ],
+        [
+          "ol",
+          117
+        ]
+      ]
+    },
+    "EXP32B_optimal_suffix_rewrite_A_to_B": {
+      "before_JSD_HA_HB": 0.5376,
+      "after_suffix_rewrite_JSD_HA_HB": 0.4501,
+      "JSD_reduction": 0.0875,
+      "learned_suffix_map": {
+        "ol": "edy",
+        "or": "dy",
+        "dy": ""
+      }
+    },
+    "EXP32C_shared_anchor_rosetta": {
+      "n_shared_anchors": 45,
+      "anchor_self_match_validation": [
+        [
+          "daiin",
+          1,
+          0.756
+        ],
+        [
+          "chol",
+          15,
+          0.527
+        ],
+        [
+          "s",
+          11,
+          0.607
+        ],
+        [
+          "dy",
+          2,
+          0.697
+        ],
+        [
+          "ol",
+          1,
+          0.675
+        ],
+        [
+          "y",
+          2,
+          0.614
+        ],
+        [
+          "or",
+          2,
+          0.7
+        ],
+        [
+          "dain",
+          12,
+          0.564
+        ],
+        [
+          "dar",
+          1,
+          0.727
+        ],
+        [
+          "chey",
+          7,
+          0.555
+        ],
+        [
+          "aiin",
+          1,
+          0.714
+        ],
+        [
+          "dal",
+          10,
+          0.522
+        ],
+        [
+          "cheol",
+          6,
+          0.503
+        ],
+        [
+          "shey",
+          8,
+          0.489
+        ],
+        [
+          "ar",
+          1,
+          0.572
+        ]
+      ],
+      "anchor_mean_self_rank": 5.22,
+      "currierA_specific_to_currierB_matches": [
+        {
+          "currier_A_word": "daiin",
+          "count_A": 500,
+          "count_B": 306,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.756,
+              "daiin"
+            ],
+            [
+              0.736,
+              "chedy"
+            ],
+            [
+              0.704,
+              "ol"
+            ],
+            [
+              0.674,
+              "qokedy"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "chol",
+          "count_A": 277,
+          "count_B": 100,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.651,
+              "chedy"
+            ],
+            [
+              0.63,
+              "daiin"
+            ],
+            [
+              0.61,
+              "ol"
+            ],
+            [
+              0.589,
+              "chckhy"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "s",
+          "count_A": 205,
+          "count_B": 104,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.748,
+              "or"
+            ],
+            [
+              0.73,
+              "ar"
+            ],
+            [
+              0.718,
+              "ol"
+            ],
+            [
+              0.696,
+              "dar"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "chor",
+          "count_A": 178,
+          "count_B": 27,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.69,
+              "ol"
+            ],
+            [
+              0.643,
+              "or"
+            ],
+            [
+              0.619,
+              "chedy"
+            ],
+            [
+              0.617,
+              "cheol"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "dy",
+          "count_A": 125,
+          "count_B": 116,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.716,
+              "dal"
+            ],
+            [
+              0.697,
+              "dy"
+            ],
+            [
+              0.66,
+              "chdy"
+            ],
+            [
+              0.659,
+              "chedy"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "chy",
+          "count_A": 120,
+          "count_B": 49,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.568,
+              "chedy"
+            ],
+            [
+              0.556,
+              "chckhy"
+            ],
+            [
+              0.536,
+              "ol"
+            ],
+            [
+              0.534,
+              "chdy"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "shol",
+          "count_A": 117,
+          "count_B": 57,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.549,
+              "chckhy"
+            ],
+            [
+              0.531,
+              "dal"
+            ],
+            [
+              0.519,
+              "ol"
+            ],
+            [
+              0.512,
+              "y"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "sho",
+          "count_A": 103,
+          "count_B": 14,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.641,
+              "dain"
+            ],
+            [
+              0.557,
+              "qokaiin"
+            ],
+            [
+              0.55,
+              "daiin"
+            ],
+            [
+              0.526,
+              "y"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "cthy",
+          "count_A": 94,
+          "count_B": 6,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.644,
+              "chckhy"
+            ],
+            [
+              0.568,
+              "qoky"
+            ],
+            [
+              0.558,
+              "dy"
+            ],
+            [
+              0.554,
+              "chedy"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "shor",
+          "count_A": 69,
+          "count_B": 26,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.477,
+              "dal"
+            ],
+            [
+              0.476,
+              "daiin"
+            ],
+            [
+              0.467,
+              "qokedy"
+            ],
+            [
+              0.466,
+              "qokeey"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "shy",
+          "count_A": 65,
+          "count_B": 37,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.52,
+              "dal"
+            ],
+            [
+              0.517,
+              "chckhy"
+            ],
+            [
+              0.516,
+              "qoky"
+            ],
+            [
+              0.496,
+              "dy"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "cho",
+          "count_A": 63,
+          "count_B": 16,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.57,
+              "ol"
+            ],
+            [
+              0.542,
+              "shey"
+            ],
+            [
+              0.534,
+              "chedy"
+            ],
+            [
+              0.514,
+              "chckhy"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "dol",
+          "count_A": 62,
+          "count_B": 43,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.722,
+              "dal"
+            ],
+            [
+              0.694,
+              "qokal"
+            ],
+            [
+              0.685,
+              "qokedy"
+            ],
+            [
+              0.665,
+              "daiin"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "cthol",
+          "count_A": 52,
+          "count_B": 3,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.532,
+              "dal"
+            ],
+            [
+              0.526,
+              "dy"
+            ],
+            [
+              0.513,
+              "chedy"
+            ],
+            [
+              0.506,
+              "qoky"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "cheor",
+          "count_A": 50,
+          "count_B": 30,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.621,
+              "aiin"
+            ],
+            [
+              0.59,
+              "ain"
+            ],
+            [
+              0.515,
+              "or"
+            ],
+            [
+              0.502,
+              "okain"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "qotchy",
+          "count_A": 49,
+          "count_B": 13,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.66,
+              "y"
+            ],
+            [
+              0.593,
+              "daiin"
+            ],
+            [
+              0.58,
+              "dain"
+            ],
+            [
+              0.573,
+              "qokedy"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "dair",
+          "count_A": 46,
+          "count_B": 45,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.653,
+              "daiin"
+            ],
+            [
+              0.611,
+              "dal"
+            ],
+            [
+              0.607,
+              "y"
+            ],
+            [
+              0.596,
+              "dar"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "dor",
+          "count_A": 45,
+          "count_B": 21,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.586,
+              "dain"
+            ],
+            [
+              0.583,
+              "y"
+            ],
+            [
+              0.56,
+              "qol"
+            ],
+            [
+              0.539,
+              "daiin"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "chody",
+          "count_A": 43,
+          "count_B": 43,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.606,
+              "dy"
+            ],
+            [
+              0.57,
+              "dal"
+            ],
+            [
+              0.559,
+              "chedy"
+            ],
+            [
+              0.555,
+              "y"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "dam",
+          "count_A": 42,
+          "count_B": 37,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.562,
+              "dy"
+            ],
+            [
+              0.555,
+              "chdy"
+            ],
+            [
+              0.505,
+              "chedy"
+            ],
+            [
+              0.502,
+              "dal"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "d",
+          "count_A": 41,
+          "count_B": 9,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.617,
+              "okal"
+            ],
+            [
+              0.558,
+              "dal"
+            ],
+            [
+              0.53,
+              "or"
+            ],
+            [
+              0.529,
+              "ol"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "cthor",
+          "count_A": 41,
+          "count_B": 2,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.57,
+              "chckhy"
+            ],
+            [
+              0.509,
+              "chey"
+            ],
+            [
+              0.499,
+              "chedy"
+            ],
+            [
+              0.451,
+              "otaiin"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "okol",
+          "count_A": 40,
+          "count_B": 21,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.603,
+              "y"
+            ],
+            [
+              0.587,
+              "qoky"
+            ],
+            [
+              0.563,
+              "dal"
+            ],
+            [
+              0.56,
+              "chedy"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "qokchy",
+          "count_A": 40,
+          "count_B": 26,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.554,
+              "qokedy"
+            ],
+            [
+              0.553,
+              "y"
+            ],
+            [
+              0.544,
+              "dal"
+            ],
+            [
+              0.515,
+              "daiin"
+            ]
+          ]
+        },
+        {
+          "currier_A_word": "otol",
+          "count_A": 38,
+          "count_B": 26,
+          "top4_currier_B_syntactic_matches": [
+            [
+              0.534,
+              "dain"
+            ],
+            [
+              0.525,
+              "y"
+            ],
+            [
+              0.466,
+              "dal"
+            ],
+            [
+              0.46,
+              "qokedy"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "EXP31_sandhi_feedback_repeats": {
+    "n_words_tested_freq40plus": 114,
+    "corr_sandhi_lift_vs_repeat_rate": 0.4774,
+    "corr_sandhi_lift_vs_obs_over_exp": 0.3811,
+    "self_compatible_group_lift_ge1_2": {
+      "n_words": 30,
+      "total_occ": 4477,
+      "total_repeats": 133,
+      "mean_repeat_rate_pct": 2.971
+    },
+    "self_repelled_group_lift_le0_7": {
+      "n_words": 37,
+      "total_occ": 4292,
+      "total_repeats": 30,
+      "mean_repeat_rate_pct": 0.699
+    },
+    "compatible_over_repelled_multiplier": 4.25,
+    "qo_ending_y_vs_qo_ending_nrl": {
+      "qo_y_words": [
+        [
+          "qokeedy",
+          307,
+          18
+        ],
+        [
+          "qokeey",
+          303,
+          12
+        ],
+        [
+          "qokedy",
+          277,
+          16
+        ],
+        [
+          "qoky",
+          147,
+          1
+        ],
+        [
+          "qokey",
+          108,
+          1
+        ],
+        [
+          "qoty",
+          87,
+          1
+        ],
+        [
+          "qotedy",
+          87,
+          4
+        ],
+        [
+          "qoteedy",
+          76,
+          3
+        ],
+        [
+          "qokchy",
+          66,
+          1
+        ],
+        [
+          "qotchy",
+          62,
+          0
+        ],
+        [
+          "qokchdy",
+          49,
+          2
+        ]
+      ],
+      "qo_y_repeat_rate_pct": 3.76,
+      "qo_nrl_words": [
+        [
+          "qokain",
+          279,
+          3
+        ],
+        [
+          "qokaiin",
+          265,
+          1
+        ],
+        [
+          "qokal",
+          191,
+          3
+        ],
+        [
+          "qokar",
+          157,
+          0
+        ],
+        [
+          "qol",
+          142,
+          4
+        ],
+        [
+          "qokol",
+          96,
+          2
+        ],
+        [
+          "qotaiin",
+          79,
+          0
+        ],
+        [
+          "qotar",
+          63,
+          0
+        ],
+        [
+          "qotain",
+          60,
+          0
+        ],
+        [
+          "qotal",
+          59,
+          0
+        ],
+        [
+          "qokeol",
+          50,
+          0
+        ]
+      ],
+      "qo_nrl_repeat_rate_pct": 0.902,
+      "qo_y_over_qo_nrl_multiplier": 4.17
+    },
+    "top_12_by_obs_repeats": [
+      {
+        "word": "chol",
+        "count": 381,
+        "end_start": "-l -> ch-",
+        "indep_sandhi_lift": 1.218,
+        "obs_repeats": 24,
+        "exp_repeats_indep": 3.65,
+        "obs_over_exp_repeat": 6.57,
+        "self_repeat_pct_of_occ": 6.3
+      },
+      {
+        "word": "qokeedy",
+        "count": 307,
+        "end_start": "-y -> qo-",
+        "indep_sandhi_lift": 1.778,
+        "obs_repeats": 18,
+        "exp_repeats_indep": 2.37,
+        "obs_over_exp_repeat": 7.59,
+        "self_repeat_pct_of_occ": 5.86
+      },
+      {
+        "word": "qokedy",
+        "count": 277,
+        "end_start": "-y -> qo-",
+        "indep_sandhi_lift": 1.778,
+        "obs_repeats": 16,
+        "exp_repeats_indep": 1.93,
+        "obs_over_exp_repeat": 8.28,
+        "self_repeat_pct_of_occ": 5.78
+      },
+      {
+        "word": "qokeey",
+        "count": 303,
+        "end_start": "-y -> qo-",
+        "indep_sandhi_lift": 1.778,
+        "obs_repeats": 12,
+        "exp_repeats_indep": 2.31,
+        "obs_over_exp_repeat": 5.19,
+        "self_repeat_pct_of_occ": 3.96
+      },
+      {
+        "word": "daiin",
+        "count": 818,
+        "end_start": "-n -> d-",
+        "indep_sandhi_lift": 0.828,
+        "obs_repeats": 11,
+        "exp_repeats_indep": 16.84,
+        "obs_over_exp_repeat": 0.65,
+        "self_repeat_pct_of_occ": 1.34
+      },
+      {
+        "word": "ol",
+        "count": 536,
+        "end_start": "-l -> o-",
+        "indep_sandhi_lift": 0.997,
+        "obs_repeats": 9,
+        "exp_repeats_indep": 7.23,
+        "obs_over_exp_repeat": 1.24,
+        "self_repeat_pct_of_occ": 1.68
+      },
+      {
+        "word": "chedy",
+        "count": 495,
+        "end_start": "-y -> ch-",
+        "indep_sandhi_lift": 0.716,
+        "obs_repeats": 9,
+        "exp_repeats_indep": 6.17,
+        "obs_over_exp_repeat": 1.46,
+        "self_repeat_pct_of_occ": 1.82
+      },
+      {
+        "word": "shedy",
+        "count": 425,
+        "end_start": "-y -> sh-",
+        "indep_sandhi_lift": 0.623,
+        "obs_repeats": 9,
+        "exp_repeats_indep": 4.55,
+        "obs_over_exp_repeat": 1.98,
+        "self_repeat_pct_of_occ": 2.12
+      },
+      {
+        "word": "or",
+        "count": 370,
+        "end_start": "-r -> o-",
+        "indep_sandhi_lift": 1.48,
+        "obs_repeats": 8,
+        "exp_repeats_indep": 3.45,
+        "obs_over_exp_repeat": 2.32,
+        "self_repeat_pct_of_occ": 2.16
+      },
+      {
+        "word": "ar",
+        "count": 338,
+        "end_start": "-r -> a-",
+        "indep_sandhi_lift": 3.077,
+        "obs_repeats": 8,
+        "exp_repeats_indep": 2.88,
+        "obs_over_exp_repeat": 2.78,
+        "self_repeat_pct_of_occ": 2.37
+      },
+      {
+        "word": "dy",
+        "count": 249,
+        "end_start": "-y -> d-",
+        "indep_sandhi_lift": 1.136,
+        "obs_repeats": 8,
+        "exp_repeats_indep": 1.56,
+        "obs_over_exp_repeat": 5.13,
+        "self_repeat_pct_of_occ": 3.21
+      },
+      {
+        "word": "chor",
+        "count": 209,
+        "end_start": "-r -> ch-",
+        "indep_sandhi_lift": 1.157,
+        "obs_repeats": 7,
+        "exp_repeats_indep": 1.1,
+        "obs_over_exp_repeat": 6.37,
+        "self_repeat_pct_of_occ": 3.35
+      }
+    ],
+    "historical_herbal_recipe_control": {
+      "source": "Culpeper Complete Herbal (1653, N=20k)",
+      "sample": [
+        "their",
+        "judgment",
+        "quote",
+        "old",
+        "authors",
+        "perhaps",
+        "their",
+        "authors",
+        "knew",
+        "a"
+      ],
+      "lag_curve": {
+        "shuffled_random_baseline_pct": 1.349,
+        "lag_rates_pct": {
+          "1": 0.028,
+          "2": 0.708,
+          "3": 1.756,
+          "4": 1.678,
+          "5": 1.768,
+          "6": 1.662,
+          "7": 2.055,
+          "8": 2.215
+        },
+        "lag1_to_lag2_ratio": 0.04,
+        "lag1_to_baseline_ratio": 0.02,
+        "chain_P_2nd_repeat_pct": 0.028,
+        "chain_P_3rd_given_2nd_pct": 0.0,
+        "chain_P_4th_given_3rd_pct": 0.0,
+        "burstiness_multiplier_P3_over_P2": 0.0,
+        "counts_pairs_doubles_triples_quads": [
+          17880,
+          5,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "EXP33_codicological_fingerprint": {
+    "surviving_folio_numbers_count": 102,
+    "missing_folio_numbers_1_to_116": [
+      12,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      74,
+      91,
+      92,
+      97,
+      98,
+      109,
+      110
+    ],
+    "missing_folio_count": 14,
+    "estimated_original_folio_leaves": 116,
+    "herbal_pages_split": {
+      "Herbal_A": 95,
+      "Herbal_B": 32,
+      "Total_Herbal": 127
+    },
+    "zodiac_label_counts_per_wheel": {
+      "f70v2": 30,
+      "f70v1": 15,
+      "f71r": 15,
+      "f71v": 15,
+      "f72r1": 15,
+      "f72r2": 29,
+      "f72r3": 30,
+      "f72v3": 30,
+      "f72v2": 30,
+      "f72v1": 30,
+      "f73r": 30,
+      "f73v": 30
+    },
+    "total_zodiac_label_loci": 299,
+    "total_starred_recipes_f103_f116": 292,
+    "starred_recipes_per_folio": {
+      "f58r": 3,
+      "f58v": 4,
+      "f103r": 18,
+      "f103v": 13,
+      "f104r": 13,
+      "f104v": 13,
+      "f105r": 10,
+      "f105v": 10,
+      "f106r": 15,
+      "f106v": 15,
+      "f107r": 14,
+      "f107v": 15,
+      "f108r": 14,
+      "f108v": 7,
+      "f111r": 6,
+      "f111v": 8,
+      "f112r": 11,
+      "f112v": 13,
+      "f113r": 16,
+      "f113v": 15,
+      "f114r": 13,
+      "f114v": 12,
+      "f115r": 13,
+      "f115v": 13,
+      "f116r": 8
+    },
+    "quires_inventory": {
+      "A": {
+        "n_pages_transcribed": 16,
+        "first_to_last": "f1r .. f8v",
+        "sections": {
+          "T": 1,
+          "H": 15
+        },
+        "langs": {
+          "A": 16
+        },
+        "hands": {
+          "1": 16
+        },
+        "tokens": 1531
+      },
+      "B": {
+        "n_pages_transcribed": 14,
+        "first_to_last": "f9r .. f16v",
+        "sections": {
+          "H": 14
+        },
+        "langs": {
+          "A": 14
+        },
+        "hands": {
+          "1": 14
+        },
+        "tokens": 1051
+      },
+      "C": {
+        "n_pages_transcribed": 16,
+        "first_to_last": "f17r .. f24v",
+        "sections": {
+          "H": 16
+        },
+        "langs": {
+          "A": 16
+        },
+        "hands": {
+          "1": 16
+        },
+        "tokens": 1445
+      },
+      "D": {
+        "n_pages_transcribed": 16,
+        "first_to_last": "f25r .. f32v",
+        "sections": {
+          "H": 16
+        },
+        "langs": {
+          "A": 12,
+          "B": 4
+        },
+        "hands": {
+          "1": 12,
+          "2": 4
+        },
+        "tokens": 1279
+      },
+      "E": {
+        "n_pages_transcribed": 16,
+        "first_to_last": "f33r .. f40v",
+        "sections": {
+          "H": 16
+        },
+        "langs": {
+          "B": 8,
+          "A": 8
+        },
+        "hands": {
+          "2": 8,
+          "1": 8
+        },
+        "tokens": 1564
+      },
+      "F": {
+        "n_pages_transcribed": 16,
+        "first_to_last": "f41r .. f48v",
+        "sections": {
+          "H": 16
+        },
+        "langs": {
+          "B": 8,
+          "A": 8
+        },
+        "hands": {
+          "5": 4,
+          "1": 8,
+          "2": 4
+        },
+        "tokens": 1722
+      },
+      "G": {
+        "n_pages_transcribed": 16,
+        "first_to_last": "f49r .. f56v",
+        "sections": {
+          "H": 16
+        },
+        "langs": {
+          "A": 12,
+          "B": 4
+        },
+        "hands": {
+          "1": 12,
+          "2": 4
+        },
+        "tokens": 1546
+      },
+      "H": {
+        "n_pages_transcribed": 8,
+        "first_to_last": "f57r .. f66v",
+        "sections": {
+          "H": 4,
+          "C": 1,
+          "S": 2,
+          "T": 1
+        },
+        "langs": {
+          "B": 3,
+          "?": 3,
+          "A": 2
+        },
+        "hands": {
+          "5": 3,
+          "1": 1,
+          "3": 4
+        },
+        "tokens": 1528
+      },
+      "I": {
+        "n_pages_transcribed": 10,
+        "first_to_last": "f67r1 .. f68v1",
+        "sections": {
+          "A": 8,
+          "C": 2
+        },
+        "langs": {
+          "?": 10
+        },
+        "hands": {
+          "4": 10
+        },
+        "tokens": 1113
+      },
+      "J": {
+        "n_pages_transcribed": 6,
+        "first_to_last": "f69r .. f70v1",
+        "sections": {
+          "C": 4,
+          "Z": 2
+        },
+        "langs": {
+          "?": 6
+        },
+        "hands": {
+          "4": 6
+        },
+        "tokens": 873
+      },
+      "K": {
+        "n_pages_transcribed": 8,
+        "first_to_last": "f71r .. f72v1",
+        "sections": {
+          "Z": 8
+        },
+        "langs": {
+          "?": 8
+        },
+        "hands": {
+          "4": 8
+        },
+        "tokens": 902
+      },
+      "L": {
+        "n_pages_transcribed": 2,
+        "first_to_last": "f73r .. f73v",
+        "sections": {
+          "Z": 2
+        },
+        "langs": {
+          "?": 2
+        },
+        "hands": {
+          "4": 2
+        },
+        "tokens": 195
+      },
+      "M": {
+        "n_pages_transcribed": 20,
+        "first_to_last": "f75r .. f84v",
+        "sections": {
+          "B": 19,
+          "T": 1
+        },
+        "langs": {
+          "B": 20
+        },
+        "hands": {
+          "2": 20
+        },
+        "tokens": 6954
+      },
+      "N": {
+        "n_pages_transcribed": 7,
+        "first_to_last": "f85r1 .. f86v3",
+        "sections": {
+          "T": 3,
+          "C": 4
+        },
+        "langs": {
+          "B": 7
+        },
+        "hands": {
+          "2": 6,
+          "4": 1
+        },
+        "tokens": 2394
+      },
+      "O": {
+        "n_pages_transcribed": 12,
+        "first_to_last": "f87r .. f90v1",
+        "sections": {
+          "H": 6,
+          "P": 6
+        },
+        "langs": {
+          "A": 12
+        },
+        "hands": {
+          "1": 12
+        },
+        "tokens": 1479
+      },
+      "Q": {
+        "n_pages_transcribed": 10,
+        "first_to_last": "f93r .. f96v",
+        "sections": {
+          "H": 10
+        },
+        "langs": {
+          "A": 4,
+          "B": 6
+        },
+        "hands": {
+          "1": 4,
+          "3": 6
+        },
+        "tokens": 915
+      },
+      "S": {
+        "n_pages_transcribed": 10,
+        "first_to_last": "f99r .. f102v1",
+        "sections": {
+          "P": 10
+        },
+        "langs": {
+          "A": 10
+        },
+        "hands": {
+          "1": 10
+        },
+        "tokens": 1584
+      },
+      "T": {
+        "n_pages_transcribed": 24,
+        "first_to_last": "f103r .. f116v",
+        "sections": {
+          "S": 23,
+          "T": 1
+        },
+        "langs": {
+          "B": 23,
+          "?": 1
+        },
+        "hands": {
+          "3": 23,
+          "@": 1
+        },
+        "tokens": 10891
+      }
+    }
+  }
+}

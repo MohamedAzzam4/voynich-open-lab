@@ -1,0 +1,1493 @@
+{
+  "EXP15_jar_exoticism": {
+    "comparison_groups": [
+      {
+        "group": "Voynich_Prose_All",
+        "n": 5000,
+        "mean_len": 4.64,
+        "mean_bits_per_char_under_prose_LM": 2.311,
+        "std_bits_per_char": 0.761,
+        "perplexity_under_prose_LM": 4.96,
+        "slot_grammar_fit_pct": 89.8,
+        "group_H1": 3.815,
+        "group_H2": 2.101
+      },
+      {
+        "group": "Voynich_Prose_LengthMatched_to_Lc",
+        "n": 400,
+        "mean_len": 6.85,
+        "mean_bits_per_char_under_prose_LM": 2.035,
+        "std_bits_per_char": 0.564,
+        "perplexity_under_prose_LM": 4.1,
+        "slot_grammar_fit_pct": 67.8,
+        "group_H1": 3.89,
+        "group_H2": 1.938
+      },
+      {
+        "group": "Zodiac_Labels_Lz",
+        "n": 350,
+        "mean_len": 5.56,
+        "mean_bits_per_char_under_prose_LM": 2.616,
+        "std_bits_per_char": 0.745,
+        "perplexity_under_prose_LM": 6.13,
+        "slot_grammar_fit_pct": 69.1,
+        "group_H1": 3.758,
+        "group_H2": 2.108
+      },
+      {
+        "group": "Pharma_Root_Labels_Lf",
+        "n": 210,
+        "mean_len": 5.59,
+        "mean_bits_per_char_under_prose_LM": 2.773,
+        "std_bits_per_char": 0.777,
+        "perplexity_under_prose_LM": 6.84,
+        "slot_grammar_fit_pct": 65.2,
+        "group_H1": 3.762,
+        "group_H2": 2.316
+      },
+      {
+        "group": "Pharma_Jar_Labels_Lc",
+        "n": 40,
+        "mean_len": 6.85,
+        "mean_bits_per_char_under_prose_LM": 3.235,
+        "std_bits_per_char": 0.821,
+        "perplexity_under_prose_LM": 9.42,
+        "slot_grammar_fit_pct": 35.0,
+        "group_H1": 3.791,
+        "group_H2": 2.25
+      }
+    ],
+    "top_15_most_exotic_jar_labels": [
+      {
+        "folio": "f102r1",
+        "loc": "12",
+        "jar_label": "ddardsh",
+        "bits_per_char": 4.815,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f89r1",
+        "loc": "11",
+        "jar_label": "ykyd",
+        "bits_per_char": 4.787,
+        "fits_slot_grammar": true,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f102r2",
+        "loc": "7",
+        "jar_label": "okrolda",
+        "bits_per_char": 4.642,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": [
+          "kr(1)"
+        ]
+      },
+      {
+        "folio": "f88r",
+        "loc": "23",
+        "jar_label": "ofyskydal",
+        "bits_per_char": 4.5,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f102r2",
+        "loc": "13",
+        "jar_label": "loeekadag",
+        "bits_per_char": 4.395,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f102r1",
+        "loc": "1",
+        "jar_label": "daarod",
+        "bits_per_char": 4.379,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": [
+          "aa(5)"
+        ]
+      },
+      {
+        "folio": "f102v2",
+        "loc": "2",
+        "jar_label": "soaimy",
+        "bits_per_char": 4.375,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": [
+          "my(4)"
+        ]
+      },
+      {
+        "folio": "f102v1",
+        "loc": "15",
+        "jar_label": "dindy",
+        "bits_per_char": 4.353,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": [
+          "di(5)"
+        ]
+      },
+      {
+        "folio": "f102r2",
+        "loc": "15",
+        "jar_label": "sodch",
+        "bits_per_char": 4.027,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f89r1",
+        "loc": "24",
+        "jar_label": "ykocfhy",
+        "bits_per_char": 3.997,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f99v",
+        "loc": "36",
+        "jar_label": "oralas",
+        "bits_per_char": 3.733,
+        "fits_slot_grammar": true,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f99r",
+        "loc": "1",
+        "jar_label": "okaradag",
+        "bits_per_char": 3.5,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f89v2",
+        "loc": "23",
+        "jar_label": "opaloiiry",
+        "bits_per_char": 3.442,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f88v",
+        "loc": "1",
+        "jar_label": "okalyd",
+        "bits_per_char": 3.437,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f102v2",
+        "loc": "1",
+        "jar_label": "porshols",
+        "bits_per_char": 3.429,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": []
+      }
+    ],
+    "top_8_most_normal_jar_labels": [
+      {
+        "folio": "f99r",
+        "loc": "32",
+        "jar_label": "tsholdy",
+        "bits_per_char": 2.599,
+        "fits_slot_grammar": true,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f89v1",
+        "loc": "1",
+        "jar_label": "okoraldy",
+        "bits_per_char": 2.532,
+        "fits_slot_grammar": true,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f102v2",
+        "loc": "24",
+        "jar_label": "okolky",
+        "bits_per_char": 2.515,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f89r1",
+        "loc": "1",
+        "jar_label": "okchshy",
+        "bits_per_char": 2.365,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f89r2",
+        "loc": "9",
+        "jar_label": "otoldy",
+        "bits_per_char": 2.298,
+        "fits_slot_grammar": true,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f88r",
+        "loc": "12",
+        "jar_label": "otaldy",
+        "bits_per_char": 2.144,
+        "fits_slot_grammar": true,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f102v1",
+        "loc": "1",
+        "jar_label": "keoraiiin",
+        "bits_per_char": 2.032,
+        "fits_slot_grammar": false,
+        "rare_bigrams_in_prose": []
+      },
+      {
+        "folio": "f89r2",
+        "loc": "29",
+        "jar_label": "okain",
+        "bits_per_char": 1.35,
+        "fits_slot_grammar": true,
+        "rare_bigrams_in_prose": []
+      }
+    ]
+  },
+  "EXP16_allograph_collapse": {
+    "random_pair_baseline_cosine_mean": 0.162,
+    "random_pair_baseline_cosine_std": 0.224,
+    "substitution_classes_ranked": [
+      {
+        "transform": "ii <-> i (stroke count)",
+        "n_pairs_freq10plus": 20,
+        "mean_cosine_sim": 0.503,
+        "median_cosine_sim": 0.53,
+        "pct_above_0_60": 30.0,
+        "top_8_pairs": [
+          [
+            0.873,
+            "aiin",
+            "ain",
+            371,
+            97
+          ],
+          [
+            0.811,
+            "aiiin",
+            "aiin",
+            40,
+            371
+          ],
+          [
+            0.784,
+            "qotaiin",
+            "qotain",
+            66,
+            58
+          ],
+          [
+            0.777,
+            "qokaiin",
+            "qokain",
+            243,
+            275
+          ],
+          [
+            0.718,
+            "raiin",
+            "rain",
+            59,
+            21
+          ],
+          [
+            0.664,
+            "daiin",
+            "dain",
+            306,
+            111
+          ],
+          [
+            0.598,
+            "lkaiin",
+            "lkain",
+            48,
+            34
+          ],
+          [
+            0.564,
+            "otaiin",
+            "otain",
+            109,
+            91
+          ]
+        ]
+      },
+      {
+        "transform": "ee <-> e (stroke count)",
+        "n_pairs_freq10plus": 29,
+        "mean_cosine_sim": 0.498,
+        "median_cosine_sim": 0.547,
+        "pct_above_0_60": 41.4,
+        "top_8_pairs": [
+          [
+            0.858,
+            "qokeedy",
+            "qokedy",
+            307,
+            276
+          ],
+          [
+            0.826,
+            "sheedy",
+            "shedy",
+            82,
+            422
+          ],
+          [
+            0.807,
+            "cheey",
+            "chey",
+            133,
+            248
+          ],
+          [
+            0.768,
+            "cheedy",
+            "chedy",
+            55,
+            493
+          ],
+          [
+            0.75,
+            "qoteedy",
+            "qotedy",
+            76,
+            87
+          ],
+          [
+            0.722,
+            "lkeedy",
+            "lkedy",
+            37,
+            27
+          ],
+          [
+            0.705,
+            "sheey",
+            "shey",
+            98,
+            202
+          ],
+          [
+            0.696,
+            "qokeey",
+            "qokey",
+            262,
+            89
+          ]
+        ]
+      },
+      {
+        "transform": "l <-> r (final/liquid swap)",
+        "n_pairs_freq10plus": 39,
+        "mean_cosine_sim": 0.476,
+        "median_cosine_sim": 0.516,
+        "pct_above_0_60": 23.1,
+        "top_8_pairs": [
+          [
+            0.82,
+            "lor",
+            "ror",
+            34,
+            13
+          ],
+          [
+            0.782,
+            "aly",
+            "ary",
+            17,
+            14
+          ],
+          [
+            0.732,
+            "qotal",
+            "qotar",
+            53,
+            62
+          ],
+          [
+            0.703,
+            "lchedy",
+            "rchedy",
+            115,
+            10
+          ],
+          [
+            0.67,
+            "ol",
+            "or",
+            425,
+            260
+          ],
+          [
+            0.649,
+            "kal",
+            "kar",
+            22,
+            50
+          ],
+          [
+            0.635,
+            "qokal",
+            "qokar",
+            170,
+            141
+          ],
+          [
+            0.623,
+            "okal",
+            "okar",
+            96,
+            109
+          ]
+        ]
+      },
+      {
+        "transform": "d- <-> s- (initial swap)",
+        "n_pairs_freq10plus": 7,
+        "mean_cosine_sim": 0.466,
+        "median_cosine_sim": 0.499,
+        "pct_above_0_60": 14.3,
+        "top_8_pairs": [
+          [
+            0.715,
+            "daiin",
+            "saiin",
+            306,
+            85
+          ],
+          [
+            0.577,
+            "dar",
+            "sar",
+            184,
+            51
+          ],
+          [
+            0.554,
+            "dol",
+            "sol",
+            43,
+            45
+          ],
+          [
+            0.499,
+            "dal",
+            "sal",
+            128,
+            27
+          ],
+          [
+            0.389,
+            "dain",
+            "sain",
+            111,
+            56
+          ],
+          [
+            0.325,
+            "dair",
+            "sair",
+            45,
+            21
+          ],
+          [
+            0.206,
+            "dor",
+            "sor",
+            21,
+            28
+          ]
+        ]
+      },
+      {
+        "transform": "o <-> a (vowel swap)",
+        "n_pairs_freq10plus": 23,
+        "mean_cosine_sim": 0.42,
+        "median_cosine_sim": 0.411,
+        "pct_above_0_60": 8.7,
+        "top_8_pairs": [
+          [
+            0.781,
+            "or",
+            "ar",
+            260,
+            268
+          ],
+          [
+            0.67,
+            "ol",
+            "al",
+            425,
+            187
+          ],
+          [
+            0.592,
+            "sheor",
+            "shear",
+            23,
+            17
+          ],
+          [
+            0.567,
+            "sor",
+            "sar",
+            28,
+            51
+          ],
+          [
+            0.555,
+            "oly",
+            "aly",
+            48,
+            17
+          ],
+          [
+            0.546,
+            "tor",
+            "tar",
+            11,
+            36
+          ],
+          [
+            0.531,
+            "dol",
+            "dal",
+            43,
+            128
+          ],
+          [
+            0.507,
+            "om",
+            "am",
+            11,
+            55
+          ]
+        ]
+      },
+      {
+        "transform": "k <-> t (gallows swap)",
+        "n_pairs_freq10plus": 52,
+        "mean_cosine_sim": 0.413,
+        "median_cosine_sim": 0.492,
+        "pct_above_0_60": 25.0,
+        "top_8_pairs": [
+          [
+            0.798,
+            "ykaiin",
+            "ytaiin",
+            35,
+            27
+          ],
+          [
+            0.763,
+            "qokol",
+            "qotol",
+            49,
+            22
+          ],
+          [
+            0.753,
+            "kar",
+            "tar",
+            50,
+            36
+          ],
+          [
+            0.737,
+            "okair",
+            "otair",
+            16,
+            21
+          ],
+          [
+            0.733,
+            "qokain",
+            "qotain",
+            275,
+            58
+          ],
+          [
+            0.71,
+            "qokeedy",
+            "qoteedy",
+            307,
+            76
+          ],
+          [
+            0.687,
+            "okar",
+            "otar",
+            109,
+            115
+          ],
+          [
+            0.671,
+            "okedy",
+            "otedy",
+            109,
+            140
+          ]
+        ]
+      },
+      {
+        "transform": "ch <-> sh (plumed bench)",
+        "n_pairs_freq10plus": 36,
+        "mean_cosine_sim": 0.402,
+        "median_cosine_sim": 0.425,
+        "pct_above_0_60": 19.4,
+        "top_8_pairs": [
+          [
+            0.849,
+            "chey",
+            "shey",
+            248,
+            202
+          ],
+          [
+            0.741,
+            "chedy",
+            "shedy",
+            493,
+            422
+          ],
+          [
+            0.74,
+            "lchey",
+            "lshey",
+            47,
+            17
+          ],
+          [
+            0.731,
+            "dchedy",
+            "dshedy",
+            27,
+            32
+          ],
+          [
+            0.697,
+            "cheol",
+            "sheol",
+            98,
+            64
+          ],
+          [
+            0.647,
+            "cheeky",
+            "sheeky",
+            19,
+            15
+          ],
+          [
+            0.602,
+            "chckhy",
+            "shckhy",
+            119,
+            54
+          ],
+          [
+            0.595,
+            "checkhy",
+            "sheckhy",
+            46,
+            33
+          ]
+        ]
+      },
+      {
+        "transform": "-dy <-> -y (final suffix)",
+        "n_pairs_freq10plus": 42,
+        "mean_cosine_sim": 0.374,
+        "median_cosine_sim": 0.422,
+        "pct_above_0_60": 16.7,
+        "top_8_pairs": [
+          [
+            0.782,
+            "qokedy",
+            "qokey",
+            276,
+            89
+          ],
+          [
+            0.773,
+            "qokeedy",
+            "qokeey",
+            307,
+            262
+          ],
+          [
+            0.721,
+            "shedy",
+            "shey",
+            422,
+            202
+          ],
+          [
+            0.7,
+            "lkeedy",
+            "lkeey",
+            37,
+            38
+          ],
+          [
+            0.633,
+            "keedy",
+            "keey",
+            62,
+            27
+          ],
+          [
+            0.63,
+            "chedy",
+            "chey",
+            493,
+            248
+          ],
+          [
+            0.612,
+            "oteedy",
+            "oteey",
+            89,
+            94
+          ],
+          [
+            0.576,
+            "sheedy",
+            "sheey",
+            82,
+            98
+          ]
+        ]
+      },
+      {
+        "transform": "-am/-om <-> -al/-ol (line-end m)",
+        "n_pairs_freq10plus": 7,
+        "mean_cosine_sim": 0.362,
+        "median_cosine_sim": 0.369,
+        "pct_above_0_60": 0.0,
+        "top_8_pairs": [
+          [
+            0.498,
+            "otam",
+            "otal",
+            38,
+            102
+          ],
+          [
+            0.391,
+            "chdam",
+            "chdal",
+            10,
+            19
+          ],
+          [
+            0.385,
+            "qokam",
+            "qokal",
+            22,
+            170
+          ],
+          [
+            0.369,
+            "okam",
+            "okal",
+            24,
+            96
+          ],
+          [
+            0.365,
+            "ram",
+            "ral",
+            10,
+            16
+          ],
+          [
+            0.269,
+            "dam",
+            "dal",
+            37,
+            128
+          ],
+          [
+            0.257,
+            "olkam",
+            "olkal",
+            10,
+            12
+          ]
+        ]
+      },
+      {
+        "transform": "qo- <-> o- (q- prefix)",
+        "n_pairs_freq10plus": 42,
+        "mean_cosine_sim": 0.278,
+        "median_cosine_sim": 0.316,
+        "pct_above_0_60": 14.3,
+        "top_8_pairs": [
+          [
+            0.783,
+            "qokain",
+            "okain",
+            275,
+            128
+          ],
+          [
+            0.71,
+            "qokedy",
+            "okedy",
+            276,
+            109
+          ],
+          [
+            0.674,
+            "qoteedy",
+            "oteedy",
+            76,
+            89
+          ],
+          [
+            0.642,
+            "qotchey",
+            "otchey",
+            10,
+            19
+          ],
+          [
+            0.62,
+            "qotchdy",
+            "otchdy",
+            21,
+            23
+          ],
+          [
+            0.62,
+            "qokeey",
+            "okeey",
+            262,
+            124
+          ],
+          [
+            0.564,
+            "qotchedy",
+            "otchedy",
+            25,
+            33
+          ],
+          [
+            0.535,
+            "qoteey",
+            "oteey",
+            32,
+            94
+          ]
+        ]
+      }
+    ],
+    "vocabulary_collapse_impact": [
+      {
+        "variant": "Raw Currier B",
+        "tokens": 23179,
+        "unique_types": 4757,
+        "type_reduction_pct": 0.0,
+        "top20_coverage_pct": 23.2,
+        "top100_coverage_pct": 49.0,
+        "H_word": 9.788,
+        "H1": 3.869,
+        "H2": 1.993
+      },
+      {
+        "variant": "Collapsed Ortho (ii->i, ee->e, -m->-l, qo->o)",
+        "tokens": 23179,
+        "unique_types": 3808,
+        "type_reduction_pct": 19.9,
+        "top20_coverage_pct": 33.9,
+        "top100_coverage_pct": 58.3,
+        "H_word": 9.008,
+        "H1": 3.782,
+        "H2": 1.939
+      },
+      {
+        "variant": "Collapsed Ortho + (sh->ch)",
+        "tokens": 23179,
+        "unique_types": 3454,
+        "type_reduction_pct": 27.4,
+        "top20_coverage_pct": 35.4,
+        "top100_coverage_pct": 61.8,
+        "H_word": 8.747,
+        "H1": 3.744,
+        "H2": 1.875
+      }
+    ]
+  },
+  "EXP17_pos_grammar": {
+    "voynich_B": {
+      "corpus": "Voynich Currier B",
+      "POS_unigram_entropy_bits": 2.278,
+      "POS_conditional_entropy_bits": 2.117,
+      "POS_syntax_predictability_gain_bits": 0.161,
+      "clusters": {
+        "POS_0": {
+          "n_types": 23,
+          "n_tokens": 2215,
+          "mean_line_pos_0to1": 0.497,
+          "top_12_words": [
+            "daiin",
+            "qokaiin",
+            "dar",
+            "okaiin",
+            "okain",
+            "dain",
+            "otaiin",
+            "okar",
+            "otal",
+            "okal",
+            "otain",
+            "saiin"
+          ]
+        },
+        "POS_1": {
+          "n_types": 21,
+          "n_tokens": 2475,
+          "mean_line_pos_0to1": 0.536,
+          "top_12_words": [
+            "ol",
+            "aiin",
+            "ar",
+            "or",
+            "al",
+            "qokar",
+            "otar",
+            "s",
+            "ain",
+            "am",
+            "sar",
+            "air"
+          ]
+        },
+        "POS_2": {
+          "n_types": 31,
+          "n_tokens": 3242,
+          "mean_line_pos_0to1": 0.492,
+          "top_12_words": [
+            "chedy",
+            "shedy",
+            "chey",
+            "shey",
+            "otedy",
+            "okeey",
+            "chckhy",
+            "okedy",
+            "okeedy",
+            "sheey",
+            "cheol",
+            "oteey"
+          ]
+        },
+        "POS_3": {
+          "n_types": 19,
+          "n_tokens": 1462,
+          "mean_line_pos_0to1": 0.51,
+          "top_12_words": [
+            "y",
+            "l",
+            "cheey",
+            "chdy",
+            "dy",
+            "chol",
+            "qotedy",
+            "qoteedy",
+            "keedy",
+            "kaiin",
+            "cheody",
+            "kar"
+          ]
+        },
+        "POS_4": {
+          "n_types": 26,
+          "n_tokens": 2645,
+          "mean_line_pos_0to1": 0.497,
+          "top_12_words": [
+            "qokeedy",
+            "qokedy",
+            "qokain",
+            "qokeey",
+            "qokal",
+            "qol",
+            "dal",
+            "lchedy",
+            "qoky",
+            "qokey",
+            "qotaiin",
+            "qotar"
+          ]
+        }
+      },
+      "transition_matrix": {
+        "POS_0": {
+          "POS_0": 0.17,
+          "POS_1": 0.27,
+          "POS_2": 0.39,
+          "POS_3": 0.11,
+          "POS_4": 0.06
+        },
+        "POS_1": {
+          "POS_0": 0.12,
+          "POS_1": 0.4,
+          "POS_2": 0.3,
+          "POS_3": 0.12,
+          "POS_4": 0.05
+        },
+        "POS_2": {
+          "POS_0": 0.17,
+          "POS_1": 0.11,
+          "POS_2": 0.19,
+          "POS_3": 0.11,
+          "POS_4": 0.42
+        },
+        "POS_3": {
+          "POS_0": 0.2,
+          "POS_1": 0.14,
+          "POS_2": 0.22,
+          "POS_3": 0.18,
+          "POS_4": 0.26
+        },
+        "POS_4": {
+          "POS_0": 0.15,
+          "POS_1": 0.11,
+          "POS_2": 0.36,
+          "POS_3": 0.11,
+          "POS_4": 0.27
+        }
+      }
+    },
+    "italian_dante": {
+      "corpus": "Italian (Dante)",
+      "POS_unigram_entropy_bits": 2.288,
+      "POS_conditional_entropy_bits": 2.155,
+      "POS_syntax_predictability_gain_bits": 0.133,
+      "clusters": {
+        "POS_0": {
+          "n_types": 44,
+          "n_tokens": 1852,
+          "mean_line_pos_0to1": 0.502,
+          "top_12_words": [
+            "disse",
+            "era",
+            "mio",
+            "lor",
+            "noi",
+            "lui",
+            "quella",
+            "una",
+            "vidi",
+            "altro",
+            "sua",
+            "suo"
+          ]
+        },
+        "POS_1": {
+          "n_types": 27,
+          "n_tokens": 2951,
+          "mean_line_pos_0to1": 0.496,
+          "top_12_words": [
+            "e",
+            "io",
+            "i",
+            "tu",
+            "se",
+            "ma",
+            "gi",
+            "poi",
+            "me",
+            "o",
+            "cos",
+            "quando"
+          ]
+        },
+        "POS_2": {
+          "n_types": 15,
+          "n_tokens": 2031,
+          "mean_line_pos_0to1": 0.497,
+          "top_12_words": [
+            "s",
+            "ch",
+            "non",
+            "si",
+            "mi",
+            "come",
+            "ne",
+            "ti",
+            "maestro",
+            "m",
+            "elli",
+            "ed"
+          ]
+        },
+        "POS_3": {
+          "n_types": 18,
+          "n_tokens": 3077,
+          "mean_line_pos_0to1": 0.496,
+          "top_12_words": [
+            "l",
+            "la",
+            "li",
+            "le",
+            "in",
+            "lo",
+            "d",
+            "un",
+            "al",
+            "il",
+            "del",
+            "quel"
+          ]
+        },
+        "POS_4": {
+          "n_types": 16,
+          "n_tokens": 3164,
+          "mean_line_pos_0to1": 0.502,
+          "top_12_words": [
+            "che",
+            "a",
+            "di",
+            "per",
+            "con",
+            "de",
+            "pi",
+            "da",
+            "n",
+            "fu",
+            "son",
+            "su"
+          ]
+        }
+      },
+      "transition_matrix": {
+        "POS_0": {
+          "POS_0": 0.17,
+          "POS_1": 0.19,
+          "POS_2": 0.16,
+          "POS_3": 0.19,
+          "POS_4": 0.29
+        },
+        "POS_1": {
+          "POS_0": 0.1,
+          "POS_1": 0.21,
+          "POS_2": 0.24,
+          "POS_3": 0.21,
+          "POS_4": 0.24
+        },
+        "POS_2": {
+          "POS_0": 0.16,
+          "POS_1": 0.25,
+          "POS_2": 0.17,
+          "POS_3": 0.21,
+          "POS_4": 0.22
+        },
+        "POS_3": {
+          "POS_0": 0.61,
+          "POS_1": 0.08,
+          "POS_2": 0.07,
+          "POS_3": 0.11,
+          "POS_4": 0.13
+        },
+        "POS_4": {
+          "POS_0": 0.17,
+          "POS_1": 0.13,
+          "POS_2": 0.12,
+          "POS_3": 0.43,
+          "POS_4": 0.15
+        }
+      }
+    },
+    "latin_caesar": {
+      "corpus": "Latin (Caesar)",
+      "POS_unigram_entropy_bits": 2.202,
+      "POS_conditional_entropy_bits": 2.057,
+      "POS_syntax_predictability_gain_bits": 0.145,
+      "clusters": {
+        "POS_0": {
+          "n_types": 16,
+          "n_tokens": 734,
+          "mean_line_pos_0to1": 0.525,
+          "top_12_words": [
+            "esse",
+            "est",
+            "erat",
+            "sese",
+            "erant",
+            "romani",
+            "sunt",
+            "esset",
+            "possent",
+            "posse",
+            "tamen",
+            "iam"
+          ]
+        },
+        "POS_1": {
+          "n_types": 31,
+          "n_tokens": 1241,
+          "mean_line_pos_0to1": 0.5,
+          "top_12_words": [
+            "his",
+            "eo",
+            "eorum",
+            "castris",
+            "omnibus",
+            "iis",
+            "ea",
+            "quibus",
+            "rebus",
+            "suis",
+            "hostium",
+            "proelio"
+          ]
+        },
+        "POS_2": {
+          "n_types": 22,
+          "n_tokens": 1766,
+          "mean_line_pos_0to1": 0.482,
+          "top_12_words": [
+            "in",
+            "ex",
+            "non",
+            "ab",
+            "a",
+            "de",
+            "sibi",
+            "quo",
+            "propter",
+            "populi",
+            "nostri",
+            "exercitum"
+          ]
+        },
+        "POS_3": {
+          "n_types": 22,
+          "n_tokens": 1380,
+          "mean_line_pos_0to1": 0.481,
+          "top_12_words": [
+            "ad",
+            "se",
+            "caesar",
+            "eos",
+            "per",
+            "eum",
+            "castra",
+            "omnes",
+            "hostes",
+            "sed",
+            "bellum",
+            "fines"
+          ]
+        },
+        "POS_4": {
+          "n_types": 29,
+          "n_tokens": 2649,
+          "mean_line_pos_0to1": 0.505,
+          "top_12_words": [
+            "et",
+            "cum",
+            "quod",
+            "qui",
+            "ut",
+            "atque",
+            "neque",
+            "ac",
+            "quae",
+            "quam",
+            "si",
+            "aut"
+          ]
+        }
+      },
+      "transition_matrix": {
+        "POS_0": {
+          "POS_0": 0.05,
+          "POS_1": 0.07,
+          "POS_2": 0.28,
+          "POS_3": 0.17,
+          "POS_4": 0.44
+        },
+        "POS_1": {
+          "POS_0": 0.04,
+          "POS_1": 0.35,
+          "POS_2": 0.2,
+          "POS_3": 0.19,
+          "POS_4": 0.22
+        },
+        "POS_2": {
+          "POS_0": 0.15,
+          "POS_1": 0.48,
+          "POS_2": 0.12,
+          "POS_3": 0.18,
+          "POS_4": 0.07
+        },
+        "POS_3": {
+          "POS_0": 0.02,
+          "POS_1": 0.09,
+          "POS_2": 0.21,
+          "POS_3": 0.46,
+          "POS_4": 0.22
+        },
+        "POS_4": {
+          "POS_0": 0.09,
+          "POS_1": 0.14,
+          "POS_2": 0.36,
+          "POS_3": 0.19,
+          "POS_4": 0.23
+        }
+      }
+    }
+  },
+  "EXP18_typological_benchmark": [
+    {
+      "language": "VOYNICH (Currier B)",
+      "tokens": 20000,
+      "types": 4179,
+      "H1": 3.865,
+      "H2": 1.981,
+      "mean_len": 5.04,
+      "std_len": 1.76,
+      "skew": -0.018,
+      "pos_spec_pct": 81.2,
+      "boundary_MI": 0.2239,
+      "H_word": 9.65,
+      "lzma_bits_per_word": 13.32,
+      "seq_gain_bits_per_word": 0.66
+    },
+    {
+      "language": "VOYNICH (Currier A)",
+      "tokens": 11317,
+      "types": 3157,
+      "H1": 3.831,
+      "H2": 2.136,
+      "mean_len": 4.75,
+      "std_len": 1.79,
+      "skew": 0.109,
+      "pos_spec_pct": 82.0,
+      "boundary_MI": 0.1244,
+      "H_word": 9.7,
+      "lzma_bits_per_word": 14.01,
+      "seq_gain_bits_per_word": 0.48
+    },
+    {
+      "language": "Latin (Caesar \u2014 Inflectional SOV)",
+      "tokens": 20000,
+      "types": 5603,
+      "H1": 4.011,
+      "H2": 3.296,
+      "mean_len": 6.0,
+      "std_len": 2.9,
+      "skew": 0.415,
+      "pos_spec_pct": 67.8,
+      "boundary_MI": 0.047,
+      "H_word": 10.67,
+      "lzma_bits_per_word": 17.54,
+      "seq_gain_bits_per_word": 1.24
+    },
+    {
+      "language": "Italian (Dante 14th c.)",
+      "tokens": 20000,
+      "types": 4560,
+      "H1": 3.929,
+      "H2": 3.12,
+      "mean_len": 3.89,
+      "std_len": 2.24,
+      "skew": 0.678,
+      "pos_spec_pct": 63.4,
+      "boundary_MI": 0.131,
+      "H_word": 9.57,
+      "lzma_bits_per_word": 13.94,
+      "seq_gain_bits_per_word": 1.06
+    },
+    {
+      "language": "German (Goethe Faust)",
+      "tokens": 20000,
+      "types": 4281,
+      "H1": 4.019,
+      "H2": 3.138,
+      "mean_len": 4.37,
+      "std_len": 2.42,
+      "skew": 1.534,
+      "pos_spec_pct": 63.9,
+      "boundary_MI": 0.1117,
+      "H_word": 9.77,
+      "lzma_bits_per_word": 14.73,
+      "seq_gain_bits_per_word": 1.11
+    },
+    {
+      "language": "Finnish (Kalevala \u2014 Agglutinative + Vowel Harmony)",
+      "tokens": 20000,
+      "types": 7965,
+      "H1": 3.85,
+      "H2": 3.19,
+      "mean_len": 6.63,
+      "std_len": 2.61,
+      "skew": 0.576,
+      "pos_spec_pct": 73.0,
+      "boundary_MI": 0.0515,
+      "H_word": 11.84,
+      "lzma_bits_per_word": 17.97,
+      "seq_gain_bits_per_word": 3.5
+    },
+    {
+      "language": "Esperanto (Constructed Regular Slot Morphology)",
+      "tokens": 20000,
+      "types": 4048,
+      "H1": 4.082,
+      "H2": 3.21,
+      "mean_len": 4.72,
+      "std_len": 2.54,
+      "skew": 0.947,
+      "pos_spec_pct": 63.6,
+      "boundary_MI": 0.0836,
+      "H_word": 9.3,
+      "lzma_bits_per_word": 14.22,
+      "seq_gain_bits_per_word": 1.71
+    },
+    {
+      "language": "Arabic (Abjad \u2014 Botanical/Medical Wiki)",
+      "tokens": 20000,
+      "types": 6798,
+      "H1": 4.167,
+      "H2": 3.509,
+      "mean_len": 4.96,
+      "std_len": 2.24,
+      "skew": 0.221,
+      "pos_spec_pct": 71.6,
+      "boundary_MI": 0.1031,
+      "H_word": 11.14,
+      "lzma_bits_per_word": 16.63,
+      "seq_gain_bits_per_word": 2.13
+    },
+    {
+      "language": "Hawaiian (Austronesian Open-Syllable CV)",
+      "tokens": 1826,
+      "types": 319,
+      "H1": 3.358,
+      "H2": 2.51,
+      "mean_len": 3.19,
+      "std_len": 2.1,
+      "skew": 1.146,
+      "pos_spec_pct": 60.1,
+      "boundary_MI": 0.1745,
+      "H_word": 6.51,
+      "lzma_bits_per_word": 10.44,
+      "seq_gain_bits_per_word": 1.7
+    }
+  ]
+}

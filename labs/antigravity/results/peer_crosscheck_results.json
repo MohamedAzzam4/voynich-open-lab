@@ -1,0 +1,188 @@
+{
+  "parse_audit_daiin": {
+    "ours_brace_removed": [
+      38966,
+      850,
+      7950
+    ],
+    "brace_unwrapped_gap_dot": [
+      38835,
+      848,
+      8104
+    ],
+    "brace_unwrapped_gap_removed": [
+      38077,
+      798,
+      8479
+    ],
+    "diff_line_count_ours_vs_gap_removed": 52,
+    "sample_diff_lines": [
+      [
+        "f2r",
+        "10",
+        1,
+        0,
+        1,
+        "qo'ky.cholaiin.shol.sheky.daiin<->cthey.keol.saiin.e'a'iin"
+      ],
+      [
+        "f2v",
+        "6",
+        1,
+        0,
+        1,
+        "dor.chol.chor.chol.keol.chy.chty<->daiin.o,tchor.chan"
+      ],
+      [
+        "f3r",
+        "16",
+        1,
+        0,
+        1,
+        "oteol.chol.s.cheol.ekshy.qokeom.qokol.daiin<->soleeg"
+      ],
+      [
+        "f4r",
+        "3",
+        1,
+        0,
+        1,
+        "otchol.chol.chy.chaiin.qotaiin<->daiin.shain"
+      ],
+      [
+        "f7r",
+        "4",
+        1,
+        0,
+        1,
+        "qokcho.cho.lochey.daiin<->ychey.kchos.odaiin"
+      ],
+      [
+        "f8r",
+        "15",
+        1,
+        0,
+        0,
+        "dchey.ckhol.chol.chey.kc{cs}<->chy.{cto}daiin.dol.daiiir[{ih}:ch]y.ckhy"
+      ],
+      [
+        "f8r",
+        "18",
+        1,
+        0,
+        1,
+        "okar.cfhaiin.chaiin.{cl}<->daiin.chor.cha.rchealcham"
+      ],
+      [
+        "f9r",
+        "9",
+        1,
+        0,
+        1,
+        "ocho,cthy.cho{cto}y.chodykchy.saiin,dchy<->daiin"
+      ]
+    ]
+  },
+  "cross_lab_metric_head_to_head": [
+    {
+      "model": "REAL VOYNICH (All Prose)",
+      "tokens": 35046,
+      "types": 6919,
+      "IoC": 0.0766,
+      "Corpus_MPD": 0.7971,
+      "Per_Page_MPD": 0.4755,
+      "Boundary_MI": 0.194,
+      "Within_y_to_qo_gap_pct": 37.3,
+      "Lag1_repeat_pct": 0.938,
+      "LineFilling_corr": -0.131
+    },
+    {
+      "model": "REAL VOYNICH (Currier B)",
+      "tokens": 23179,
+      "types": 4757,
+      "IoC": 0.0768,
+      "Corpus_MPD": 0.7881,
+      "Per_Page_MPD": 0.5483,
+      "Boundary_MI": 0.2479,
+      "Within_y_to_qo_gap_pct": 40.0,
+      "Lag1_repeat_pct": 0.923,
+      "LineFilling_corr": -0.206
+    },
+    {
+      "model": "PEER MODEL: i.i.d. Word Table (Currier B)",
+      "tokens": 23179,
+      "types": 3497,
+      "IoC": 0.0768,
+      "Corpus_MPD": 0.7755,
+      "Per_Page_MPD": 0.5301,
+      "Boundary_MI": 0.0084,
+      "Within_y_to_qo_gap_pct": 1.6,
+      "Lag1_repeat_pct": 0.512,
+      "LineFilling_corr": 0.0132
+    },
+    {
+      "model": "OUR MODEL: Lossy Slot-Harmonic (Latin 1core)",
+      "tokens": 20000,
+      "types": 987,
+      "IoC": 0.0854,
+      "Corpus_MPD": 0.9777,
+      "Per_Page_MPD": 0.6117,
+      "Boundary_MI": 0.2154,
+      "Within_y_to_qo_gap_pct": 70.9,
+      "Lag1_repeat_pct": 0.27,
+      "LineFilling_corr": -0.0228
+    },
+    {
+      "model": "OUR MODEL: Lossy Slot-Harmonic (Latin 2core)",
+      "tokens": 20000,
+      "types": 1722,
+      "IoC": 0.0984,
+      "Corpus_MPD": 0.9477,
+      "Per_Page_MPD": 0.4057,
+      "Boundary_MI": 0.2154,
+      "Within_y_to_qo_gap_pct": 70.9,
+      "Lag1_repeat_pct": 0.174,
+      "LineFilling_corr": -0.0179
+    },
+    {
+      "model": "OUR MODEL: Lossy Slot-Harmonic (German 2core)",
+      "tokens": 20000,
+      "types": 1731,
+      "IoC": 0.0896,
+      "Corpus_MPD": 0.944,
+      "Per_Page_MPD": 0.4755,
+      "Boundary_MI": 0.1337,
+      "Within_y_to_qo_gap_pct": 64.6,
+      "Lag1_repeat_pct": 0.214,
+      "LineFilling_corr": 0.0378
+    },
+    {
+      "model": "CONTROL: Plain Latin (Caesar)",
+      "tokens": 20007,
+      "types": 5606,
+      "IoC": 0.0732,
+      "Corpus_MPD": 0.3782,
+      "Per_Page_MPD": 0.149,
+      "Boundary_MI": 0.0488,
+      "Within_y_to_qo_gap_pct": 0.0,
+      "Lag1_repeat_pct": 0.0,
+      "LineFilling_corr": -0.0164
+    }
+  ],
+  "IT2a_independent_transcription_replication": {
+    "IT2a_folios": 225,
+    "IT2a_prose_tokens": 34486,
+    "IT2a_CurrierB_within_y_before_qo_pct": 78.01,
+    "IT2a_CurrierB_within_y_before_o_pct": 38.15,
+    "IT2a_CurrierB_within_gap_pct": 39.86,
+    "IT2a_CurrierB_CROSS_LINE_y_before_qo_pct": 44.72,
+    "IT2a_CurrierB_CROSS_LINE_y_before_o_pct": 36.33,
+    "IT2a_CurrierB_CROSS_LINE_gap_pct": 8.39,
+    "IT2a_qo_y_repeat_pct": 2.578,
+    "IT2a_qo_nrl_repeat_pct": 0.699,
+    "IT2a_qo_y_over_nrl_multiplier": 3.69,
+    "IT2a_Lc_jar_count": 40,
+    "IT2a_Lc_perplexity": 9.63,
+    "IT2a_prose_perplexity": 4.98
+  }
+}
