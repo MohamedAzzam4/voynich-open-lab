@@ -1,0 +1,352 @@
+tag,reference,rank_band,observed,expected,ratio
+voynich,ZL corpus,1-10,907,919.3,0.987
+voynich,ZL corpus,11-25,753,713.2,1.056
+voynich,ZL corpus,26-50,669,713.7,0.937
+voynich,ZL corpus,51-100,713,712.4,1.001
+voynich,ZL corpus,101-200,749,714.5,1.048
+voynich,ZL corpus,201-400,587,617.2,0.951
+voynich,ZL corpus,401-800,517,525.5,0.984
+voynich,ZL corpus,801-1600,466,471.7,0.988
+voynich,ZL corpus,1601-all,898,871.7,1.03
+ZL:B,ZL corpus,1-10,1303,919.3,1.417
+ZL:B,ZL corpus,11-25,832,713.2,1.167
+ZL:B,ZL corpus,26-50,766,713.7,1.073
+ZL:B,ZL corpus,51-100,803,712.4,1.127
+ZL:B,ZL corpus,101-200,698,714.5,0.977
+ZL:B,ZL corpus,201-400,551,617.2,0.893
+ZL:B,ZL corpus,401-800,355,525.5,0.676
+ZL:B,ZL corpus,801-1600,355,471.7,0.753
+ZL:B,ZL corpus,1601-all,596,871.7,0.684
+ZL:S,ZL corpus,1-10,820,919.3,0.892
+ZL:S,ZL corpus,11-25,658,713.2,0.923
+ZL:S,ZL corpus,26-50,760,713.7,1.065
+ZL:S,ZL corpus,51-100,637,712.4,0.894
+ZL:S,ZL corpus,101-200,644,714.5,0.901
+ZL:S,ZL corpus,201-400,660,617.2,1.069
+ZL:S,ZL corpus,401-800,579,525.5,1.102
+ZL:S,ZL corpus,801-1600,505,471.7,1.071
+ZL:S,ZL corpus,1601-all,996,871.7,1.143
+ZL:H,ZL corpus,1-10,411,510.5,0.805
+ZL:H,ZL corpus,11-25,363,396.1,0.917
+ZL:H,ZL corpus,26-50,397,396.4,1.002
+ZL:H,ZL corpus,51-100,366,395.6,0.925
+ZL:H,ZL corpus,101-200,423,396.8,1.066
+ZL:H,ZL corpus,201-400,359,342.7,1.047
+ZL:H,ZL corpus,401-800,363,291.8,1.244
+ZL:H,ZL corpus,801-1600,299,261.9,1.141
+ZL:H,ZL corpus,1601-all,495,484.1,1.023
+ZL:T,ZL corpus,1-10,267,305.6,0.874
+ZL:T,ZL corpus,11-25,256,237.1,1.08
+ZL:T,ZL corpus,26-50,230,237.3,0.969
+ZL:T,ZL corpus,51-100,231,236.8,0.975
+ZL:T,ZL corpus,101-200,279,237.6,1.174
+ZL:T,ZL corpus,201-400,188,205.2,0.916
+ZL:T,ZL corpus,401-800,189,174.7,1.082
+ZL:T,ZL corpus,801-1600,158,156.8,1.008
+ZL:T,ZL corpus,1601-all,283,289.8,0.977
+ZL:C,ZL corpus,1-10,60,64.3,0.933
+ZL:C,ZL corpus,11-25,42,49.9,0.842
+ZL:C,ZL corpus,26-50,33,49.9,0.661
+ZL:C,ZL corpus,51-100,45,49.9,0.903
+ZL:C,ZL corpus,101-200,67,50.0,1.34
+ZL:C,ZL corpus,201-400,42,43.2,0.972
+ZL:C,ZL corpus,401-800,42,36.8,1.142
+ZL:C,ZL corpus,801-1600,34,33.0,1.03
+ZL:C,ZL corpus,1601-all,73,61.0,1.197
+IT:B,IT2a corpus,1-10,1364,912.3,1.495
+IT:B,IT2a corpus,11-25,813,704.3,1.154
+IT:B,IT2a corpus,26-50,744,682.2,1.091
+IT:B,IT2a corpus,51-100,733,672.9,1.089
+IT:B,IT2a corpus,101-200,699,717.9,0.974
+IT:B,IT2a corpus,201-400,562,628.7,0.894
+IT:B,IT2a corpus,401-800,373,541.1,0.689
+IT:B,IT2a corpus,801-1600,380,491.6,0.773
+IT:B,IT2a corpus,1601-all,562,879.0,0.639
+IT:S,IT2a corpus,1-10,812,916.6,0.886
+IT:S,IT2a corpus,11-25,650,707.6,0.919
+IT:S,IT2a corpus,26-50,756,685.4,1.103
+IT:S,IT2a corpus,51-100,592,676.0,0.876
+IT:S,IT2a corpus,101-200,654,721.3,0.907
+IT:S,IT2a corpus,201-400,681,631.6,1.078
+IT:S,IT2a corpus,401-800,592,543.6,1.089
+IT:S,IT2a corpus,801-1600,543,493.9,1.099
+IT:S,IT2a corpus,1601-all,979,883.1,1.109
+IT:H,IT2a corpus,1-10,371,503.7,0.736
+IT:H,IT2a corpus,11-25,397,388.9,1.021
+IT:H,IT2a corpus,26-50,337,376.7,0.895
+IT:H,IT2a corpus,51-100,388,371.6,1.044
+IT:H,IT2a corpus,101-200,406,396.4,1.024
+IT:H,IT2a corpus,201-400,362,347.1,1.043
+IT:H,IT2a corpus,401-800,352,298.8,1.178
+IT:H,IT2a corpus,801-1600,276,271.5,1.017
+IT:H,IT2a corpus,1601-all,551,485.4,1.135
+IT:T,IT2a corpus,1-10,241,298.3,0.808
+IT:T,IT2a corpus,11-25,256,230.3,1.112
+IT:T,IT2a corpus,26-50,206,223.1,0.924
+IT:T,IT2a corpus,51-100,231,220.0,1.05
+IT:T,IT2a corpus,101-200,267,234.7,1.137
+IT:T,IT2a corpus,201-400,185,205.6,0.9
+IT:T,IT2a corpus,401-800,205,176.9,1.159
+IT:T,IT2a corpus,801-1600,152,160.8,0.946
+IT:T,IT2a corpus,1601-all,294,287.4,1.023
+IT:C,IT2a corpus,1-10,51,63.6,0.802
+IT:C,IT2a corpus,11-25,47,49.1,0.958
+IT:C,IT2a corpus,26-50,34,47.5,0.715
+IT:C,IT2a corpus,51-100,41,46.9,0.875
+IT:C,IT2a corpus,101-200,65,50.0,1.3
+IT:C,IT2a corpus,201-400,48,43.8,1.096
+IT:C,IT2a corpus,401-800,44,37.7,1.167
+IT:C,IT2a corpus,801-1600,36,34.2,1.051
+IT:C,IT2a corpus,1601-all,68,61.2,1.11
+latin_caesar,Latin pool (8 corpora),1-10,729,796.9,0.915
+latin_caesar,Latin pool (8 corpora),11-25,337,421.3,0.8
+latin_caesar,Latin pool (8 corpora),26-50,385,360.0,1.069
+latin_caesar,Latin pool (8 corpora),51-100,292,356.3,0.819
+latin_caesar,Latin pool (8 corpora),101-200,373,408.3,0.914
+latin_caesar,Latin pool (8 corpora),201-400,429,425.8,1.008
+latin_caesar,Latin pool (8 corpora),401-800,565,469.5,1.203
+latin_caesar,Latin pool (8 corpora),801-1600,662,492.5,1.344
+latin_caesar,Latin pool (8 corpora),1601-all,2487,2528.4,0.984
+latin_conf,Latin pool (8 corpora),1-10,1042,796.9,1.308
+latin_conf,Latin pool (8 corpora),11-25,404,421.3,0.959
+latin_conf,Latin pool (8 corpora),26-50,500,360.0,1.389
+latin_conf,Latin pool (8 corpora),51-100,423,356.3,1.187
+latin_conf,Latin pool (8 corpora),101-200,619,408.3,1.516
+latin_conf,Latin pool (8 corpora),201-400,625,425.8,1.468
+latin_conf,Latin pool (8 corpora),401-800,606,469.5,1.291
+latin_conf,Latin pool (8 corpora),801-1600,415,492.5,0.843
+latin_conf,Latin pool (8 corpora),1601-all,1625,2528.4,0.643
+italian,italian+italian_recipes,1-10,1299,1349.3,0.963
+italian,italian+italian_recipes,11-25,720,638.9,1.127
+italian,italian+italian_recipes,26-50,401,474.1,0.846
+italian,italian+italian_recipes,51-100,532,496.3,1.072
+italian,italian+italian_recipes,101-200,614,543.3,1.13
+italian,italian+italian_recipes,201-400,553,587.0,0.942
+italian,italian+italian_recipes,401-800,521,571.9,0.911
+italian,italian+italian_recipes,801-1600,522,560.6,0.931
+italian,italian+italian_recipes,1601-all,1097,1037.6,1.057
+german_effi,German pool (4 corpora),1-10,1061,1045.2,1.015
+german_effi,German pool (4 corpora),11-25,721,656.2,1.099
+german_effi,German pool (4 corpora),26-50,644,591.7,1.088
+german_effi,German pool (4 corpora),51-100,613,555.9,1.103
+german_effi,German pool (4 corpora),101-200,492,502.7,0.979
+german_effi,German pool (4 corpora),201-400,481,494.4,0.973
+german_effi,German pool (4 corpora),401-800,430,500.7,0.859
+german_effi,German pool (4 corpora),801-1600,446,479.0,0.931
+german_effi,German pool (4 corpora),1601-all,1371,1433.1,0.957
+german_prozess,German pool (4 corpora),1-10,1078,1045.2,1.031
+german_prozess,German pool (4 corpora),11-25,635,656.2,0.968
+german_prozess,German pool (4 corpora),26-50,639,591.7,1.08
+german_prozess,German pool (4 corpora),51-100,575,555.9,1.034
+german_prozess,German pool (4 corpora),101-200,548,502.7,1.09
+german_prozess,German pool (4 corpora),201-400,564,494.4,1.141
+german_prozess,German pool (4 corpora),401-800,499,500.7,0.997
+german_prozess,German pool (4 corpora),801-1600,393,479.0,0.82
+german_prozess,German pool (4 corpora),1601-all,1328,1433.1,0.927
+spanish,spanish,1-10,1835,1826.9,1.004
+spanish,spanish,11-25,665,670.4,0.992
+spanish,spanish,26-50,481,506.6,0.95
+spanish,spanish,51-100,451,472.7,0.954
+spanish,spanish,101-200,462,493.8,0.936
+spanish,spanish,201-400,493,490.9,1.004
+spanish,spanish,401-800,487,487.3,0.999
+spanish,spanish,801-1600,584,493.0,1.185
+spanish,spanish,1601-all,801,817.3,0.98
+english_pp,English pool (11 corpora),1-10,1275,1590.7,0.802
+english_pp,English pool (11 corpora),11-25,678,524.8,1.292
+english_pp,English pool (11 corpora),26-50,720,433.1,1.662
+english_pp,English pool (11 corpora),51-100,586,450.1,1.302
+english_pp,English pool (11 corpora),101-200,443,477.2,0.928
+english_pp,English pool (11 corpora),201-400,464,528.0,0.879
+english_pp,English pool (11 corpora),401-800,397,531.3,0.747
+english_pp,English pool (11 corpora),801-1600,525,506.9,1.036
+english_pp,English pool (11 corpora),1601-all,1171,1217.0,0.962
+arabic,arabic,1-10,754,894.1,0.843
+arabic,arabic,11-25,497,481.9,1.031
+arabic,arabic,26-50,419,449.8,0.932
+arabic,arabic,51-100,464,504.1,0.92
+arabic,arabic,101-200,533,564.2,0.945
+arabic,arabic,201-400,561,585.8,0.958
+arabic,arabic,401-800,535,567.1,0.943
+arabic,arabic,801-1600,621,602.8,1.03
+arabic,arabic,1601-all,1875,1609.2,1.165
+hebrew,hebrew,1-10,836,961.7,0.869
+hebrew,hebrew,11-25,496,495.7,1.001
+hebrew,hebrew,26-50,500,480.9,1.04
+hebrew,hebrew,51-100,577,552.5,1.044
+hebrew,hebrew,101-200,549,573.4,0.958
+hebrew,hebrew,201-400,570,600.9,0.949
+hebrew,hebrew,401-800,637,618.0,1.031
+hebrew,hebrew,801-1600,589,625.0,0.942
+hebrew,hebrew,1601-all,1505,1350.9,1.114
+english_recipes,English pool (11 corpora),1-10,1150,1590.7,0.723
+english_recipes,English pool (11 corpora),11-25,240,524.8,0.457
+english_recipes,English pool (11 corpora),26-50,311,433.1,0.718
+english_recipes,English pool (11 corpora),51-100,488,450.1,1.084
+english_recipes,English pool (11 corpora),101-200,1092,477.2,2.288
+english_recipes,English pool (11 corpora),201-400,819,528.0,1.551
+english_recipes,English pool (11 corpora),401-800,914,531.3,1.72
+english_recipes,English pool (11 corpora),801-1600,466,506.9,0.919
+english_recipes,English pool (11 corpora),1601-all,779,1217.0,0.64
+english_recipes2,English pool (11 corpora),1-10,1784,1590.7,1.122
+english_recipes2,English pool (11 corpora),11-25,557,524.8,1.061
+english_recipes2,English pool (11 corpora),26-50,396,433.1,0.914
+english_recipes2,English pool (11 corpora),51-100,401,450.1,0.891
+english_recipes2,English pool (11 corpora),101-200,408,477.2,0.855
+english_recipes2,English pool (11 corpora),201-400,475,528.0,0.9
+english_recipes2,English pool (11 corpora),401-800,507,531.3,0.954
+english_recipes2,English pool (11 corpora),801-1600,500,506.9,0.986
+english_recipes2,English pool (11 corpora),1601-all,1231,1217.0,1.012
+english_herbal,English pool (11 corpora),1-10,1817,1590.7,1.142
+english_herbal,English pool (11 corpora),11-25,535,524.8,1.019
+english_herbal,English pool (11 corpora),26-50,450,433.1,1.039
+english_herbal,English pool (11 corpora),51-100,392,450.1,0.871
+english_herbal,English pool (11 corpora),101-200,450,477.2,0.943
+english_herbal,English pool (11 corpora),201-400,476,528.0,0.902
+english_herbal,English pool (11 corpora),401-800,564,531.3,1.062
+english_herbal,English pool (11 corpora),801-1600,501,506.9,0.988
+english_herbal,English pool (11 corpora),1601-all,1074,1217.0,0.883
+english_law,English pool (11 corpora),1-10,1684,1590.7,1.059
+english_law,English pool (11 corpora),11-25,650,524.8,1.239
+english_law,English pool (11 corpora),26-50,438,433.1,1.011
+english_law,English pool (11 corpora),51-100,446,450.1,0.991
+english_law,English pool (11 corpora),101-200,336,477.2,0.704
+english_law,English pool (11 corpora),201-400,484,528.0,0.917
+english_law,English pool (11 corpora),401-800,421,531.3,0.792
+english_law,English pool (11 corpora),801-1600,431,506.9,0.85
+english_law,English pool (11 corpora),1601-all,1369,1217.0,1.125
+english_tech,English pool (11 corpora),1-10,2040,1590.7,1.282
+english_tech,English pool (11 corpora),11-25,471,524.8,0.897
+english_tech,English pool (11 corpora),26-50,391,433.1,0.903
+english_tech,English pool (11 corpora),51-100,349,450.1,0.775
+english_tech,English pool (11 corpora),101-200,376,477.2,0.788
+english_tech,English pool (11 corpora),201-400,455,528.0,0.862
+english_tech,English pool (11 corpora),401-800,522,531.3,0.983
+english_tech,English pool (11 corpora),801-1600,542,506.9,1.069
+english_tech,English pool (11 corpora),1601-all,1113,1217.0,0.915
+english_index,English pool (11 corpora),1-10,1780,1590.7,1.119
+english_index,English pool (11 corpora),11-25,520,524.8,0.991
+english_index,English pool (11 corpora),26-50,347,433.1,0.801
+english_index,English pool (11 corpora),51-100,267,450.1,0.593
+english_index,English pool (11 corpora),101-200,201,477.2,0.421
+english_index,English pool (11 corpora),201-400,433,528.0,0.82
+english_index,English pool (11 corpora),401-800,325,531.3,0.612
+english_index,English pool (11 corpora),801-1600,420,506.9,0.829
+english_index,English pool (11 corpora),1601-all,1966,1217.0,1.615
+english_med,English pool (11 corpora),1-10,1771,1590.7,1.113
+english_med,English pool (11 corpora),11-25,567,524.8,1.08
+english_med,English pool (11 corpora),26-50,469,433.1,1.083
+english_med,English pool (11 corpora),51-100,393,450.1,0.873
+english_med,English pool (11 corpora),101-200,407,477.2,0.853
+english_med,English pool (11 corpora),201-400,479,528.0,0.907
+english_med,English pool (11 corpora),401-800,619,531.3,1.165
+english_med,English pool (11 corpora),801-1600,509,506.9,1.004
+english_med,English pool (11 corpora),1601-all,1045,1217.0,0.859
+italian_recipes,italian+italian_recipes,1-10,1400,1349.3,1.038
+italian_recipes,italian+italian_recipes,11-25,616,638.9,0.964
+italian_recipes,italian+italian_recipes,26-50,550,474.1,1.16
+italian_recipes,italian+italian_recipes,51-100,463,496.3,0.933
+italian_recipes,italian+italian_recipes,101-200,621,543.3,1.143
+italian_recipes,italian+italian_recipes,201-400,653,587.0,1.112
+italian_recipes,italian+italian_recipes,401-800,594,571.9,1.039
+italian_recipes,italian+italian_recipes,801-1600,576,560.6,1.027
+italian_recipes,italian+italian_recipes,1601-all,786,1037.6,0.758
+german_recipes,German pool (4 corpora),1-10,1112,1045.2,1.064
+german_recipes,German pool (4 corpora),11-25,707,656.2,1.077
+german_recipes,German pool (4 corpora),26-50,566,591.7,0.957
+german_recipes,German pool (4 corpora),51-100,566,555.9,1.018
+german_recipes,German pool (4 corpora),101-200,852,502.7,1.695
+german_recipes,German pool (4 corpora),201-400,555,494.4,1.122
+german_recipes,German pool (4 corpora),401-800,603,500.7,1.204
+german_recipes,German pool (4 corpora),801-1600,433,479.0,0.904
+german_recipes,German pool (4 corpora),1601-all,865,1433.1,0.604
+german_pharm,German pool (4 corpora),1-10,929,1045.2,0.889
+german_pharm,German pool (4 corpora),11-25,420,656.2,0.64
+german_pharm,German pool (4 corpora),26-50,552,591.7,0.933
+german_pharm,German pool (4 corpora),51-100,425,555.9,0.765
+german_pharm,German pool (4 corpora),101-200,323,502.7,0.643
+german_pharm,German pool (4 corpora),201-400,348,494.4,0.704
+german_pharm,German pool (4 corpora),401-800,560,500.7,1.118
+german_pharm,German pool (4 corpora),801-1600,547,479.0,1.142
+german_pharm,German pool (4 corpora),1601-all,2155,1433.1,1.504
+latin_recipes,Latin pool (8 corpora),1-10,956,746.6,1.28
+latin_recipes,Latin pool (8 corpora),11-25,93,394.7,0.236
+latin_recipes,Latin pool (8 corpora),26-50,93,337.3,0.276
+latin_recipes,Latin pool (8 corpora),51-100,189,333.9,0.566
+latin_recipes,Latin pool (8 corpora),101-200,385,382.5,1.006
+latin_recipes,Latin pool (8 corpora),201-400,622,398.9,1.559
+latin_recipes,Latin pool (8 corpora),401-800,711,439.9,1.616
+latin_recipes,Latin pool (8 corpora),801-1600,529,461.4,1.146
+latin_recipes,Latin pool (8 corpora),1601-all,2286,2368.8,0.965
+latin_law,Latin pool (8 corpora),1-10,775,796.9,0.973
+latin_law,Latin pool (8 corpora),11-25,696,421.3,1.652
+latin_law,Latin pool (8 corpora),26-50,367,360.0,1.019
+latin_law,Latin pool (8 corpora),51-100,530,356.3,1.487
+latin_law,Latin pool (8 corpora),101-200,490,408.3,1.2
+latin_law,Latin pool (8 corpora),201-400,568,425.8,1.334
+latin_law,Latin pool (8 corpora),401-800,578,469.5,1.231
+latin_law,Latin pool (8 corpora),801-1600,623,492.5,1.265
+latin_law,Latin pool (8 corpora),1601-all,1632,2528.4,0.645
+latin_agri,Latin pool (8 corpora),1-10,808,796.9,1.014
+latin_agri,Latin pool (8 corpora),11-25,369,421.3,0.876
+latin_agri,Latin pool (8 corpora),26-50,378,360.0,1.05
+latin_agri,Latin pool (8 corpora),51-100,240,356.3,0.674
+latin_agri,Latin pool (8 corpora),101-200,290,408.3,0.71
+latin_agri,Latin pool (8 corpora),201-400,303,425.8,0.712
+latin_agri,Latin pool (8 corpora),401-800,325,469.5,0.692
+latin_agri,Latin pool (8 corpora),801-1600,436,492.5,0.885
+latin_agri,Latin pool (8 corpora),1601-all,3110,2528.4,1.23
+latin_arch,Latin pool (8 corpora),1-10,786,796.9,0.986
+latin_arch,Latin pool (8 corpora),11-25,783,421.3,1.859
+latin_arch,Latin pool (8 corpora),26-50,280,360.0,0.778
+latin_arch,Latin pool (8 corpora),51-100,391,356.3,1.097
+latin_arch,Latin pool (8 corpora),101-200,305,408.3,0.747
+latin_arch,Latin pool (8 corpora),201-400,364,425.8,0.855
+latin_arch,Latin pool (8 corpora),401-800,448,469.5,0.954
+latin_arch,Latin pool (8 corpora),801-1600,487,492.5,0.989
+latin_arch,Latin pool (8 corpora),1601-all,2415,2528.4,0.955
+latin_nat,Latin pool (8 corpora),1-10,505,796.9,0.634
+latin_nat,Latin pool (8 corpora),11-25,364,421.3,0.864
+latin_nat,Latin pool (8 corpora),26-50,185,360.0,0.514
+latin_nat,Latin pool (8 corpora),51-100,169,356.3,0.474
+latin_nat,Latin pool (8 corpora),101-200,324,408.3,0.794
+latin_nat,Latin pool (8 corpora),201-400,396,425.8,0.93
+latin_nat,Latin pool (8 corpora),401-800,493,469.5,1.05
+latin_nat,Latin pool (8 corpora),801-1600,442,492.5,0.897
+latin_nat,Latin pool (8 corpora),1601-all,3381,2528.4,1.337
+english_catalogue,English pool (11 corpora),1-10,1171,1590.7,0.736
+english_catalogue,English pool (11 corpora),11-25,253,524.8,0.482
+english_catalogue,English pool (11 corpora),26-50,160,433.1,0.369
+english_catalogue,English pool (11 corpora),51-100,425,450.1,0.944
+english_catalogue,English pool (11 corpora),101-200,624,477.2,1.308
+english_catalogue,English pool (11 corpora),201-400,880,528.0,1.667
+english_catalogue,English pool (11 corpora),401-800,478,531.3,0.9
+english_catalogue,English pool (11 corpora),801-1600,578,506.9,1.14
+english_catalogue,English pool (11 corpora),1601-all,1690,1217.0,1.389
+english_prayer,English pool (11 corpora),1-10,1472,1590.7,0.925
+english_prayer,English pool (11 corpora),11-25,885,524.8,1.686
+english_prayer,English pool (11 corpora),26-50,464,433.1,1.071
+english_prayer,English pool (11 corpora),51-100,431,450.1,0.958
+english_prayer,English pool (11 corpora),101-200,509,477.2,1.067
+english_prayer,English pool (11 corpora),201-400,543,528.0,1.028
+english_prayer,English pool (11 corpora),401-800,677,531.3,1.274
+english_prayer,English pool (11 corpora),801-1600,490,506.9,0.967
+english_prayer,English pool (11 corpora),1601-all,788,1217.0,0.647
+english_imitation,English pool (11 corpora),1-10,1373,1590.7,0.863
+english_imitation,English pool (11 corpora),11-25,556,524.8,1.059
+english_imitation,English pool (11 corpora),26-50,477,433.1,1.101
+english_imitation,English pool (11 corpora),51-100,784,450.1,1.742
+english_imitation,English pool (11 corpora),101-200,517,477.2,1.083
+english_imitation,English pool (11 corpora),201-400,523,528.0,0.991
+english_imitation,English pool (11 corpora),401-800,473,531.3,0.89
+english_imitation,English pool (11 corpora),801-1600,414,506.9,0.817
+english_imitation,English pool (11 corpora),1601-all,1142,1217.0,0.938
+latin_plin_ep,Latin pool (8 corpora),1-10,710,796.9,0.891
+latin_plin_ep,Latin pool (8 corpora),11-25,312,421.3,0.741
+latin_plin_ep,Latin pool (8 corpora),26-50,409,360.0,1.136
+latin_plin_ep,Latin pool (8 corpora),51-100,404,356.3,1.134
+latin_plin_ep,Latin pool (8 corpora),101-200,369,408.3,0.904
+latin_plin_ep,Latin pool (8 corpora),201-400,382,425.8,0.897
+latin_plin_ep,Latin pool (8 corpora),401-800,388,469.5,0.826
+latin_plin_ep,Latin pool (8 corpora),801-1600,479,492.5,0.973
+latin_plin_ep,Latin pool (8 corpora),1601-all,2806,2528.4,1.11

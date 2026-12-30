@@ -1,0 +1,715 @@
+{
+ "n": {
+  "ZL:B": {
+   "100": {
+    "pages": 19,
+    "top10": 0.32125,
+    "ttr": 0.73402
+   },
+   "200": {
+    "pages": 19,
+    "top10": 0.29141,
+    "ttr": 0.62962
+   }
+  },
+  "ZL:S": {
+   "100": {
+    "pages": 19,
+    "top10": 0.25518,
+    "ttr": 0.82483
+   },
+   "200": {
+    "pages": 19,
+    "top10": 0.21567,
+    "ttr": 0.73768
+   }
+  },
+  "english_pp": {
+   "100": {
+    "pages": 19,
+    "top10": 0.31528,
+    "ttr": 0.73772
+   },
+   "200": {
+    "pages": 19,
+    "top10": 0.28541,
+    "ttr": 0.63106
+   }
+  },
+  "english_prayer": {
+   "100": {
+    "pages": 19,
+    "top10": 0.51061,
+    "ttr": 0.54746
+   },
+   "200": {
+    "pages": 19,
+    "top10": 0.4835,
+    "ttr": 0.44932
+   }
+  },
+  "english_recipes": {
+   "100": {
+    "pages": 19,
+    "top10": 0.34738,
+    "ttr": 0.67579
+   },
+   "200": {
+    "pages": 19,
+    "top10": 0.31274,
+    "ttr": 0.54737
+   }
+  },
+  "english_tech": {
+   "100": {
+    "pages": 19,
+    "top10": 0.39592,
+    "ttr": 0.65952
+   },
+   "200": {
+    "pages": 19,
+    "top10": 0.36761,
+    "ttr": 0.55702
+   }
+  },
+  "latin_nat": {
+   "100": {
+    "pages": 19,
+    "top10": 0.19658,
+    "ttr": 0.90291
+   },
+   "200": {
+    "pages": 19,
+    "top10": 0.16524,
+    "ttr": 0.85177
+   }
+  },
+  "latin_plin_ep": {
+   "100": {
+    "pages": 19,
+    "top10": 0.19621,
+    "ttr": 0.90269
+   },
+   "200": {
+    "pages": 19,
+    "top10": 0.15994,
+    "ttr": 0.84334
+   }
+  }
+ },
+ "own_pages": {
+  "IT": {
+   "pages": 19,
+   "ttr100": 0.72489,
+   "ttr200": 0.62119
+  },
+  "ZL": {
+   "pages": 19,
+   "ttr100": 0.7265,
+   "ttr200": 0.62131
+  }
+ },
+ "page_size": {
+  "200": {
+   "ZL:B": {
+    "pages": 31,
+    "ttr100": 0.72356
+   },
+   "ZL:S": {
+    "pages": 31,
+    "ttr100": 0.82176
+   },
+   "english_pp": {
+    "pages": 31,
+    "ttr100": 0.73271
+   },
+   "english_prayer": {
+    "pages": 31,
+    "ttr100": 0.53197
+   },
+   "english_recipes": {
+    "pages": 31,
+    "ttr100": 0.676
+   },
+   "english_tech": {
+    "pages": 31,
+    "ttr100": 0.65065
+   },
+   "latin_nat": {
+    "pages": 31,
+    "ttr100": 0.89985
+   },
+   "latin_plin_ep": {
+    "pages": 31,
+    "ttr100": 0.89719
+   }
+  },
+  "282": {
+   "ZL:B": {
+    "pages": 22,
+    "ttr100": 0.73116
+   },
+   "ZL:S": {
+    "pages": 22,
+    "ttr100": 0.82561
+   },
+   "english_pp": {
+    "pages": 22,
+    "ttr100": 0.73571
+   },
+   "english_prayer": {
+    "pages": 22,
+    "ttr100": 0.54234
+   },
+   "english_recipes": {
+    "pages": 22,
+    "ttr100": 0.67832
+   },
+   "english_tech": {
+    "pages": 22,
+    "ttr100": 0.65771
+   },
+   "latin_nat": {
+    "pages": 22,
+    "ttr100": 0.90268
+   },
+   "latin_plin_ep": {
+    "pages": 22,
+    "ttr100": 0.90331
+   }
+  },
+  "329": {
+   "ZL:B": {
+    "pages": 19,
+    "ttr100": 0.73402
+   },
+   "ZL:S": {
+    "pages": 19,
+    "ttr100": 0.82483
+   },
+   "english_pp": {
+    "pages": 19,
+    "ttr100": 0.73772
+   },
+   "english_prayer": {
+    "pages": 19,
+    "ttr100": 0.54746
+   },
+   "english_recipes": {
+    "pages": 19,
+    "ttr100": 0.67579
+   },
+   "english_tech": {
+    "pages": 19,
+    "ttr100": 0.65952
+   },
+   "latin_nat": {
+    "pages": 19,
+    "ttr100": 0.90291
+   },
+   "latin_plin_ep": {
+    "pages": 19,
+    "ttr100": 0.90269
+   }
+  },
+  "400": {
+   "ZL:B": {
+    "pages": 16,
+    "ttr100": 0.733
+   },
+   "ZL:S": {
+    "pages": 16,
+    "ttr100": 0.82787
+   },
+   "english_pp": {
+    "pages": 16,
+    "ttr100": 0.73598
+   },
+   "english_prayer": {
+    "pages": 16,
+    "ttr100": 0.54828
+   },
+   "english_recipes": {
+    "pages": 16,
+    "ttr100": 0.68702
+   },
+   "english_tech": {
+    "pages": 16,
+    "ttr100": 0.66297
+   },
+   "latin_nat": {
+    "pages": 16,
+    "ttr100": 0.90515
+   },
+   "latin_plin_ep": {
+    "pages": 16,
+    "ttr100": 0.90213
+   }
+  },
+  "500": {
+   "ZL:B": {
+    "pages": 13,
+    "ttr100": 0.73872
+   },
+   "ZL:S": {
+    "pages": 13,
+    "ttr100": 0.82766
+   },
+   "english_pp": {
+    "pages": 13,
+    "ttr100": 0.73995
+   },
+   "english_prayer": {
+    "pages": 13,
+    "ttr100": 0.56169
+   },
+   "english_recipes": {
+    "pages": 13,
+    "ttr100": 0.6881
+   },
+   "english_tech": {
+    "pages": 13,
+    "ttr100": 0.66673
+   },
+   "latin_nat": {
+    "pages": 13,
+    "ttr100": 0.90672
+   },
+   "latin_plin_ep": {
+    "pages": 13,
+    "ttr100": 0.90493
+   }
+  }
+ },
+ "protocol": {
+  "tokens": 6259
+ },
+ "window": {
+  "first": {
+   "arabic": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.84255
+   },
+   "english_catalogue": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.75244
+   },
+   "english_herbal": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.7047
+   },
+   "english_imitation": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.69434
+   },
+   "english_index": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.71257
+   },
+   "english_law": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.70144
+   },
+   "english_med": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.70814
+   },
+   "english_pp": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.7445
+   },
+   "english_prayer": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.6041
+   },
+   "english_recipes": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.69393
+   },
+   "english_recipes2": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.70747
+   },
+   "english_tech": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.63322
+   },
+   "german_effi": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.79776
+   },
+   "german_pharm": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.80479
+   },
+   "german_prozess": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.77707
+   },
+   "german_recipes": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.73934
+   },
+   "hebrew": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.7957
+   },
+   "italian": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.797
+   },
+   "italian_recipes": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.76802
+   },
+   "latin_agri": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.88188
+   },
+   "latin_arch": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.82262
+   },
+   "latin_caesar": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.87808
+   },
+   "latin_conf": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.82173
+   },
+   "latin_law": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.80142
+   },
+   "latin_nat": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.88681
+   },
+   "latin_plin_ep": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.88407
+   },
+   "latin_recipes": {
+    "pages": 18,
+    "tokens": 5864,
+    "ttr100": 0.74175
+   },
+   "spanish": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.72164
+   }
+  },
+  "last": {
+   "arabic": {
+    "pages": 19,
+    "tokens": 6246,
+    "ttr100": 0.85089
+   },
+   "english_catalogue": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.73506
+   },
+   "english_herbal": {
+    "pages": 19,
+    "tokens": 6255,
+    "ttr100": 0.69208
+   },
+   "english_imitation": {
+    "pages": 19,
+    "tokens": 6253,
+    "ttr100": 0.68745
+   },
+   "english_index": {
+    "pages": 19,
+    "tokens": 6258,
+    "ttr100": 0.70428
+   },
+   "english_law": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.71057
+   },
+   "english_med": {
+    "pages": 19,
+    "tokens": 6252,
+    "ttr100": 0.7243
+   },
+   "english_pp": {
+    "pages": 19,
+    "tokens": 6257,
+    "ttr100": 0.74447
+   },
+   "english_prayer": {
+    "pages": 19,
+    "tokens": 6253,
+    "ttr100": 0.6322
+   },
+   "english_recipes": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.68739
+   },
+   "english_recipes2": {
+    "pages": 19,
+    "tokens": 6254,
+    "ttr100": 0.70192
+   },
+   "english_tech": {
+    "pages": 19,
+    "tokens": 6253,
+    "ttr100": 0.65003
+   },
+   "german_effi": {
+    "pages": 19,
+    "tokens": 6253,
+    "ttr100": 0.77177
+   },
+   "german_pharm": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.80504
+   },
+   "german_prozess": {
+    "pages": 19,
+    "tokens": 6253,
+    "ttr100": 0.76907
+   },
+   "german_recipes": {
+    "pages": 19,
+    "tokens": 6253,
+    "ttr100": 0.75068
+   },
+   "hebrew": {
+    "pages": 19,
+    "tokens": 6243,
+    "ttr100": 0.79148
+   },
+   "italian": {
+    "pages": 19,
+    "tokens": 6250,
+    "ttr100": 0.79111
+   },
+   "italian_recipes": {
+    "pages": 19,
+    "tokens": 6253,
+    "ttr100": 0.78005
+   },
+   "latin_agri": {
+    "pages": 19,
+    "tokens": 6226,
+    "ttr100": 0.88907
+   },
+   "latin_arch": {
+    "pages": 19,
+    "tokens": 6244,
+    "ttr100": 0.83271
+   },
+   "latin_caesar": {
+    "pages": 19,
+    "tokens": 6231,
+    "ttr100": 0.9053
+   },
+   "latin_conf": {
+    "pages": 19,
+    "tokens": 6257,
+    "ttr100": 0.79751
+   },
+   "latin_law": {
+    "pages": 19,
+    "tokens": 6235,
+    "ttr100": 0.79358
+   },
+   "latin_nat": {
+    "pages": 19,
+    "tokens": 6257,
+    "ttr100": 0.89533
+   },
+   "latin_plin_ep": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.89551
+   },
+   "latin_recipes": {
+    "pages": 18,
+    "tokens": 5864,
+    "ttr100": 0.74175
+   },
+   "spanish": {
+    "pages": 19,
+    "tokens": 6250,
+    "ttr100": 0.71806
+   }
+  },
+  "middle": {
+   "arabic": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.87264
+   },
+   "english_catalogue": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.74756
+   },
+   "english_herbal": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.70089
+   },
+   "english_imitation": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.72875
+   },
+   "english_index": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.71684
+   },
+   "english_law": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.7167
+   },
+   "english_med": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.72124
+   },
+   "english_pp": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.73772
+   },
+   "english_prayer": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.54746
+   },
+   "english_recipes": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.67579
+   },
+   "english_recipes2": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.72033
+   },
+   "english_tech": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.65952
+   },
+   "german_effi": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.79688
+   },
+   "german_pharm": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.79794
+   },
+   "german_prozess": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.79124
+   },
+   "german_recipes": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.71898
+   },
+   "hebrew": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.80037
+   },
+   "italian": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.77832
+   },
+   "italian_recipes": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.76965
+   },
+   "latin_agri": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.89343
+   },
+   "latin_arch": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.82676
+   },
+   "latin_caesar": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.89003
+   },
+   "latin_conf": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.75973
+   },
+   "latin_law": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.78196
+   },
+   "latin_nat": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.90291
+   },
+   "latin_plin_ep": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.90269
+   },
+   "latin_recipes": {
+    "pages": 18,
+    "tokens": 5864,
+    "ttr100": 0.74175
+   },
+   "spanish": {
+    "pages": 19,
+    "tokens": 6259,
+    "ttr100": 0.71003
+   }
+  }
+ }
+}

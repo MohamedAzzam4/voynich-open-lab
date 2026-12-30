@@ -1,0 +1,731 @@
+{
+ "breadth": {
+  "1": {
+   "b": 0.82458,
+   "b_alphabet": 21,
+   "b_h1": 3.80008,
+   "b_rel": 0.21699,
+   "per_corpus": {
+    "IT:B": {
+     "alphabet": 19,
+     "breadth": 0.8251,
+     "h1": 3.79957,
+     "order": 1
+    },
+    "ZL:B": {
+     "alphabet": 21,
+     "breadth": 0.82458,
+     "h1": 3.80008,
+     "order": 1
+    },
+    "ZL:S": {
+     "alphabet": 22,
+     "breadth": 0.86056,
+     "h1": 3.8511,
+     "order": 1
+    },
+    "arabic": {
+     "alphabet": 36,
+     "breadth": 1.19097,
+     "h1": 4.44069,
+     "order": 1
+    },
+    "english_catalogue": {
+     "alphabet": 31,
+     "breadth": 1.14649,
+     "h1": 4.20628,
+     "order": 1
+    },
+    "english_herbal": {
+     "alphabet": 27,
+     "breadth": 1.10751,
+     "h1": 4.14916,
+     "order": 1
+    },
+    "english_imitation": {
+     "alphabet": 26,
+     "breadth": 1.11113,
+     "h1": 4.14601,
+     "order": 1
+    },
+    "english_index": {
+     "alphabet": 35,
+     "breadth": 1.13225,
+     "h1": 4.19262,
+     "order": 1
+    },
+    "english_law": {
+     "alphabet": 26,
+     "breadth": 1.11871,
+     "h1": 4.15548,
+     "order": 1
+    },
+    "english_med": {
+     "alphabet": 28,
+     "breadth": 1.11812,
+     "h1": 4.16651,
+     "order": 1
+    },
+    "english_pp": {
+     "alphabet": 28,
+     "breadth": 1.12063,
+     "h1": 4.18541,
+     "order": 1
+    },
+    "english_prayer": {
+     "alphabet": 26,
+     "breadth": 1.10535,
+     "h1": 4.21275,
+     "order": 1
+    },
+    "english_recipes": {
+     "alphabet": 36,
+     "breadth": 1.11529,
+     "h1": 4.20177,
+     "order": 1
+    },
+    "english_recipes2": {
+     "alphabet": 30,
+     "breadth": 1.11385,
+     "h1": 4.15096,
+     "order": 1
+    },
+    "english_tech": {
+     "alphabet": 26,
+     "breadth": 1.10123,
+     "h1": 4.16873,
+     "order": 1
+    },
+    "german_effi": {
+     "alphabet": 29,
+     "breadth": 1.10547,
+     "h1": 4.16045,
+     "order": 1
+    },
+    "german_pharm": {
+     "alphabet": 65,
+     "breadth": 1.14783,
+     "h1": 4.27741,
+     "order": 1
+    },
+    "german_prozess": {
+     "alphabet": 27,
+     "breadth": 1.09908,
+     "h1": 4.15135,
+     "order": 1
+    },
+    "german_recipes": {
+     "alphabet": 24,
+     "breadth": 1.08642,
+     "h1": 4.1281,
+     "order": 1
+    },
+    "hebrew": {
+     "alphabet": 35,
+     "breadth": 1.14646,
+     "h1": 4.36797,
+     "order": 1
+    },
+    "italian": {
+     "alphabet": 29,
+     "breadth": 1.08975,
+     "h1": 4.07583,
+     "order": 1
+    },
+    "italian_recipes": {
+     "alphabet": 29,
+     "breadth": 1.08512,
+     "h1": 4.03397,
+     "order": 1
+    },
+    "latin_agri": {
+     "alphabet": 24,
+     "breadth": 1.13022,
+     "h1": 4.00243,
+     "order": 1
+    },
+    "latin_arch": {
+     "alphabet": 23,
+     "breadth": 1.12453,
+     "h1": 3.9935,
+     "order": 1
+    },
+    "latin_caesar": {
+     "alphabet": 22,
+     "breadth": 1.12354,
+     "h1": 3.99272,
+     "order": 1
+    },
+    "latin_conf": {
+     "alphabet": 24,
+     "breadth": 1.11176,
+     "h1": 4.02364,
+     "order": 1
+    },
+    "latin_law": {
+     "alphabet": 23,
+     "breadth": 1.10668,
+     "h1": 3.94342,
+     "order": 1
+    },
+    "latin_nat": {
+     "alphabet": 24,
+     "breadth": 1.13851,
+     "h1": 4.01468,
+     "order": 1
+    },
+    "latin_plin_ep": {
+     "alphabet": 23,
+     "breadth": 1.12832,
+     "h1": 3.9957,
+     "order": 1
+    },
+    "latin_recipes": {
+     "alphabet": 23,
+     "breadth": 1.0962,
+     "h1": 3.99165,
+     "order": 1
+    },
+    "spanish": {
+     "alphabet": 30,
+     "breadth": 1.08743,
+     "h1": 4.16881,
+     "order": 1
+    }
+   },
+   "real_max": 1.19097,
+   "real_max_tag": "arabic",
+   "real_min": 1.08512,
+   "real_min_tag": "italian_recipes"
+  },
+  "4": {
+   "b": 1.63201,
+   "b_alphabet": 21,
+   "b_h1": 3.80008,
+   "b_rel": 0.42947,
+   "per_corpus": {
+    "IT:B": {
+     "alphabet": 19,
+     "breadth": 1.62702,
+     "h1": 3.79957,
+     "order": 4
+    },
+    "ZL:B": {
+     "alphabet": 21,
+     "breadth": 1.63201,
+     "h1": 3.80008,
+     "order": 4
+    },
+    "ZL:S": {
+     "alphabet": 22,
+     "breadth": 1.80755,
+     "h1": 3.8511,
+     "order": 4
+    },
+    "arabic": {
+     "alphabet": 36,
+     "breadth": 2.87886,
+     "h1": 4.44069,
+     "order": 4
+    },
+    "english_catalogue": {
+     "alphabet": 31,
+     "breadth": 2.64632,
+     "h1": 4.20628,
+     "order": 4
+    },
+    "english_herbal": {
+     "alphabet": 27,
+     "breadth": 2.54947,
+     "h1": 4.14916,
+     "order": 4
+    },
+    "english_imitation": {
+     "alphabet": 26,
+     "breadth": 2.53393,
+     "h1": 4.14601,
+     "order": 4
+    },
+    "english_index": {
+     "alphabet": 35,
+     "breadth": 2.69223,
+     "h1": 4.19262,
+     "order": 4
+    },
+    "english_law": {
+     "alphabet": 26,
+     "breadth": 2.56728,
+     "h1": 4.15548,
+     "order": 4
+    },
+    "english_med": {
+     "alphabet": 28,
+     "breadth": 2.56136,
+     "h1": 4.16651,
+     "order": 4
+    },
+    "english_pp": {
+     "alphabet": 28,
+     "breadth": 2.57878,
+     "h1": 4.18541,
+     "order": 4
+    },
+    "english_prayer": {
+     "alphabet": 26,
+     "breadth": 2.49964,
+     "h1": 4.21275,
+     "order": 4
+    },
+    "english_recipes": {
+     "alphabet": 36,
+     "breadth": 2.41491,
+     "h1": 4.20177,
+     "order": 4
+    },
+    "english_recipes2": {
+     "alphabet": 30,
+     "breadth": 2.57501,
+     "h1": 4.15096,
+     "order": 4
+    },
+    "english_tech": {
+     "alphabet": 26,
+     "breadth": 2.48024,
+     "h1": 4.16873,
+     "order": 4
+    },
+    "german_effi": {
+     "alphabet": 29,
+     "breadth": 2.55181,
+     "h1": 4.16045,
+     "order": 4
+    },
+    "german_pharm": {
+     "alphabet": 65,
+     "breadth": 2.66526,
+     "h1": 4.27741,
+     "order": 4
+    },
+    "german_prozess": {
+     "alphabet": 27,
+     "breadth": 2.50035,
+     "h1": 4.15135,
+     "order": 4
+    },
+    "german_recipes": {
+     "alphabet": 24,
+     "breadth": 2.32971,
+     "h1": 4.1281,
+     "order": 4
+    },
+    "hebrew": {
+     "alphabet": 35,
+     "breadth": 2.75793,
+     "h1": 4.36797,
+     "order": 4
+    },
+    "italian": {
+     "alphabet": 29,
+     "breadth": 2.59277,
+     "h1": 4.07583,
+     "order": 4
+    },
+    "italian_recipes": {
+     "alphabet": 29,
+     "breadth": 2.51174,
+     "h1": 4.03397,
+     "order": 4
+    },
+    "latin_agri": {
+     "alphabet": 24,
+     "breadth": 2.73393,
+     "h1": 4.00243,
+     "order": 4
+    },
+    "latin_arch": {
+     "alphabet": 23,
+     "breadth": 2.61999,
+     "h1": 3.9935,
+     "order": 4
+    },
+    "latin_caesar": {
+     "alphabet": 22,
+     "breadth": 2.65174,
+     "h1": 3.99272,
+     "order": 4
+    },
+    "latin_conf": {
+     "alphabet": 24,
+     "breadth": 2.53246,
+     "h1": 4.02364,
+     "order": 4
+    },
+    "latin_law": {
+     "alphabet": 23,
+     "breadth": 2.50554,
+     "h1": 3.94342,
+     "order": 4
+    },
+    "latin_nat": {
+     "alphabet": 24,
+     "breadth": 2.78386,
+     "h1": 4.01468,
+     "order": 4
+    },
+    "latin_plin_ep": {
+     "alphabet": 23,
+     "breadth": 2.74446,
+     "h1": 3.9957,
+     "order": 4
+    },
+    "latin_recipes": {
+     "alphabet": 23,
+     "breadth": 2.41483,
+     "h1": 3.99165,
+     "order": 4
+    },
+    "spanish": {
+     "alphabet": 30,
+     "breadth": 2.56811,
+     "h1": 4.16881,
+     "order": 4
+    }
+   },
+   "real_max": 2.87886,
+   "real_max_tag": "arabic",
+   "real_min": 2.32971,
+   "real_min_tag": "german_recipes"
+  }
+ },
+ "position": {
+  "hapax": {
+   "b": 0.66572,
+   "below": 19,
+   "below_tags": [
+    "english_recipes",
+    "english_prayer",
+    "english_tech",
+    "german_recipes",
+    "english_imitation",
+    "english_med"
+   ],
+   "of": 28,
+   "real_max": 0.79402,
+   "real_max_tag": "latin_nat",
+   "real_min": 0.45435,
+   "real_min_tag": "english_recipes"
+  },
+  "k2_share": {
+   "b": 0.10335,
+   "below": 0,
+   "below_tags": [],
+   "of": 28,
+   "real_max": 0.18075,
+   "real_max_tag": "english_pp",
+   "real_min": 0.10633,
+   "real_min_tag": "latin_nat"
+  },
+  "top10": {
+   "b": 0.23422,
+   "below": 16,
+   "below_tags": [
+    "latin_plin_ep",
+    "latin_nat",
+    "arabic",
+    "latin_caesar",
+    "latin_agri",
+    "hebrew"
+   ],
+   "of": 28,
+   "real_max": 0.34702,
+   "real_max_tag": "english_prayer",
+   "real_min": 0.11743,
+   "real_min_tag": "latin_plin_ep"
+  },
+  "top100": {
+   "b": 0.6255,
+   "below": 25,
+   "below_tags": [
+    "latin_nat",
+    "latin_plin_ep",
+    "latin_agri",
+    "latin_caesar",
+    "arabic",
+    "hebrew"
+   ],
+   "of": 28,
+   "real_max": 0.69772,
+   "real_max_tag": "english_prayer",
+   "real_min": 0.29845,
+   "real_min_tag": "latin_nat"
+  },
+  "ttr100": {
+   "b": 0.73402,
+   "below": 11,
+   "below_tags": [
+    "english_prayer",
+    "english_tech",
+    "english_recipes",
+    "english_herbal",
+    "spanish",
+    "english_law"
+   ],
+   "of": 28,
+   "real_max": 0.90291,
+   "real_max_tag": "latin_nat",
+   "real_min": 0.54746,
+   "real_min_tag": "english_prayer"
+  },
+  "ttr200": {
+   "b": 0.62962,
+   "below": 10,
+   "below_tags": [
+    "english_prayer",
+    "english_recipes",
+    "english_tech",
+    "english_herbal",
+    "german_recipes",
+    "spanish"
+   ],
+   "of": 28,
+   "real_max": 0.85177,
+   "real_max_tag": "latin_nat",
+   "real_min": 0.44932,
+   "real_min_tag": "english_prayer"
+  },
+  "types": {
+   "b": 1403,
+   "below": 7,
+   "below_tags": [
+    "english_recipes",
+    "english_prayer",
+    "german_recipes",
+    "english_tech",
+    "english_imitation",
+    "english_med"
+   ],
+   "of": 28,
+   "real_max": 3442,
+   "real_max_tag": "latin_nat",
+   "real_min": 931,
+   "real_min_tag": "english_recipes"
+  }
+ },
+ "protocol": {
+  "n": 100,
+  "page": 329,
+  "tokens": 6259
+ },
+ "regressions": {
+  "analytic_unigram": {
+   "b_in_range": true,
+   "b_predicted": 0.71974,
+   "b_residual": 0.01428,
+   "b_value": 0.75378,
+   "intercept": -0.10233,
+   "predictor": "analytic_unigram",
+   "r2": 0.91214,
+   "resid": {
+    "0": 0.01275,
+    "1": -0.03101,
+    "10": 0.01778,
+    "11": 0.00799,
+    "12": 0.01807,
+    "13": 0.00309,
+    "14": 0.0202,
+    "15": 0.02438,
+    "16": 0.01764,
+    "17": 0.01759,
+    "18": -0.02338,
+    "19": -0.01266,
+    "2": 0.0108,
+    "20": -0.03686,
+    "21": 0.01727,
+    "22": -0.00199,
+    "23": 0.00905,
+    "24": 0.01668,
+    "25": -0.06766,
+    "26": 0.0062,
+    "27": 0.01399,
+    "3": 0.01374,
+    "4": 0.00236,
+    "5": 0.0125,
+    "6": 0.01844,
+    "7": -0.00145,
+    "8": -0.04987,
+    "9": -0.03564
+   },
+   "slope": 1.09059,
+   "x_max": 0.91344,
+   "x_min": 0.65785
+  },
+  "hapax_share": {
+   "b_in_range": true,
+   "b_predicted": 0.79891,
+   "b_residual": -0.06489,
+   "b_value": 0.66572,
+   "intercept": 0.28225,
+   "predictor": "hapax_share",
+   "r2": 0.67562,
+   "resid": {
+    "0": 0.06808,
+    "1": -0.01948,
+    "10": -0.02308,
+    "11": -0.00692,
+    "12": -0.02249,
+    "13": -0.02063,
+    "14": -0.11339,
+    "15": 0.01722,
+    "16": 0.05259,
+    "17": 0.03007,
+    "18": 0.01827,
+    "19": 0.00101,
+    "2": -0.00609,
+    "20": 0.06844,
+    "21": 0.02618,
+    "22": -0.00092,
+    "23": 0.00443,
+    "24": -0.00995,
+    "25": -0.12244,
+    "26": 0.02531,
+    "27": 0.03104,
+    "3": -0.00742,
+    "4": 0.00581,
+    "5": -0.0919,
+    "6": 0.01529,
+    "7": 0.03458,
+    "8": 0.00547,
+    "9": 0.04092
+   },
+   "slope": 0.77609,
+   "x_max": 0.79402,
+   "x_min": 0.45435
+  },
+  "top100_share": {
+   "b_in_range": true,
+   "b_predicted": 0.68455,
+   "b_residual": 0.04947,
+   "b_value": 0.6255,
+   "intercept": 1.12657,
+   "predictor": "top100_share",
+   "r2": 0.87709,
+   "resid": {
+    "0": 0.00598,
+    "1": -0.00521,
+    "10": -0.00633,
+    "11": -0.01551,
+    "12": 0.00302,
+    "13": -0.02955,
+    "14": -0.03963,
+    "15": 0.01162,
+    "16": 0.02808,
+    "17": 0.03973,
+    "18": -0.01668,
+    "19": -0.00461,
+    "2": 0.02196,
+    "20": -0.00726,
+    "21": -0.00101,
+    "22": -0.00762,
+    "23": -0.01276,
+    "24": 0.02721,
+    "25": -0.08606,
+    "26": 0.02433,
+    "27": 0.00814,
+    "3": 0.04628,
+    "4": 0.03815,
+    "5": -0.01562,
+    "6": 0.03318,
+    "7": 0.00157,
+    "8": -0.04089,
+    "9": -0.00052
+   },
+   "slope": -0.70666,
+   "x_max": 0.69772,
+   "x_min": 0.29845
+  },
+  "top10_share": {
+   "b_in_range": true,
+   "b_predicted": 0.74759,
+   "b_residual": -0.01357,
+   "b_value": 0.23422,
+   "intercept": 1.00117,
+   "predictor": "top10_share",
+   "r2": 0.83379,
+   "resid": {
+    "0": 0.02914,
+    "1": -0.04148,
+    "10": 0.0307,
+    "11": 0.02094,
+    "12": 0.01998,
+    "13": 0.01313,
+    "14": 0.05159,
+    "15": 0.03541,
+    "16": 0.01324,
+    "17": -0.01356,
+    "18": -0.01624,
+    "19": -0.01737,
+    "2": 0.01154,
+    "20": -0.04796,
+    "21": 0.03757,
+    "22": 0.01397,
+    "23": 0.03061,
+    "24": 0.00275,
+    "25": -0.078,
+    "26": -0.00932,
+    "27": 0.02866,
+    "3": -0.00796,
+    "4": -0.01429,
+    "5": 0.02784,
+    "6": -0.01297,
+    "7": 0.00553,
+    "8": -0.042,
+    "9": -0.07145
+   },
+   "slope": -1.08267,
+   "x_max": 0.34702,
+   "x_min": 0.11743
+  },
+  "types": {
+   "b_in_range": true,
+   "b_predicted": 0.71444,
+   "b_residual": 0.01958,
+   "b_value": 1403,
+   "intercept": 0.56517,
+   "predictor": "types",
+   "r2": 0.7935,
+   "resid": {
+    "0": 0.03249,
+    "1": 0.00465,
+    "10": -0.00635,
+    "11": -0.01174,
+    "12": -0.01147,
+    "13": -0.03556,
+    "14": -0.07601,
+    "15": 0.01159,
+    "16": 0.04383,
+    "17": 0.03178,
+    "18": -0.00013,
+    "19": 0.01773,
+    "2": 0.02356,
+    "20": 0.04103,
+    "21": -0.00965,
+    "22": -0.00546,
+    "23": -0.02847,
+    "24": 0.02237,
+    "25": -0.12272,
+    "26": 0.02282,
+    "27": 0.0027,
+    "3": 0.03052,
+    "4": 0.03637,
+    "5": -0.04771,
+    "6": 0.01892,
+    "7": 0.01733,
+    "8": -0.01398,
+    "9": 0.01157
+   },
+   "slope": 0.00011,
+   "x_max": 3442,
+   "x_min": 931
+  }
+ }
+}

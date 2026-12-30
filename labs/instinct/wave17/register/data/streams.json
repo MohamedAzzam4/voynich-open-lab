@@ -1,0 +1,26 @@
+{
+ "english_catalogue": {
+  "lines": 24408,
+  "tokens": 73165,
+  "mean_line": 2.9975827597509013,
+  "file": "data/sources/english_catalogue.txt"
+ },
+ "english_prayer": {
+  "lines": 31185,
+  "tokens": 193780,
+  "mean_line": 6.213884880551547,
+  "file": "data/sources/english_prayer.txt"
+ },
+ "english_imitation": {
+  "lines": 7929,
+  "tokens": 62723,
+  "mean_line": 7.910581410013873,
+  "file": "data/sources/english_imitation.txt"
+ },
+ "latin_plin_ep": {
+  "lines": 5072,
+  "tokens": 64870,
+  "mean_line": 12.789826498422713,
+  "file": "data/sources/latin_plin_ep.txt"
+ }
+}

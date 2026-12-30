@@ -1,0 +1,263 @@
+{
+ "b_ttr100": 0.73402,
+ "registers": {
+  "agricultural manual": {
+   "at_or_below_b": [],
+   "corpora": [
+    "latin_agri"
+   ],
+   "max": 0.89343,
+   "max_tag": "latin_agri",
+   "median": 0.89343,
+   "min": 0.89343,
+   "min_tag": "latin_agri",
+   "n": 1
+  },
+  "bookseller catalogue": {
+   "at_or_below_b": [],
+   "corpora": [
+    "english_catalogue"
+   ],
+   "max": 0.74756,
+   "max_tag": "english_catalogue",
+   "median": 0.74756,
+   "min": 0.74756,
+   "min_tag": "english_catalogue",
+   "n": 1
+  },
+  "commentary": {
+   "at_or_below_b": [],
+   "corpora": [
+    "latin_caesar"
+   ],
+   "max": 0.89003,
+   "max_tag": "latin_caesar",
+   "median": 0.89003,
+   "min": 0.89003,
+   "min_tag": "latin_caesar",
+   "n": 1
+  },
+  "confession": {
+   "at_or_below_b": [],
+   "corpora": [
+    "latin_conf"
+   ],
+   "max": 0.75973,
+   "max_tag": "latin_conf",
+   "median": 0.75973,
+   "min": 0.75973,
+   "min_tag": "latin_conf",
+   "n": 1
+  },
+  "correspondence": {
+   "at_or_below_b": [],
+   "corpora": [
+    "latin_plin_ep"
+   ],
+   "max": 0.90269,
+   "max_tag": "latin_plin_ep",
+   "median": 0.90269,
+   "min": 0.90269,
+   "min_tag": "latin_plin_ep",
+   "n": 1
+  },
+  "devotional treatise": {
+   "at_or_below_b": [
+    "english_imitation"
+   ],
+   "corpora": [
+    "english_imitation"
+   ],
+   "max": 0.72875,
+   "max_tag": "english_imitation",
+   "median": 0.72875,
+   "min": 0.72875,
+   "min_tag": "english_imitation",
+   "n": 1
+  },
+  "dictionary / index": {
+   "at_or_below_b": [
+    "english_index"
+   ],
+   "corpora": [
+    "english_index"
+   ],
+   "max": 0.71684,
+   "max_tag": "english_index",
+   "median": 0.71684,
+   "min": 0.71684,
+   "min_tag": "english_index",
+   "n": 1
+  },
+  "herbal": {
+   "at_or_below_b": [
+    "english_herbal"
+   ],
+   "corpora": [
+    "english_herbal"
+   ],
+   "max": 0.70089,
+   "max_tag": "english_herbal",
+   "median": 0.70089,
+   "min": 0.70089,
+   "min_tag": "english_herbal",
+   "n": 1
+  },
+  "legal textbook": {
+   "at_or_below_b": [],
+   "corpora": [
+    "latin_law"
+   ],
+   "max": 0.78196,
+   "max_tag": "latin_law",
+   "median": 0.78196,
+   "min": 0.78196,
+   "min_tag": "latin_law",
+   "n": 1
+  },
+  "legal treatise": {
+   "at_or_below_b": [
+    "english_law"
+   ],
+   "corpora": [
+    "english_law"
+   ],
+   "max": 0.7167,
+   "max_tag": "english_law",
+   "median": 0.7167,
+   "min": 0.7167,
+   "min_tag": "english_law",
+   "n": 1
+  },
+  "liturgy": {
+   "at_or_below_b": [
+    "english_prayer"
+   ],
+   "corpora": [
+    "english_prayer"
+   ],
+   "max": 0.54746,
+   "max_tag": "english_prayer",
+   "median": 0.54746,
+   "min": 0.54746,
+   "min_tag": "english_prayer",
+   "n": 1
+  },
+  "medical manual": {
+   "at_or_below_b": [
+    "english_med"
+   ],
+   "corpora": [
+    "english_med"
+   ],
+   "max": 0.72124,
+   "max_tag": "english_med",
+   "median": 0.72124,
+   "min": 0.72124,
+   "min_tag": "english_med",
+   "n": 1
+  },
+  "natural history": {
+   "at_or_below_b": [],
+   "corpora": [
+    "latin_nat"
+   ],
+   "max": 0.90291,
+   "max_tag": "latin_nat",
+   "median": 0.90291,
+   "min": 0.90291,
+   "min_tag": "latin_nat",
+   "n": 1
+  },
+  "novel": {
+   "at_or_below_b": [
+    "spanish"
+   ],
+   "corpora": [
+    "spanish",
+    "english_pp",
+    "italian",
+    "german_prozess",
+    "german_effi"
+   ],
+   "max": 0.79688,
+   "max_tag": "german_effi",
+   "median": 0.77832,
+   "min": 0.71003,
+   "min_tag": "spanish",
+   "n": 5
+  },
+  "pharmacognosy manual": {
+   "at_or_below_b": [],
+   "corpora": [
+    "german_pharm"
+   ],
+   "max": 0.79794,
+   "max_tag": "german_pharm",
+   "median": 0.79794,
+   "min": 0.79794,
+   "min_tag": "german_pharm",
+   "n": 1
+  },
+  "recipe / household manual": {
+   "at_or_below_b": [
+    "english_recipes2"
+   ],
+   "corpora": [
+    "english_recipes2"
+   ],
+   "max": 0.72033,
+   "max_tag": "english_recipes2",
+   "median": 0.72033,
+   "min": 0.72033,
+   "min_tag": "english_recipes2",
+   "n": 1
+  },
+  "recipe collection": {
+   "at_or_below_b": [
+    "english_recipes",
+    "german_recipes"
+   ],
+   "corpora": [
+    "english_recipes",
+    "german_recipes",
+    "latin_recipes",
+    "italian_recipes"
+   ],
+   "max": 0.76965,
+   "max_tag": "italian_recipes",
+   "median": 0.73036,
+   "min": 0.67579,
+   "min_tag": "english_recipes",
+   "n": 4
+  },
+  "scripture": {
+   "at_or_below_b": [],
+   "corpora": [
+    "hebrew",
+    "arabic"
+   ],
+   "max": 0.87264,
+   "max_tag": "arabic",
+   "median": 0.83651,
+   "min": 0.80037,
+   "min_tag": "hebrew",
+   "n": 2
+  },
+  "technical manual": {
+   "at_or_below_b": [
+    "english_tech"
+   ],
+   "corpora": [
+    "english_tech",
+    "latin_arch"
+   ],
+   "max": 0.82676,
+   "max_tag": "latin_arch",
+   "median": 0.74314,
+   "min": 0.65952,
+   "min_tag": "english_tech",
+   "n": 2
+  }
+ }
+}

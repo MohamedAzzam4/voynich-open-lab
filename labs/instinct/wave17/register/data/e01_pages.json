@@ -1,0 +1,4660 @@
+{
+ "corpora": {
+  "IT:B": {
+   "language": "\u2014",
+   "own_pages": 19,
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 35,
+     "tokens": 328,
+     "top10": 0.37165,
+     "ttr": 0.66525
+    },
+    {
+     "lines": 39,
+     "tokens": 328,
+     "top10": 0.32675,
+     "ttr": 0.7113
+    },
+    {
+     "lines": 41,
+     "tokens": 332,
+     "top10": 0.2782,
+     "ttr": 0.78905
+    },
+    {
+     "lines": 37,
+     "tokens": 328,
+     "top10": 0.34795,
+     "ttr": 0.71085
+    },
+    {
+     "lines": 40,
+     "tokens": 332,
+     "top10": 0.3584,
+     "ttr": 0.69455
+    },
+    {
+     "lines": 43,
+     "tokens": 327,
+     "top10": 0.33575,
+     "ttr": 0.7227
+    },
+    {
+     "lines": 40,
+     "tokens": 329,
+     "top10": 0.36335,
+     "ttr": 0.6919
+    },
+    {
+     "lines": 34,
+     "tokens": 323,
+     "top10": 0.2881,
+     "ttr": 0.7695
+    },
+    {
+     "lines": 41,
+     "tokens": 329,
+     "top10": 0.29995,
+     "ttr": 0.749
+    },
+    {
+     "lines": 32,
+     "tokens": 323,
+     "top10": 0.2881,
+     "ttr": 0.78565
+    },
+    {
+     "lines": 37,
+     "tokens": 333,
+     "top10": 0.31285,
+     "ttr": 0.7432
+    },
+    {
+     "lines": 38,
+     "tokens": 325,
+     "top10": 0.2974,
+     "ttr": 0.76
+    },
+    {
+     "lines": 43,
+     "tokens": 328,
+     "top10": 0.32135,
+     "ttr": 0.745
+    },
+    {
+     "lines": 37,
+     "tokens": 328,
+     "top10": 0.3082,
+     "ttr": 0.74415
+    },
+    {
+     "lines": 37,
+     "tokens": 326,
+     "top10": 0.30065,
+     "ttr": 0.75375
+    },
+    {
+     "lines": 45,
+     "tokens": 330,
+     "top10": 0.31035,
+     "ttr": 0.75505
+    },
+    {
+     "lines": 44,
+     "tokens": 335,
+     "top10": 0.3453,
+     "ttr": 0.71275
+    },
+    {
+     "lines": 34,
+     "tokens": 324,
+     "top10": 0.32525,
+     "ttr": 0.7304
+    },
+    {
+     "lines": 48,
+     "tokens": 322,
+     "top10": 0.38965,
+     "ttr": 0.6533
+    }
+   ],
+   "register": "Currier B prose",
+   "tag": "IT:B",
+   "tokens": 6230,
+   "top10": 0.32469,
+   "ttr100": 0.73091,
+   "ttr100_max": 0.78905,
+   "ttr100_min": 0.6533,
+   "ttr100_own_pages": 0.72489,
+   "ttr100_sd": 0.0363,
+   "ttr200": 0.62869,
+   "types": 1400
+  },
+  "IT:C": {
+   "language": "\u2014",
+   "own_pages": 2,
+   "pages": 1,
+   "pages200": 1,
+   "per_page": [
+    {
+     "lines": 63,
+     "tokens": 434,
+     "top10": 0.25185,
+     "ttr": 0.83755
+    }
+   ],
+   "register": "Currier B prose",
+   "tag": "IT:C",
+   "tokens": 434,
+   "top10": 0.25185,
+   "ttr100": 0.83755,
+   "ttr100_max": 0.83755,
+   "ttr100_min": 0.83755,
+   "ttr100_own_pages": 0.8285,
+   "ttr100_sd": 0.0,
+   "ttr200": 0.75662,
+   "types": 284
+  },
+  "IT:H": {
+   "language": "\u2014",
+   "own_pages": 19,
+   "pages": 10,
+   "pages200": 10,
+   "per_page": [
+    {
+     "lines": 43,
+     "tokens": 355,
+     "top10": 0.26025,
+     "ttr": 0.8284
+    },
+    {
+     "lines": 34,
+     "tokens": 334,
+     "top10": 0.26795,
+     "ttr": 0.81735
+    },
+    {
+     "lines": 34,
+     "tokens": 352,
+     "top10": 0.27295,
+     "ttr": 0.80955
+    },
+    {
+     "lines": 45,
+     "tokens": 339,
+     "top10": 0.2641,
+     "ttr": 0.81525
+    },
+    {
+     "lines": 35,
+     "tokens": 343,
+     "top10": 0.24075,
+     "ttr": 0.84725
+    },
+    {
+     "lines": 36,
+     "tokens": 350,
+     "top10": 0.24825,
+     "ttr": 0.8335
+    },
+    {
+     "lines": 34,
+     "tokens": 343,
+     "top10": 0.21255,
+     "ttr": 0.88205
+    },
+    {
+     "lines": 38,
+     "tokens": 336,
+     "top10": 0.26665,
+     "ttr": 0.8136
+    },
+    {
+     "lines": 40,
+     "tokens": 346,
+     "top10": 0.22685,
+     "ttr": 0.86265
+    },
+    {
+     "lines": 38,
+     "tokens": 342,
+     "top10": 0.24515,
+     "ttr": 0.8294
+    }
+   ],
+   "register": "Currier B prose",
+   "tag": "IT:H",
+   "tokens": 3440,
+   "top10": 0.25055,
+   "ttr100": 0.8339,
+   "ttr100_max": 0.88205,
+   "ttr100_min": 0.80955,
+   "ttr100_own_pages": 0.81425,
+   "ttr100_sd": 0.02236,
+   "ttr200": 0.75025,
+   "types": 1347
+  },
+  "IT:S": {
+   "language": "\u2014",
+   "own_pages": 23,
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 33,
+     "tokens": 338,
+     "top10": 0.2286,
+     "ttr": 0.86855
+    },
+    {
+     "lines": 35,
+     "tokens": 330,
+     "top10": 0.2202,
+     "ttr": 0.87635
+    },
+    {
+     "lines": 34,
+     "tokens": 326,
+     "top10": 0.21915,
+     "ttr": 0.87545
+    },
+    {
+     "lines": 35,
+     "tokens": 325,
+     "top10": 0.2298,
+     "ttr": 0.8601
+    },
+    {
+     "lines": 35,
+     "tokens": 332,
+     "top10": 0.22165,
+     "ttr": 0.87145
+    },
+    {
+     "lines": 34,
+     "tokens": 332,
+     "top10": 0.26815,
+     "ttr": 0.79745
+    },
+    {
+     "lines": 36,
+     "tokens": 334,
+     "top10": 0.2555,
+     "ttr": 0.8159
+    },
+    {
+     "lines": 34,
+     "tokens": 325,
+     "top10": 0.2812,
+     "ttr": 0.7851
+    },
+    {
+     "lines": 32,
+     "tokens": 328,
+     "top10": 0.2798,
+     "ttr": 0.7845
+    },
+    {
+     "lines": 30,
+     "tokens": 333,
+     "top10": 0.3209,
+     "ttr": 0.73835
+    },
+    {
+     "lines": 27,
+     "tokens": 329,
+     "top10": 0.27945,
+     "ttr": 0.79625
+    },
+    {
+     "lines": 31,
+     "tokens": 331,
+     "top10": 0.26395,
+     "ttr": 0.8128
+    },
+    {
+     "lines": 28,
+     "tokens": 321,
+     "top10": 0.2898,
+     "ttr": 0.7713
+    },
+    {
+     "lines": 36,
+     "tokens": 334,
+     "top10": 0.26735,
+     "ttr": 0.80335
+    },
+    {
+     "lines": 37,
+     "tokens": 326,
+     "top10": 0.2312,
+     "ttr": 0.8555
+    },
+    {
+     "lines": 37,
+     "tokens": 335,
+     "top10": 0.24615,
+     "ttr": 0.82685
+    },
+    {
+     "lines": 31,
+     "tokens": 328,
+     "top10": 0.18805,
+     "ttr": 0.91075
+    },
+    {
+     "lines": 33,
+     "tokens": 326,
+     "top10": 0.2242,
+     "ttr": 0.87115
+    },
+    {
+     "lines": 35,
+     "tokens": 326,
+     "top10": 0.27025,
+     "ttr": 0.81035
+    }
+   ],
+   "register": "Currier B prose",
+   "tag": "IT:S",
+   "tokens": 6259,
+   "top10": 0.25186,
+   "ttr100": 0.82797,
+   "ttr100_max": 0.91075,
+   "ttr100_min": 0.73835,
+   "ttr100_own_pages": 0.84426,
+   "ttr100_sd": 0.04403,
+   "ttr200": 0.74103,
+   "types": 2068
+  },
+  "IT:T": {
+   "language": "\u2014",
+   "own_pages": 5,
+   "pages": 6,
+   "pages200": 6,
+   "per_page": [
+    {
+     "lines": 36,
+     "tokens": 345,
+     "top10": 0.2175,
+     "ttr": 0.87755
+    },
+    {
+     "lines": 28,
+     "tokens": 346,
+     "top10": 0.321,
+     "ttr": 0.7285
+    },
+    {
+     "lines": 33,
+     "tokens": 331,
+     "top10": 0.2287,
+     "ttr": 0.85765
+    },
+    {
+     "lines": 34,
+     "tokens": 340,
+     "top10": 0.2425,
+     "ttr": 0.8446
+    },
+    {
+     "lines": 32,
+     "tokens": 338,
+     "top10": 0.2437,
+     "ttr": 0.83735
+    },
+    {
+     "lines": 35,
+     "tokens": 337,
+     "top10": 0.2804,
+     "ttr": 0.79215
+    }
+   ],
+   "register": "Currier B prose",
+   "tag": "IT:T",
+   "tokens": 2037,
+   "top10": 0.25563,
+   "ttr100": 0.82297,
+   "ttr100_max": 0.87755,
+   "ttr100_min": 0.7285,
+   "ttr100_own_pages": 0.8269,
+   "ttr100_sd": 0.04955,
+   "ttr200": 0.73222,
+   "types": 866
+  },
+  "ZL:B": {
+   "language": "\u2014",
+   "own_pages": 19,
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 36,
+     "tokens": 331,
+     "top10": 0.34835,
+     "ttr": 0.69505
+    },
+    {
+     "lines": 39,
+     "tokens": 334,
+     "top10": 0.3283,
+     "ttr": 0.70955
+    },
+    {
+     "lines": 41,
+     "tokens": 332,
+     "top10": 0.27375,
+     "ttr": 0.7927
+    },
+    {
+     "lines": 37,
+     "tokens": 324,
+     "top10": 0.3442,
+     "ttr": 0.71255
+    },
+    {
+     "lines": 39,
+     "tokens": 329,
+     "top10": 0.34525,
+     "ttr": 0.70745
+    },
+    {
+     "lines": 44,
+     "tokens": 332,
+     "top10": 0.33435,
+     "ttr": 0.7214
+    },
+    {
+     "lines": 39,
+     "tokens": 329,
+     "top10": 0.3757,
+     "ttr": 0.677
+    },
+    {
+     "lines": 35,
+     "tokens": 327,
+     "top10": 0.27175,
+     "ttr": 0.7908
+    },
+    {
+     "lines": 41,
+     "tokens": 327,
+     "top10": 0.3117,
+     "ttr": 0.7399
+    },
+    {
+     "lines": 33,
+     "tokens": 338,
+     "top10": 0.2773,
+     "ttr": 0.7981
+    },
+    {
+     "lines": 36,
+     "tokens": 322,
+     "top10": 0.31385,
+     "ttr": 0.742
+    },
+    {
+     "lines": 39,
+     "tokens": 333,
+     "top10": 0.3167,
+     "ttr": 0.7419
+    },
+    {
+     "lines": 43,
+     "tokens": 332,
+     "top10": 0.3134,
+     "ttr": 0.75195
+    },
+    {
+     "lines": 37,
+     "tokens": 327,
+     "top10": 0.3086,
+     "ttr": 0.75225
+    },
+    {
+     "lines": 36,
+     "tokens": 327,
+     "top10": 0.29625,
+     "ttr": 0.75665
+    },
+    {
+     "lines": 45,
+     "tokens": 329,
+     "top10": 0.30405,
+     "ttr": 0.7631
+    },
+    {
+     "lines": 43,
+     "tokens": 330,
+     "top10": 0.3479,
+     "ttr": 0.70205
+    },
+    {
+     "lines": 34,
+     "tokens": 330,
+     "top10": 0.33115,
+     "ttr": 0.71965
+    },
+    {
+     "lines": 48,
+     "tokens": 326,
+     "top10": 0.36125,
+     "ttr": 0.6724
+    }
+   ],
+   "register": "Currier B prose",
+   "tag": "ZL:B",
+   "tokens": 6259,
+   "top10": 0.32125,
+   "ttr100": 0.73402,
+   "ttr100_max": 0.7981,
+   "ttr100_min": 0.6724,
+   "ttr100_own_pages": 0.7265,
+   "ttr100_sd": 0.03603,
+   "ttr200": 0.62962,
+   "types": 1403
+  },
+  "ZL:C": {
+   "language": "\u2014",
+   "own_pages": 2,
+   "pages": 1,
+   "pages200": 1,
+   "per_page": [
+    {
+     "lines": 63,
+     "tokens": 438,
+     "top10": 0.25875,
+     "ttr": 0.82755
+    }
+   ],
+   "register": "Currier B prose",
+   "tag": "ZL:C",
+   "tokens": 438,
+   "top10": 0.25875,
+   "ttr100": 0.82755,
+   "ttr100_max": 0.82755,
+   "ttr100_min": 0.82755,
+   "ttr100_own_pages": 0.82035,
+   "ttr100_sd": 0.0,
+   "ttr200": 0.74633,
+   "types": 281
+  },
+  "ZL:H": {
+   "language": "\u2014",
+   "own_pages": 20,
+   "pages": 11,
+   "pages200": 11,
+   "per_page": [
+    {
+     "lines": 38,
+     "tokens": 319,
+     "top10": 0.30155,
+     "ttr": 0.776
+    },
+    {
+     "lines": 31,
+     "tokens": 316,
+     "top10": 0.28165,
+     "ttr": 0.8019
+    },
+    {
+     "lines": 32,
+     "tokens": 323,
+     "top10": 0.2576,
+     "ttr": 0.8279
+    },
+    {
+     "lines": 33,
+     "tokens": 310,
+     "top10": 0.3133,
+     "ttr": 0.75275
+    },
+    {
+     "lines": 39,
+     "tokens": 317,
+     "top10": 0.2416,
+     "ttr": 0.8484
+    },
+    {
+     "lines": 31,
+     "tokens": 313,
+     "top10": 0.23965,
+     "ttr": 0.84995
+    },
+    {
+     "lines": 33,
+     "tokens": 315,
+     "top10": 0.2214,
+     "ttr": 0.87045
+    },
+    {
+     "lines": 32,
+     "tokens": 319,
+     "top10": 0.24225,
+     "ttr": 0.83855
+    },
+    {
+     "lines": 36,
+     "tokens": 313,
+     "top10": 0.2459,
+     "ttr": 0.83525
+    },
+    {
+     "lines": 37,
+     "tokens": 317,
+     "top10": 0.2314,
+     "ttr": 0.85805
+    },
+    {
+     "lines": 35,
+     "tokens": 314,
+     "top10": 0.2418,
+     "ttr": 0.8376
+    }
+   ],
+   "register": "Currier B prose",
+   "tag": "ZL:H",
+   "tokens": 3476,
+   "top10": 0.25619,
+   "ttr100": 0.82698,
+   "ttr100_max": 0.87045,
+   "ttr100_min": 0.75275,
+   "ttr100_own_pages": 0.80683,
+   "ttr100_sd": 0.03424,
+   "ttr200": 0.7422,
+   "types": 1327
+  },
+  "ZL:S": {
+   "language": "\u2014",
+   "own_pages": 23,
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 32,
+     "tokens": 340,
+     "top10": 0.25805,
+     "ttr": 0.836
+    },
+    {
+     "lines": 35,
+     "tokens": 327,
+     "top10": 0.207,
+     "ttr": 0.88865
+    },
+    {
+     "lines": 35,
+     "tokens": 326,
+     "top10": 0.2127,
+     "ttr": 0.88525
+    },
+    {
+     "lines": 35,
+     "tokens": 328,
+     "top10": 0.2271,
+     "ttr": 0.86325
+    },
+    {
+     "lines": 35,
+     "tokens": 331,
+     "top10": 0.239,
+     "ttr": 0.8524
+    },
+    {
+     "lines": 34,
+     "tokens": 330,
+     "top10": 0.2642,
+     "ttr": 0.7995
+    },
+    {
+     "lines": 34,
+     "tokens": 329,
+     "top10": 0.2598,
+     "ttr": 0.81385
+    },
+    {
+     "lines": 35,
+     "tokens": 332,
+     "top10": 0.28975,
+     "ttr": 0.7751
+    },
+    {
+     "lines": 30,
+     "tokens": 329,
+     "top10": 0.27205,
+     "ttr": 0.7935
+    },
+    {
+     "lines": 30,
+     "tokens": 329,
+     "top10": 0.3327,
+     "ttr": 0.72425
+    },
+    {
+     "lines": 26,
+     "tokens": 324,
+     "top10": 0.2715,
+     "ttr": 0.8032
+    },
+    {
+     "lines": 31,
+     "tokens": 335,
+     "top10": 0.2718,
+     "ttr": 0.8064
+    },
+    {
+     "lines": 29,
+     "tokens": 334,
+     "top10": 0.2934,
+     "ttr": 0.77455
+    },
+    {
+     "lines": 35,
+     "tokens": 325,
+     "top10": 0.27525,
+     "ttr": 0.7922
+    },
+    {
+     "lines": 37,
+     "tokens": 332,
+     "top10": 0.2422,
+     "ttr": 0.84665
+    },
+    {
+     "lines": 36,
+     "tokens": 327,
+     "top10": 0.24355,
+     "ttr": 0.83225
+    },
+    {
+     "lines": 31,
+     "tokens": 334,
+     "top10": 0.1995,
+     "ttr": 0.89875
+    },
+    {
+     "lines": 32,
+     "tokens": 320,
+     "top10": 0.2186,
+     "ttr": 0.87745
+    },
+    {
+     "lines": 32,
+     "tokens": 327,
+     "top10": 0.2702,
+     "ttr": 0.80865
+    }
+   ],
+   "register": "Currier B prose",
+   "tag": "ZL:S",
+   "tokens": 6259,
+   "top10": 0.25518,
+   "ttr100": 0.82483,
+   "ttr100_max": 0.89875,
+   "ttr100_min": 0.72425,
+   "ttr100_own_pages": 0.83959,
+   "ttr100_sd": 0.04463,
+   "ttr200": 0.73768,
+   "types": 2059
+  },
+  "ZL:T": {
+   "language": "\u2014",
+   "own_pages": 5,
+   "pages": 6,
+   "pages200": 6,
+   "per_page": [
+    {
+     "lines": 37,
+     "tokens": 357,
+     "top10": 0.22415,
+     "ttr": 0.8688
+    },
+    {
+     "lines": 27,
+     "tokens": 341,
+     "top10": 0.31585,
+     "ttr": 0.7312
+    },
+    {
+     "lines": 35,
+     "tokens": 353,
+     "top10": 0.23495,
+     "ttr": 0.8458
+    },
+    {
+     "lines": 32,
+     "tokens": 338,
+     "top10": 0.274,
+     "ttr": 0.80735
+    },
+    {
+     "lines": 32,
+     "tokens": 347,
+     "top10": 0.24155,
+     "ttr": 0.8399
+    },
+    {
+     "lines": 35,
+     "tokens": 345,
+     "top10": 0.2829,
+     "ttr": 0.7895
+    }
+   ],
+   "register": "Currier B prose",
+   "tag": "ZL:T",
+   "tokens": 2081,
+   "top10": 0.26223,
+   "ttr100": 0.81376,
+   "ttr100_max": 0.8688,
+   "ttr100_min": 0.7312,
+   "ttr100_own_pages": 0.81652,
+   "ttr100_sd": 0.04506,
+   "ttr200": 0.71985,
+   "types": 854
+  },
+  "arabic": {
+   "language": "Arabic",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 24,
+     "tokens": 338,
+     "top10": 0.2148,
+     "ttr": 0.8825
+    },
+    {
+     "lines": 25,
+     "tokens": 334,
+     "top10": 0.19685,
+     "ttr": 0.9025
+    },
+    {
+     "lines": 24,
+     "tokens": 326,
+     "top10": 0.21385,
+     "ttr": 0.8821
+    },
+    {
+     "lines": 22,
+     "tokens": 326,
+     "top10": 0.2275,
+     "ttr": 0.8656
+    },
+    {
+     "lines": 22,
+     "tokens": 324,
+     "top10": 0.22685,
+     "ttr": 0.86885
+    },
+    {
+     "lines": 27,
+     "tokens": 357,
+     "top10": 0.22495,
+     "ttr": 0.8729
+    },
+    {
+     "lines": 14,
+     "tokens": 306,
+     "top10": 0.2108,
+     "ttr": 0.8868
+    },
+    {
+     "lines": 23,
+     "tokens": 335,
+     "top10": 0.1973,
+     "ttr": 0.901
+    },
+    {
+     "lines": 24,
+     "tokens": 325,
+     "top10": 0.242,
+     "ttr": 0.8507
+    },
+    {
+     "lines": 27,
+     "tokens": 328,
+     "top10": 0.2303,
+     "ttr": 0.8619
+    },
+    {
+     "lines": 31,
+     "tokens": 330,
+     "top10": 0.2114,
+     "ttr": 0.8873
+    },
+    {
+     "lines": 32,
+     "tokens": 346,
+     "top10": 0.2507,
+     "ttr": 0.83255
+    },
+    {
+     "lines": 33,
+     "tokens": 308,
+     "top10": 0.22385,
+     "ttr": 0.8733
+    },
+    {
+     "lines": 47,
+     "tokens": 345,
+     "top10": 0.21895,
+     "ttr": 0.87735
+    },
+    {
+     "lines": 32,
+     "tokens": 326,
+     "top10": 0.23315,
+     "ttr": 0.86525
+    },
+    {
+     "lines": 25,
+     "tokens": 318,
+     "top10": 0.24075,
+     "ttr": 0.85065
+    },
+    {
+     "lines": 32,
+     "tokens": 333,
+     "top10": 0.2302,
+     "ttr": 0.86645
+    },
+    {
+     "lines": 30,
+     "tokens": 339,
+     "top10": 0.21295,
+     "ttr": 0.8862
+    },
+    {
+     "lines": 27,
+     "tokens": 315,
+     "top10": 0.23095,
+     "ttr": 0.86625
+    }
+   ],
+   "register": "scripture",
+   "tag": "arabic",
+   "tokens": 6259,
+   "top10": 0.22306,
+   "ttr100": 0.87264,
+   "ttr100_max": 0.9025,
+   "ttr100_min": 0.83255,
+   "ttr100_sd": 0.01684,
+   "ttr200": 0.80261,
+   "types": 2727
+  },
+  "english_catalogue": {
+   "language": "English",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 110,
+     "tokens": 330,
+     "top10": 0.3308,
+     "ttr": 0.7335
+    },
+    {
+     "lines": 126,
+     "tokens": 334,
+     "top10": 0.36485,
+     "ttr": 0.69645
+    },
+    {
+     "lines": 119,
+     "tokens": 326,
+     "top10": 0.30285,
+     "ttr": 0.7499
+    },
+    {
+     "lines": 145,
+     "tokens": 330,
+     "top10": 0.2726,
+     "ttr": 0.77765
+    },
+    {
+     "lines": 125,
+     "tokens": 330,
+     "top10": 0.29745,
+     "ttr": 0.77805
+    },
+    {
+     "lines": 144,
+     "tokens": 328,
+     "top10": 0.3516,
+     "ttr": 0.6694
+    },
+    {
+     "lines": 145,
+     "tokens": 328,
+     "top10": 0.29755,
+     "ttr": 0.77915
+    },
+    {
+     "lines": 129,
+     "tokens": 330,
+     "top10": 0.2941,
+     "ttr": 0.7655
+    },
+    {
+     "lines": 132,
+     "tokens": 329,
+     "top10": 0.3209,
+     "ttr": 0.73535
+    },
+    {
+     "lines": 115,
+     "tokens": 336,
+     "top10": 0.29225,
+     "ttr": 0.78645
+    },
+    {
+     "lines": 116,
+     "tokens": 324,
+     "top10": 0.32785,
+     "ttr": 0.7458
+    },
+    {
+     "lines": 111,
+     "tokens": 335,
+     "top10": 0.3085,
+     "ttr": 0.752
+    },
+    {
+     "lines": 107,
+     "tokens": 323,
+     "top10": 0.3161,
+     "ttr": 0.7472
+    },
+    {
+     "lines": 122,
+     "tokens": 331,
+     "top10": 0.32715,
+     "ttr": 0.7495
+    },
+    {
+     "lines": 121,
+     "tokens": 329,
+     "top10": 0.3126,
+     "ttr": 0.72065
+    },
+    {
+     "lines": 94,
+     "tokens": 328,
+     "top10": 0.3092,
+     "ttr": 0.76545
+    },
+    {
+     "lines": 119,
+     "tokens": 332,
+     "top10": 0.2847,
+     "ttr": 0.7871
+    },
+    {
+     "lines": 108,
+     "tokens": 328,
+     "top10": 0.34045,
+     "ttr": 0.72355
+    },
+    {
+     "lines": 120,
+     "tokens": 328,
+     "top10": 0.3097,
+     "ttr": 0.74095
+    }
+   ],
+   "register": "bookseller catalogue",
+   "tag": "english_catalogue",
+   "tokens": 6259,
+   "top10": 0.31375,
+   "ttr100": 0.74756,
+   "ttr100_max": 0.7871,
+   "ttr100_min": 0.6694,
+   "ttr100_sd": 0.02991,
+   "ttr200": 0.64367,
+   "types": 1504
+  },
+  "english_herbal": {
+   "language": "English",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 39,
+     "tokens": 337,
+     "top10": 0.3881,
+     "ttr": 0.68595
+    },
+    {
+     "lines": 39,
+     "tokens": 326,
+     "top10": 0.4264,
+     "ttr": 0.64065
+    },
+    {
+     "lines": 35,
+     "tokens": 328,
+     "top10": 0.3865,
+     "ttr": 0.69065
+    },
+    {
+     "lines": 47,
+     "tokens": 327,
+     "top10": 0.3692,
+     "ttr": 0.7037
+    },
+    {
+     "lines": 44,
+     "tokens": 333,
+     "top10": 0.36485,
+     "ttr": 0.72275
+    },
+    {
+     "lines": 38,
+     "tokens": 326,
+     "top10": 0.38975,
+     "ttr": 0.68275
+    },
+    {
+     "lines": 41,
+     "tokens": 341,
+     "top10": 0.402,
+     "ttr": 0.6463
+    },
+    {
+     "lines": 41,
+     "tokens": 319,
+     "top10": 0.3107,
+     "ttr": 0.7674
+    },
+    {
+     "lines": 39,
+     "tokens": 330,
+     "top10": 0.36835,
+     "ttr": 0.6985
+    },
+    {
+     "lines": 44,
+     "tokens": 332,
+     "top10": 0.38615,
+     "ttr": 0.68205
+    },
+    {
+     "lines": 43,
+     "tokens": 333,
+     "top10": 0.35145,
+     "ttr": 0.70565
+    },
+    {
+     "lines": 44,
+     "tokens": 329,
+     "top10": 0.35315,
+     "ttr": 0.70995
+    },
+    {
+     "lines": 45,
+     "tokens": 323,
+     "top10": 0.32375,
+     "ttr": 0.737
+    },
+    {
+     "lines": 48,
+     "tokens": 339,
+     "top10": 0.3614,
+     "ttr": 0.70705
+    },
+    {
+     "lines": 42,
+     "tokens": 326,
+     "top10": 0.3487,
+     "ttr": 0.6961
+    },
+    {
+     "lines": 50,
+     "tokens": 328,
+     "top10": 0.34255,
+     "ttr": 0.7166
+    },
+    {
+     "lines": 48,
+     "tokens": 327,
+     "top10": 0.3223,
+     "ttr": 0.74475
+    },
+    {
+     "lines": 47,
+     "tokens": 327,
+     "top10": 0.3658,
+     "ttr": 0.6801
+    },
+    {
+     "lines": 39,
+     "tokens": 328,
+     "top10": 0.3434,
+     "ttr": 0.699
+    }
+   ],
+   "register": "herbal",
+   "tag": "english_herbal",
+   "tokens": 6259,
+   "top10": 0.36339,
+   "ttr100": 0.70089,
+   "ttr100_max": 0.7674,
+   "ttr100_min": 0.64065,
+   "ttr100_sd": 0.02957,
+   "ttr200": 0.6022,
+   "types": 1386
+  },
+  "english_imitation": {
+   "language": "English",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 44,
+     "tokens": 330,
+     "top10": 0.32195,
+     "ttr": 0.7271
+    },
+    {
+     "lines": 42,
+     "tokens": 331,
+     "top10": 0.3462,
+     "ttr": 0.71675
+    },
+    {
+     "lines": 42,
+     "tokens": 339,
+     "top10": 0.30195,
+     "ttr": 0.7434
+    },
+    {
+     "lines": 40,
+     "tokens": 318,
+     "top10": 0.32455,
+     "ttr": 0.73685
+    },
+    {
+     "lines": 43,
+     "tokens": 336,
+     "top10": 0.3089,
+     "ttr": 0.74035
+    },
+    {
+     "lines": 41,
+     "tokens": 328,
+     "top10": 0.28935,
+     "ttr": 0.76705
+    },
+    {
+     "lines": 44,
+     "tokens": 334,
+     "top10": 0.35255,
+     "ttr": 0.70755
+    },
+    {
+     "lines": 39,
+     "tokens": 321,
+     "top10": 0.293,
+     "ttr": 0.76605
+    },
+    {
+     "lines": 43,
+     "tokens": 334,
+     "top10": 0.32055,
+     "ttr": 0.74365
+    },
+    {
+     "lines": 41,
+     "tokens": 327,
+     "top10": 0.3251,
+     "ttr": 0.71445
+    },
+    {
+     "lines": 44,
+     "tokens": 334,
+     "top10": 0.32155,
+     "ttr": 0.7177
+    },
+    {
+     "lines": 44,
+     "tokens": 327,
+     "top10": 0.3051,
+     "ttr": 0.7565
+    },
+    {
+     "lines": 42,
+     "tokens": 328,
+     "top10": 0.36525,
+     "ttr": 0.69055
+    },
+    {
+     "lines": 45,
+     "tokens": 336,
+     "top10": 0.36075,
+     "ttr": 0.68665
+    },
+    {
+     "lines": 42,
+     "tokens": 322,
+     "top10": 0.30785,
+     "ttr": 0.7377
+    },
+    {
+     "lines": 36,
+     "tokens": 335,
+     "top10": 0.3264,
+     "ttr": 0.73455
+    },
+    {
+     "lines": 42,
+     "tokens": 324,
+     "top10": 0.32065,
+     "ttr": 0.72685
+    },
+    {
+     "lines": 43,
+     "tokens": 329,
+     "top10": 0.31355,
+     "ttr": 0.7436
+    },
+    {
+     "lines": 37,
+     "tokens": 326,
+     "top10": 0.35655,
+     "ttr": 0.6889
+    }
+   ],
+   "register": "devotional treatise",
+   "tag": "english_imitation",
+   "tokens": 6259,
+   "top10": 0.3243,
+   "ttr100": 0.72875,
+   "ttr100_max": 0.76705,
+   "ttr100_min": 0.68665,
+   "ttr100_sd": 0.02333,
+   "ttr200": 0.62176,
+   "types": 1323
+  },
+  "english_index": {
+   "language": "English",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 47,
+     "tokens": 338,
+     "top10": 0.35765,
+     "ttr": 0.73965
+    },
+    {
+     "lines": 55,
+     "tokens": 329,
+     "top10": 0.33345,
+     "ttr": 0.75575
+    },
+    {
+     "lines": 53,
+     "tokens": 323,
+     "top10": 0.41995,
+     "ttr": 0.6774
+    },
+    {
+     "lines": 47,
+     "tokens": 335,
+     "top10": 0.38625,
+     "ttr": 0.70805
+    },
+    {
+     "lines": 48,
+     "tokens": 329,
+     "top10": 0.38905,
+     "ttr": 0.68695
+    },
+    {
+     "lines": 44,
+     "tokens": 323,
+     "top10": 0.36285,
+     "ttr": 0.73105
+    },
+    {
+     "lines": 54,
+     "tokens": 330,
+     "top10": 0.3654,
+     "ttr": 0.71955
+    },
+    {
+     "lines": 48,
+     "tokens": 336,
+     "top10": 0.342,
+     "ttr": 0.74385
+    },
+    {
+     "lines": 44,
+     "tokens": 328,
+     "top10": 0.37,
+     "ttr": 0.7144
+    },
+    {
+     "lines": 42,
+     "tokens": 333,
+     "top10": 0.35245,
+     "ttr": 0.73475
+    },
+    {
+     "lines": 44,
+     "tokens": 325,
+     "top10": 0.3517,
+     "ttr": 0.73135
+    },
+    {
+     "lines": 53,
+     "tokens": 330,
+     "top10": 0.3474,
+     "ttr": 0.7493
+    },
+    {
+     "lines": 43,
+     "tokens": 328,
+     "top10": 0.4092,
+     "ttr": 0.67295
+    },
+    {
+     "lines": 46,
+     "tokens": 330,
+     "top10": 0.40225,
+     "ttr": 0.67875
+    },
+    {
+     "lines": 44,
+     "tokens": 326,
+     "top10": 0.35695,
+     "ttr": 0.70505
+    },
+    {
+     "lines": 47,
+     "tokens": 329,
+     "top10": 0.4009,
+     "ttr": 0.69385
+    },
+    {
+     "lines": 44,
+     "tokens": 333,
+     "top10": 0.4033,
+     "ttr": 0.68865
+    },
+    {
+     "lines": 54,
+     "tokens": 325,
+     "top10": 0.34955,
+     "ttr": 0.7326
+    },
+    {
+     "lines": 56,
+     "tokens": 329,
+     "top10": 0.33405,
+     "ttr": 0.756
+    }
+   ],
+   "register": "dictionary / index",
+   "tag": "english_index",
+   "tokens": 6259,
+   "top10": 0.37023,
+   "ttr100": 0.71684,
+   "ttr100_max": 0.756,
+   "ttr100_min": 0.67295,
+   "ttr100_sd": 0.02686,
+   "ttr200": 0.64162,
+   "types": 2140
+  },
+  "english_law": {
+   "language": "English",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 44,
+     "tokens": 332,
+     "top10": 0.3667,
+     "ttr": 0.70545
+    },
+    {
+     "lines": 52,
+     "tokens": 329,
+     "top10": 0.32205,
+     "ttr": 0.7499
+    },
+    {
+     "lines": 49,
+     "tokens": 338,
+     "top10": 0.34655,
+     "ttr": 0.69955
+    },
+    {
+     "lines": 48,
+     "tokens": 325,
+     "top10": 0.3333,
+     "ttr": 0.7473
+    },
+    {
+     "lines": 45,
+     "tokens": 326,
+     "top10": 0.36265,
+     "ttr": 0.7154
+    },
+    {
+     "lines": 50,
+     "tokens": 329,
+     "top10": 0.321,
+     "ttr": 0.73075
+    },
+    {
+     "lines": 47,
+     "tokens": 335,
+     "top10": 0.37165,
+     "ttr": 0.6982
+    },
+    {
+     "lines": 43,
+     "tokens": 325,
+     "top10": 0.35335,
+     "ttr": 0.70965
+    },
+    {
+     "lines": 42,
+     "tokens": 330,
+     "top10": 0.3505,
+     "ttr": 0.70615
+    },
+    {
+     "lines": 39,
+     "tokens": 333,
+     "top10": 0.35635,
+     "ttr": 0.7085
+    },
+    {
+     "lines": 46,
+     "tokens": 326,
+     "top10": 0.3649,
+     "ttr": 0.71615
+    },
+    {
+     "lines": 62,
+     "tokens": 337,
+     "top10": 0.3305,
+     "ttr": 0.72665
+    },
+    {
+     "lines": 56,
+     "tokens": 320,
+     "top10": 0.3842,
+     "ttr": 0.67045
+    },
+    {
+     "lines": 49,
+     "tokens": 328,
+     "top10": 0.36625,
+     "ttr": 0.7061
+    },
+    {
+     "lines": 43,
+     "tokens": 329,
+     "top10": 0.34075,
+     "ttr": 0.736
+    },
+    {
+     "lines": 40,
+     "tokens": 338,
+     "top10": 0.35015,
+     "ttr": 0.73015
+    },
+    {
+     "lines": 46,
+     "tokens": 327,
+     "top10": 0.3467,
+     "ttr": 0.70915
+    },
+    {
+     "lines": 42,
+     "tokens": 334,
+     "top10": 0.36445,
+     "ttr": 0.69375
+    },
+    {
+     "lines": 62,
+     "tokens": 318,
+     "top10": 0.29945,
+     "ttr": 0.758
+    }
+   ],
+   "register": "legal treatise",
+   "tag": "english_law",
+   "tokens": 6259,
+   "top10": 0.34902,
+   "ttr100": 0.7167,
+   "ttr100_max": 0.758,
+   "ttr100_min": 0.67045,
+   "ttr100_sd": 0.02105,
+   "ttr200": 0.61967,
+   "types": 1532
+  },
+  "english_med": {
+   "language": "English",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 40,
+     "tokens": 337,
+     "top10": 0.3933,
+     "ttr": 0.6706
+    },
+    {
+     "lines": 39,
+     "tokens": 328,
+     "top10": 0.3765,
+     "ttr": 0.6907
+    },
+    {
+     "lines": 38,
+     "tokens": 324,
+     "top10": 0.3464,
+     "ttr": 0.7141
+    },
+    {
+     "lines": 37,
+     "tokens": 337,
+     "top10": 0.349,
+     "ttr": 0.715
+    },
+    {
+     "lines": 43,
+     "tokens": 330,
+     "top10": 0.33905,
+     "ttr": 0.72125
+    },
+    {
+     "lines": 42,
+     "tokens": 321,
+     "top10": 0.3496,
+     "ttr": 0.7201
+    },
+    {
+     "lines": 41,
+     "tokens": 329,
+     "top10": 0.36725,
+     "ttr": 0.69385
+    },
+    {
+     "lines": 43,
+     "tokens": 333,
+     "top10": 0.35155,
+     "ttr": 0.7257
+    },
+    {
+     "lines": 42,
+     "tokens": 328,
+     "top10": 0.3169,
+     "ttr": 0.7421
+    },
+    {
+     "lines": 41,
+     "tokens": 328,
+     "top10": 0.331,
+     "ttr": 0.71305
+    },
+    {
+     "lines": 46,
+     "tokens": 339,
+     "top10": 0.35485,
+     "ttr": 0.71405
+    },
+    {
+     "lines": 50,
+     "tokens": 325,
+     "top10": 0.305,
+     "ttr": 0.75985
+    },
+    {
+     "lines": 47,
+     "tokens": 330,
+     "top10": 0.336,
+     "ttr": 0.74425
+    },
+    {
+     "lines": 39,
+     "tokens": 332,
+     "top10": 0.3143,
+     "ttr": 0.73875
+    },
+    {
+     "lines": 39,
+     "tokens": 325,
+     "top10": 0.343,
+     "ttr": 0.7284
+    },
+    {
+     "lines": 39,
+     "tokens": 328,
+     "top10": 0.3335,
+     "ttr": 0.734
+    },
+    {
+     "lines": 43,
+     "tokens": 327,
+     "top10": 0.32985,
+     "ttr": 0.74315
+    },
+    {
+     "lines": 47,
+     "tokens": 336,
+     "top10": 0.3617,
+     "ttr": 0.72075
+    },
+    {
+     "lines": 39,
+     "tokens": 322,
+     "top10": 0.3514,
+     "ttr": 0.7139
+    }
+   ],
+   "register": "medical manual",
+   "tag": "english_med",
+   "tokens": 6259,
+   "top10": 0.34474,
+   "ttr100": 0.72124,
+   "ttr100_max": 0.75985,
+   "ttr100_min": 0.6706,
+   "ttr100_sd": 0.0205,
+   "ttr200": 0.62433,
+   "types": 1358
+  },
+  "english_pp": {
+   "language": "English",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 51,
+     "tokens": 332,
+     "top10": 0.3098,
+     "ttr": 0.74135
+    },
+    {
+     "lines": 43,
+     "tokens": 328,
+     "top10": 0.30225,
+     "ttr": 0.76185
+    },
+    {
+     "lines": 50,
+     "tokens": 329,
+     "top10": 0.3228,
+     "ttr": 0.731
+    },
+    {
+     "lines": 43,
+     "tokens": 335,
+     "top10": 0.3096,
+     "ttr": 0.7478
+    },
+    {
+     "lines": 45,
+     "tokens": 329,
+     "top10": 0.2893,
+     "ttr": 0.7661
+    },
+    {
+     "lines": 48,
+     "tokens": 335,
+     "top10": 0.3195,
+     "ttr": 0.71955
+    },
+    {
+     "lines": 44,
+     "tokens": 322,
+     "top10": 0.31615,
+     "ttr": 0.72185
+    },
+    {
+     "lines": 48,
+     "tokens": 327,
+     "top10": 0.29,
+     "ttr": 0.7615
+    },
+    {
+     "lines": 45,
+     "tokens": 329,
+     "top10": 0.31045,
+     "ttr": 0.7413
+    },
+    {
+     "lines": 44,
+     "tokens": 333,
+     "top10": 0.3226,
+     "ttr": 0.72555
+    },
+    {
+     "lines": 44,
+     "tokens": 325,
+     "top10": 0.31265,
+     "ttr": 0.7369
+    },
+    {
+     "lines": 41,
+     "tokens": 330,
+     "top10": 0.31935,
+     "ttr": 0.7382
+    },
+    {
+     "lines": 46,
+     "tokens": 335,
+     "top10": 0.3143,
+     "ttr": 0.7218
+    },
+    {
+     "lines": 43,
+     "tokens": 323,
+     "top10": 0.3092,
+     "ttr": 0.7484
+    },
+    {
+     "lines": 41,
+     "tokens": 335,
+     "top10": 0.30315,
+     "ttr": 0.754
+    },
+    {
+     "lines": 46,
+     "tokens": 329,
+     "top10": 0.37485,
+     "ttr": 0.6905
+    },
+    {
+     "lines": 40,
+     "tokens": 329,
+     "top10": 0.32245,
+     "ttr": 0.74845
+    },
+    {
+     "lines": 42,
+     "tokens": 331,
+     "top10": 0.3298,
+     "ttr": 0.7184
+    },
+    {
+     "lines": 40,
+     "tokens": 323,
+     "top10": 0.3121,
+     "ttr": 0.7422
+    }
+   ],
+   "register": "novel",
+   "tag": "english_pp",
+   "tokens": 6259,
+   "top10": 0.31528,
+   "ttr100": 0.73772,
+   "ttr100_max": 0.7661,
+   "ttr100_min": 0.6905,
+   "ttr100_sd": 0.0181,
+   "ttr200": 0.63106,
+   "types": 1444
+  },
+  "english_prayer": {
+   "language": "English",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 157,
+     "tokens": 330,
+     "top10": 0.6257,
+     "ttr": 0.44535
+    },
+    {
+     "lines": 171,
+     "tokens": 329,
+     "top10": 0.6657,
+     "ttr": 0.4193
+    },
+    {
+     "lines": 169,
+     "tokens": 331,
+     "top10": 0.69015,
+     "ttr": 0.399
+    },
+    {
+     "lines": 160,
+     "tokens": 329,
+     "top10": 0.57125,
+     "ttr": 0.4887
+    },
+    {
+     "lines": 175,
+     "tokens": 329,
+     "top10": 0.71925,
+     "ttr": 0.37375
+    },
+    {
+     "lines": 96,
+     "tokens": 329,
+     "top10": 0.55755,
+     "ttr": 0.5044
+    },
+    {
+     "lines": 77,
+     "tokens": 329,
+     "top10": 0.38705,
+     "ttr": 0.6659
+    },
+    {
+     "lines": 131,
+     "tokens": 332,
+     "top10": 0.69015,
+     "ttr": 0.3474
+    },
+    {
+     "lines": 78,
+     "tokens": 334,
+     "top10": 0.5938,
+     "ttr": 0.4717
+    },
+    {
+     "lines": 51,
+     "tokens": 323,
+     "top10": 0.3352,
+     "ttr": 0.72145
+    },
+    {
+     "lines": 51,
+     "tokens": 332,
+     "top10": 0.31795,
+     "ttr": 0.73665
+    },
+    {
+     "lines": 39,
+     "tokens": 334,
+     "top10": 0.3265,
+     "ttr": 0.71365
+    },
+    {
+     "lines": 48,
+     "tokens": 323,
+     "top10": 0.33225,
+     "ttr": 0.7085
+    },
+    {
+     "lines": 55,
+     "tokens": 328,
+     "top10": 0.3756,
+     "ttr": 0.6725
+    },
+    {
+     "lines": 62,
+     "tokens": 331,
+     "top10": 0.3898,
+     "ttr": 0.6682
+    },
+    {
+     "lines": 63,
+     "tokens": 335,
+     "top10": 0.53915,
+     "ttr": 0.4834
+    },
+    {
+     "lines": 55,
+     "tokens": 326,
+     "top10": 0.79595,
+     "ttr": 0.2639
+    },
+    {
+     "lines": 55,
+     "tokens": 326,
+     "top10": 0.4161,
+     "ttr": 0.64365
+    },
+    {
+     "lines": 60,
+     "tokens": 329,
+     "top10": 0.37245,
+     "ttr": 0.6744
+    }
+   ],
+   "register": "liturgy",
+   "tag": "english_prayer",
+   "tokens": 6259,
+   "top10": 0.51061,
+   "ttr100": 0.54746,
+   "ttr100_max": 0.73665,
+   "ttr100_min": 0.2639,
+   "ttr100_sd": 0.1458,
+   "ttr200": 0.44932,
+   "types": 987
+  },
+  "english_recipes": {
+   "language": "English",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 49,
+     "tokens": 331,
+     "top10": 0.34965,
+     "ttr": 0.68205
+    },
+    {
+     "lines": 55,
+     "tokens": 338,
+     "top10": 0.36405,
+     "ttr": 0.67165
+    },
+    {
+     "lines": 54,
+     "tokens": 322,
+     "top10": 0.3481,
+     "ttr": 0.68225
+    },
+    {
+     "lines": 55,
+     "tokens": 335,
+     "top10": 0.35755,
+     "ttr": 0.642
+    },
+    {
+     "lines": 52,
+     "tokens": 328,
+     "top10": 0.31325,
+     "ttr": 0.70755
+    },
+    {
+     "lines": 59,
+     "tokens": 323,
+     "top10": 0.3407,
+     "ttr": 0.68715
+    },
+    {
+     "lines": 50,
+     "tokens": 331,
+     "top10": 0.3282,
+     "ttr": 0.74355
+    },
+    {
+     "lines": 49,
+     "tokens": 328,
+     "top10": 0.33315,
+     "ttr": 0.72605
+    },
+    {
+     "lines": 50,
+     "tokens": 334,
+     "top10": 0.34335,
+     "ttr": 0.68645
+    },
+    {
+     "lines": 52,
+     "tokens": 326,
+     "top10": 0.3475,
+     "ttr": 0.686
+    },
+    {
+     "lines": 58,
+     "tokens": 335,
+     "top10": 0.3848,
+     "ttr": 0.62675
+    },
+    {
+     "lines": 52,
+     "tokens": 323,
+     "top10": 0.3441,
+     "ttr": 0.6627
+    },
+    {
+     "lines": 74,
+     "tokens": 331,
+     "top10": 0.32305,
+     "ttr": 0.6918
+    },
+    {
+     "lines": 54,
+     "tokens": 327,
+     "top10": 0.38995,
+     "ttr": 0.6229
+    },
+    {
+     "lines": 52,
+     "tokens": 338,
+     "top10": 0.3401,
+     "ttr": 0.6878
+    },
+    {
+     "lines": 45,
+     "tokens": 323,
+     "top10": 0.38655,
+     "ttr": 0.61605
+    },
+    {
+     "lines": 44,
+     "tokens": 332,
+     "top10": 0.3312,
+     "ttr": 0.70485
+    },
+    {
+     "lines": 73,
+     "tokens": 327,
+     "top10": 0.31405,
+     "ttr": 0.6977
+    },
+    {
+     "lines": 76,
+     "tokens": 327,
+     "top10": 0.3609,
+     "ttr": 0.61475
+    }
+   ],
+   "register": "recipe collection",
+   "tag": "english_recipes",
+   "tokens": 6259,
+   "top10": 0.34738,
+   "ttr100": 0.67579,
+   "ttr100_max": 0.74355,
+   "ttr100_min": 0.61475,
+   "ttr100_sd": 0.03562,
+   "ttr200": 0.54737,
+   "types": 931
+  },
+  "english_recipes2": {
+   "language": "English",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 60,
+     "tokens": 333,
+     "top10": 0.36675,
+     "ttr": 0.6933
+    },
+    {
+     "lines": 44,
+     "tokens": 326,
+     "top10": 0.3469,
+     "ttr": 0.71335
+    },
+    {
+     "lines": 48,
+     "tokens": 332,
+     "top10": 0.3294,
+     "ttr": 0.75095
+    },
+    {
+     "lines": 52,
+     "tokens": 333,
+     "top10": 0.3307,
+     "ttr": 0.74915
+    },
+    {
+     "lines": 52,
+     "tokens": 325,
+     "top10": 0.34975,
+     "ttr": 0.71855
+    },
+    {
+     "lines": 53,
+     "tokens": 335,
+     "top10": 0.34915,
+     "ttr": 0.72545
+    },
+    {
+     "lines": 55,
+     "tokens": 331,
+     "top10": 0.34825,
+     "ttr": 0.7271
+    },
+    {
+     "lines": 51,
+     "tokens": 324,
+     "top10": 0.31275,
+     "ttr": 0.7568
+    },
+    {
+     "lines": 51,
+     "tokens": 328,
+     "top10": 0.3682,
+     "ttr": 0.70015
+    },
+    {
+     "lines": 51,
+     "tokens": 331,
+     "top10": 0.39745,
+     "ttr": 0.6866
+    },
+    {
+     "lines": 51,
+     "tokens": 326,
+     "top10": 0.3701,
+     "ttr": 0.69925
+    },
+    {
+     "lines": 52,
+     "tokens": 332,
+     "top10": 0.32735,
+     "ttr": 0.73065
+    },
+    {
+     "lines": 59,
+     "tokens": 334,
+     "top10": 0.38095,
+     "ttr": 0.6979
+    },
+    {
+     "lines": 45,
+     "tokens": 327,
+     "top10": 0.36905,
+     "ttr": 0.6991
+    },
+    {
+     "lines": 45,
+     "tokens": 332,
+     "top10": 0.3302,
+     "ttr": 0.74495
+    },
+    {
+     "lines": 48,
+     "tokens": 332,
+     "top10": 0.348,
+     "ttr": 0.73885
+    },
+    {
+     "lines": 64,
+     "tokens": 324,
+     "top10": 0.32305,
+     "ttr": 0.73045
+    },
+    {
+     "lines": 48,
+     "tokens": 334,
+     "top10": 0.36395,
+     "ttr": 0.71575
+    },
+    {
+     "lines": 38,
+     "tokens": 320,
+     "top10": 0.3558,
+     "ttr": 0.70805
+    }
+   ],
+   "register": "recipe / household manual",
+   "tag": "english_recipes2",
+   "tokens": 6259,
+   "top10": 0.35093,
+   "ttr100": 0.72033,
+   "ttr100_max": 0.7568,
+   "ttr100_min": 0.6866,
+   "ttr100_sd": 0.02081,
+   "ttr200": 0.62818,
+   "types": 1518
+  },
+  "english_tech": {
+   "language": "English",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 40,
+     "tokens": 335,
+     "top10": 0.3902,
+     "ttr": 0.6842
+    },
+    {
+     "lines": 34,
+     "tokens": 331,
+     "top10": 0.3704,
+     "ttr": 0.66975
+    },
+    {
+     "lines": 35,
+     "tokens": 326,
+     "top10": 0.42165,
+     "ttr": 0.61175
+    },
+    {
+     "lines": 37,
+     "tokens": 327,
+     "top10": 0.38215,
+     "ttr": 0.675
+    },
+    {
+     "lines": 39,
+     "tokens": 329,
+     "top10": 0.41455,
+     "ttr": 0.66515
+    },
+    {
+     "lines": 35,
+     "tokens": 334,
+     "top10": 0.3985,
+     "ttr": 0.6496
+    },
+    {
+     "lines": 37,
+     "tokens": 328,
+     "top10": 0.384,
+     "ttr": 0.663
+    },
+    {
+     "lines": 37,
+     "tokens": 327,
+     "top10": 0.3611,
+     "ttr": 0.70705
+    },
+    {
+     "lines": 33,
+     "tokens": 334,
+     "top10": 0.3933,
+     "ttr": 0.6492
+    },
+    {
+     "lines": 36,
+     "tokens": 332,
+     "top10": 0.3813,
+     "ttr": 0.6669
+    },
+    {
+     "lines": 39,
+     "tokens": 330,
+     "top10": 0.4155,
+     "ttr": 0.65275
+    },
+    {
+     "lines": 32,
+     "tokens": 324,
+     "top10": 0.4552,
+     "ttr": 0.5903
+    },
+    {
+     "lines": 42,
+     "tokens": 336,
+     "top10": 0.40135,
+     "ttr": 0.65255
+    },
+    {
+     "lines": 44,
+     "tokens": 327,
+     "top10": 0.38945,
+     "ttr": 0.6695
+    },
+    {
+     "lines": 34,
+     "tokens": 329,
+     "top10": 0.38185,
+     "ttr": 0.67585
+    },
+    {
+     "lines": 37,
+     "tokens": 327,
+     "top10": 0.39035,
+     "ttr": 0.6584
+    },
+    {
+     "lines": 36,
+     "tokens": 336,
+     "top10": 0.4042,
+     "ttr": 0.6666
+    },
+    {
+     "lines": 41,
+     "tokens": 330,
+     "top10": 0.40105,
+     "ttr": 0.65295
+    },
+    {
+     "lines": 38,
+     "tokens": 317,
+     "top10": 0.38635,
+     "ttr": 0.67045
+    }
+   ],
+   "register": "technical manual",
+   "tag": "english_tech",
+   "tokens": 6259,
+   "top10": 0.39592,
+   "ttr100": 0.65952,
+   "ttr100_max": 0.70705,
+   "ttr100_min": 0.5903,
+   "ttr100_sd": 0.02435,
+   "ttr200": 0.55702,
+   "types": 1221
+  },
+  "german_effi": {
+   "language": "German",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 41,
+     "tokens": 330,
+     "top10": 0.2768,
+     "ttr": 0.8059
+    },
+    {
+     "lines": 46,
+     "tokens": 329,
+     "top10": 0.2546,
+     "ttr": 0.8253
+    },
+    {
+     "lines": 50,
+     "tokens": 335,
+     "top10": 0.29895,
+     "ttr": 0.7586
+    },
+    {
+     "lines": 55,
+     "tokens": 324,
+     "top10": 0.27805,
+     "ttr": 0.7821
+    },
+    {
+     "lines": 50,
+     "tokens": 334,
+     "top10": 0.3016,
+     "ttr": 0.73945
+    },
+    {
+     "lines": 57,
+     "tokens": 327,
+     "top10": 0.27305,
+     "ttr": 0.7987
+    },
+    {
+     "lines": 45,
+     "tokens": 328,
+     "top10": 0.25865,
+     "ttr": 0.8111
+    },
+    {
+     "lines": 44,
+     "tokens": 329,
+     "top10": 0.25435,
+     "ttr": 0.8318
+    },
+    {
+     "lines": 53,
+     "tokens": 338,
+     "top10": 0.28835,
+     "ttr": 0.76695
+    },
+    {
+     "lines": 45,
+     "tokens": 328,
+     "top10": 0.2596,
+     "ttr": 0.813
+    },
+    {
+     "lines": 56,
+     "tokens": 323,
+     "top10": 0.26965,
+     "ttr": 0.8039
+    },
+    {
+     "lines": 47,
+     "tokens": 335,
+     "top10": 0.26125,
+     "ttr": 0.81635
+    },
+    {
+     "lines": 41,
+     "tokens": 327,
+     "top10": 0.25905,
+     "ttr": 0.8156
+    },
+    {
+     "lines": 45,
+     "tokens": 326,
+     "top10": 0.26395,
+     "ttr": 0.80985
+    },
+    {
+     "lines": 44,
+     "tokens": 330,
+     "top10": 0.2875,
+     "ttr": 0.7836
+    },
+    {
+     "lines": 60,
+     "tokens": 332,
+     "top10": 0.2788,
+     "ttr": 0.7844
+    },
+    {
+     "lines": 52,
+     "tokens": 336,
+     "top10": 0.26955,
+     "ttr": 0.7928
+    },
+    {
+     "lines": 44,
+     "tokens": 326,
+     "top10": 0.28105,
+     "ttr": 0.778
+    },
+    {
+     "lines": 43,
+     "tokens": 322,
+     "top10": 0.25615,
+     "ttr": 0.82325
+    }
+   ],
+   "register": "novel",
+   "tag": "german_effi",
+   "tokens": 6259,
+   "top10": 0.27216,
+   "ttr100": 0.79688,
+   "ttr100_max": 0.8318,
+   "ttr100_min": 0.73945,
+   "ttr100_sd": 0.02384,
+   "ttr200": 0.70015,
+   "types": 1891
+  },
+  "german_pharm": {
+   "language": "German",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 108,
+     "tokens": 331,
+     "top10": 0.29785,
+     "ttr": 0.78625
+    },
+    {
+     "lines": 53,
+     "tokens": 331,
+     "top10": 0.29785,
+     "ttr": 0.76345
+    },
+    {
+     "lines": 65,
+     "tokens": 333,
+     "top10": 0.2595,
+     "ttr": 0.81255
+    },
+    {
+     "lines": 84,
+     "tokens": 326,
+     "top10": 0.29425,
+     "ttr": 0.76055
+    },
+    {
+     "lines": 62,
+     "tokens": 329,
+     "top10": 0.26355,
+     "ttr": 0.81065
+    },
+    {
+     "lines": 54,
+     "tokens": 331,
+     "top10": 0.3092,
+     "ttr": 0.75515
+    },
+    {
+     "lines": 62,
+     "tokens": 333,
+     "top10": 0.28685,
+     "ttr": 0.77245
+    },
+    {
+     "lines": 49,
+     "tokens": 327,
+     "top10": 0.29535,
+     "ttr": 0.77455
+    },
+    {
+     "lines": 61,
+     "tokens": 324,
+     "top10": 0.25345,
+     "ttr": 0.8307
+    },
+    {
+     "lines": 104,
+     "tokens": 331,
+     "top10": 0.21535,
+     "ttr": 0.87995
+    },
+    {
+     "lines": 67,
+     "tokens": 328,
+     "top10": 0.27175,
+     "ttr": 0.79795
+    },
+    {
+     "lines": 63,
+     "tokens": 332,
+     "top10": 0.28935,
+     "ttr": 0.77425
+    },
+    {
+     "lines": 54,
+     "tokens": 328,
+     "top10": 0.2806,
+     "ttr": 0.78445
+    },
+    {
+     "lines": 158,
+     "tokens": 328,
+     "top10": 0.2677,
+     "ttr": 0.81655
+    },
+    {
+     "lines": 85,
+     "tokens": 330,
+     "top10": 0.2581,
+     "ttr": 0.81985
+    },
+    {
+     "lines": 76,
+     "tokens": 329,
+     "top10": 0.2794,
+     "ttr": 0.80175
+    },
+    {
+     "lines": 83,
+     "tokens": 335,
+     "top10": 0.2541,
+     "ttr": 0.82445
+    },
+    {
+     "lines": 88,
+     "tokens": 328,
+     "top10": 0.2656,
+     "ttr": 0.8147
+    },
+    {
+     "lines": 77,
+     "tokens": 325,
+     "top10": 0.29275,
+     "ttr": 0.7807
+    }
+   ],
+   "register": "pharmacognosy manual",
+   "tag": "german_pharm",
+   "tokens": 6259,
+   "top10": 0.2754,
+   "ttr100": 0.79794,
+   "ttr100_max": 0.87995,
+   "ttr100_min": 0.75515,
+   "ttr100_sd": 0.02973,
+   "ttr200": 0.70334,
+   "types": 2189
+  },
+  "german_prozess": {
+   "language": "German",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 55,
+     "tokens": 336,
+     "top10": 0.31605,
+     "ttr": 0.75135
+    },
+    {
+     "lines": 44,
+     "tokens": 324,
+     "top10": 0.27435,
+     "ttr": 0.78905
+    },
+    {
+     "lines": 45,
+     "tokens": 329,
+     "top10": 0.25435,
+     "ttr": 0.8228
+    },
+    {
+     "lines": 52,
+     "tokens": 329,
+     "top10": 0.2766,
+     "ttr": 0.79435
+    },
+    {
+     "lines": 47,
+     "tokens": 330,
+     "top10": 0.26905,
+     "ttr": 0.78945
+    },
+    {
+     "lines": 47,
+     "tokens": 333,
+     "top10": 0.27775,
+     "ttr": 0.77895
+    },
+    {
+     "lines": 48,
+     "tokens": 329,
+     "top10": 0.2667,
+     "ttr": 0.7935
+    },
+    {
+     "lines": 41,
+     "tokens": 333,
+     "top10": 0.2856,
+     "ttr": 0.7786
+    },
+    {
+     "lines": 44,
+     "tokens": 323,
+     "top10": 0.29245,
+     "ttr": 0.784
+    },
+    {
+     "lines": 47,
+     "tokens": 333,
+     "top10": 0.25235,
+     "ttr": 0.834
+    },
+    {
+     "lines": 45,
+     "tokens": 325,
+     "top10": 0.24895,
+     "ttr": 0.8229
+    },
+    {
+     "lines": 41,
+     "tokens": 331,
+     "top10": 0.2655,
+     "ttr": 0.7806
+    },
+    {
+     "lines": 47,
+     "tokens": 333,
+     "top10": 0.2503,
+     "ttr": 0.824
+    },
+    {
+     "lines": 51,
+     "tokens": 328,
+     "top10": 0.28425,
+     "ttr": 0.7716
+    },
+    {
+     "lines": 43,
+     "tokens": 329,
+     "top10": 0.2829,
+     "ttr": 0.77985
+    },
+    {
+     "lines": 47,
+     "tokens": 334,
+     "top10": 0.26875,
+     "ttr": 0.787
+    },
+    {
+     "lines": 45,
+     "tokens": 322,
+     "top10": 0.29085,
+     "ttr": 0.7689
+    },
+    {
+     "lines": 50,
+     "tokens": 329,
+     "top10": 0.2714,
+     "ttr": 0.8021
+    },
+    {
+     "lines": 47,
+     "tokens": 329,
+     "top10": 0.28045,
+     "ttr": 0.78055
+    }
+   ],
+   "register": "novel",
+   "tag": "german_prozess",
+   "tokens": 6259,
+   "top10": 0.27414,
+   "ttr100": 0.79124,
+   "ttr100_max": 0.834,
+   "ttr100_min": 0.75135,
+   "ttr100_sd": 0.02084,
+   "ttr200": 0.69071,
+   "types": 1783
+  },
+  "german_recipes": {
+   "language": "German",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 69,
+     "tokens": 336,
+     "top10": 0.339,
+     "ttr": 0.7083
+    },
+    {
+     "lines": 86,
+     "tokens": 323,
+     "top10": 0.35485,
+     "ttr": 0.6739
+    },
+    {
+     "lines": 57,
+     "tokens": 330,
+     "top10": 0.3348,
+     "ttr": 0.71085
+    },
+    {
+     "lines": 97,
+     "tokens": 332,
+     "top10": 0.3442,
+     "ttr": 0.6731
+    },
+    {
+     "lines": 58,
+     "tokens": 330,
+     "top10": 0.3294,
+     "ttr": 0.7333
+    },
+    {
+     "lines": 78,
+     "tokens": 331,
+     "top10": 0.3141,
+     "ttr": 0.7227
+    },
+    {
+     "lines": 90,
+     "tokens": 328,
+     "top10": 0.31525,
+     "ttr": 0.7363
+    },
+    {
+     "lines": 73,
+     "tokens": 330,
+     "top10": 0.2981,
+     "ttr": 0.7531
+    },
+    {
+     "lines": 73,
+     "tokens": 325,
+     "top10": 0.30325,
+     "ttr": 0.7323
+    },
+    {
+     "lines": 71,
+     "tokens": 330,
+     "top10": 0.3139,
+     "ttr": 0.74105
+    },
+    {
+     "lines": 80,
+     "tokens": 329,
+     "top10": 0.32135,
+     "ttr": 0.69815
+    },
+    {
+     "lines": 80,
+     "tokens": 331,
+     "top10": 0.31965,
+     "ttr": 0.7064
+    },
+    {
+     "lines": 67,
+     "tokens": 334,
+     "top10": 0.353,
+     "ttr": 0.68955
+    },
+    {
+     "lines": 106,
+     "tokens": 330,
+     "top10": 0.4172,
+     "ttr": 0.5708
+    },
+    {
+     "lines": 64,
+     "tokens": 328,
+     "top10": 0.2802,
+     "ttr": 0.78295
+    },
+    {
+     "lines": 88,
+     "tokens": 331,
+     "top10": 0.2895,
+     "ttr": 0.76405
+    },
+    {
+     "lines": 80,
+     "tokens": 323,
+     "top10": 0.28385,
+     "ttr": 0.77555
+    },
+    {
+     "lines": 77,
+     "tokens": 330,
+     "top10": 0.3091,
+     "ttr": 0.7394
+    },
+    {
+     "lines": 75,
+     "tokens": 328,
+     "top10": 0.3024,
+     "ttr": 0.7489
+    }
+   ],
+   "register": "recipe collection",
+   "tag": "german_recipes",
+   "tokens": 6259,
+   "top10": 0.32227,
+   "ttr100": 0.71898,
+   "ttr100_max": 0.78295,
+   "ttr100_min": 0.5708,
+   "ttr100_sd": 0.04629,
+   "ttr200": 0.60442,
+   "types": 1147
+  },
+  "hebrew": {
+   "language": "Hebrew",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 24,
+     "tokens": 336,
+     "top10": 0.26555,
+     "ttr": 0.8166
+    },
+    {
+     "lines": 22,
+     "tokens": 323,
+     "top10": 0.2778,
+     "ttr": 0.80735
+    },
+    {
+     "lines": 23,
+     "tokens": 331,
+     "top10": 0.2345,
+     "ttr": 0.84865
+    },
+    {
+     "lines": 23,
+     "tokens": 329,
+     "top10": 0.23415,
+     "ttr": 0.85925
+    },
+    {
+     "lines": 25,
+     "tokens": 348,
+     "top10": 0.2802,
+     "ttr": 0.7913
+    },
+    {
+     "lines": 24,
+     "tokens": 323,
+     "top10": 0.27105,
+     "ttr": 0.81315
+    },
+    {
+     "lines": 21,
+     "tokens": 328,
+     "top10": 0.29125,
+     "ttr": 0.79095
+    },
+    {
+     "lines": 27,
+     "tokens": 318,
+     "top10": 0.26135,
+     "ttr": 0.81935
+    },
+    {
+     "lines": 29,
+     "tokens": 331,
+     "top10": 0.38965,
+     "ttr": 0.63765
+    },
+    {
+     "lines": 25,
+     "tokens": 337,
+     "top10": 0.25245,
+     "ttr": 0.8321
+    },
+    {
+     "lines": 25,
+     "tokens": 322,
+     "top10": 0.26715,
+     "ttr": 0.82445
+    },
+    {
+     "lines": 22,
+     "tokens": 335,
+     "top10": 0.25225,
+     "ttr": 0.8303
+    },
+    {
+     "lines": 22,
+     "tokens": 338,
+     "top10": 0.3001,
+     "ttr": 0.74125
+    },
+    {
+     "lines": 23,
+     "tokens": 318,
+     "top10": 0.28205,
+     "ttr": 0.79255
+    },
+    {
+     "lines": 26,
+     "tokens": 339,
+     "top10": 0.2878,
+     "ttr": 0.77595
+    },
+    {
+     "lines": 23,
+     "tokens": 322,
+     "top10": 0.29945,
+     "ttr": 0.75905
+    },
+    {
+     "lines": 24,
+     "tokens": 324,
+     "top10": 0.2744,
+     "ttr": 0.78795
+    },
+    {
+     "lines": 22,
+     "tokens": 328,
+     "top10": 0.25285,
+     "ttr": 0.83115
+    },
+    {
+     "lines": 23,
+     "tokens": 329,
+     "top10": 0.2369,
+     "ttr": 0.848
+    }
+   ],
+   "register": "scripture",
+   "tag": "hebrew",
+   "tokens": 6259,
+   "top10": 0.27426,
+   "ttr100": 0.80037,
+   "ttr100_max": 0.85925,
+   "ttr100_min": 0.63765,
+   "ttr100_sd": 0.04866,
+   "ttr200": 0.7064,
+   "types": 2342
+  },
+  "italian": {
+   "language": "Italian",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 48,
+     "tokens": 331,
+     "top10": 0.28675,
+     "ttr": 0.78195
+    },
+    {
+     "lines": 41,
+     "tokens": 329,
+     "top10": 0.26445,
+     "ttr": 0.8229
+    },
+    {
+     "lines": 47,
+     "tokens": 329,
+     "top10": 0.26465,
+     "ttr": 0.80965
+    },
+    {
+     "lines": 47,
+     "tokens": 333,
+     "top10": 0.25925,
+     "ttr": 0.81635
+    },
+    {
+     "lines": 48,
+     "tokens": 326,
+     "top10": 0.281,
+     "ttr": 0.79575
+    },
+    {
+     "lines": 45,
+     "tokens": 329,
+     "top10": 0.2916,
+     "ttr": 0.77445
+    },
+    {
+     "lines": 46,
+     "tokens": 330,
+     "top10": 0.30565,
+     "ttr": 0.76045
+    },
+    {
+     "lines": 50,
+     "tokens": 338,
+     "top10": 0.2654,
+     "ttr": 0.8019
+    },
+    {
+     "lines": 62,
+     "tokens": 321,
+     "top10": 0.27695,
+     "ttr": 0.80495
+    },
+    {
+     "lines": 63,
+     "tokens": 331,
+     "top10": 0.3077,
+     "ttr": 0.75035
+    },
+    {
+     "lines": 47,
+     "tokens": 333,
+     "top10": 0.2869,
+     "ttr": 0.78545
+    },
+    {
+     "lines": 45,
+     "tokens": 335,
+     "top10": 0.2934,
+     "ttr": 0.7649
+    },
+    {
+     "lines": 45,
+     "tokens": 321,
+     "top10": 0.3145,
+     "ttr": 0.72695
+    },
+    {
+     "lines": 61,
+     "tokens": 329,
+     "top10": 0.30085,
+     "ttr": 0.75435
+    },
+    {
+     "lines": 47,
+     "tokens": 337,
+     "top10": 0.31035,
+     "ttr": 0.74385
+    },
+    {
+     "lines": 45,
+     "tokens": 323,
+     "top10": 0.2643,
+     "ttr": 0.8049
+    },
+    {
+     "lines": 45,
+     "tokens": 331,
+     "top10": 0.30645,
+     "ttr": 0.7605
+    },
+    {
+     "lines": 39,
+     "tokens": 325,
+     "top10": 0.2982,
+     "ttr": 0.76225
+    },
+    {
+     "lines": 58,
+     "tokens": 328,
+     "top10": 0.2997,
+     "ttr": 0.76615
+    }
+   ],
+   "register": "novel",
+   "tag": "italian",
+   "tokens": 6259,
+   "top10": 0.28832,
+   "ttr100": 0.77832,
+   "ttr100_max": 0.8229,
+   "ttr100_min": 0.72695,
+   "ttr100_sd": 0.02633,
+   "ttr200": 0.67946,
+   "types": 1782
+  },
+  "italian_recipes": {
+   "language": "Italian",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 50,
+     "tokens": 333,
+     "top10": 0.30355,
+     "ttr": 0.7587
+    },
+    {
+     "lines": 47,
+     "tokens": 329,
+     "top10": 0.26655,
+     "ttr": 0.8103
+    },
+    {
+     "lines": 47,
+     "tokens": 337,
+     "top10": 0.28055,
+     "ttr": 0.77355
+    },
+    {
+     "lines": 44,
+     "tokens": 321,
+     "top10": 0.28305,
+     "ttr": 0.78215
+    },
+    {
+     "lines": 41,
+     "tokens": 335,
+     "top10": 0.3041,
+     "ttr": 0.75895
+    },
+    {
+     "lines": 45,
+     "tokens": 323,
+     "top10": 0.2766,
+     "ttr": 0.79305
+    },
+    {
+     "lines": 44,
+     "tokens": 328,
+     "top10": 0.31765,
+     "ttr": 0.75935
+    },
+    {
+     "lines": 46,
+     "tokens": 333,
+     "top10": 0.3052,
+     "ttr": 0.7559
+    },
+    {
+     "lines": 43,
+     "tokens": 327,
+     "top10": 0.3031,
+     "ttr": 0.75365
+    },
+    {
+     "lines": 44,
+     "tokens": 341,
+     "top10": 0.3384,
+     "ttr": 0.7406
+    },
+    {
+     "lines": 47,
+     "tokens": 321,
+     "top10": 0.27345,
+     "ttr": 0.7845
+    },
+    {
+     "lines": 44,
+     "tokens": 327,
+     "top10": 0.2833,
+     "ttr": 0.805
+    },
+    {
+     "lines": 44,
+     "tokens": 331,
+     "top10": 0.2851,
+     "ttr": 0.77995
+    },
+    {
+     "lines": 44,
+     "tokens": 327,
+     "top10": 0.31475,
+     "ttr": 0.74465
+    },
+    {
+     "lines": 41,
+     "tokens": 332,
+     "top10": 0.30145,
+     "ttr": 0.77665
+    },
+    {
+     "lines": 41,
+     "tokens": 334,
+     "top10": 0.3099,
+     "ttr": 0.7739
+    },
+    {
+     "lines": 42,
+     "tokens": 322,
+     "top10": 0.30115,
+     "ttr": 0.77095
+    },
+    {
+     "lines": 43,
+     "tokens": 329,
+     "top10": 0.2923,
+     "ttr": 0.79025
+    },
+    {
+     "lines": 41,
+     "tokens": 329,
+     "top10": 0.3358,
+     "ttr": 0.71125
+    }
+   ],
+   "register": "recipe collection",
+   "tag": "italian_recipes",
+   "tokens": 6259,
+   "top10": 0.29873,
+   "ttr100": 0.76965,
+   "ttr100_max": 0.8103,
+   "ttr100_min": 0.71125,
+   "ttr100_sd": 0.02306,
+   "ttr200": 0.67202,
+   "types": 1510
+  },
+  "latin_agri": {
+   "language": "Latin",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 22,
+     "tokens": 339,
+     "top10": 0.20515,
+     "ttr": 0.89475
+    },
+    {
+     "lines": 24,
+     "tokens": 324,
+     "top10": 0.19795,
+     "ttr": 0.90185
+    },
+    {
+     "lines": 29,
+     "tokens": 327,
+     "top10": 0.1988,
+     "ttr": 0.90095
+    },
+    {
+     "lines": 25,
+     "tokens": 342,
+     "top10": 0.18465,
+     "ttr": 0.91525
+    },
+    {
+     "lines": 16,
+     "tokens": 319,
+     "top10": 0.19225,
+     "ttr": 0.9072
+    },
+    {
+     "lines": 24,
+     "tokens": 384,
+     "top10": 0.1999,
+     "ttr": 0.89995
+    },
+    {
+     "lines": 27,
+     "tokens": 284,
+     "top10": 0.2351,
+     "ttr": 0.86315
+    },
+    {
+     "lines": 19,
+     "tokens": 328,
+     "top10": 0.22835,
+     "ttr": 0.8713
+    },
+    {
+     "lines": 28,
+     "tokens": 329,
+     "top10": 0.22155,
+     "ttr": 0.87615
+    },
+    {
+     "lines": 29,
+     "tokens": 350,
+     "top10": 0.22805,
+     "ttr": 0.8711
+    },
+    {
+     "lines": 17,
+     "tokens": 302,
+     "top10": 0.19195,
+     "ttr": 0.90795
+    },
+    {
+     "lines": 22,
+     "tokens": 326,
+     "top10": 0.21615,
+     "ttr": 0.8814
+    },
+    {
+     "lines": 28,
+     "tokens": 331,
+     "top10": 0.1944,
+     "ttr": 0.9055
+    },
+    {
+     "lines": 21,
+     "tokens": 336,
+     "top10": 0.2084,
+     "ttr": 0.8907
+    },
+    {
+     "lines": 17,
+     "tokens": 328,
+     "top10": 0.19895,
+     "ttr": 0.90005
+    },
+    {
+     "lines": 17,
+     "tokens": 351,
+     "top10": 0.2115,
+     "ttr": 0.88805
+    },
+    {
+     "lines": 10,
+     "tokens": 302,
+     "top10": 0.17995,
+     "ttr": 0.9197
+    },
+    {
+     "lines": 13,
+     "tokens": 337,
+     "top10": 0.2014,
+     "ttr": 0.89765
+    },
+    {
+     "lines": 13,
+     "tokens": 320,
+     "top10": 0.21375,
+     "ttr": 0.88245
+    }
+   ],
+   "register": "agricultural manual",
+   "tag": "latin_agri",
+   "tokens": 6259,
+   "top10": 0.20569,
+   "ttr100": 0.89343,
+   "ttr100_max": 0.9197,
+   "ttr100_min": 0.86315,
+   "ttr100_sd": 0.01531,
+   "ttr200": 0.83822,
+   "types": 3176
+  },
+  "latin_arch": {
+   "language": "Latin",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 12,
+     "tokens": 333,
+     "top10": 0.26335,
+     "ttr": 0.8205
+    },
+    {
+     "lines": 17,
+     "tokens": 332,
+     "top10": 0.24215,
+     "ttr": 0.8414
+    },
+    {
+     "lines": 87,
+     "tokens": 332,
+     "top10": 0.39975,
+     "ttr": 0.69755
+    },
+    {
+     "lines": 16,
+     "tokens": 332,
+     "top10": 0.2202,
+     "ttr": 0.8771
+    },
+    {
+     "lines": 21,
+     "tokens": 321,
+     "top10": 0.213,
+     "ttr": 0.8842
+    },
+    {
+     "lines": 20,
+     "tokens": 336,
+     "top10": 0.2377,
+     "ttr": 0.85205
+    },
+    {
+     "lines": 21,
+     "tokens": 328,
+     "top10": 0.24295,
+     "ttr": 0.84105
+    },
+    {
+     "lines": 19,
+     "tokens": 344,
+     "top10": 0.22335,
+     "ttr": 0.87305
+    },
+    {
+     "lines": 18,
+     "tokens": 310,
+     "top10": 0.239,
+     "ttr": 0.85345
+    },
+    {
+     "lines": 25,
+     "tokens": 332,
+     "top10": 0.2643,
+     "ttr": 0.79805
+    },
+    {
+     "lines": 26,
+     "tokens": 325,
+     "top10": 0.2515,
+     "ttr": 0.82695
+    },
+    {
+     "lines": 23,
+     "tokens": 347,
+     "top10": 0.2448,
+     "ttr": 0.8494
+    },
+    {
+     "lines": 17,
+     "tokens": 315,
+     "top10": 0.2473,
+     "ttr": 0.843
+    },
+    {
+     "lines": 31,
+     "tokens": 333,
+     "top10": 0.25435,
+     "ttr": 0.824
+    },
+    {
+     "lines": 23,
+     "tokens": 334,
+     "top10": 0.22365,
+     "ttr": 0.87115
+    },
+    {
+     "lines": 23,
+     "tokens": 333,
+     "top10": 0.2508,
+     "ttr": 0.82935
+    },
+    {
+     "lines": 22,
+     "tokens": 345,
+     "top10": 0.21865,
+     "ttr": 0.87545
+    },
+    {
+     "lines": 20,
+     "tokens": 305,
+     "top10": 0.2502,
+     "ttr": 0.8232
+    },
+    {
+     "lines": 114,
+     "tokens": 322,
+     "top10": 0.4724,
+     "ttr": 0.62745
+    }
+   ],
+   "register": "technical manual",
+   "tag": "latin_arch",
+   "tokens": 6259,
+   "top10": 0.26102,
+   "ttr100": 0.82676,
+   "ttr100_max": 0.8842,
+   "ttr100_min": 0.62745,
+   "ttr100_sd": 0.06163,
+   "ttr200": 0.74786,
+   "types": 2510
+  },
+  "latin_caesar": {
+   "language": "Latin",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 15,
+     "tokens": 364,
+     "top10": 0.24675,
+     "ttr": 0.85075
+    },
+    {
+     "lines": 22,
+     "tokens": 297,
+     "top10": 0.2221,
+     "ttr": 0.87165
+    },
+    {
+     "lines": 20,
+     "tokens": 342,
+     "top10": 0.21135,
+     "ttr": 0.88525
+    },
+    {
+     "lines": 15,
+     "tokens": 327,
+     "top10": 0.21835,
+     "ttr": 0.87895
+    },
+    {
+     "lines": 19,
+     "tokens": 330,
+     "top10": 0.2199,
+     "ttr": 0.87785
+    },
+    {
+     "lines": 16,
+     "tokens": 321,
+     "top10": 0.2067,
+     "ttr": 0.8919
+    },
+    {
+     "lines": 15,
+     "tokens": 342,
+     "top10": 0.1948,
+     "ttr": 0.90435
+    },
+    {
+     "lines": 18,
+     "tokens": 320,
+     "top10": 0.217,
+     "ttr": 0.88275
+    },
+    {
+     "lines": 21,
+     "tokens": 337,
+     "top10": 0.2018,
+     "ttr": 0.89715
+    },
+    {
+     "lines": 21,
+     "tokens": 343,
+     "top10": 0.1786,
+     "ttr": 0.9213
+    },
+    {
+     "lines": 15,
+     "tokens": 344,
+     "top10": 0.1981,
+     "ttr": 0.90045
+    },
+    {
+     "lines": 9,
+     "tokens": 305,
+     "top10": 0.1902,
+     "ttr": 0.9091
+    },
+    {
+     "lines": 15,
+     "tokens": 319,
+     "top10": 0.1959,
+     "ttr": 0.90385
+    },
+    {
+     "lines": 21,
+     "tokens": 331,
+     "top10": 0.2064,
+     "ttr": 0.8911
+    },
+    {
+     "lines": 18,
+     "tokens": 321,
+     "top10": 0.2152,
+     "ttr": 0.88295
+    },
+    {
+     "lines": 20,
+     "tokens": 329,
+     "top10": 0.23005,
+     "ttr": 0.86245
+    },
+    {
+     "lines": 17,
+     "tokens": 331,
+     "top10": 0.20055,
+     "ttr": 0.899
+    },
+    {
+     "lines": 18,
+     "tokens": 327,
+     "top10": 0.2177,
+     "ttr": 0.881
+    },
+    {
+     "lines": 23,
+     "tokens": 329,
+     "top10": 0.1809,
+     "ttr": 0.9187
+    }
+   ],
+   "register": "commentary",
+   "tag": "latin_caesar",
+   "tokens": 6259,
+   "top10": 0.20802,
+   "ttr100": 0.89003,
+   "ttr100_max": 0.9213,
+   "ttr100_min": 0.85075,
+   "ttr100_sd": 0.01766,
+   "ttr200": 0.82737,
+   "types": 2748
+  },
+  "latin_conf": {
+   "language": "Latin",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 62,
+     "tokens": 332,
+     "top10": 0.26665,
+     "ttr": 0.79505
+    },
+    {
+     "lines": 71,
+     "tokens": 331,
+     "top10": 0.3331,
+     "ttr": 0.7019
+    },
+    {
+     "lines": 62,
+     "tokens": 331,
+     "top10": 0.35075,
+     "ttr": 0.66395
+    },
+    {
+     "lines": 61,
+     "tokens": 326,
+     "top10": 0.31245,
+     "ttr": 0.7268
+    },
+    {
+     "lines": 51,
+     "tokens": 330,
+     "top10": 0.35835,
+     "ttr": 0.68845
+    },
+    {
+     "lines": 72,
+     "tokens": 330,
+     "top10": 0.30455,
+     "ttr": 0.73975
+    },
+    {
+     "lines": 70,
+     "tokens": 327,
+     "top10": 0.30255,
+     "ttr": 0.7573
+    },
+    {
+     "lines": 58,
+     "tokens": 339,
+     "top10": 0.28235,
+     "ttr": 0.7873
+    },
+    {
+     "lines": 57,
+     "tokens": 323,
+     "top10": 0.26155,
+     "ttr": 0.7842
+    },
+    {
+     "lines": 63,
+     "tokens": 330,
+     "top10": 0.2628,
+     "ttr": 0.78715
+    },
+    {
+     "lines": 63,
+     "tokens": 331,
+     "top10": 0.30875,
+     "ttr": 0.73135
+    },
+    {
+     "lines": 61,
+     "tokens": 331,
+     "top10": 0.27705,
+     "ttr": 0.79395
+    },
+    {
+     "lines": 61,
+     "tokens": 326,
+     "top10": 0.3185,
+     "ttr": 0.73005
+    },
+    {
+     "lines": 55,
+     "tokens": 329,
+     "top10": 0.26685,
+     "ttr": 0.82415
+    },
+    {
+     "lines": 69,
+     "tokens": 326,
+     "top10": 0.2488,
+     "ttr": 0.8486
+    },
+    {
+     "lines": 64,
+     "tokens": 330,
+     "top10": 0.3049,
+     "ttr": 0.7445
+    },
+    {
+     "lines": 57,
+     "tokens": 330,
+     "top10": 0.2863,
+     "ttr": 0.797
+    },
+    {
+     "lines": 65,
+     "tokens": 329,
+     "top10": 0.32015,
+     "ttr": 0.72645
+    },
+    {
+     "lines": 62,
+     "tokens": 328,
+     "top10": 0.2745,
+     "ttr": 0.80705
+    }
+   ],
+   "register": "confession",
+   "tag": "latin_conf",
+   "tokens": 6259,
+   "top10": 0.29689,
+   "ttr100": 0.75973,
+   "ttr100_max": 0.8486,
+   "ttr100_min": 0.66395,
+   "ttr100_sd": 0.04719,
+   "ttr200": 0.65234,
+   "types": 1785
+  },
+  "latin_law": {
+   "language": "Latin",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 14,
+     "tokens": 334,
+     "top10": 0.25905,
+     "ttr": 0.795
+    },
+    {
+     "lines": 17,
+     "tokens": 338,
+     "top10": 0.21205,
+     "ttr": 0.87455
+    },
+    {
+     "lines": 17,
+     "tokens": 321,
+     "top10": 0.2535,
+     "ttr": 0.8014
+    },
+    {
+     "lines": 19,
+     "tokens": 338,
+     "top10": 0.248,
+     "ttr": 0.82215
+    },
+    {
+     "lines": 15,
+     "tokens": 318,
+     "top10": 0.25055,
+     "ttr": 0.82135
+    },
+    {
+     "lines": 13,
+     "tokens": 351,
+     "top10": 0.26915,
+     "ttr": 0.7822
+    },
+    {
+     "lines": 16,
+     "tokens": 322,
+     "top10": 0.26115,
+     "ttr": 0.791
+    },
+    {
+     "lines": 19,
+     "tokens": 323,
+     "top10": 0.2577,
+     "ttr": 0.79465
+    },
+    {
+     "lines": 66,
+     "tokens": 320,
+     "top10": 0.37085,
+     "ttr": 0.7034
+    },
+    {
+     "lines": 184,
+     "tokens": 333,
+     "top10": 0.6943,
+     "ttr": 0.4054
+    },
+    {
+     "lines": 17,
+     "tokens": 345,
+     "top10": 0.25835,
+     "ttr": 0.80955
+    },
+    {
+     "lines": 16,
+     "tokens": 311,
+     "top10": 0.2486,
+     "ttr": 0.8291
+    },
+    {
+     "lines": 18,
+     "tokens": 357,
+     "top10": 0.24435,
+     "ttr": 0.82215
+    },
+    {
+     "lines": 15,
+     "tokens": 305,
+     "top10": 0.2557,
+     "ttr": 0.80085
+    },
+    {
+     "lines": 17,
+     "tokens": 339,
+     "top10": 0.24355,
+     "ttr": 0.8081
+    },
+    {
+     "lines": 18,
+     "tokens": 338,
+     "top10": 0.24355,
+     "ttr": 0.80135
+    },
+    {
+     "lines": 14,
+     "tokens": 327,
+     "top10": 0.27435,
+     "ttr": 0.76395
+    },
+    {
+     "lines": 19,
+     "tokens": 339,
+     "top10": 0.26045,
+     "ttr": 0.79155
+    },
+    {
+     "lines": 12,
+     "tokens": 300,
+     "top10": 0.2281,
+     "ttr": 0.8396
+    }
+   ],
+   "register": "legal textbook",
+   "tag": "latin_law",
+   "tokens": 6259,
+   "top10": 0.2807,
+   "ttr100": 0.78196,
+   "ttr100_max": 0.87455,
+   "ttr100_min": 0.4054,
+   "ttr100_sd": 0.09466,
+   "ttr200": 0.67499,
+   "types": 1652
+  },
+  "latin_nat": {
+   "language": "Latin",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 25,
+     "tokens": 359,
+     "top10": 0.2144,
+     "ttr": 0.88265
+    },
+    {
+     "lines": 21,
+     "tokens": 338,
+     "top10": 0.20005,
+     "ttr": 0.89995
+    },
+    {
+     "lines": 16,
+     "tokens": 294,
+     "top10": 0.19685,
+     "ttr": 0.90305
+    },
+    {
+     "lines": 17,
+     "tokens": 350,
+     "top10": 0.19885,
+     "ttr": 0.90105
+    },
+    {
+     "lines": 15,
+     "tokens": 322,
+     "top10": 0.2026,
+     "ttr": 0.89695
+    },
+    {
+     "lines": 16,
+     "tokens": 325,
+     "top10": 0.16615,
+     "ttr": 0.93385
+    },
+    {
+     "lines": 20,
+     "tokens": 351,
+     "top10": 0.19165,
+     "ttr": 0.90815
+    },
+    {
+     "lines": 16,
+     "tokens": 304,
+     "top10": 0.1746,
+     "ttr": 0.9253
+    },
+    {
+     "lines": 26,
+     "tokens": 325,
+     "top10": 0.1569,
+     "ttr": 0.9431
+    },
+    {
+     "lines": 32,
+     "tokens": 335,
+     "top10": 0.2302,
+     "ttr": 0.86745
+    },
+    {
+     "lines": 22,
+     "tokens": 321,
+     "top10": 0.24085,
+     "ttr": 0.85775
+    },
+    {
+     "lines": 18,
+     "tokens": 338,
+     "top10": 0.2281,
+     "ttr": 0.87125
+    },
+    {
+     "lines": 18,
+     "tokens": 321,
+     "top10": 0.19025,
+     "ttr": 0.90975
+    },
+    {
+     "lines": 25,
+     "tokens": 333,
+     "top10": 0.2138,
+     "ttr": 0.88545
+    },
+    {
+     "lines": 20,
+     "tokens": 328,
+     "top10": 0.16505,
+     "ttr": 0.93495
+    },
+    {
+     "lines": 29,
+     "tokens": 328,
+     "top10": 0.1993,
+     "ttr": 0.9007
+    },
+    {
+     "lines": 20,
+     "tokens": 378,
+     "top10": 0.19225,
+     "ttr": 0.9077
+    },
+    {
+     "lines": 13,
+     "tokens": 313,
+     "top10": 0.1806,
+     "ttr": 0.91925
+    },
+    {
+     "lines": 17,
+     "tokens": 296,
+     "top10": 0.19265,
+     "ttr": 0.9069
+    }
+   ],
+   "register": "natural history",
+   "tag": "latin_nat",
+   "tokens": 6259,
+   "top10": 0.19658,
+   "ttr100": 0.90291,
+   "ttr100_max": 0.9431,
+   "ttr100_min": 0.85775,
+   "ttr100_sd": 0.02242,
+   "ttr200": 0.85177,
+   "types": 3442
+  },
+  "latin_plin_ep": {
+   "language": "Latin",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 18,
+     "tokens": 336,
+     "top10": 0.16965,
+     "ttr": 0.93025
+    },
+    {
+     "lines": 22,
+     "tokens": 328,
+     "top10": 0.195,
+     "ttr": 0.9048
+    },
+    {
+     "lines": 27,
+     "tokens": 325,
+     "top10": 0.23495,
+     "ttr": 0.86165
+    },
+    {
+     "lines": 30,
+     "tokens": 334,
+     "top10": 0.19505,
+     "ttr": 0.90435
+    },
+    {
+     "lines": 29,
+     "tokens": 342,
+     "top10": 0.19485,
+     "ttr": 0.9048
+    },
+    {
+     "lines": 28,
+     "tokens": 315,
+     "top10": 0.21415,
+     "ttr": 0.8837
+    },
+    {
+     "lines": 26,
+     "tokens": 335,
+     "top10": 0.2101,
+     "ttr": 0.88845
+    },
+    {
+     "lines": 25,
+     "tokens": 328,
+     "top10": 0.19635,
+     "ttr": 0.90365
+    },
+    {
+     "lines": 22,
+     "tokens": 322,
+     "top10": 0.18815,
+     "ttr": 0.91085
+    },
+    {
+     "lines": 24,
+     "tokens": 339,
+     "top10": 0.2026,
+     "ttr": 0.89445
+    },
+    {
+     "lines": 25,
+     "tokens": 324,
+     "top10": 0.1827,
+     "ttr": 0.9166
+    },
+    {
+     "lines": 24,
+     "tokens": 330,
+     "top10": 0.19225,
+     "ttr": 0.9069
+    },
+    {
+     "lines": 31,
+     "tokens": 337,
+     "top10": 0.2112,
+     "ttr": 0.88715
+    },
+    {
+     "lines": 27,
+     "tokens": 322,
+     "top10": 0.20955,
+     "ttr": 0.88905
+    },
+    {
+     "lines": 20,
+     "tokens": 337,
+     "top10": 0.185,
+     "ttr": 0.91455
+    },
+    {
+     "lines": 24,
+     "tokens": 320,
+     "top10": 0.1637,
+     "ttr": 0.93615
+    },
+    {
+     "lines": 28,
+     "tokens": 349,
+     "top10": 0.1939,
+     "ttr": 0.90535
+    },
+    {
+     "lines": 22,
+     "tokens": 307,
+     "top10": 0.20335,
+     "ttr": 0.89435
+    },
+    {
+     "lines": 21,
+     "tokens": 329,
+     "top10": 0.1855,
+     "ttr": 0.91405
+    }
+   ],
+   "register": "correspondence",
+   "tag": "latin_plin_ep",
+   "tokens": 6259,
+   "top10": 0.19621,
+   "ttr100": 0.90269,
+   "ttr100_max": 0.93615,
+   "ttr100_min": 0.86165,
+   "ttr100_sd": 0.01664,
+   "ttr200": 0.84334,
+   "types": 3147
+  },
+  "latin_recipes": {
+   "language": "Latin",
+   "pages": 18,
+   "pages200": 18,
+   "per_page": [
+    {
+     "lines": 21,
+     "tokens": 343,
+     "top10": 0.26125,
+     "ttr": 0.83525
+    },
+    {
+     "lines": 21,
+     "tokens": 309,
+     "top10": 0.33995,
+     "ttr": 0.75375
+    },
+    {
+     "lines": 29,
+     "tokens": 330,
+     "top10": 0.2935,
+     "ttr": 0.79
+    },
+    {
+     "lines": 25,
+     "tokens": 339,
+     "top10": 0.28075,
+     "ttr": 0.79885
+    },
+    {
+     "lines": 26,
+     "tokens": 329,
+     "top10": 0.34465,
+     "ttr": 0.74425
+    },
+    {
+     "lines": 27,
+     "tokens": 305,
+     "top10": 0.36515,
+     "ttr": 0.6664
+    },
+    {
+     "lines": 32,
+     "tokens": 333,
+     "top10": 0.26595,
+     "ttr": 0.8057
+    },
+    {
+     "lines": 27,
+     "tokens": 336,
+     "top10": 0.32195,
+     "ttr": 0.7144
+    },
+    {
+     "lines": 26,
+     "tokens": 312,
+     "top10": 0.2764,
+     "ttr": 0.7972
+    },
+    {
+     "lines": 41,
+     "tokens": 330,
+     "top10": 0.32805,
+     "ttr": 0.70305
+    },
+    {
+     "lines": 35,
+     "tokens": 325,
+     "top10": 0.31985,
+     "ttr": 0.73085
+    },
+    {
+     "lines": 30,
+     "tokens": 319,
+     "top10": 0.311,
+     "ttr": 0.709
+    },
+    {
+     "lines": 29,
+     "tokens": 330,
+     "top10": 0.28365,
+     "ttr": 0.7651
+    },
+    {
+     "lines": 28,
+     "tokens": 331,
+     "top10": 0.3307,
+     "ttr": 0.7142
+    },
+    {
+     "lines": 36,
+     "tokens": 318,
+     "top10": 0.34135,
+     "ttr": 0.69015
+    },
+    {
+     "lines": 41,
+     "tokens": 343,
+     "top10": 0.34125,
+     "ttr": 0.71535
+    },
+    {
+     "lines": 41,
+     "tokens": 307,
+     "top10": 0.361,
+     "ttr": 0.6468
+    },
+    {
+     "lines": 33,
+     "tokens": 325,
+     "top10": 0.30115,
+     "ttr": 0.77115
+    }
+   ],
+   "register": "recipe collection",
+   "tag": "latin_recipes",
+   "tokens": 5864,
+   "top10": 0.31486,
+   "ttr100": 0.74175,
+   "ttr100_max": 0.83525,
+   "ttr100_min": 0.6468,
+   "ttr100_sd": 0.05017,
+   "ttr200": 0.63608,
+   "types": 1493
+  },
+  "spanish": {
+   "language": "Spanish",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 35,
+     "tokens": 337,
+     "top10": 0.33685,
+     "ttr": 0.75075
+    },
+    {
+     "lines": 35,
+     "tokens": 328,
+     "top10": 0.34255,
+     "ttr": 0.74415
+    },
+    {
+     "lines": 36,
+     "tokens": 329,
+     "top10": 0.359,
+     "ttr": 0.7156
+    },
+    {
+     "lines": 25,
+     "tokens": 326,
+     "top10": 0.38595,
+     "ttr": 0.6469
+    },
+    {
+     "lines": 37,
+     "tokens": 332,
+     "top10": 0.3609,
+     "ttr": 0.72005
+    },
+    {
+     "lines": 37,
+     "tokens": 337,
+     "top10": 0.3693,
+     "ttr": 0.6937
+    },
+    {
+     "lines": 35,
+     "tokens": 324,
+     "top10": 0.3882,
+     "ttr": 0.6818
+    },
+    {
+     "lines": 40,
+     "tokens": 330,
+     "top10": 0.3443,
+     "ttr": 0.73205
+    },
+    {
+     "lines": 32,
+     "tokens": 333,
+     "top10": 0.3599,
+     "ttr": 0.7065
+    },
+    {
+     "lines": 38,
+     "tokens": 327,
+     "top10": 0.33855,
+     "ttr": 0.7349
+    },
+    {
+     "lines": 35,
+     "tokens": 332,
+     "top10": 0.38205,
+     "ttr": 0.70095
+    },
+    {
+     "lines": 33,
+     "tokens": 327,
+     "top10": 0.3459,
+     "ttr": 0.71575
+    },
+    {
+     "lines": 36,
+     "tokens": 323,
+     "top10": 0.3205,
+     "ttr": 0.72965
+    },
+    {
+     "lines": 36,
+     "tokens": 332,
+     "top10": 0.34915,
+     "ttr": 0.713
+    },
+    {
+     "lines": 35,
+     "tokens": 329,
+     "top10": 0.38145,
+     "ttr": 0.67055
+    },
+    {
+     "lines": 41,
+     "tokens": 329,
+     "top10": 0.3372,
+     "ttr": 0.7294
+    },
+    {
+     "lines": 36,
+     "tokens": 337,
+     "top10": 0.33695,
+     "ttr": 0.7164
+    },
+    {
+     "lines": 31,
+     "tokens": 327,
+     "top10": 0.3546,
+     "ttr": 0.7165
+    },
+    {
+     "lines": 45,
+     "tokens": 320,
+     "top10": 0.40745,
+     "ttr": 0.6719
+    }
+   ],
+   "register": "novel",
+   "tag": "spanish",
+   "tokens": 6259,
+   "top10": 0.35793,
+   "ttr100": 0.71003,
+   "ttr100_max": 0.75075,
+   "ttr100_min": 0.6469,
+   "ttr100_sd": 0.02626,
+   "ttr200": 0.61914,
+   "types": 1810
+  },
+  "voynich": {
+   "language": "\u2014",
+   "pages": 19,
+   "pages200": 19,
+   "per_page": [
+    {
+     "lines": 37,
+     "tokens": 330,
+     "top10": 0.3,
+     "ttr": 0.7554
+    },
+    {
+     "lines": 50,
+     "tokens": 332,
+     "top10": 0.3014,
+     "ttr": 0.76
+    },
+    {
+     "lines": 37,
+     "tokens": 329,
+     "top10": 0.35195,
+     "ttr": 0.69685
+    },
+    {
+     "lines": 37,
+     "tokens": 333,
+     "top10": 0.32425,
+     "ttr": 0.724
+    },
+    {
+     "lines": 45,
+     "tokens": 325,
+     "top10": 0.3427,
+     "ttr": 0.7061
+    },
+    {
+     "lines": 38,
+     "tokens": 333,
+     "top10": 0.2377,
+     "ttr": 0.84705
+    },
+    {
+     "lines": 38,
+     "tokens": 326,
+     "top10": 0.29915,
+     "ttr": 0.7819
+    },
+    {
+     "lines": 31,
+     "tokens": 336,
+     "top10": 0.2444,
+     "ttr": 0.8374
+    },
+    {
+     "lines": 32,
+     "tokens": 324,
+     "top10": 0.2888,
+     "ttr": 0.7825
+    },
+    {
+     "lines": 42,
+     "tokens": 330,
+     "top10": 0.2312,
+     "ttr": 0.85585
+    },
+    {
+     "lines": 38,
+     "tokens": 329,
+     "top10": 0.26805,
+     "ttr": 0.8145
+    },
+    {
+     "lines": 33,
+     "tokens": 337,
+     "top10": 0.229,
+     "ttr": 0.86335
+    },
+    {
+     "lines": 35,
+     "tokens": 319,
+     "top10": 0.29595,
+     "ttr": 0.7759
+    },
+    {
+     "lines": 34,
+     "tokens": 338,
+     "top10": 0.2984,
+     "ttr": 0.7486
+    },
+    {
+     "lines": 33,
+     "tokens": 325,
+     "top10": 0.2371,
+     "ttr": 0.84285
+    },
+    {
+     "lines": 33,
+     "tokens": 326,
+     "top10": 0.2225,
+     "ttr": 0.87125
+    },
+    {
+     "lines": 31,
+     "tokens": 336,
+     "top10": 0.23115,
+     "ttr": 0.8538
+    },
+    {
+     "lines": 31,
+     "tokens": 325,
+     "top10": 0.2344,
+     "ttr": 0.8567
+    },
+    {
+     "lines": 31,
+     "tokens": 326,
+     "top10": 0.23015,
+     "ttr": 0.8583
+    }
+   ],
+   "register": "Currier B prose",
+   "tag": "voynich",
+   "tokens": 6259,
+   "top10": 0.27201,
+   "ttr100": 0.8017,
+   "ttr100_max": 0.87125,
+   "ttr100_min": 0.69685,
+   "ttr100_sd": 0.0562,
+   "ttr200": 0.70936,
+   "types": 1935
+  }
+ },
+ "protocol": {
+  "n": 100,
+  "page": 329,
+  "reps": 200,
+  "seed": 11,
+  "tokens": 6259
+ }
+}

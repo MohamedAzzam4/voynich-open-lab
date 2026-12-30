@@ -1,0 +1,64 @@
+{
+ "english_catalogue": {
+  "url": "https://www.gutenberg.org/cache/epub/46543/pg46543.txt",
+  "file": "data/raw/english_catalogue.txt",
+  "kind": "gutenberg",
+  "language": "English",
+  "register": "bookseller catalogue",
+  "note": "The Franklin Bookshop, Nature Books Popular and Scientific (1910)",
+  "sha256": "a47332e23ef940c58060f3505eda446ab3893a6bbf8d121bbcd0061e18e1b8a1",
+  "bytes": 706624
+ },
+ "english_prayer": {
+  "url": "https://www.gutenberg.org/cache/epub/29622/pg29622.txt",
+  "file": "data/raw/english_prayer.txt",
+  "kind": "gutenberg",
+  "language": "English",
+  "register": "liturgy",
+  "note": "The Book of Common Prayer (Episcopal Church in Scotland)",
+  "sha256": "ca6752868c55970f0d38d3710030b70e170195e65d6a13ec6f097b2a71e63528",
+  "bytes": 1193288
+ },
+ "english_imitation": {
+  "url": "https://www.gutenberg.org/cache/epub/1653/pg1653.txt",
+  "file": "data/raw/english_imitation.txt",
+  "kind": "gutenberg",
+  "language": "English",
+  "register": "devotional treatise",
+  "note": "Thomas a Kempis, The Imitation of Christ (English translation)",
+  "sha256": "7e9f72139575c267b0e65dd1c9665cc8541a289538fda4cff370dedd0cc83a74",
+  "bytes": 374959
+ },
+ "latin_plin_ep": {
+  "url": [
+   "https://www.thelatinlibrary.com/pliny.ep1.html",
+   "https://www.thelatinlibrary.com/pliny.ep2.html",
+   "https://www.thelatinlibrary.com/pliny.ep3.html",
+   "https://www.thelatinlibrary.com/pliny.ep4.html",
+   "https://www.thelatinlibrary.com/pliny.ep5.html",
+   "https://www.thelatinlibrary.com/pliny.ep6.html",
+   "https://www.thelatinlibrary.com/pliny.ep7.html",
+   "https://www.thelatinlibrary.com/pliny.ep8.html",
+   "https://www.thelatinlibrary.com/pliny.ep9.html",
+   "https://www.thelatinlibrary.com/pliny.ep10.html"
+  ],
+  "file": "data/raw/latin_plin_ep",
+  "kind": "thelatinlibrary",
+  "language": "Latin",
+  "register": "correspondence",
+  "note": "Pliny the Younger, Epistulae (books 1-10)",
+  "sha256": [
+   "4036d9e042ce7b08272c8b2372e23b69ae5deccfcd30b0215038254895263203",
+   "a876ebff9874a27fcb09b771d3b4130c41b61e071e2da3a0a22ba3441601e681",
+   "a75eaedc54f1c97326f7b2a4712832152be1ffe9dcca02d99bff2747192aaf1b",
+   "77c6cdf2647c8943a92b991ee2d7bdbdb27e1708841e84f054a148e930cae0aa",
+   "d6ecbd2ff5bc2b9ec2e03a882c0a3ca7f7aacc247eea04f20ca18807ee0e5190",
+   "b59e819a2793d7e8a7ddfeb5ce716619acbb88390615ba2530e28d3aafcfe281",
+   "06097bb455c25ebed1a32b916ca66cf131de040550bfa6dbaa8aa6a843250a8f",
+   "4909fcc207b23b5ccf6ae89b190ecef65bd8a65577490652234336a6e3218754",
+   "d2a7f0e32cf31029a5a5faee5376b656ff7e96d0768fb01d27e2eee72363ce60",
+   "bd269f89386d07068e1e4b97b3067d9b06c342b67ce3477c3225d01bb5200d1f"
+  ],
+  "bytes": 570160
+ }
+}

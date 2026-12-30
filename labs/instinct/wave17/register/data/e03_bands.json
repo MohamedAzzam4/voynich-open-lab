@@ -1,0 +1,2814 @@
+{
+ "bands": {},
+ "corpora": {
+  "IT:B": {
+   "bands": [
+    {
+     "expected": 912.30655,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1364,
+     "ratio": 1.49511
+    },
+    {
+     "expected": 704.2941,
+     "hi": 25,
+     "lo": 11,
+     "observed": 813,
+     "ratio": 1.15435
+    },
+    {
+     "expected": 682.18254,
+     "hi": 50,
+     "lo": 26,
+     "observed": 744,
+     "ratio": 1.09062
+    },
+    {
+     "expected": 672.90115,
+     "hi": 100,
+     "lo": 51,
+     "observed": 733,
+     "ratio": 1.08931
+    },
+    {
+     "expected": 717.94321,
+     "hi": 200,
+     "lo": 101,
+     "observed": 699,
+     "ratio": 0.97361
+    },
+    {
+     "expected": 628.67803,
+     "hi": 400,
+     "lo": 201,
+     "observed": 562,
+     "ratio": 0.89394
+    },
+    {
+     "expected": 541.05074,
+     "hi": 800,
+     "lo": 401,
+     "observed": 373,
+     "ratio": 0.6894
+    },
+    {
+     "expected": 491.64096,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 380,
+     "ratio": 0.77292
+    },
+    {
+     "expected": 879.00272,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 562,
+     "ratio": 0.63936
+    }
+   ],
+   "head": 1.49511,
+   "reference": "IT2a corpus",
+   "reference_types": 4820,
+   "tail": 0.6894,
+   "tokens": 6230
+  },
+  "IT:C": {
+   "bands": [
+    {
+     "expected": 63.55394,
+     "hi": 10,
+     "lo": 1,
+     "observed": 51,
+     "ratio": 0.80247
+    },
+    {
+     "expected": 49.06318,
+     "hi": 25,
+     "lo": 11,
+     "observed": 47,
+     "ratio": 0.95795
+    },
+    {
+     "expected": 47.52283,
+     "hi": 50,
+     "lo": 26,
+     "observed": 34,
+     "ratio": 0.71545
+    },
+    {
+     "expected": 46.87626,
+     "hi": 100,
+     "lo": 51,
+     "observed": 41,
+     "ratio": 0.87464
+    },
+    {
+     "expected": 50.01402,
+     "hi": 200,
+     "lo": 101,
+     "observed": 65,
+     "ratio": 1.29964
+    },
+    {
+     "expected": 43.79555,
+     "hi": 400,
+     "lo": 201,
+     "observed": 48,
+     "ratio": 1.096
+    },
+    {
+     "expected": 37.69118,
+     "hi": 800,
+     "lo": 401,
+     "observed": 44,
+     "ratio": 1.16738
+    },
+    {
+     "expected": 34.24915,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 36,
+     "ratio": 1.05112
+    },
+    {
+     "expected": 61.2339,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 68,
+     "ratio": 1.1105
+    }
+   ],
+   "head": 0.80247,
+   "reference": "IT2a corpus",
+   "reference_types": 4820,
+   "tail": 1.16738,
+   "tokens": 434
+  },
+  "IT:H": {
+   "bands": [
+    {
+     "expected": 503.74551,
+     "hi": 10,
+     "lo": 1,
+     "observed": 371,
+     "ratio": 0.73648
+    },
+    {
+     "expected": 388.88792,
+     "hi": 25,
+     "lo": 11,
+     "observed": 397,
+     "ratio": 1.02086
+    },
+    {
+     "expected": 376.67864,
+     "hi": 50,
+     "lo": 26,
+     "observed": 337,
+     "ratio": 0.89466
+    },
+    {
+     "expected": 371.55376,
+     "hi": 100,
+     "lo": 51,
+     "observed": 388,
+     "ratio": 1.04426
+    },
+    {
+     "expected": 396.4245,
+     "hi": 200,
+     "lo": 101,
+     "observed": 406,
+     "ratio": 1.02415
+    },
+    {
+     "expected": 347.13522,
+     "hi": 400,
+     "lo": 201,
+     "observed": 362,
+     "ratio": 1.04282
+    },
+    {
+     "expected": 298.75033,
+     "hi": 800,
+     "lo": 401,
+     "observed": 352,
+     "ratio": 1.17824
+    },
+    {
+     "expected": 271.46788,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 276,
+     "ratio": 1.01669
+    },
+    {
+     "expected": 485.35624,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 551,
+     "ratio": 1.13525
+    }
+   ],
+   "head": 0.73648,
+   "reference": "IT2a corpus",
+   "reference_types": 4820,
+   "tail": 1.17824,
+   "tokens": 3440
+  },
+  "IT:S": {
+   "bands": [
+    {
+     "expected": 916.55324,
+     "hi": 10,
+     "lo": 1,
+     "observed": 812,
+     "ratio": 0.88593
+    },
+    {
+     "expected": 707.57252,
+     "hi": 25,
+     "lo": 11,
+     "observed": 650,
+     "ratio": 0.91863
+    },
+    {
+     "expected": 685.35803,
+     "hi": 50,
+     "lo": 26,
+     "observed": 756,
+     "ratio": 1.10307
+    },
+    {
+     "expected": 676.03343,
+     "hi": 100,
+     "lo": 51,
+     "observed": 592,
+     "ratio": 0.8757
+    },
+    {
+     "expected": 721.28516,
+     "hi": 200,
+     "lo": 101,
+     "observed": 654,
+     "ratio": 0.90671
+    },
+    {
+     "expected": 631.60446,
+     "hi": 400,
+     "lo": 201,
+     "observed": 681,
+     "ratio": 1.07821
+    },
+    {
+     "expected": 543.56928,
+     "hi": 800,
+     "lo": 401,
+     "observed": 592,
+     "ratio": 1.0891
+    },
+    {
+     "expected": 493.9295,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 543,
+     "ratio": 1.09935
+    },
+    {
+     "expected": 883.09438,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 979,
+     "ratio": 1.1086
+    }
+   ],
+   "head": 0.88593,
+   "reference": "IT2a corpus",
+   "reference_types": 4820,
+   "tail": 1.0891,
+   "tokens": 6259
+  },
+  "IT:T": {
+   "bands": [
+    {
+     "expected": 298.29349,
+     "hi": 10,
+     "lo": 1,
+     "observed": 241,
+     "ratio": 0.80793
+    },
+    {
+     "expected": 230.28043,
+     "hi": 25,
+     "lo": 11,
+     "observed": 256,
+     "ratio": 1.11169
+    },
+    {
+     "expected": 223.0507,
+     "hi": 50,
+     "lo": 26,
+     "observed": 206,
+     "ratio": 0.92356
+    },
+    {
+     "expected": 220.01599,
+     "hi": 100,
+     "lo": 51,
+     "observed": 231,
+     "ratio": 1.04992
+    },
+    {
+     "expected": 234.74323,
+     "hi": 200,
+     "lo": 101,
+     "observed": 267,
+     "ratio": 1.13741
+    },
+    {
+     "expected": 205.55652,
+     "hi": 400,
+     "lo": 201,
+     "observed": 185,
+     "ratio": 0.9
+    },
+    {
+     "expected": 176.90535,
+     "hi": 800,
+     "lo": 401,
+     "observed": 205,
+     "ratio": 1.15881
+    },
+    {
+     "expected": 160.75002,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 152,
+     "ratio": 0.94557
+    },
+    {
+     "expected": 287.40426,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 294,
+     "ratio": 1.02295
+    }
+   ],
+   "head": 0.80793,
+   "reference": "IT2a corpus",
+   "reference_types": 4820,
+   "tail": 1.15881,
+   "tokens": 2037
+  },
+  "ZL:B": {
+   "bands": [
+    {
+     "expected": 919.25597,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1303,
+     "ratio": 1.41745
+    },
+    {
+     "expected": 713.17388,
+     "hi": 25,
+     "lo": 11,
+     "observed": 832,
+     "ratio": 1.16662
+    },
+    {
+     "expected": 713.71477,
+     "hi": 50,
+     "lo": 26,
+     "observed": 766,
+     "ratio": 1.07326
+    },
+    {
+     "expected": 712.36253,
+     "hi": 100,
+     "lo": 51,
+     "observed": 803,
+     "ratio": 1.12724
+    },
+    {
+     "expected": 714.52612,
+     "hi": 200,
+     "lo": 101,
+     "observed": 698,
+     "ratio": 0.97687
+    },
+    {
+     "expected": 617.1645,
+     "hi": 400,
+     "lo": 201,
+     "observed": 551,
+     "ratio": 0.89279
+    },
+    {
+     "expected": 525.48231,
+     "hi": 800,
+     "lo": 401,
+     "observed": 355,
+     "ratio": 0.67557
+    },
+    {
+     "expected": 471.66297,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 355,
+     "ratio": 0.75266
+    },
+    {
+     "expected": 871.65696,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 596,
+     "ratio": 0.68376
+    }
+   ],
+   "head": 1.41745,
+   "reference": "ZL corpus",
+   "reference_types": 4823,
+   "tail": 0.67557,
+   "tokens": 6259
+  },
+  "ZL:C": {
+   "bands": [
+    {
+     "expected": 64.32883,
+     "hi": 10,
+     "lo": 1,
+     "observed": 60,
+     "ratio": 0.93271
+    },
+    {
+     "expected": 49.90736,
+     "hi": 25,
+     "lo": 11,
+     "observed": 42,
+     "ratio": 0.84156
+    },
+    {
+     "expected": 49.94521,
+     "hi": 50,
+     "lo": 26,
+     "observed": 33,
+     "ratio": 0.66072
+    },
+    {
+     "expected": 49.85058,
+     "hi": 100,
+     "lo": 51,
+     "observed": 45,
+     "ratio": 0.9027
+    },
+    {
+     "expected": 50.00199,
+     "hi": 200,
+     "lo": 101,
+     "observed": 67,
+     "ratio": 1.33995
+    },
+    {
+     "expected": 43.1887,
+     "hi": 400,
+     "lo": 201,
+     "observed": 42,
+     "ratio": 0.97248
+    },
+    {
+     "expected": 36.77285,
+     "hi": 800,
+     "lo": 401,
+     "observed": 42,
+     "ratio": 1.14215
+    },
+    {
+     "expected": 33.00661,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 34,
+     "ratio": 1.0301
+    },
+    {
+     "expected": 60.99788,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 73,
+     "ratio": 1.19676
+    }
+   ],
+   "head": 0.93271,
+   "reference": "ZL corpus",
+   "reference_types": 4823,
+   "tail": 1.14215,
+   "tokens": 438
+  },
+  "ZL:H": {
+   "bands": [
+    {
+     "expected": 510.51826,
+     "hi": 10,
+     "lo": 1,
+     "observed": 411,
+     "ratio": 0.80506
+    },
+    {
+     "expected": 396.06844,
+     "hi": 25,
+     "lo": 11,
+     "observed": 363,
+     "ratio": 0.91651
+    },
+    {
+     "expected": 396.36884,
+     "hi": 50,
+     "lo": 26,
+     "observed": 397,
+     "ratio": 1.00159
+    },
+    {
+     "expected": 395.61785,
+     "hi": 100,
+     "lo": 51,
+     "observed": 366,
+     "ratio": 0.92514
+    },
+    {
+     "expected": 396.81943,
+     "hi": 200,
+     "lo": 101,
+     "observed": 423,
+     "ratio": 1.06598
+    },
+    {
+     "expected": 342.74865,
+     "hi": 400,
+     "lo": 201,
+     "observed": 359,
+     "ratio": 1.04741
+    },
+    {
+     "expected": 291.832,
+     "hi": 800,
+     "lo": 401,
+     "observed": 363,
+     "ratio": 1.24387
+    },
+    {
+     "expected": 261.94288,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 299,
+     "ratio": 1.14147
+    },
+    {
+     "expected": 484.08365,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 495,
+     "ratio": 1.02255
+    }
+   ],
+   "head": 0.80506,
+   "reference": "ZL corpus",
+   "reference_types": 4823,
+   "tail": 1.24387,
+   "tokens": 3476
+  },
+  "ZL:S": {
+   "bands": [
+    {
+     "expected": 919.25597,
+     "hi": 10,
+     "lo": 1,
+     "observed": 820,
+     "ratio": 0.89203
+    },
+    {
+     "expected": 713.17388,
+     "hi": 25,
+     "lo": 11,
+     "observed": 658,
+     "ratio": 0.92264
+    },
+    {
+     "expected": 713.71477,
+     "hi": 50,
+     "lo": 26,
+     "observed": 760,
+     "ratio": 1.06485
+    },
+    {
+     "expected": 712.36253,
+     "hi": 100,
+     "lo": 51,
+     "observed": 637,
+     "ratio": 0.89421
+    },
+    {
+     "expected": 714.52612,
+     "hi": 200,
+     "lo": 101,
+     "observed": 644,
+     "ratio": 0.9013
+    },
+    {
+     "expected": 617.1645,
+     "hi": 400,
+     "lo": 201,
+     "observed": 660,
+     "ratio": 1.06941
+    },
+    {
+     "expected": 525.48231,
+     "hi": 800,
+     "lo": 401,
+     "observed": 579,
+     "ratio": 1.10184
+    },
+    {
+     "expected": 471.66297,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 505,
+     "ratio": 1.07068
+    },
+    {
+     "expected": 871.65696,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 996,
+     "ratio": 1.14265
+    }
+   ],
+   "head": 0.89203,
+   "reference": "ZL corpus",
+   "reference_types": 4823,
+   "tail": 1.10184,
+   "tokens": 6259
+  },
+  "ZL:T": {
+   "bands": [
+    {
+     "expected": 305.63535,
+     "hi": 10,
+     "lo": 1,
+     "observed": 267,
+     "ratio": 0.87359
+    },
+    {
+     "expected": 237.11693,
+     "hi": 25,
+     "lo": 11,
+     "observed": 256,
+     "ratio": 1.07964
+    },
+    {
+     "expected": 237.29676,
+     "hi": 50,
+     "lo": 26,
+     "observed": 230,
+     "ratio": 0.96925
+    },
+    {
+     "expected": 236.84717,
+     "hi": 100,
+     "lo": 51,
+     "observed": 231,
+     "ratio": 0.97531
+    },
+    {
+     "expected": 237.56652,
+     "hi": 200,
+     "lo": 101,
+     "observed": 279,
+     "ratio": 1.17441
+    },
+    {
+     "expected": 205.19561,
+     "hi": 400,
+     "lo": 201,
+     "observed": 188,
+     "ratio": 0.9162
+    },
+    {
+     "expected": 174.713,
+     "hi": 800,
+     "lo": 401,
+     "observed": 189,
+     "ratio": 1.08177
+    },
+    {
+     "expected": 156.81908,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 158,
+     "ratio": 1.00753
+    },
+    {
+     "expected": 289.80958,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 283,
+     "ratio": 0.9765
+    }
+   ],
+   "head": 0.87359,
+   "reference": "ZL corpus",
+   "reference_types": 4823,
+   "tail": 1.08177,
+   "tokens": 2081
+  },
+  "arabic": {
+   "bands": [
+    {
+     "expected": 894.10422,
+     "hi": 10,
+     "lo": 1,
+     "observed": 754,
+     "ratio": 0.8433
+    },
+    {
+     "expected": 481.94003,
+     "hi": 25,
+     "lo": 11,
+     "observed": 497,
+     "ratio": 1.03125
+    },
+    {
+     "expected": 449.7566,
+     "hi": 50,
+     "lo": 26,
+     "observed": 419,
+     "ratio": 0.93162
+    },
+    {
+     "expected": 504.11684,
+     "hi": 100,
+     "lo": 51,
+     "observed": 464,
+     "ratio": 0.92042
+    },
+    {
+     "expected": 564.15651,
+     "hi": 200,
+     "lo": 101,
+     "observed": 533,
+     "ratio": 0.94477
+    },
+    {
+     "expected": 585.79242,
+     "hi": 400,
+     "lo": 201,
+     "observed": 561,
+     "ratio": 0.95768
+    },
+    {
+     "expected": 567.13144,
+     "hi": 800,
+     "lo": 401,
+     "observed": 535,
+     "ratio": 0.94334
+    },
+    {
+     "expected": 602.8307,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 621,
+     "ratio": 1.03014
+    },
+    {
+     "expected": 1609.17124,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1875,
+     "ratio": 1.1652
+    }
+   ],
+   "head": 0.8433,
+   "reference": "arabic",
+   "reference_types": 6778,
+   "tail": 0.94334,
+   "tokens": 6259
+  },
+  "english_catalogue": {
+   "bands": [
+    {
+     "expected": 1590.70695,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1171,
+     "ratio": 0.73615
+    },
+    {
+     "expected": 524.81848,
+     "hi": 25,
+     "lo": 11,
+     "observed": 253,
+     "ratio": 0.48207
+    },
+    {
+     "expected": 433.08711,
+     "hi": 50,
+     "lo": 26,
+     "observed": 160,
+     "ratio": 0.36944
+    },
+    {
+     "expected": 450.10081,
+     "hi": 100,
+     "lo": 51,
+     "observed": 425,
+     "ratio": 0.94423
+    },
+    {
+     "expected": 477.17029,
+     "hi": 200,
+     "lo": 101,
+     "observed": 624,
+     "ratio": 1.30771
+    },
+    {
+     "expected": 527.96552,
+     "hi": 400,
+     "lo": 201,
+     "observed": 880,
+     "ratio": 1.66678
+    },
+    {
+     "expected": 531.26008,
+     "hi": 800,
+     "lo": 401,
+     "observed": 478,
+     "ratio": 0.89975
+    },
+    {
+     "expected": 506.89509,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 578,
+     "ratio": 1.14028
+    },
+    {
+     "expected": 1216.99568,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1690,
+     "ratio": 1.38867
+    }
+   ],
+   "head": 0.73615,
+   "reference": "English pool (11 corpora)",
+   "reference_types": 17344,
+   "tail": 0.89975,
+   "tokens": 6259
+  },
+  "english_herbal": {
+   "bands": [
+    {
+     "expected": 1590.70695,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1817,
+     "ratio": 1.14226
+    },
+    {
+     "expected": 524.81848,
+     "hi": 25,
+     "lo": 11,
+     "observed": 535,
+     "ratio": 1.0194
+    },
+    {
+     "expected": 433.08711,
+     "hi": 50,
+     "lo": 26,
+     "observed": 450,
+     "ratio": 1.03905
+    },
+    {
+     "expected": 450.10081,
+     "hi": 100,
+     "lo": 51,
+     "observed": 392,
+     "ratio": 0.87092
+    },
+    {
+     "expected": 477.17029,
+     "hi": 200,
+     "lo": 101,
+     "observed": 450,
+     "ratio": 0.94306
+    },
+    {
+     "expected": 527.96552,
+     "hi": 400,
+     "lo": 201,
+     "observed": 476,
+     "ratio": 0.90157
+    },
+    {
+     "expected": 531.26008,
+     "hi": 800,
+     "lo": 401,
+     "observed": 564,
+     "ratio": 1.06163
+    },
+    {
+     "expected": 506.89509,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 501,
+     "ratio": 0.98837
+    },
+    {
+     "expected": 1216.99568,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1074,
+     "ratio": 0.8825
+    }
+   ],
+   "head": 1.14226,
+   "reference": "English pool (11 corpora)",
+   "reference_types": 17344,
+   "tail": 1.06163,
+   "tokens": 6259
+  },
+  "english_imitation": {
+   "bands": [
+    {
+     "expected": 1590.70695,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1373,
+     "ratio": 0.86314
+    },
+    {
+     "expected": 524.81848,
+     "hi": 25,
+     "lo": 11,
+     "observed": 556,
+     "ratio": 1.05941
+    },
+    {
+     "expected": 433.08711,
+     "hi": 50,
+     "lo": 26,
+     "observed": 477,
+     "ratio": 1.1014
+    },
+    {
+     "expected": 450.10081,
+     "hi": 100,
+     "lo": 51,
+     "observed": 784,
+     "ratio": 1.74183
+    },
+    {
+     "expected": 477.17029,
+     "hi": 200,
+     "lo": 101,
+     "observed": 517,
+     "ratio": 1.08347
+    },
+    {
+     "expected": 527.96552,
+     "hi": 400,
+     "lo": 201,
+     "observed": 523,
+     "ratio": 0.99059
+    },
+    {
+     "expected": 531.26008,
+     "hi": 800,
+     "lo": 401,
+     "observed": 473,
+     "ratio": 0.89034
+    },
+    {
+     "expected": 506.89509,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 414,
+     "ratio": 0.81674
+    },
+    {
+     "expected": 1216.99568,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1142,
+     "ratio": 0.93838
+    }
+   ],
+   "head": 0.86314,
+   "reference": "English pool (11 corpora)",
+   "reference_types": 17344,
+   "tail": 0.89034,
+   "tokens": 6259
+  },
+  "english_index": {
+   "bands": [
+    {
+     "expected": 1590.70695,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1780,
+     "ratio": 1.119
+    },
+    {
+     "expected": 524.81848,
+     "hi": 25,
+     "lo": 11,
+     "observed": 520,
+     "ratio": 0.99082
+    },
+    {
+     "expected": 433.08711,
+     "hi": 50,
+     "lo": 26,
+     "observed": 347,
+     "ratio": 0.80122
+    },
+    {
+     "expected": 450.10081,
+     "hi": 100,
+     "lo": 51,
+     "observed": 267,
+     "ratio": 0.5932
+    },
+    {
+     "expected": 477.17029,
+     "hi": 200,
+     "lo": 101,
+     "observed": 201,
+     "ratio": 0.42123
+    },
+    {
+     "expected": 527.96552,
+     "hi": 400,
+     "lo": 201,
+     "observed": 433,
+     "ratio": 0.82013
+    },
+    {
+     "expected": 531.26008,
+     "hi": 800,
+     "lo": 401,
+     "observed": 325,
+     "ratio": 0.61175
+    },
+    {
+     "expected": 506.89509,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 420,
+     "ratio": 0.82857
+    },
+    {
+     "expected": 1216.99568,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1966,
+     "ratio": 1.61545
+    }
+   ],
+   "head": 1.119,
+   "reference": "English pool (11 corpora)",
+   "reference_types": 17344,
+   "tail": 0.61175,
+   "tokens": 6259
+  },
+  "english_law": {
+   "bands": [
+    {
+     "expected": 1590.70695,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1684,
+     "ratio": 1.05865
+    },
+    {
+     "expected": 524.81848,
+     "hi": 25,
+     "lo": 11,
+     "observed": 650,
+     "ratio": 1.23852
+    },
+    {
+     "expected": 433.08711,
+     "hi": 50,
+     "lo": 26,
+     "observed": 438,
+     "ratio": 1.01134
+    },
+    {
+     "expected": 450.10081,
+     "hi": 100,
+     "lo": 51,
+     "observed": 446,
+     "ratio": 0.99089
+    },
+    {
+     "expected": 477.17029,
+     "hi": 200,
+     "lo": 101,
+     "observed": 336,
+     "ratio": 0.70415
+    },
+    {
+     "expected": 527.96552,
+     "hi": 400,
+     "lo": 201,
+     "observed": 484,
+     "ratio": 0.91673
+    },
+    {
+     "expected": 531.26008,
+     "hi": 800,
+     "lo": 401,
+     "observed": 421,
+     "ratio": 0.79246
+    },
+    {
+     "expected": 506.89509,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 431,
+     "ratio": 0.85027
+    },
+    {
+     "expected": 1216.99568,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1369,
+     "ratio": 1.1249
+    }
+   ],
+   "head": 1.05865,
+   "reference": "English pool (11 corpora)",
+   "reference_types": 17344,
+   "tail": 0.79246,
+   "tokens": 6259
+  },
+  "english_med": {
+   "bands": [
+    {
+     "expected": 1590.70695,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1771,
+     "ratio": 1.11334
+    },
+    {
+     "expected": 524.81848,
+     "hi": 25,
+     "lo": 11,
+     "observed": 567,
+     "ratio": 1.08037
+    },
+    {
+     "expected": 433.08711,
+     "hi": 50,
+     "lo": 26,
+     "observed": 469,
+     "ratio": 1.08292
+    },
+    {
+     "expected": 450.10081,
+     "hi": 100,
+     "lo": 51,
+     "observed": 393,
+     "ratio": 0.87314
+    },
+    {
+     "expected": 477.17029,
+     "hi": 200,
+     "lo": 101,
+     "observed": 407,
+     "ratio": 0.85294
+    },
+    {
+     "expected": 527.96552,
+     "hi": 400,
+     "lo": 201,
+     "observed": 479,
+     "ratio": 0.90726
+    },
+    {
+     "expected": 531.26008,
+     "hi": 800,
+     "lo": 401,
+     "observed": 619,
+     "ratio": 1.16515
+    },
+    {
+     "expected": 506.89509,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 509,
+     "ratio": 1.00415
+    },
+    {
+     "expected": 1216.99568,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1045,
+     "ratio": 0.85867
+    }
+   ],
+   "head": 1.11334,
+   "reference": "English pool (11 corpora)",
+   "reference_types": 17344,
+   "tail": 1.16515,
+   "tokens": 6259
+  },
+  "english_pp": {
+   "bands": [
+    {
+     "expected": 1590.70695,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1275,
+     "ratio": 0.80153
+    },
+    {
+     "expected": 524.81848,
+     "hi": 25,
+     "lo": 11,
+     "observed": 678,
+     "ratio": 1.29188
+    },
+    {
+     "expected": 433.08711,
+     "hi": 50,
+     "lo": 26,
+     "observed": 720,
+     "ratio": 1.66248
+    },
+    {
+     "expected": 450.10081,
+     "hi": 100,
+     "lo": 51,
+     "observed": 586,
+     "ratio": 1.30193
+    },
+    {
+     "expected": 477.17029,
+     "hi": 200,
+     "lo": 101,
+     "observed": 443,
+     "ratio": 0.92839
+    },
+    {
+     "expected": 527.96552,
+     "hi": 400,
+     "lo": 201,
+     "observed": 464,
+     "ratio": 0.87885
+    },
+    {
+     "expected": 531.26008,
+     "hi": 800,
+     "lo": 401,
+     "observed": 397,
+     "ratio": 0.74728
+    },
+    {
+     "expected": 506.89509,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 525,
+     "ratio": 1.03572
+    },
+    {
+     "expected": 1216.99568,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1171,
+     "ratio": 0.96221
+    }
+   ],
+   "head": 0.80153,
+   "reference": "English pool (11 corpora)",
+   "reference_types": 17344,
+   "tail": 0.74728,
+   "tokens": 6259
+  },
+  "english_prayer": {
+   "bands": [
+    {
+     "expected": 1590.70695,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1472,
+     "ratio": 0.92537
+    },
+    {
+     "expected": 524.81848,
+     "hi": 25,
+     "lo": 11,
+     "observed": 885,
+     "ratio": 1.6863
+    },
+    {
+     "expected": 433.08711,
+     "hi": 50,
+     "lo": 26,
+     "observed": 464,
+     "ratio": 1.07138
+    },
+    {
+     "expected": 450.10081,
+     "hi": 100,
+     "lo": 51,
+     "observed": 431,
+     "ratio": 0.95756
+    },
+    {
+     "expected": 477.17029,
+     "hi": 200,
+     "lo": 101,
+     "observed": 509,
+     "ratio": 1.06671
+    },
+    {
+     "expected": 527.96552,
+     "hi": 400,
+     "lo": 201,
+     "observed": 543,
+     "ratio": 1.02848
+    },
+    {
+     "expected": 531.26008,
+     "hi": 800,
+     "lo": 401,
+     "observed": 677,
+     "ratio": 1.27433
+    },
+    {
+     "expected": 506.89509,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 490,
+     "ratio": 0.96667
+    },
+    {
+     "expected": 1216.99568,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 788,
+     "ratio": 0.6475
+    }
+   ],
+   "head": 0.92537,
+   "reference": "English pool (11 corpora)",
+   "reference_types": 17344,
+   "tail": 1.27433,
+   "tokens": 6259
+  },
+  "english_recipes": {
+   "bands": [
+    {
+     "expected": 1590.70695,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1150,
+     "ratio": 0.72295
+    },
+    {
+     "expected": 524.81848,
+     "hi": 25,
+     "lo": 11,
+     "observed": 240,
+     "ratio": 0.4573
+    },
+    {
+     "expected": 433.08711,
+     "hi": 50,
+     "lo": 26,
+     "observed": 311,
+     "ratio": 0.7181
+    },
+    {
+     "expected": 450.10081,
+     "hi": 100,
+     "lo": 51,
+     "observed": 488,
+     "ratio": 1.0842
+    },
+    {
+     "expected": 477.17029,
+     "hi": 200,
+     "lo": 101,
+     "observed": 1092,
+     "ratio": 2.28849
+    },
+    {
+     "expected": 527.96552,
+     "hi": 400,
+     "lo": 201,
+     "observed": 819,
+     "ratio": 1.55124
+    },
+    {
+     "expected": 531.26008,
+     "hi": 800,
+     "lo": 401,
+     "observed": 914,
+     "ratio": 1.72044
+    },
+    {
+     "expected": 506.89509,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 466,
+     "ratio": 0.91932
+    },
+    {
+     "expected": 1216.99568,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 779,
+     "ratio": 0.6401
+    }
+   ],
+   "head": 0.72295,
+   "reference": "English pool (11 corpora)",
+   "reference_types": 17344,
+   "tail": 1.72044,
+   "tokens": 6259
+  },
+  "english_recipes2": {
+   "bands": [
+    {
+     "expected": 1590.70695,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1784,
+     "ratio": 1.12151
+    },
+    {
+     "expected": 524.81848,
+     "hi": 25,
+     "lo": 11,
+     "observed": 557,
+     "ratio": 1.06132
+    },
+    {
+     "expected": 433.08711,
+     "hi": 50,
+     "lo": 26,
+     "observed": 396,
+     "ratio": 0.91437
+    },
+    {
+     "expected": 450.10081,
+     "hi": 100,
+     "lo": 51,
+     "observed": 401,
+     "ratio": 0.89091
+    },
+    {
+     "expected": 477.17029,
+     "hi": 200,
+     "lo": 101,
+     "observed": 408,
+     "ratio": 0.85504
+    },
+    {
+     "expected": 527.96552,
+     "hi": 400,
+     "lo": 201,
+     "observed": 475,
+     "ratio": 0.89968
+    },
+    {
+     "expected": 531.26008,
+     "hi": 800,
+     "lo": 401,
+     "observed": 507,
+     "ratio": 0.95433
+    },
+    {
+     "expected": 506.89509,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 500,
+     "ratio": 0.9864
+    },
+    {
+     "expected": 1216.99568,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1231,
+     "ratio": 1.01151
+    }
+   ],
+   "head": 1.12151,
+   "reference": "English pool (11 corpora)",
+   "reference_types": 17344,
+   "tail": 0.95433,
+   "tokens": 6259
+  },
+  "english_tech": {
+   "bands": [
+    {
+     "expected": 1590.70695,
+     "hi": 10,
+     "lo": 1,
+     "observed": 2040,
+     "ratio": 1.28245
+    },
+    {
+     "expected": 524.81848,
+     "hi": 25,
+     "lo": 11,
+     "observed": 471,
+     "ratio": 0.89745
+    },
+    {
+     "expected": 433.08711,
+     "hi": 50,
+     "lo": 26,
+     "observed": 391,
+     "ratio": 0.90282
+    },
+    {
+     "expected": 450.10081,
+     "hi": 100,
+     "lo": 51,
+     "observed": 349,
+     "ratio": 0.77538
+    },
+    {
+     "expected": 477.17029,
+     "hi": 200,
+     "lo": 101,
+     "observed": 376,
+     "ratio": 0.78798
+    },
+    {
+     "expected": 527.96552,
+     "hi": 400,
+     "lo": 201,
+     "observed": 455,
+     "ratio": 0.8618
+    },
+    {
+     "expected": 531.26008,
+     "hi": 800,
+     "lo": 401,
+     "observed": 522,
+     "ratio": 0.98257
+    },
+    {
+     "expected": 506.89509,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 542,
+     "ratio": 1.06925
+    },
+    {
+     "expected": 1216.99568,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1113,
+     "ratio": 0.91455
+    }
+   ],
+   "head": 1.28245,
+   "reference": "English pool (11 corpora)",
+   "reference_types": 17344,
+   "tail": 0.98257,
+   "tokens": 6259
+  },
+  "german_effi": {
+   "bands": [
+    {
+     "expected": 1045.21757,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1061,
+     "ratio": 1.0151
+    },
+    {
+     "expected": 656.17676,
+     "hi": 25,
+     "lo": 11,
+     "observed": 721,
+     "ratio": 1.09879
+    },
+    {
+     "expected": 591.67469,
+     "hi": 50,
+     "lo": 26,
+     "observed": 644,
+     "ratio": 1.08844
+    },
+    {
+     "expected": 555.90781,
+     "hi": 100,
+     "lo": 51,
+     "observed": 613,
+     "ratio": 1.1027
+    },
+    {
+     "expected": 502.69698,
+     "hi": 200,
+     "lo": 101,
+     "observed": 492,
+     "ratio": 0.97872
+    },
+    {
+     "expected": 494.44829,
+     "hi": 400,
+     "lo": 201,
+     "observed": 481,
+     "ratio": 0.9728
+    },
+    {
+     "expected": 500.73623,
+     "hi": 800,
+     "lo": 401,
+     "observed": 430,
+     "ratio": 0.85874
+    },
+    {
+     "expected": 479.0327,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 446,
+     "ratio": 0.93104
+    },
+    {
+     "expected": 1433.10897,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1371,
+     "ratio": 0.95666
+    }
+   ],
+   "head": 1.0151,
+   "reference": "German pool (4 corpora)",
+   "reference_types": 14390,
+   "tail": 0.85874,
+   "tokens": 6259
+  },
+  "german_pharm": {
+   "bands": [
+    {
+     "expected": 1045.21757,
+     "hi": 10,
+     "lo": 1,
+     "observed": 929,
+     "ratio": 0.88881
+    },
+    {
+     "expected": 656.17676,
+     "hi": 25,
+     "lo": 11,
+     "observed": 420,
+     "ratio": 0.64007
+    },
+    {
+     "expected": 591.67469,
+     "hi": 50,
+     "lo": 26,
+     "observed": 552,
+     "ratio": 0.93295
+    },
+    {
+     "expected": 555.90781,
+     "hi": 100,
+     "lo": 51,
+     "observed": 425,
+     "ratio": 0.76452
+    },
+    {
+     "expected": 502.69698,
+     "hi": 200,
+     "lo": 101,
+     "observed": 323,
+     "ratio": 0.64253
+    },
+    {
+     "expected": 494.44829,
+     "hi": 400,
+     "lo": 201,
+     "observed": 348,
+     "ratio": 0.70381
+    },
+    {
+     "expected": 500.73623,
+     "hi": 800,
+     "lo": 401,
+     "observed": 560,
+     "ratio": 1.11835
+    },
+    {
+     "expected": 479.0327,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 547,
+     "ratio": 1.14188
+    },
+    {
+     "expected": 1433.10897,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 2155,
+     "ratio": 1.50372
+    }
+   ],
+   "head": 0.88881,
+   "reference": "German pool (4 corpora)",
+   "reference_types": 14390,
+   "tail": 1.11835,
+   "tokens": 6259
+  },
+  "german_prozess": {
+   "bands": [
+    {
+     "expected": 1045.21757,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1078,
+     "ratio": 1.03136
+    },
+    {
+     "expected": 656.17676,
+     "hi": 25,
+     "lo": 11,
+     "observed": 635,
+     "ratio": 0.96773
+    },
+    {
+     "expected": 591.67469,
+     "hi": 50,
+     "lo": 26,
+     "observed": 639,
+     "ratio": 1.07999
+    },
+    {
+     "expected": 555.90781,
+     "hi": 100,
+     "lo": 51,
+     "observed": 575,
+     "ratio": 1.03434
+    },
+    {
+     "expected": 502.69698,
+     "hi": 200,
+     "lo": 101,
+     "observed": 548,
+     "ratio": 1.09012
+    },
+    {
+     "expected": 494.44829,
+     "hi": 400,
+     "lo": 201,
+     "observed": 564,
+     "ratio": 1.14067
+    },
+    {
+     "expected": 500.73623,
+     "hi": 800,
+     "lo": 401,
+     "observed": 499,
+     "ratio": 0.99653
+    },
+    {
+     "expected": 479.0327,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 393,
+     "ratio": 0.8204
+    },
+    {
+     "expected": 1433.10897,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1328,
+     "ratio": 0.92666
+    }
+   ],
+   "head": 1.03136,
+   "reference": "German pool (4 corpora)",
+   "reference_types": 14390,
+   "tail": 0.99653,
+   "tokens": 6259
+  },
+  "german_recipes": {
+   "bands": [
+    {
+     "expected": 1045.21757,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1112,
+     "ratio": 1.06389
+    },
+    {
+     "expected": 656.17676,
+     "hi": 25,
+     "lo": 11,
+     "observed": 707,
+     "ratio": 1.07745
+    },
+    {
+     "expected": 591.67469,
+     "hi": 50,
+     "lo": 26,
+     "observed": 566,
+     "ratio": 0.95661
+    },
+    {
+     "expected": 555.90781,
+     "hi": 100,
+     "lo": 51,
+     "observed": 566,
+     "ratio": 1.01815
+    },
+    {
+     "expected": 502.69698,
+     "hi": 200,
+     "lo": 101,
+     "observed": 852,
+     "ratio": 1.69486
+    },
+    {
+     "expected": 494.44829,
+     "hi": 400,
+     "lo": 201,
+     "observed": 555,
+     "ratio": 1.12246
+    },
+    {
+     "expected": 500.73623,
+     "hi": 800,
+     "lo": 401,
+     "observed": 603,
+     "ratio": 1.20423
+    },
+    {
+     "expected": 479.0327,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 433,
+     "ratio": 0.9039
+    },
+    {
+     "expected": 1433.10897,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 865,
+     "ratio": 0.60358
+    }
+   ],
+   "head": 1.06389,
+   "reference": "German pool (4 corpora)",
+   "reference_types": 14390,
+   "tail": 1.20423,
+   "tokens": 6259
+  },
+  "hebrew": {
+   "bands": [
+    {
+     "expected": 961.71646,
+     "hi": 10,
+     "lo": 1,
+     "observed": 836,
+     "ratio": 0.86928
+    },
+    {
+     "expected": 495.73292,
+     "hi": 25,
+     "lo": 11,
+     "observed": 496,
+     "ratio": 1.00054
+    },
+    {
+     "expected": 480.85823,
+     "hi": 50,
+     "lo": 26,
+     "observed": 500,
+     "ratio": 1.03981
+    },
+    {
+     "expected": 552.5272,
+     "hi": 100,
+     "lo": 51,
+     "observed": 577,
+     "ratio": 1.04429
+    },
+    {
+     "expected": 573.35177,
+     "hi": 200,
+     "lo": 101,
+     "observed": 549,
+     "ratio": 0.95753
+    },
+    {
+     "expected": 600.93756,
+     "hi": 400,
+     "lo": 201,
+     "observed": 570,
+     "ratio": 0.94852
+    },
+    {
+     "expected": 617.97585,
+     "hi": 800,
+     "lo": 401,
+     "observed": 637,
+     "ratio": 1.03078
+    },
+    {
+     "expected": 625.00752,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 589,
+     "ratio": 0.94239
+    },
+    {
+     "expected": 1350.89249,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1505,
+     "ratio": 1.11408
+    }
+   ],
+   "head": 0.86928,
+   "reference": "hebrew",
+   "reference_types": 5934,
+   "tail": 1.03078,
+   "tokens": 6259
+  },
+  "italian": {
+   "bands": [
+    {
+     "expected": 1349.2698,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1299,
+     "ratio": 0.96274
+    },
+    {
+     "expected": 638.93564,
+     "hi": 25,
+     "lo": 11,
+     "observed": 720,
+     "ratio": 1.12687
+    },
+    {
+     "expected": 474.09701,
+     "hi": 50,
+     "lo": 26,
+     "observed": 401,
+     "ratio": 0.84582
+    },
+    {
+     "expected": 496.27382,
+     "hi": 100,
+     "lo": 51,
+     "observed": 532,
+     "ratio": 1.07199
+    },
+    {
+     "expected": 543.33194,
+     "hi": 200,
+     "lo": 101,
+     "observed": 614,
+     "ratio": 1.13006
+    },
+    {
+     "expected": 587.00944,
+     "hi": 400,
+     "lo": 201,
+     "observed": 553,
+     "ratio": 0.94206
+    },
+    {
+     "expected": 571.8643,
+     "hi": 800,
+     "lo": 401,
+     "observed": 521,
+     "ratio": 0.91106
+    },
+    {
+     "expected": 560.64067,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 522,
+     "ratio": 0.93108
+    },
+    {
+     "expected": 1037.57739,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1097,
+     "ratio": 1.05727
+    }
+   ],
+   "head": 0.96274,
+   "reference": "italian+italian_recipes",
+   "reference_types": 7239,
+   "tail": 0.91106,
+   "tokens": 6259
+  },
+  "italian_recipes": {
+   "bands": [
+    {
+     "expected": 1349.2698,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1400,
+     "ratio": 1.0376
+    },
+    {
+     "expected": 638.93564,
+     "hi": 25,
+     "lo": 11,
+     "observed": 616,
+     "ratio": 0.9641
+    },
+    {
+     "expected": 474.09701,
+     "hi": 50,
+     "lo": 26,
+     "observed": 550,
+     "ratio": 1.1601
+    },
+    {
+     "expected": 496.27382,
+     "hi": 100,
+     "lo": 51,
+     "observed": 463,
+     "ratio": 0.93295
+    },
+    {
+     "expected": 543.33194,
+     "hi": 200,
+     "lo": 101,
+     "observed": 621,
+     "ratio": 1.14295
+    },
+    {
+     "expected": 587.00944,
+     "hi": 400,
+     "lo": 201,
+     "observed": 653,
+     "ratio": 1.11242
+    },
+    {
+     "expected": 571.8643,
+     "hi": 800,
+     "lo": 401,
+     "observed": 594,
+     "ratio": 1.03871
+    },
+    {
+     "expected": 560.64067,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 576,
+     "ratio": 1.0274
+    },
+    {
+     "expected": 1037.57739,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 786,
+     "ratio": 0.75753
+    }
+   ],
+   "head": 1.0376,
+   "reference": "italian+italian_recipes",
+   "reference_types": 7239,
+   "tail": 1.03871,
+   "tokens": 6259
+  },
+  "latin_agri": {
+   "bands": [
+    {
+     "expected": 796.87456,
+     "hi": 10,
+     "lo": 1,
+     "observed": 808,
+     "ratio": 1.01396
+    },
+    {
+     "expected": 421.29355,
+     "hi": 25,
+     "lo": 11,
+     "observed": 369,
+     "ratio": 0.87587
+    },
+    {
+     "expected": 359.9955,
+     "hi": 50,
+     "lo": 26,
+     "observed": 378,
+     "ratio": 1.05001
+    },
+    {
+     "expected": 356.34148,
+     "hi": 100,
+     "lo": 51,
+     "observed": 240,
+     "ratio": 0.67351
+    },
+    {
+     "expected": 408.28076,
+     "hi": 200,
+     "lo": 101,
+     "observed": 290,
+     "ratio": 0.7103
+    },
+    {
+     "expected": 425.80514,
+     "hi": 400,
+     "lo": 201,
+     "observed": 303,
+     "ratio": 0.71159
+    },
+    {
+     "expected": 469.54152,
+     "hi": 800,
+     "lo": 401,
+     "observed": 325,
+     "ratio": 0.69216
+    },
+    {
+     "expected": 492.50964,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 436,
+     "ratio": 0.88526
+    },
+    {
+     "expected": 2528.35785,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 3110,
+     "ratio": 1.23005
+    }
+   ],
+   "head": 1.01396,
+   "reference": "Latin pool (8 corpora)",
+   "reference_types": 36446,
+   "tail": 0.69216,
+   "tokens": 6259
+  },
+  "latin_arch": {
+   "bands": [
+    {
+     "expected": 796.87456,
+     "hi": 10,
+     "lo": 1,
+     "observed": 786,
+     "ratio": 0.98635
+    },
+    {
+     "expected": 421.29355,
+     "hi": 25,
+     "lo": 11,
+     "observed": 783,
+     "ratio": 1.85856
+    },
+    {
+     "expected": 359.9955,
+     "hi": 50,
+     "lo": 26,
+     "observed": 280,
+     "ratio": 0.77779
+    },
+    {
+     "expected": 356.34148,
+     "hi": 100,
+     "lo": 51,
+     "observed": 391,
+     "ratio": 1.09726
+    },
+    {
+     "expected": 408.28076,
+     "hi": 200,
+     "lo": 101,
+     "observed": 305,
+     "ratio": 0.74703
+    },
+    {
+     "expected": 425.80514,
+     "hi": 400,
+     "lo": 201,
+     "observed": 364,
+     "ratio": 0.85485
+    },
+    {
+     "expected": 469.54152,
+     "hi": 800,
+     "lo": 401,
+     "observed": 448,
+     "ratio": 0.95412
+    },
+    {
+     "expected": 492.50964,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 487,
+     "ratio": 0.98881
+    },
+    {
+     "expected": 2528.35785,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 2415,
+     "ratio": 0.95517
+    }
+   ],
+   "head": 0.98635,
+   "reference": "Latin pool (8 corpora)",
+   "reference_types": 36446,
+   "tail": 0.95412,
+   "tokens": 6259
+  },
+  "latin_caesar": {
+   "bands": [
+    {
+     "expected": 796.87456,
+     "hi": 10,
+     "lo": 1,
+     "observed": 729,
+     "ratio": 0.91482
+    },
+    {
+     "expected": 421.29355,
+     "hi": 25,
+     "lo": 11,
+     "observed": 337,
+     "ratio": 0.79992
+    },
+    {
+     "expected": 359.9955,
+     "hi": 50,
+     "lo": 26,
+     "observed": 385,
+     "ratio": 1.06946
+    },
+    {
+     "expected": 356.34148,
+     "hi": 100,
+     "lo": 51,
+     "observed": 292,
+     "ratio": 0.81944
+    },
+    {
+     "expected": 408.28076,
+     "hi": 200,
+     "lo": 101,
+     "observed": 373,
+     "ratio": 0.91359
+    },
+    {
+     "expected": 425.80514,
+     "hi": 400,
+     "lo": 201,
+     "observed": 429,
+     "ratio": 1.0075
+    },
+    {
+     "expected": 469.54152,
+     "hi": 800,
+     "lo": 401,
+     "observed": 565,
+     "ratio": 1.2033
+    },
+    {
+     "expected": 492.50964,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 662,
+     "ratio": 1.34414
+    },
+    {
+     "expected": 2528.35785,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 2487,
+     "ratio": 0.98364
+    }
+   ],
+   "head": 0.91482,
+   "reference": "Latin pool (8 corpora)",
+   "reference_types": 36446,
+   "tail": 1.2033,
+   "tokens": 6259
+  },
+  "latin_conf": {
+   "bands": [
+    {
+     "expected": 796.87456,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1042,
+     "ratio": 1.30761
+    },
+    {
+     "expected": 421.29355,
+     "hi": 25,
+     "lo": 11,
+     "observed": 404,
+     "ratio": 0.95895
+    },
+    {
+     "expected": 359.9955,
+     "hi": 50,
+     "lo": 26,
+     "observed": 500,
+     "ratio": 1.38891
+    },
+    {
+     "expected": 356.34148,
+     "hi": 100,
+     "lo": 51,
+     "observed": 423,
+     "ratio": 1.18706
+    },
+    {
+     "expected": 408.28076,
+     "hi": 200,
+     "lo": 101,
+     "observed": 619,
+     "ratio": 1.51611
+    },
+    {
+     "expected": 425.80514,
+     "hi": 400,
+     "lo": 201,
+     "observed": 625,
+     "ratio": 1.46781
+    },
+    {
+     "expected": 469.54152,
+     "hi": 800,
+     "lo": 401,
+     "observed": 606,
+     "ratio": 1.29062
+    },
+    {
+     "expected": 492.50964,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 415,
+     "ratio": 0.84262
+    },
+    {
+     "expected": 2528.35785,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1625,
+     "ratio": 0.64271
+    }
+   ],
+   "head": 1.30761,
+   "reference": "Latin pool (8 corpora)",
+   "reference_types": 36446,
+   "tail": 1.29062,
+   "tokens": 6259
+  },
+  "latin_law": {
+   "bands": [
+    {
+     "expected": 796.87456,
+     "hi": 10,
+     "lo": 1,
+     "observed": 775,
+     "ratio": 0.97255
+    },
+    {
+     "expected": 421.29355,
+     "hi": 25,
+     "lo": 11,
+     "observed": 696,
+     "ratio": 1.65205
+    },
+    {
+     "expected": 359.9955,
+     "hi": 50,
+     "lo": 26,
+     "observed": 367,
+     "ratio": 1.01946
+    },
+    {
+     "expected": 356.34148,
+     "hi": 100,
+     "lo": 51,
+     "observed": 530,
+     "ratio": 1.48734
+    },
+    {
+     "expected": 408.28076,
+     "hi": 200,
+     "lo": 101,
+     "observed": 490,
+     "ratio": 1.20015
+    },
+    {
+     "expected": 425.80514,
+     "hi": 400,
+     "lo": 201,
+     "observed": 568,
+     "ratio": 1.33394
+    },
+    {
+     "expected": 469.54152,
+     "hi": 800,
+     "lo": 401,
+     "observed": 578,
+     "ratio": 1.23099
+    },
+    {
+     "expected": 492.50964,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 623,
+     "ratio": 1.26495
+    },
+    {
+     "expected": 2528.35785,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 1632,
+     "ratio": 0.64548
+    }
+   ],
+   "head": 0.97255,
+   "reference": "Latin pool (8 corpora)",
+   "reference_types": 36446,
+   "tail": 1.23099,
+   "tokens": 6259
+  },
+  "latin_nat": {
+   "bands": [
+    {
+     "expected": 796.87456,
+     "hi": 10,
+     "lo": 1,
+     "observed": 505,
+     "ratio": 0.63373
+    },
+    {
+     "expected": 421.29355,
+     "hi": 25,
+     "lo": 11,
+     "observed": 364,
+     "ratio": 0.86401
+    },
+    {
+     "expected": 359.9955,
+     "hi": 50,
+     "lo": 26,
+     "observed": 185,
+     "ratio": 0.5139
+    },
+    {
+     "expected": 356.34148,
+     "hi": 100,
+     "lo": 51,
+     "observed": 169,
+     "ratio": 0.47426
+    },
+    {
+     "expected": 408.28076,
+     "hi": 200,
+     "lo": 101,
+     "observed": 324,
+     "ratio": 0.79357
+    },
+    {
+     "expected": 425.80514,
+     "hi": 400,
+     "lo": 201,
+     "observed": 396,
+     "ratio": 0.93
+    },
+    {
+     "expected": 469.54152,
+     "hi": 800,
+     "lo": 401,
+     "observed": 493,
+     "ratio": 1.04996
+    },
+    {
+     "expected": 492.50964,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 442,
+     "ratio": 0.89744
+    },
+    {
+     "expected": 2528.35785,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 3381,
+     "ratio": 1.33723
+    }
+   ],
+   "head": 0.63373,
+   "reference": "Latin pool (8 corpora)",
+   "reference_types": 36446,
+   "tail": 1.04996,
+   "tokens": 6259
+  },
+  "latin_plin_ep": {
+   "bands": [
+    {
+     "expected": 796.87456,
+     "hi": 10,
+     "lo": 1,
+     "observed": 710,
+     "ratio": 0.89098
+    },
+    {
+     "expected": 421.29355,
+     "hi": 25,
+     "lo": 11,
+     "observed": 312,
+     "ratio": 0.74058
+    },
+    {
+     "expected": 359.9955,
+     "hi": 50,
+     "lo": 26,
+     "observed": 409,
+     "ratio": 1.13613
+    },
+    {
+     "expected": 356.34148,
+     "hi": 100,
+     "lo": 51,
+     "observed": 404,
+     "ratio": 1.13374
+    },
+    {
+     "expected": 408.28076,
+     "hi": 200,
+     "lo": 101,
+     "observed": 369,
+     "ratio": 0.90379
+    },
+    {
+     "expected": 425.80514,
+     "hi": 400,
+     "lo": 201,
+     "observed": 382,
+     "ratio": 0.89712
+    },
+    {
+     "expected": 469.54152,
+     "hi": 800,
+     "lo": 401,
+     "observed": 388,
+     "ratio": 0.82634
+    },
+    {
+     "expected": 492.50964,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 479,
+     "ratio": 0.97257
+    },
+    {
+     "expected": 2528.35785,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 2806,
+     "ratio": 1.10981
+    }
+   ],
+   "head": 0.89098,
+   "reference": "Latin pool (8 corpora)",
+   "reference_types": 36446,
+   "tail": 0.82634,
+   "tokens": 6259
+  },
+  "latin_recipes": {
+   "bands": [
+    {
+     "expected": 746.58451,
+     "hi": 10,
+     "lo": 1,
+     "observed": 956,
+     "ratio": 1.2805
+    },
+    {
+     "expected": 394.70608,
+     "hi": 25,
+     "lo": 11,
+     "observed": 93,
+     "ratio": 0.23562
+    },
+    {
+     "expected": 337.2765,
+     "hi": 50,
+     "lo": 26,
+     "observed": 93,
+     "ratio": 0.27574
+    },
+    {
+     "expected": 333.85308,
+     "hi": 100,
+     "lo": 51,
+     "observed": 189,
+     "ratio": 0.56612
+    },
+    {
+     "expected": 382.51452,
+     "hi": 200,
+     "lo": 101,
+     "observed": 385,
+     "ratio": 1.0065
+    },
+    {
+     "expected": 398.93295,
+     "hi": 400,
+     "lo": 201,
+     "observed": 622,
+     "ratio": 1.55916
+    },
+    {
+     "expected": 439.90917,
+     "hi": 800,
+     "lo": 401,
+     "observed": 711,
+     "ratio": 1.61624
+    },
+    {
+     "expected": 461.42779,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 529,
+     "ratio": 1.14644
+    },
+    {
+     "expected": 2368.7954,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 2286,
+     "ratio": 0.96505
+    }
+   ],
+   "head": 1.2805,
+   "reference": "Latin pool (8 corpora)",
+   "reference_types": 36446,
+   "tail": 1.61624,
+   "tokens": 5864
+  },
+  "spanish": {
+   "bands": [
+    {
+     "expected": 1826.88264,
+     "hi": 10,
+     "lo": 1,
+     "observed": 1835,
+     "ratio": 1.00444
+    },
+    {
+     "expected": 670.44294,
+     "hi": 25,
+     "lo": 11,
+     "observed": 665,
+     "ratio": 0.99188
+    },
+    {
+     "expected": 506.55088,
+     "hi": 50,
+     "lo": 26,
+     "observed": 481,
+     "ratio": 0.94956
+    },
+    {
+     "expected": 472.74476,
+     "hi": 100,
+     "lo": 51,
+     "observed": 451,
+     "ratio": 0.954
+    },
+    {
+     "expected": 493.83978,
+     "hi": 200,
+     "lo": 101,
+     "observed": 462,
+     "ratio": 0.93553
+    },
+    {
+     "expected": 490.86484,
+     "hi": 400,
+     "lo": 201,
+     "observed": 493,
+     "ratio": 1.00435
+    },
+    {
+     "expected": 487.349,
+     "hi": 800,
+     "lo": 401,
+     "observed": 487,
+     "ratio": 0.99928
+    },
+    {
+     "expected": 493.02843,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 584,
+     "ratio": 1.18452
+    },
+    {
+     "expected": 817.29672,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 801,
+     "ratio": 0.98006
+    }
+   ],
+   "head": 1.00444,
+   "reference": "spanish",
+   "reference_types": 4568,
+   "tail": 0.99928,
+   "tokens": 6259
+  },
+  "voynich": {
+   "bands": [
+    {
+     "expected": 919.25597,
+     "hi": 10,
+     "lo": 1,
+     "observed": 907,
+     "ratio": 0.98667
+    },
+    {
+     "expected": 713.17388,
+     "hi": 25,
+     "lo": 11,
+     "observed": 753,
+     "ratio": 1.05584
+    },
+    {
+     "expected": 713.71477,
+     "hi": 50,
+     "lo": 26,
+     "observed": 669,
+     "ratio": 0.93735
+    },
+    {
+     "expected": 712.36253,
+     "hi": 100,
+     "lo": 51,
+     "observed": 713,
+     "ratio": 1.00089
+    },
+    {
+     "expected": 714.52612,
+     "hi": 200,
+     "lo": 101,
+     "observed": 749,
+     "ratio": 1.04825
+    },
+    {
+     "expected": 617.1645,
+     "hi": 400,
+     "lo": 201,
+     "observed": 587,
+     "ratio": 0.95112
+    },
+    {
+     "expected": 525.48231,
+     "hi": 800,
+     "lo": 401,
+     "observed": 517,
+     "ratio": 0.98386
+    },
+    {
+     "expected": 471.66297,
+     "hi": 1600,
+     "lo": 801,
+     "observed": 466,
+     "ratio": 0.98799
+    },
+    {
+     "expected": 871.65696,
+     "hi": 1000000000,
+     "lo": 1601,
+     "observed": 898,
+     "ratio": 1.03022
+    }
+   ],
+   "head": 0.98667,
+   "reference": "ZL corpus",
+   "reference_types": 4823,
+   "tail": 0.98386,
+   "tokens": 6259
+  }
+ },
+ "note": "observed against expected token mass by reference-unigram rank band; the reference is the pooled unigram of every corpus of the same language at the branch size, for the manuscript it is ZL"
+}

@@ -1,0 +1,20 @@
+register,n,min_ttr100,min_tag,median_ttr100,max_ttr100,max_tag,n_at_or_below_B,tags_at_or_below_B
+liturgy,1,0.5475,english_prayer,0.5475,0.5475,english_prayer,1,english_prayer
+technical manual,2,0.6595,english_tech,0.7431,0.8268,latin_arch,1,english_tech
+recipe collection,4,0.6758,english_recipes,0.7304,0.7696,italian_recipes,2,english_recipes german_recipes
+herbal,1,0.7009,english_herbal,0.7009,0.7009,english_herbal,1,english_herbal
+novel,5,0.71,spanish,0.7783,0.7969,german_effi,1,spanish
+legal treatise,1,0.7167,english_law,0.7167,0.7167,english_law,1,english_law
+dictionary / index,1,0.7168,english_index,0.7168,0.7168,english_index,1,english_index
+recipe / household manual,1,0.7203,english_recipes2,0.7203,0.7203,english_recipes2,1,english_recipes2
+medical manual,1,0.7212,english_med,0.7212,0.7212,english_med,1,english_med
+devotional treatise,1,0.7288,english_imitation,0.7288,0.7288,english_imitation,1,english_imitation
+bookseller catalogue,1,0.7476,english_catalogue,0.7476,0.7476,english_catalogue,0,
+confession,1,0.7597,latin_conf,0.7597,0.7597,latin_conf,0,
+legal textbook,1,0.782,latin_law,0.782,0.782,latin_law,0,
+pharmacognosy manual,1,0.7979,german_pharm,0.7979,0.7979,german_pharm,0,
+scripture,2,0.8004,hebrew,0.8365,0.8726,arabic,0,
+commentary,1,0.89,latin_caesar,0.89,0.89,latin_caesar,0,
+agricultural manual,1,0.8934,latin_agri,0.8934,0.8934,latin_agri,0,
+correspondence,1,0.9027,latin_plin_ep,0.9027,0.9027,latin_plin_ep,0,
+natural history,1,0.9029,latin_nat,0.9029,0.9029,latin_nat,0,
