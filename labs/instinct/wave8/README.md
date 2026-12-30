@@ -22,3 +22,5 @@ Two lanes, 30 December 2026, each with its own report, runnable script and raw J
 **One deficit survives both lanes.** The doubleton share, 0.109 against a real minimum of 0.121, is not explained by the homophonic cipher (which relocates it rather than removing it) and is not addressed by the line-final work. It is the only number in the repository that no account yet covers.
 
 Nothing in this wave identifies the manuscript's language, meaning or mechanism.
+
+All three forward-test claims survive independent recomputation; Hebrew entropy gap is 1.5 to 1.8 bits depending on convention; the repeat-fraction argument holds at EVA-glyph level only and reverses under collapsed units, so the Hebrew verdict rests on entropy.

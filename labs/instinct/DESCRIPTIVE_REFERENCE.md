@@ -1,6 +1,6 @@
 # Voynich MS 408: consolidated descriptive reference
 
-**Instinct lab, branch `Instinct`. Compiled 30 December 2026.**
+**Instinct lab, branch `Instinct-3`. Compiled 30 December 2026.**
 
 This document consolidates the verified results of one lab's work on Beinecke MS 408 into a single descriptive reference. It is a catalogue of measurements and falsifications. **It is not a decipherment, and nothing in it reads, decodes or translates the text.** Where a number measures how separable a synthetic corpus is from the real one, that is stated as a classifier result, not as progress toward meaning.
 
@@ -18,9 +18,9 @@ Evidence grades used throughout:
 
 ## 1. Sources and witnesses
 
-**Transcriptions.** All text work uses EVA transcriptions already in this repository: `data/ZL3b-n.txt` (Zandbergen–Landini, IVTFF 2.0) and `data/IT2a-n.txt` (Takahashi), plus RF1b-e and VT0e for the robustness sweep. Parsed token counts are 36,950 (ZL3b), 35,919 (IT2a), 36,451 (RF1b-e) and 36,779 (VT0e).
+**Transcriptions.** This repository contains the EVA transcriptions `data/ZL3b-n.txt` (Zandbergen–Landini, IVTFF 2.0) and `data/IT2a-n.txt` (Takahashi). RF1b-e and VT0e are cited in prior robustness results but are **not committed in this repository**; claims based on those files cannot be independently reproduced from this checkout alone. The reported parsed token counts are 36,950 (ZL3b), 35,919 (IT2a), 36,451 (RF1b-e) and 36,779 (VT0e).
 
-The cleaned word lists of IT2a and VT0e are **identical at all 5,196 shared loci**: they are two IVTFF encodings of one underlying transcription. The evidence therefore rests on **three independent witnesses**, not four. CD2a, FG2a and GC2a use non-EVA alphabets and are not compared without a mapping.
+An earlier robustness analysis reports that the cleaned word lists of IT2a and VT0e are **identical at all 5,196 shared loci**, treating them as two IVTFF encodings of one underlying transcription. Because VT0e is not committed here, that comparison cannot be re-derived from this checkout alone. CD2a, FG2a and GC2a use non-EVA alphabets and are not compared without a mapping.
 
 **The parse.** In IVTFF 2.0, `<->` marks a drawing intrusion and implies a word space, and the specification lists comma, period, `<->` and `<~>` as separators. ZL3b holds 758 `<->` and 6 `<~>`. On the corrected parse the canonical corpus is **38,982 tokens, 8,163 types**, `daiin` **849** (848 if apostrophes are treated as breaks). Every wave from 4 onward uses a parser that reproduces these three numbers exactly.
 
@@ -190,7 +190,7 @@ INTEG_FINAL lost on both registers by margins far outside the reported noise (±
 
 The 40 label loci on the pharmaceutical jar pages (`Lc` in IVTFF) are almost absent from the running prose: **3 of 40 types appear in prose (7.5%)**, against **52.8%** of ordinary labels (210 tokens, 197 types). Fisher exact **p = 4.1e-8**; on the jar subset alone, 3/40 against 101/196 gives **p = 5.8e-8**. All 40 jar strings are distinct with zero exact repeats, though pairs share stems (`okara-`, `oral-`, `opar-`), so they read as related forms rather than a flat list. A character-bigram language model scores the jar labels **2.1–2.2× worse** than length-matched prose.
 
-Widened to all **1,029 label loci**, the result survives as a **class-level fact** and does not generalise: `Lc` is the only class whose words are not prose words (3/40 types in prose against **0.50–0.79** for every other class). It is not a general law of labels, and not a law of the pharmaceutical section either (`Lf` on the same pages is 51%). The generalisation that does hold is the opposite one: **labels are prose words.**
+Widened to all **1,029 label loci**, the result survives as a **class-level fact** and does not generalise: `Lc` is the only class whose words are not prose words (3/40 types in prose against **0.44 or above (0.29 for a 7-type class)** for the other classes). It is not a general law of labels, and not a law of the pharmaceutical section either (`Lf` on the same pages is 51%). The generalisation that does hold is the opposite one: **labels are prose words.**
 
 The verifier's limits: jar inscriptions use uncommon endings as a class-level pattern, the absolute rates are definition-sensitive, and nothing establishes a vessel-specific meaning or a within-page object link.
 
