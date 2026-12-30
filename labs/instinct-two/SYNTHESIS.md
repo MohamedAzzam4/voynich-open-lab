@@ -28,6 +28,14 @@ break, it inverts: P(next starts `qo-` | this word ends `-y`) is 31.1% inside a 
 13.7% across a continuing line break, below the 18.1% corpus baseline. A rule of a spoken
 language has no reason to stop at a line end. A table read line by line does. (`EXP-45`)
 
+**The rule is applied at every word boundary, not by the line.** The gap is flat across
+line length: 42.0 points in lines of 2 to 4 words, 41.7 in 5 to 7, 39.6 in 8 to 11, 39.7 in
+12 or more, all inside the pre-registered 10-point window. That kills the per-line
+generator reading, which needed a gap below 10 points in short lines. It does not favour a
+cipher over a boundary-rule generator, because a 26x26 boundary table with no line-length
+term reproduces the gap at 38.8 points. What it does establish is that the junction rule is
+a property of every word boundary inside a line. (`EXP-57`)
+
 **Adjacent repeats need their own mechanism.** The `-dy` class tops both the sandhi lift
 and the repeat rate, but the rank correlation across ending classes is only 0.35, and a
 model built from word table + junction + line position + repeat rule still misses the
@@ -45,12 +53,13 @@ recto and verso of one leaf. The signal is strong enough to recover a held-out q
 physical collation from text alone, 34/38 and 31/38 against a chance of 9, with a placebo
 at exactly chance. (`EXP-40`, `EXP-41`, `EXP-43`)
 
-**The type inventory is one shared table with mild drift, not a per-page invented code.**
-4,911 types against 3,588 expected from i.i.d. resampling of the same frequencies (ratio
-1.369, 95% CI 3,533 to 3,636). The excess sits in long compositional forms: 52.1% of it at
-word length 7 or more, which carries only 19.7% of tokens. Hapax types rarely have a
-same-page one-glyph neighbour (20.1%, against 73.6% for types with count >= 3). Types
-appear on 86 to 99% of the pages the null predicts. (`EXP-46`)
+**The type inventory is shared, and locally biased.** 4,911 types against 3,588 expected
+from i.i.d. resampling of the same frequencies (ratio 1.369), with 52.1% of the excess at
+word length 7 or more. Types are page-clustered: near pages share 2.4 types per pair more
+than a permuted order predicts, far pages 0.4, and the clustering is stronger for rare types
+(mean page distance 0.877 of the scatter null) than for common ones (0.954). Three
+independent measurements agree, `EXP-46`, `EXP-51` and `EXP-58`, so the inventory is a
+codebook with local variation, not one fixed key.
 
 **Labels are a register, and isolation is the strong form of the result.** Only 7% of
 jar-label words occur anywhere in the prose, against 55 to 80% for every other label type.
@@ -119,17 +128,20 @@ mechanism over a fixed word table.
 | Established fact | What (A) must explain | What (B) must explain |
 | --- | --- | --- |
 | 17-cell junction table | a syllable cipher needs a boundary rule; a small table is plausible but the rule must be morphological (`-dy`, `-ey`, `-ed`) not glyph-level | natural: a junction table is exactly this |
-| Sandhi inverts across a line break | the encoder or scribe must reset per written line, which is a property of the writing act, not of the language | natural: the line is the generation unit |
+| Sandhi inverts across a line break | the encoder or scribe must reset per written line, which is a property of the writing act, not of the language | natural for a line-filling generator, but the gap is flat across line lengths, so it cannot be the line-length mechanism (EXP-57) |
 | Repeats independent of the wall | needs a second repetition device on top of the cipher | natural: a repeat rule |
 | Sheet = production state, no shared content | the same scribe encoded unrelated content on the two halves of one sheet while holding orthography constant | natural |
-| One shared type inventory, mild drift | natural: one codebook, one mapping | natural if the table is fixed |
+| Shared inventory with local drift | natural: one codebook, with per-scribe or per-section variation | natural if the table is fixed; the drift is not required |
 | Labels isolated, object-bound | natural: names | natural: a separate channel |
 | 0.30 bits/word residual order | this is where the meaning would be; it is small (11% of Latin) but not zero | the hardest item: a hoax generator must produce that residue as noise |
 
-Neither hypothesis is favoured by the current evidence. (A) is embarrassed by the
-line-internal reset and by the absence of shared content across a sheet. (B) is embarrassed
-by the shared inventory (a hoax generator would have no reason to keep one closed table
-with mild drift) and by the residual word-order information.
+After `EXP-49`, `EXP-57` and `EXP-58`, one shape survives both tests: a syllabary-like code
+with local variation in its word table, applied by a boundary rule that stops at line ends
+and at the label layer. A per-line generator is dead, because the junction gap does not
+scale with line length. A single fixed codebook is dead, because types are page-clustered
+and the clustering decays with distance. What is left is closer to (A) than to (B), but it
+is a codebook with local drift rather than one key, and the absence of shared content across
+a sheet still has to be explained by whoever holds (A).
 
 ---
 
@@ -137,7 +149,7 @@ with mild drift) and by the residual word-order information.
 
 Each is cheap, each has a pre-registerable threshold, and each gives a binary answer.
 
-**E1. The line-unit test.** The wall resets at the written line. If the unit is the line,
+**E1. The line-unit test. DONE, `EXP-57`: flat, so the per-line reading is dead and the boundary-rule reading stands.** The wall resets at the written line. If the unit is the line,
 the rule should be absent or weak in short lines (labels, radial text, two-word recipe
 lines) and full-strength in long ones, and it should depend on position in the line rather
 than on the word pair. If the unit is the word pair, the wall should be the same at any line
@@ -145,7 +157,7 @@ length.
 *Threshold:* a wall below 10 points in short lines against above 30 in long lines, after
 controlling for ending class, supports (B). A wall of the same size in both supports (A).
 
-**E2. The codebook-consistency test.** A syllabic mapping is shared: distant pages should
+**E2. The codebook-consistency test. DONE, `EXP-58`: local drift, so a single fixed codebook is dead.** A syllabic mapping is shared: distant pages should
 share types at the rate a closed codebook predicts. A per-page generator should drift.
 `EXP-46` already measured the drift and found it mild, which leans (A), but it did not test
 the prediction directly.
