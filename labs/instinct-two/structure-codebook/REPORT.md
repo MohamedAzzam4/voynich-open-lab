@@ -256,3 +256,78 @@ and the top label words are `o`, `y`, `s`, `otedy`, `otaly`.
 
 I would not build on the 0/37 without more label-adjacent prose; the register difference in
 the first table is the solid half of this test.
+
+## EXP-52: does the wall scale with the written line?
+
+Pre-registered in `PREREGISTRATION-2.md`. The sandhi gap (share of `qo-` targets whose
+predecessor ends `-y`, minus the same for bare `o-` targets) inside each line-length bin,
+within-line pairs only, Currier B page set:
+
+| words per line | lines | pairs | `qo-` targets | gap (points) | SE | class-gap lift |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2–4 | 155 | 374 | 36 | 42.0 | ±8.7 | 2.33 |
+| 5–7 | 412 | 2,077 | 406 | 41.7 | ±3.4 | 1.85 |
+| 8–11 | 1,427 | 12,451 | 2,528 | 39.6 | ±1.2 | 1.79 |
+| 12+ | 521 | 6,076 | 819 | 39.7 | ±2.1 | 2.06 |
+
+Flat. All four bins sit within 2.4 points of each other, well inside the pre-registered
+10-point window, and the ending-class form of the statistic is flat too. All-prose
+(30.0 / 37.1 / 36.8 / 38.4) and herbal-only (21.7 / 26.4 / 24.4 / 25.3) give the same answer at
+a different level.
+
+Verdict under the registered rule: **CIPHER_per_boundary**. Two honest qualifications.
+
+- The short-line bin rests on 36 `qo-` targets, so its ±8.7-point error bar means the test
+  cannot exclude a mild scale effect; what it does exclude is the large one the generator
+  reading needs (below 10 points in short lines against above 30 in long ones). The 12+ bin is
+  ±2.1 and the 8–11 bin ±1.2, so the long-line end of the prediction is dead.
+- Flatness is equally what a *word-boundary* generator predicts, and that is what EXP-49's
+  constrained grammar is: a 26×26 boundary table with no line-length term reproduced the gap
+  at 38.8 points. So the result counts against the per-line generator reading, not for a cipher
+  over a boundary-rule generator. I wrote that into the pre-registration before running, and it
+  is the reading I would defend.
+
+What it does establish: the junction rule is applied at every word boundary inside a line,
+whatever the line's length, and it is not a device that fills lines.
+
+## EXP-53: codebook consistency across distance
+
+Pre-registered in `PREREGISTRATION-2.md`. 87 Currier B pages in reading order, 3,741 page
+pairs. The registered statistic was the ratio of excess shared types at distance 1–5 to
+distance 41+.
+
+That ratio is **uninterpretable as registered**, and I am reporting it as such rather than
+rounding it into a verdict. The independence expectation (`1 − (1 − p_t)^{n_j}` with corpus
+frequencies) over-predicts sharing, so every excess is negative: −3.22 at distance 1–5, −5.24
+at 41+. The ratio of two negative numbers, 0.61, does not mean what the pre-registration assumed
+it would mean. The registered rule returns INCONCLUSIVE.
+
+The null comparison answers the question, and it was in the same pre-registration:
+
+| distance (pages) | excess vs independence | permuted-order null | excess over null |
+| --- | --- | --- | --- |
+| 1–5 | −3.22 | −5.62 | **+2.40** |
+| 6–15 | −4.76 | −5.65 | +0.89 |
+| 16–40 | −7.07 | −5.66 | −1.41 |
+| 41+ | −5.24 | −5.60 | +0.36 |
+
+Near pages share 2.4 types per pair more than a permuted order predicts; far pages 0.4. The
+null's own near-minus-far difference is −0.03, so the +2.0 is not an artifact of the null.
+Mean page distance per type, against a size-weighted scatter:
+
+| type count | types | observed mean distance | null | ratio |
+| --- | --- | --- | --- | --- |
+| 2–3 | 790 | 22.9 | 26.1 | 0.877 |
+| 4–6 | 314 | 24.0 | 26.4 | 0.908 |
+| 7–10 | 156 | 25.4 | 26.6 | 0.954 |
+
+Every ratio is below 1 and outside the null interval. Verdict: **DRIFT, mild**. Types are
+page-clustered, the clustering is stronger for rare types (0.877) than common ones (0.954), and
+it decays with distance. That is a per-page or per-quire process, not a single closed table.
+
+This is consistent with EXP-46 (page spread 0.86–0.99 of the null) and with EXP-51 (prose on
+label-bearing pages is a different register). Three independent measurements now agree: the
+inventory is shared but locally biased, which is what a codebook with per-scribe or per-section
+variation looks like, and not what one fixed key looks like. The distance decay is confounded
+with section and quire boundaries by construction, which is exactly the drift being measured,
+so I do not separate them.

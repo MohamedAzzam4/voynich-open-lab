@@ -1,0 +1,127 @@
+{
+  "exp_id": "EXP-53",
+  "lane": "structure",
+  "claim": "Do distant pages share types at the rate a closed codebook predicts, or do they drift like a per-page process?",
+  "pre_registered": "structure/PREREGISTRATION.md",
+  "scope": "ZL3b, ParseSpec default, prose loci, Currier B pages with >= 40 prose tokens (87 pages), reading order as page order",
+  "metrics": {
+    "pages": 87,
+    "page_pairs": 3741,
+    "registered_rule_verdict": "INCONCLUSIVE",
+    "near_minus_null": 2.409,
+    "far_minus_null": 0.359,
+    "excess_shared_by_distance": {
+      "1-5": -3.215,
+      "6-15": -4.76,
+      "16-40": -7.07,
+      "41-1000000": -5.239
+    },
+    "excess_shared_null": {
+      "1-5": {
+        "mean": -5.624,
+        "lo": -6.11,
+        "hi": -5.166
+      },
+      "6-15": {
+        "mean": -5.648,
+        "lo": -6.05,
+        "hi": -5.275
+      },
+      "16-40": {
+        "mean": -5.66,
+        "lo": -6.063,
+        "hi": -5.269
+      },
+      "41-1000000": {
+        "mean": -5.598,
+        "lo": -6.237,
+        "hi": -4.866
+      }
+    },
+    "near_far_ratio": 0.614,
+    "null_near_far_ratio": 1.005,
+    "mean_page_distance_by_type": {
+      "4-6": {
+        "types": 314,
+        "observed": 24.005,
+        "null": 26.425,
+        "ratio": 0.908,
+        "null_lo": 25.353,
+        "null_hi": 27.516
+      },
+      "2-3": {
+        "types": 790,
+        "observed": 22.921,
+        "null": 26.125,
+        "ratio": 0.877,
+        "null_lo": 25.005,
+        "null_hi": 27.237
+      },
+      "7-10": {
+        "types": 156,
+        "observed": 25.402,
+        "null": 26.617,
+        "ratio": 0.954,
+        "null_lo": 25.745,
+        "null_hi": 27.575
+      }
+    },
+    "verdict": "DRIFT_mild"
+  },
+  "nulls": {
+    "page_order_permutation": {
+      "1-5": {
+        "mean": -5.624,
+        "lo": -6.11,
+        "hi": -5.166
+      },
+      "6-15": {
+        "mean": -5.648,
+        "lo": -6.05,
+        "hi": -5.275
+      },
+      "16-40": {
+        "mean": -5.66,
+        "lo": -6.063,
+        "hi": -5.269
+      },
+      "41-1000000": {
+        "mean": -5.598,
+        "lo": -6.237,
+        "hi": -4.866
+      }
+    },
+    "mean_distance_null": {
+      "4-6": {
+        "null": 26.425,
+        "lo": 25.353,
+        "hi": 27.516
+      },
+      "2-3": {
+        "null": 26.125,
+        "lo": 25.005,
+        "hi": 27.237
+      },
+      "7-10": {
+        "null": 26.617,
+        "lo": 25.745,
+        "hi": 27.575
+      }
+    }
+  },
+  "verdict": "DRIFT_mild. The registered near/far ratio is 0.614 against a null ratio of 1.005; it is uninterpretable because every excess is negative (the independence expectation over-predicts sharing), so the registered rule returns INCONCLUSIVE. The null comparison is the substantive answer: near pages share 2.409 types per pair more than chance and far pages 0.359, a difference of 2.05 against a null difference of -0.026. Mean page distance per type {\"4-6\": 0.908, \"2-3\": 0.877, \"7-10\": 0.954} against the scatter null, all below 1 and outside the null interval: types are page-clustered.",
+  "seeds": {
+    "smoke": 3,
+    "main": 11,
+    "band": [
+      3,
+      5,
+      11,
+      13,
+      17
+    ],
+    "permutations": 5000
+  },
+  "code_sha": "06ea016e58d7df7d",
+  "notes": "page order = corpus order; distance in pages"
+}

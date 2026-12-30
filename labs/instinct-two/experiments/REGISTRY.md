@@ -9,6 +9,7 @@ question, one owner. A lane claims its id here before it runs the experiment.
 | EXP-40 | content-tests | Is conjugate bifolio symmetry scribal sitting drift or shared content vocabulary? Split the similarity into top-50 function words and rare content words (df <= 10). | done | content-tests/results/EXP-40.json |
 | EXP-41 | content-tests | Do Herbal <-> Quire 20 pairs share real 2- and 3-gram phrases once recipe length and unigram profile are matched? | done | content-tests/results/EXP-41.json |
 | EXP-42 | coordinator | Cross-lab replication both ways: does every headline claim on `origin/Instinct` and `origin/gemini-neon` survive independent code? | in progress | RECONCILE.md, tests/ |
+ HEAD
 | EXP-43 | content-tests | Predictive bifolio test: train the pairing rule on 8 quires, predict the 9th. In-sample fit or mechanism? | done | content-tests/results/EXP-43.json |
 | EXP-44 | generator-nulls | Does a generator built only from the agreed constraint set stay below 15-feature AUC 0.65 on both pre-registered protocols? | done, FALSIFIED (0.779 protocol A, 0.760 protocol B) | generator-nulls/results/EXP-44.json |
 | EXP-45 | structure-codebook | Is the sandhi wall a self-compatibility loop that also generates the 0.9% adjacent-repeat rate, and does a loop model reproduce the cross-line collapse? | done | structure-codebook/results/EXP-45.json |

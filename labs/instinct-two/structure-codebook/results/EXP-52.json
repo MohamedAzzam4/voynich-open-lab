@@ -1,0 +1,258 @@
+{
+  "exp_id": "EXP-52",
+  "lane": "structure",
+  "claim": "Is the sandhi wall the same in short lines and long lines, or does it scale with the written line?",
+  "pre_registered": "structure/PREREGISTRATION.md",
+  "scope": "ZL3b, ParseSpec default, prose loci; Currier B page set as the reference, with all-prose and herbal-only ($I=H) variants; lines binned by words per line, within-line pairs only",
+  "metrics": {
+    "currier_B": {
+      "2-4": {
+        "qo_n": 36,
+        "o_n": 94,
+        "qo_pct": 75.0,
+        "o_pct": 32.98,
+        "gap_pts": 42.02,
+        "gap_se_pts": 8.69,
+        "lines": 155,
+        "pairs": 374,
+        "class_gap": {
+          "n": 116,
+          "p_qo": 0.2241,
+          "baseline": 0.0963,
+          "lift": 2.33
+        }
+      },
+      "5-7": {
+        "qo_n": 406,
+        "o_n": 498,
+        "qo_pct": 82.02,
+        "o_pct": 40.36,
+        "gap_pts": 41.66,
+        "gap_se_pts": 2.91,
+        "lines": 412,
+        "pairs": 2077,
+        "class_gap": {
+          "n": 846,
+          "p_qo": 0.3617,
+          "baseline": 0.1955,
+          "lift": 1.85
+        }
+      },
+      "8-11": {
+        "qo_n": 2528,
+        "o_n": 3021,
+        "qo_pct": 78.44,
+        "o_pct": 38.86,
+        "gap_pts": 39.58,
+        "gap_se_pts": 1.21,
+        "lines": 1427,
+        "pairs": 12451,
+        "class_gap": {
+          "n": 4847,
+          "p_qo": 0.3631,
+          "baseline": 0.203,
+          "lift": 1.79
+        }
+      },
+      "12-99": {
+        "qo_n": 819,
+        "o_n": 1362,
+        "qo_pct": 75.09,
+        "o_pct": 35.39,
+        "gap_pts": 39.7,
+        "gap_se_pts": 1.99,
+        "lines": 521,
+        "pairs": 6076,
+        "class_gap": {
+          "n": 2001,
+          "p_qo": 0.2779,
+          "baseline": 0.1348,
+          "lift": 2.06
+        }
+      },
+      "line_lengths": {
+        "10": 446,
+        "11": 415,
+        "9": 325,
+        "12": 292,
+        "8": 241,
+        "13": 146,
+        "6": 145,
+        "7": 142
+      }
+    },
+    "all_prose": {
+      "2-4": {
+        "qo_n": 82,
+        "o_n": 179,
+        "qo_pct": 58.54,
+        "o_pct": 28.49,
+        "gap_pts": 30.04,
+        "gap_se_pts": 6.4,
+        "lines": 431,
+        "pairs": 1043,
+        "class_gap": {
+          "n": 190,
+          "p_qo": 0.1684,
+          "baseline": 0.0786,
+          "lift": 2.14
+        }
+      },
+      "5-7": {
+        "qo_n": 653,
+        "o_n": 919,
+        "qo_pct": 69.98,
+        "o_pct": 32.86,
+        "gap_pts": 37.12,
+        "gap_se_pts": 2.37,
+        "lines": 970,
+        "pairs": 4878,
+        "class_gap": {
+          "n": 1233,
+          "p_qo": 0.3025,
+          "baseline": 0.1339,
+          "lift": 2.26
+        }
+      },
+      "8-11": {
+        "qo_n": 3019,
+        "o_n": 3877,
+        "qo_pct": 74.1,
+        "o_pct": 37.27,
+        "gap_pts": 36.83,
+        "gap_se_pts": 1.11,
+        "lines": 2070,
+        "pairs": 17648,
+        "class_gap": {
+          "n": 5690,
+          "p_qo": 0.335,
+          "baseline": 0.1711,
+          "lift": 1.96
+        }
+      },
+      "12-99": {
+        "qo_n": 920,
+        "o_n": 1621,
+        "qo_pct": 71.41,
+        "o_pct": 33.07,
+        "gap_pts": 38.35,
+        "gap_se_pts": 1.89,
+        "lines": 601,
+        "pairs": 7221,
+        "class_gap": {
+          "n": 2198,
+          "p_qo": 0.268,
+          "baseline": 0.1274,
+          "lift": 2.1
+        }
+      },
+      "line_lengths": {
+        "10": 608,
+        "9": 550,
+        "11": 464,
+        "8": 448,
+        "7": 333,
+        "6": 332,
+        "12": 324,
+        "5": 305
+      }
+    },
+    "herbal_only": {
+      "2-4": {
+        "qo_n": 50,
+        "o_n": 99,
+        "qo_pct": 48.0,
+        "o_pct": 26.26,
+        "gap_pts": 21.74,
+        "gap_se_pts": 8.34,
+        "lines": 292,
+        "pairs": 711,
+        "class_gap": {
+          "n": 90,
+          "p_qo": 0.1,
+          "baseline": 0.0703,
+          "lift": 1.42
+        }
+      },
+      "5-7": {
+        "qo_n": 237,
+        "o_n": 403,
+        "qo_pct": 50.21,
+        "o_pct": 23.82,
+        "gap_pts": 26.39,
+        "gap_se_pts": 3.88,
+        "lines": 558,
+        "pairs": 2768,
+        "class_gap": {
+          "n": 409,
+          "p_qo": 0.1589,
+          "baseline": 0.0856,
+          "lift": 1.86
+        }
+      },
+      "8-11": {
+        "qo_n": 497,
+        "o_n": 1019,
+        "qo_pct": 59.36,
+        "o_pct": 34.94,
+        "gap_pts": 24.42,
+        "gap_se_pts": 2.66,
+        "lines": 671,
+        "pairs": 5498,
+        "class_gap": {
+          "n": 1172,
+          "p_qo": 0.1647,
+          "baseline": 0.0904,
+          "lift": 1.82
+        }
+      },
+      "12-99": {
+        "qo_n": 61,
+        "o_n": 211,
+        "qo_pct": 62.3,
+        "o_pct": 36.97,
+        "gap_pts": 25.33,
+        "gap_se_pts": 7.04,
+        "lines": 83,
+        "pairs": 959,
+        "class_gap": {
+          "n": 288,
+          "p_qo": 0.0972,
+          "baseline": 0.0636,
+          "lift": 1.53
+        }
+      },
+      "line_lengths": {
+        "9": 214,
+        "8": 207,
+        "5": 201,
+        "7": 179,
+        "6": 178,
+        "10": 163,
+        "4": 163,
+        "3": 93
+      }
+    },
+    "verdict": "CIPHER_per_boundary",
+    "short_vs_long": {
+      "2-4": 42.02,
+      "12+": 39.7
+    }
+  },
+  "nulls": {},
+  "verdict": "CIPHER_per_boundary: gap in the 2-4 word bin is 42.02 points and in the 12+ bin 39.7 points on the Currier B page set. Pre-registered reading: below 10 in short lines and above 30 in long lines means the rule scales with the written line; gaps within 10 points of each other mean the rule is a per-boundary property.",
+  "seeds": {
+    "smoke": 3,
+    "main": 11,
+    "band": [
+      3,
+      5,
+      11,
+      13,
+      17
+    ],
+    "permutations": 5000
+  },
+  "code_sha": "06ea016e58d7df7d",
+  "notes": "lines of one word contribute no pairs and are excluded; bins are words per line"
+}
