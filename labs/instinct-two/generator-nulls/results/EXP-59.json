@@ -1,0 +1,113 @@
+{
+  "exp_id": "EXP-59",
+  "lane": "gen",
+  "claim": "E3 content-residue test: excess word-to-folio topic information (ExMI) for the real text against a generator matched on boundary MI, sandhi gap, line fill, H2 and types, per the coordinator's brief.",
+  "pre_registered": "labs/instinct-two/gen/PRE_REGISTRATION-E3.md + coordinator brief (E3-content-residue-271087f6.md): A if real-synth >= +0.05 bits with the five-way match, B if within +-0.02 with the match, otherwise INCONCLUSIVE and, if the match failed, no verdict.",
+  "scope": {
+    "corpus": "data/ZL3b-n.txt",
+    "parse": "lib.ivtff default",
+    "pages": "Currier B prose >= 40 words (87 pages)",
+    "statistic": "ExMI = MI(words;pages) - mean of 5,000 page-size-preserving shuffles, seed 11"
+  },
+  "metrics": {
+    "real": {
+      "ExMI": 0.24833508332852228,
+      "obs": 2.5538546643841187,
+      "null_mean": 2.3055195810555964,
+      "p": 0.0001999600079984003
+    },
+    "synthetic": {
+      "ExMI_mean": 0.22222593812235006,
+      "ExMI_sd": 0.05089199499284623,
+      "per_seed": [
+        {
+          "seed": 11,
+          "ExMI": 0.1817942752533721,
+          "p": 0.0001999600079984003,
+          "BMI": 0.2417,
+          "sandhi_gap": 45.587879214074526,
+          "linefill": -0.0825,
+          "H2": 1.9901,
+          "types": 4804
+        },
+        {
+          "seed": 11,
+          "ExMI": 0.20550999959398908,
+          "p": 0.0001999600079984003,
+          "BMI": 0.2432,
+          "sandhi_gap": 46.50746628213777,
+          "linefill": -0.0542,
+          "H2": 2.0021,
+          "types": 4818
+        },
+        {
+          "seed": 11,
+          "ExMI": 0.279373539519689,
+          "p": 0.0001999600079984003,
+          "BMI": 0.2358,
+          "sandhi_gap": 46.91763204769354,
+          "linefill": -0.1079,
+          "H2": 2.0272,
+          "types": 4838
+        }
+      ]
+    },
+    "difference": 0.02610914520617222,
+    "published_comparison": "both earlier labs published ExMI +0.374 bits; this run's real value is 0.248 on the 87-page Currier B prose set, so the two definitions are not interchangeable and the published number is not reproduced here."
+  },
+  "nulls": {
+    "permutation": {
+      "n": 5000,
+      "seed": 11,
+      "real_p": 0.0001999600079984003,
+      "synth_p": [
+        0.0001999600079984003,
+        0.0001999600079984003,
+        0.0001999600079984003
+      ]
+    },
+    "N1_page_oracle": {
+      "note": "from EXP-44: i.i.d. per-page oracle is perfectly detectable (AUC 1.000), so ExMI on a shuffled-page null is a different and much weaker probe"
+    }
+  },
+  "match_gates": {
+    "BMI 0.247+-0.01": false,
+    "sandhi gap 40+-2": false,
+    "line fill -0.20..-0.16": false,
+    "H2 2.00+-0.02": false,
+    "types 4911+-3%": true
+  },
+  "verdict": "INCONCLUSIVE - no verdict possible: the five-way match failed",
+  "seeds": {
+    "matched": [
+      "lift 1.12 setting"
+    ],
+    "reported": [
+      41,
+      42,
+      43
+    ],
+    "tuning": [
+      11
+    ]
+  },
+  "params": {
+    "zipf": 0.92,
+    "lift_exp": 1.12,
+    "fit_exp": 10,
+    "fit_bonus": 2,
+    "last_window": 10,
+    "close_window": 8,
+    "close_tol": 2,
+    "m_final_boost": 1.0,
+    "grad": 0.15,
+    "p_rare": 0.2,
+    "p_pair": 0.0,
+    "fit_page_h2": 1,
+    "letter_sd": 0.22,
+    "boundary_sampler": 0,
+    "close_draw": 1
+  },
+  "code_sha": "e3.py at the EXP-59 commit",
+  "notes": "Gates passed: H2, types. Gates failed: line fill (-0.05..-0.11 against the required -0.20..-0.16), sandhi gap (45.6-46.9 against 40+-2), BMI on one seed (0.236). Trend: real 0.248 against synthetic 0.182/0.206/0.279, difference +0.026 bits, inside the generator's own seed spread (sd 0.051) and below the +0.05 threshold. Per the brief, no verdict: the branch cannot answer the content question with this generator because the family cannot reach the line-fill gate. The secondary section-classifier check was not run (no time in this run); it is the next step if the coordinator wants the second route."
+}

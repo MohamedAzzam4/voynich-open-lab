@@ -426,7 +426,10 @@ class VoynichGen:
                         if len(cand) == 0:
                             cand = np.where((self.lens <= remaining) & (self.pool_mask > 0))[0]
                         if len(cand):
-                            cw = w_vec[cand]
+                            # the closing word is chosen to fill the gap, not just to
+                            # fit in it: without this the leftover gap varies freely and
+                            # the line-fill correlation stays near zero (E3 matching)
+                            cw = w_vec[cand] * np.exp(-2.0 * np.abs(remaining - self.lens[cand]))
                             s_c = cw.sum()
                             if not np.isfinite(s_c) or s_c <= 0:
                                 cw = np.ones(len(cand))

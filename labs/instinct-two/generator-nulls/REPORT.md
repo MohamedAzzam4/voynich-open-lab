@@ -329,3 +329,62 @@ new mechanisms off, i.e. round 3 plus the closing draw removed and the lift reta
 with BMI 0.230 and types 4,814. That is the number to quote for the family, and it does
 not pass 0.65. The two mechanisms that would have to change are named above; neither is
 a tuning knob.
+
+## 15. E3 (EXP-59) — excess word-to-folio topic information, and why this branch cannot answer it
+
+Brief: coordinator's `E3-content-residue-271087f6.md`. Metric: `e3.py`
+(`excess_topic_mi_fast`), committed in the lane, `ExMI = MI(words; pages) − mean of
+5,000 page-size-preserving shuffles`, seed 11.
+
+| corpus | ExMI (bits) | p | BMI | sandhi gap | line fill | H2 | types |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| real | **0.2483** | 0.0002 | 0.2468 | 40.1 | −0.197 | 2.008 | 4,911 |
+| synth seed 41 | 0.1818 | 0.0002 | 0.2417 | 45.6 | −0.083 | 1.990 | 4,804 |
+| synth seed 42 | 0.2055 | 0.0002 | 0.2432 | 46.5 | −0.054 | 2.002 | 4,818 |
+| synth seed 43 | 0.2794 | 0.0002 | 0.2358 | 46.9 | −0.108 | 2.027 | 4,838 |
+| synth mean | 0.2222 (sd 0.051) | — | 0.240 | 46.3 | −0.082 | 2.006 | 4,820 |
+
+Match gates, against the brief's thresholds:
+
+| gate | required | achieved | verdict |
+| --- | --- | --- | --- |
+| boundary MI | 0.247 ± 0.01 | 0.236–0.243 | fails on one seed |
+| sandhi gap | 40 ± 2 points | 45.6–46.9 | **fails** |
+| line fill | −0.20 … −0.16 | −0.054 … −0.108 | **fails** |
+| H2 boundary | 2.00 ± 0.02 | 1.990–2.027 | fails on one seed |
+| types | 4,911 ± 3 % | 4,804–4,838 | passes |
+
+**Verdict: none.** The brief's own rule applies: with the five-way match impossible, no
+verdict is available, and the comparison is partial. The gate that cannot be reached is
+line fill, exactly as rounds 3 and 4 predicted, and the sandhi gap fails with it because
+the lift multiplier that produces the boundary structure also overshoots the `qo-`/`o-`
+gap.
+
+The trend, reported as a trend and not as a result: the real text carries **+0.026 bits**
+more apparent topic structure than the matched generator (0.248 against 0.222), which is
+half the +0.05 threshold, inside the generator's own seed spread (sd 0.051, 2 sd = 0.10),
+and therefore consistent with both the content reading and the mechanism reading. It is
+also the direction the content hypothesis predicts, so it is worth a cleaner test, but it
+is not evidence.
+
+Two calibration notes for whoever picks this up:
+
+- Both earlier labs published `ExMI = +0.374` bits. This run's real value is 0.248 on the
+  87-page Currier B prose set, so the published figure is not reproduced by this
+  definition (page filter and normalisation differ). Any comparison against +0.374 has to
+  be redone with one function, which is why the brief asked for the function to live in
+  the lane: it now does.
+- The shuffled-page null is a weak probe: it destroys topic *and* the within-page repeat
+  structure at once. The N1 page-oracle null from EXP-44 (AUC 1.000) already showed that
+  i.i.d. resampling destroys far more than topic, so a null that preserves the repeat
+  structure and destroys only the page association would give a sharper test. That null
+  does not exist yet.
+
+**Statement for the synthesis:** the branch cannot answer the content question with this
+generator, because the generator family cannot be brought inside the line-fill gate; a
+matched comparison needs a generator whose line-fill and mean-length are decoupled, which
+section 14 identifies as outside this family.
+
+Not run in this round: the brief's secondary check (train a section classifier on the
+synthetic corpus, test it on the real one, and the reverse). It is the right second route
+and it does not depend on the line-fill gate; it needs about one run of its own.
