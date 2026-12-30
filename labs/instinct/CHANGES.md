@@ -165,3 +165,120 @@ Nothing here is a decipherment.
    0.519) and `data/e05_controls.json` (0.484, 0.395, 0.890, 1.130).
 4. **The wave 18 lane is `labs/instinct/wave18/rulegen/`.** The citation form used here,
    `wave18/rulegen §3-§4`, follows the document's own convention.
+
+---
+
+## 5. Waves 19 and 20: the residual, the phrase stock, the transcription and the quire item
+
+Base: branch `Instinct`, head `6cc8432f8cbdbe9619ad1a4693f52cac0639bac1`. The document was headed
+"after wave 18" and is now headed "after wave 20". Every entry below names the sentence by its
+old section and its content, the wave that forced the change, and what the document says now.
+Sentences are identified, not quoted verbatim, so nothing here can drift out of sync with the
+source text.
+
+Nothing here is a decipherment.
+
+---
+
+### 5.1 Structural changes
+
+| change | forced by |
+|---|---|
+| Title "after wave 18" becomes "after wave 20", and the second paragraph now says the document was updated after waves 19 and 20, which closed the section-fitted residual, the character-level transcription question, the quire-scale word-length item and the length-position ratio. | waves 19, 20 |
+| Four sections added: §1.14 (the residual is the novel-form share, and the breadth is the corpus's), §1.15 (the character level is not a transcription measurement), §1.16 (the phrase stock is the frequency head recombined), §1.17 (quires differ in mean word length; the length-position ratio is a cost of the prefix). | waves 19, 20 |
+| §1.11 gains a closing paragraph, the 28-corpus null on the residual, because §1.11 is where the type ratio and its attribution live. | wave 19 |
+| §1.12's character-level paragraph gains a scope correction; §1.13's closing paragraph now says the word-length item closed as a bound. | waves 19, 20 |
+| §2 gains four rows: the residual as over-production, the transcription explanation, the stock as information beyond the frequency head, and the length-position drop as the table's cost. | waves 19, 20 |
+| §3.1's boundary-table row gains the prefix cost; §3.2's phrase-stock row is rewritten, its distributional-residue row is rescoped and its "B's character breadth" row becomes "the manuscript's character breadth"; §3.3 item 4 is rescoped. | waves 19, 20 |
+| §4 loses three items (the 1.06 to 1.20 residual, the quire-level word-length hint, the length-position ratio), gains five, and items 4.5 to 4.12 renumber to 4.6 to 4.13. The preamble now says what each wave closed. | waves 19, 20 |
+| §5 gains a third table, §5.3, with sixteen rows; the section preamble now names three tables instead of two. | waves 19, 20 |
+| §6: fifteen disagreements become nineteen. 6.13 and 6.14 gain closing paragraphs, and 6.16 to 6.19 are new. | waves 19, 20 |
+| §8: seven items become eight. Items 1 to 5 are replaced, Currier A and the non-EVA witness are kept as 6 and 7 with the EVA item narrowed, and the language-test warning is kept as 8. | waves 19, 20 |
+| Appendix A gains two rows (waves 19 and 20). Appendix B gains three statistics: novel-form share, next-glyph breadth, absorbed share. | waves 19, 20 |
+| §0, §7 and the appendices' existing rows are untouched. | none |
+
+---
+
+### 5.2 Sentences removed, corrected, narrowed or reattributed
+
+| old section | the sentence, identified | forced by | what it says now |
+|---|---|---|---|
+| §1.8 | "82% of it sits on pairs of the 70 words wave 13 already carries as its phrase stock ... The stock is where the signal is located, not what it means" | wave 19 lane B, §8 and §10 | 82% sits on pairs of the corpus's 70 most frequent words, at 88% of the attested mass; the stock's words are 56 of the top 70 and the two slices differ by 0.002 bits at the iid rung and 0.032 at the line rung; the concentration on the head is real (0.32 to 0.60 of the bits in real corpora) and the attribution to the stock adds nothing. Source: `wave19/phrasestock §8`; `data/e07_decomp.json`. |
+| §1.11 | the closing paragraph, which ended at the section-fitted band B 1.11, S 1.14, H 1.06, T 1.20 | wave 19 lane A, §3 and §4 | Extended: the same protocol on 28 real corpora gives 1.24 to 3.13 (mean 1.75), the manuscript's sections 1.05 to 1.26, no real corpus at or below B, S or H, and the manuscript's ratio the smallest of 29 objects; at a matched held-out inventory the real range is 1.82 to 2.82 against B's 1.11 and H's 1.05. Source: `wave19/residual §3-§4`; `data/e03_real.json`, `tables/t04_matched.csv`. |
+| §1.12 | "B's next-glyph breadth ... outside at both orders ... neither alone identifies a cause" | wave 19 lane A, §5 and §9 | Every number kept, plus the scope correction: all five sections are outside every real corpus, C is the extreme at 1.53 and B only third, so the sentence is about the manuscript's character grammar and not about section B. |
+| §1.13 | "It does not survive the quire null ... so it is a hint about quire-level register and not a result" | wave 20 lane B, §5 and §9 | The quire null's numbers stand; the item closed as a bound: quires differ in level (0.397 of the page variance against 0.099 expected, F 6.01) and no page-scale serial process in mean word length is demonstrated, with one above about 0.16 excluded. |
+| new §1.14 | no section | wave 19 lane A, §5 to §8 | The residual is the novel-form share, 0.17 to 0.33 against 0.42 to 0.77, predicted by the generated type count at R² 0.825; the breadth belongs to the corpus (C 1.527, B 1.608, T 1.818, S 1.839, H 1.878 against a real 2.332 to 2.778); the two move in opposite directions across real texts at R² 0.645, slope −3.30, Spearman −0.87; the alphabet control moves neither; eight streams fitted at B's budgets give 0.841 to 0.855 types per token inside the real range and 1.835 to 1.867 bits of breadth outside it. Source: `wave19/residual §5-§8`; `data/e01_sections.json`, `data/e03_real.json`, `data/e04_alphabet.json`. |
+| new §1.15 | no section | wave 20 lane A, §2 to §6 | The merge is a matched operation: EVA's six rules absorb 9.42% of B's symbol positions and the mass-matched count over the 28 corpora is 3 to 7 (mean 5.1); merging raises the manuscript's breadth 1.608 to 1.699 on B and the real corpora's by 0.041 to 0.121 (mean 0.088); the gap is 0.931 bits before and 0.935 after; the slope is 0.80 bits per unit of absorbed share across the 28 and 0.96 in the manuscript; no merge count reaches the manuscript's pair, and the mirror sweep needs twelve to sixteen merges absorbing 39 to 44%. Plus the two corrections: the branch measures EVA letters (B's inventory 21 letters, 27 glyphs after the six rules, mean word length 5.00 to 4.53) and its map has no `ct` (0.006 bits); and the estimator's own control, breadth climbing 0.146 to 0.331 bits per decade in every real corpus and flat in B at 0.015. Source: `wave20/transcription §2-§6`; `data/e01_degree.json`, `data/e07_estimator.json`. |
+| new §1.16 | no section | wave 19 lane B, §2 to §9 | The 70 words are 56 of the corpus's top 70, cover 40.7% of tokens, median rank 35.5, 34 stem families; glyph profile the top 70's to within 0.01; 86.7% interior and the most depleted of 26 at line starts; not a closed class, right-neighbour entropy 0.043 bits below its frequency prediction inside a real −0.075 to +0.162; identical on both transcriptions. Control: six of nine measures inside the real range, three outside (median component rank 35.5 against 155 to 673.5, size 110 types from 70 words against 107 to 1,790 from 182 to 1,010, third-word fixity 0.382 against 0.484 to 0.746). Frequency alone gives 7 to 18 repeated types from 15 to 28 words and at most 1 of the 110; I(w1;w3\|w2) reads 0.0045 bits against a real 0.0071 to 0.399 and an i.i.d. floor of 0.0003. Source: `wave19/phrasestock §2-§9`; `data/e01_anatomy.json`, `data/e02_control.json`, `data/e05_it2a.json`. |
+| new §1.17 | no section | wave 20 lane B, §2 to §7 | Quires differ in mean word length: 0.397 of the page variance between quires (0.381 on IT2a) against 0.099 expected, F 6.01 and 5.63, and 0.266 and 0.173 of the within-section variance still between quires. The within-quire positive is quire M alone, which is all of section B; the wider sixteen-quire design gives 0.488 and 0.426 pooled and 0.020 and 0.046 on its labelled pages; power needs 0.35 and 0.26 for 80%, and the bound is 0.16. The length-position ratio is 1.664 on ZL3b and 1.524 on IT2a; the six form-table arms run 1.202 to 1.251 with F2 at 1.234; the prefix costs 0.39 and 0.47 where substitution at the same MI costs 0.05 and 0.05; the oracle collapses to 1.056. Source: `wave20/wordlength §2-§7`; `data/e01_instrument.json`, `data/e02_wider.json`, `data/e03_within.json`, `data/e04_ratio.json`. |
+| §2 | no row for the residual, the transcription, the stock's content or the length-position cost | waves 19, 20 | Four rows added, each with the measurement that kills the hypothesis. |
+| §3.1 | the boundary-table row's predictions column, which ended at the two- and three-glyph context result | wave 20 lane B, §7 | Extended: the length-position ratio the prefixed arms pay, 1.213 against the corpus's 1.664, is the prefix's cost and not the table's, since substitution at the same in-line MI of 0.21 reads 1.553. |
+| §3.2 | row "The phrase stock's content ... any process starting from frequencies. The stock is second-order information and must be carried" | wave 19 lane B, §10 | Rewritten: the content is the frequency head recombined, with the second-order excess the lowest of 26; what is unexplained is the stock's smallness and head-boundedness (110 types from 70 words against 107 to 1,790 from 182 to 1,010; fixity 0.382 against 0.484 to 0.746). |
+| §3.2 | row "The distributional residue ... 82% of it on the phrase stock's 70 words" | wave 19 lane B, §8 | Rescoped: 82% on pairs of the corpus's 70 most frequent words, which are 56 of the stock's 70, citing `wave19/phrasestock §8` and `data/e07_decomp.json`. |
+| §3.2 | row "B's character breadth" | waves 19, 20 | Becomes "The manuscript's character breadth": 1.53 to 1.88 at order four across the five sections and 0.82 to 0.88 at order one, outside every real corpus and not section B's, since C is the extreme at 1.53; and not the transcription, since the merge is matched at +0.09 bits on both sides. |
+| §3.3 | item 4, "B's register or B's grammar ... the character measure says B is outside every real text" | wave 19 lane A, §5 | Rescoped: the character measure is not B's at all, since every section is outside every real corpus, so it is a fact about the manuscript's character grammar and does not say why either. |
+| §4 | items 4.1, 4.2 and 4.4: the 1.06 to 1.20 residual, the quire-level word-length hint, the length-position ratio | waves 19, 20 | Removed as closed. §4.1 is now a generator that holds both the ratio and the onset condition, §4.2 what produces a saturated form space, §4.3 the stock's size and head-boundedness, §4.4 the breadth estimator's behaviour with sample size, §4.5 B's head concentration across the five sections. |
+| §4 | item 4.3, the phrase stock's content, with the 240-against-35.5 chain ratio and "the stock is information a process must hold" | wave 19 lane B, §9 and §10 | Narrowed and renumbered to §4.3: the content question is answered as the frequency head recombined; what is left open is the stock's size and head-boundedness. The chain ratio is withdrawn as a headline because an i.i.d. text reads 17 to 33 on it. |
+| §4 | items 4.5 to 4.12 | waves 19, 20 | Renumbered 4.6 to 4.13, unchanged in content. The preamble says what each wave closed and that everything from 4.6 down is carried, not restated. |
+| §5.3 | no table | waves 19, 20 | Sixteen rows, one per correction, in the §5.2 format. |
+| §6 | "Fifteen disagreements are on the record" | waves 19, 20 | Nineteen. |
+| §6.13 | the type-count disagreement, which ended with waves 15 and 16 | wave 19 lane A, §3 and §9 | Extended: the one part still standing, the residual as the character model's over-production, is closed by the 28-corpus null, and the inventory item is closed on both halves with the novel-form share in its place. |
+| §6.14 | B's attribution, which ended with wave 16's fit | wave 19 lane A, §9 | Extended: wave 19 re-read the pooled number rather than withdrawing it, since the pooled arm on 25 real corpora gives 1.20 to 3.10 and five are at or below B's 1.52. |
+| §6.16 | no entry | waves 19, 20 | The character level: wave 17's numbers stand, its subject was wrong, and the transcription is not the explanation. Lesson: a scope is a claim and needs the same measurement as the number. |
+| §6.17 | no entry | wave 19 | The phrase stock: wave 13's "information a process must hold" and wave 17's 82 per cent both withdrawn, wave 19 stands. Lesson: a statistic a sparse count inflates can look like structure for a whole wave, and the fix is a null that keeps the conditionals. |
+| §6.18 | no entry | wave 20 | The length-position ratio: 1.2344 is F2's and 1.20 is S4's, and the drop is the prefix's. Lesson: quoting a family's floor as the family understates the headline arm, and a cost that survives as a number can still be wrong as an attribution. |
+| §6.19 | no entry | wave 20 | The quire null: it was buying a real level fact, the design could not have seen a 0.2 process, and the item closes as a bound of 0.16. Lesson: a null that fails to reject is not evidence for the alternative, and power belongs beside the null. |
+| §8 items 1 and 2 | "Explain the 1.06 to 1.20 residual of the section-fitted model"; "Test the page's mean word length at the quire scale" | waves 19, 20 | Replaced by the saturated form space (§4.2) and the generator that holds both the ratio and the onset condition (§4.1). |
+| §8 item 3 | "Attack the phrase stock's content ... any account has to produce the material, not the count" | wave 19 | Replaced: attack the stock's size and head-boundedness, since the content question is answered. |
+| §8 item 4 | "Recover the length-position ratio under the form table ... no arm has both" | wave 20 | Replaced by the breadth estimator's sample-size sweep (§4.4). The ratio item's replacement lives in §4.1. |
+| §8 | no item for B's head concentration; items 5 to 7 kept | waves 17, 20 | One item added (§4.5), Currier A and the non-EVA witness kept as items 6 and 7, the language-test warning kept as item 8. The EVA item now says it is narrower than it was, because the character level has been tested against the merge. |
+| Appendix A | rows to wave 17 | waves 19, 20 | Two rows added, one per wave. |
+| Appendix B | the statistics to lift | waves 19, 20 | Three added: novel-form share, next-glyph breadth, absorbed share. |
+
+---
+
+### 5.3 Notes for whoever pushes this
+
+1. **"Narrowed" against "withdrawn", in three places.** The brief calls wave 19 lane A's move on
+   wave 17's character sentence a narrowing from section B to the whole corpus; the lane's own
+   word is that the sentence is withdrawn *as scoped to B* and that every number in it stands.
+   The document says the same thing in its own voice: the numbers are wave 17's, the subject is
+   the corpus's, and §5.3 records it as a scope withdrawal. Wave 19 lane B likewise says
+   "narrowed" of wave 13's "information a process must hold", and §5.3 follows the lane, because
+   the count sentence is still true of every corpus and only false as a discriminator. Where a
+   lane withdrew outright (the residual as over-production, the 1.20 as the family's value) the
+   document withdraws outright.
+2. **The 1.2344 against 1.20 is settled in favour of the data file.** Wave 14's prose quoted the
+   family's floor as if it were every arm; F2's own value is 1.2344 and the six arms run 1.202 to
+   1.251. The document's §1.17, §3.1 and §5.3 all give the range and F2, and §6.18 carries the
+   lesson. Wave 14's JSON was not edited, because it records what wave 14 measured.
+3. **Two medians, not a disagreement.** Wave 13 quotes the stock's median component rank as 9 and
+   wave 19 quotes 35.5. They are different denominators and wave 19 says so: 9 is
+   occurrence-weighted over the 330 component slots, where 54.8% of slots are top-10 words, and
+   35.5 is over the 70 distinct words, because fourteen of them sit at ranks 71 to 313. The
+   document gives both in §1.16 and §3.2 rather than choosing, and the open item in §4.3 quotes
+   the distinct-word median because that is the one the 28-corpus control compares.
+
+4. **One number the branch had not been quoting.** The corpus's own length-position ratio is
+   1.524 on IT2a against 1.664 on ZL3b, a third of the gap the item was about. It is in
+   `wave14/boundary/data/e06_it2a.json` and no lane's prose had mentioned it; §1.17 and §5.3 now
+   give both.
+5. **§0.4 is one null short and was left alone.** Wave 19's second-order statistic uses a null
+   that permutes the outer words inside each middle word's own group, which is a sixth
+   construction and not one of the five §0.4 lists. §0 was outside the blocks this wave was asked
+   to change, so it still says five; the next wave should add the sixth rather than let the count
+   drift.
+6. **Every number is quoted from a wave 19 or wave 20 lane README or its data file**, not derived
+   here. Spot-checked against the files: the 28-corpus ratio range and mean (`1.23731` to
+   `3.13263`, mean 1.75062) and the novel-share range (`0.41664` to `0.76957`) in
+   `wave19/residual/data/e03_real.json`; section B's held-out breadth `1.60849` at alphabet 21 and
+   mean word length `4.99664` in `wave19/residual/data/e01_sections.json` and
+   `wave20/transcription/data/e01_degree.json`; the six arms' ratios in
+   `wave20/wordlength/data/e04_ratio.json`; and B's 0.397 quire variance share in
+   `wave20/wordlength/data/e01_instrument.json`.
+7. **Length.** The document is about 20,150 words against 15,086. The growth is four waves of results
+   and a sixteen-row ledger. Cutting §5.1 (the pre-wave-14 ledger, 1,405 words, which duplicates
+   the waves' own READMEs) takes it to about 18,700; cutting §5.1 and §6.1 to 6.10 (1,183 words, kept
+   only because the branch keeps its correction trail) takes it to about 17,500; adding Appendix A
+   (283 words) to that takes it to about 17,200. None of those should be removed from the branch, only
+   from this file.
