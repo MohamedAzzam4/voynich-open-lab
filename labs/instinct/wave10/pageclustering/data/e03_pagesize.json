@@ -1,0 +1,118 @@
+{
+ "ZL": {
+  "pages": 82,
+  "tokens": 23143,
+  "size_mean": 282.2317073170732,
+  "size_sd": 166.69016862301027,
+  "size_cv": 0.59061460601853,
+  "size_min": 49,
+  "size_max": 624,
+  "lines_mean": 30.085365853658537,
+  "lines_sd": 16.49332167093827,
+  "last_line_mean": 5.890243902439025,
+  "all_line_mean": 9.381029590595865,
+  "last_over_own_median": 0.6089677134272063,
+  "last_over_own_median_med": 0.5634920634920635,
+  "control_over_own_median": 0.9547674809605641,
+  "control_over_own_median_med": 1.0,
+  "p_next_gallows_after_short": 0.518348623853211,
+  "n_short": 218,
+  "p_next_gallows_after_long": 0.18827872634979234,
+  "n_long": 2167,
+  "sections": {
+   "B": {
+    "pages": 19,
+    "tokens": 6259,
+    "mean_tokens": 329.42105263157896,
+    "mean_last_line": 5.052631578947368,
+    "mean_lines": 39.21052631578947
+   },
+   "C": {
+    "pages": 3,
+    "tokens": 438,
+    "mean_tokens": 146,
+    "mean_last_line": 4.333333333333333,
+    "mean_lines": 21
+   },
+   "H": {
+    "pages": 32,
+    "tokens": 3476,
+    "mean_tokens": 108.625,
+    "mean_last_line": 5.5,
+    "mean_lines": 11.78125
+   },
+   "S": {
+    "pages": 23,
+    "tokens": 10889,
+    "mean_tokens": 473.4347826086956,
+    "mean_last_line": 7.304347826086956,
+    "mean_lines": 47.130434782608695
+   },
+   "T": {
+    "pages": 5,
+    "tokens": 2081,
+    "mean_tokens": 416.2,
+    "mean_last_line": 6,
+    "mean_lines": 39.6
+   }
+  }
+ },
+ "IT": {
+  "pages": 82,
+  "tokens": 22822,
+  "size_mean": 278.3170731707317,
+  "size_sd": 163.5556218333788,
+  "size_cv": 0.5876593195310255,
+  "size_min": 48,
+  "size_max": 615,
+  "lines_mean": 30.073170731707318,
+  "lines_sd": 16.4810257440315,
+  "last_line_mean": 5.804878048780488,
+  "all_line_mean": 9.254663422546635,
+  "last_over_own_median": 0.6042896522206346,
+  "last_over_own_median_med": 0.5555555555555556,
+  "control_over_own_median": 0.9477747085530442,
+  "control_over_own_median_med": 1.0,
+  "p_next_gallows_after_short": 0.5398230088495575,
+  "n_short": 226,
+  "p_next_gallows_after_long": 0.18535681186283595,
+  "n_long": 2158,
+  "sections": {
+   "B": {
+    "pages": 19,
+    "tokens": 6230,
+    "mean_tokens": 327.89473684210526,
+    "mean_last_line": 5,
+    "mean_lines": 39.21052631578947
+   },
+   "C": {
+    "pages": 3,
+    "tokens": 434,
+    "mean_tokens": 144.66666666666666,
+    "mean_last_line": 4.333333333333333,
+    "mean_lines": 21
+   },
+   "H": {
+    "pages": 32,
+    "tokens": 3440,
+    "mean_tokens": 107.5,
+    "mean_last_line": 5.5,
+    "mean_lines": 11.78125
+   },
+   "S": {
+    "pages": 23,
+    "tokens": 10681,
+    "mean_tokens": 464.39130434782606,
+    "mean_last_line": 7.086956521739131,
+    "mean_lines": 47.08695652173913
+   },
+   "T": {
+    "pages": 5,
+    "tokens": 2037,
+    "mean_tokens": 407.4,
+    "mean_last_line": 5.8,
+    "mean_lines": 39.6
+   }
+  }
+ }
+}

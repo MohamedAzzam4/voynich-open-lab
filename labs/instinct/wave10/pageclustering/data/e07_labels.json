@@ -1,0 +1,13 @@
+{
+ "label_tokens": 1199,
+ "label_types": 863,
+ "label_pages": 57,
+ "pages_per_label_type": 1.2966396292004636,
+ "pages_per_label_type_control": 1.3519351100811123,
+ "control_sd": 0.006350433683553805,
+ "single_page_label_share": 0.8516801853997682,
+ "label_tokens_in_prose": 0.5412844036697247,
+ "jar_loci": 40,
+ "jar_tokens": 40,
+ "jar_in_prose": 0.075
+}

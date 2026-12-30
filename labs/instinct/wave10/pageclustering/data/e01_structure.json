@@ -1,0 +1,445 @@
+{
+ "corpora": [
+  {
+   "tag": "voynich",
+   "tokens": 23143,
+   "types": 4823,
+   "page_excess": 0.2228340537101947,
+   "page_mi": 2.6276315474289276,
+   "page_null": 2.404797493718733,
+   "section_excess": 0.12756302167905653,
+   "section_mi": 0.6725098405009817,
+   "section_null": 0.5449468188219252
+  },
+  {
+   "tag": "it2a",
+   "tokens": 22822,
+   "types": 4820,
+   "page_excess": 0.22278713944288198,
+   "page_mi": 2.675101985497906,
+   "page_null": 2.452314846055024,
+   "section_excess": 0.12884137996526368,
+   "section_mi": 0.6814377611258889,
+   "section_null": 0.5525963811606253
+  },
+  {
+   "tag": "latin_caesar",
+   "tokens": 23143,
+   "types": 6713,
+   "page_excess": 0.09404826824932622,
+   "page_mi": 3.3639202020454766,
+   "page_null": 3.2698719337961504,
+   "section_excess": 0.08910794938030298,
+   "section_mi": 0.8666550171904754,
+   "section_null": 0.7775470678101725
+  },
+  {
+   "tag": "latin_conf",
+   "tokens": 23143,
+   "types": 5443,
+   "page_excess": 0.3048253428793899,
+   "page_mi": 2.989527832599211,
+   "page_null": 2.6847024897198213,
+   "section_excess": 0.21709295509854476,
+   "section_mi": 0.837348508440878,
+   "section_null": 0.6202555533423333
+  },
+  {
+   "tag": "italian",
+   "tokens": 23143,
+   "types": 4576,
+   "page_excess": 0.13481932075348624,
+   "page_mi": 2.549774910454058,
+   "page_null": 2.414955589700572,
+   "section_excess": 0.10486809618840687,
+   "section_mi": 0.6365431229867781,
+   "section_null": 0.5316750267983712
+  },
+  {
+   "tag": "german_effi",
+   "tokens": 23143,
+   "types": 4400,
+   "page_excess": 0.12858319331663148,
+   "page_mi": 2.39227195875939,
+   "page_null": 2.2636887654427587,
+   "section_excess": 0.06353177955642209,
+   "section_mi": 0.5686342022002581,
+   "section_null": 0.505102422643836
+  },
+  {
+   "tag": "german_prozess",
+   "tokens": 23143,
+   "types": 4053,
+   "page_excess": 0.175488953721473,
+   "page_mi": 2.3678624473272096,
+   "page_null": 2.1923734936057366,
+   "section_excess": 0.13431348897148299,
+   "section_mi": 0.6073780581850069,
+   "section_null": 0.4730645692135239
+  },
+  {
+   "tag": "spanish",
+   "tokens": 23143,
+   "types": 4568,
+   "page_excess": 0.1410588945233826,
+   "page_mi": 2.398913234754884,
+   "page_null": 2.2578543402315012,
+   "section_excess": 0.10494430491373052,
+   "section_mi": 0.6267666227432073,
+   "section_null": 0.5218223178294767
+  },
+  {
+   "tag": "english_pp",
+   "tokens": 23143,
+   "types": 3059,
+   "page_excess": 0.1348909418661841,
+   "page_mi": 2.052251043177766,
+   "page_null": 1.9173601013115817,
+   "section_excess": 0.08343512035135403,
+   "section_mi": 0.45366708924586874,
+   "section_null": 0.3702319688945147
+  },
+  {
+   "tag": "arabic",
+   "tokens": 23143,
+   "types": 6778,
+   "page_excess": 0.18459151858680922,
+   "page_mi": 3.3265502527587825,
+   "page_null": 3.1419587341719732,
+   "section_excess": 0.12064769646648899,
+   "section_mi": 0.8940555129195019,
+   "section_null": 0.7734078164530129
+  },
+  {
+   "tag": "hebrew",
+   "tokens": 23143,
+   "types": 5934,
+   "page_excess": 0.4154097591695902,
+   "page_mi": 3.348613526668961,
+   "page_null": 2.933203767499371,
+   "section_excess": 0.28225031953703206,
+   "section_mi": 0.9664893129363769,
+   "section_null": 0.6842389933993448
+  },
+  {
+   "tag": "english_herbal",
+   "tokens": 23143,
+   "types": 2779,
+   "page_excess": 0.20261394879876948,
+   "page_mi": 2.07366518502074,
+   "page_null": 1.8710512362219707,
+   "section_excess": 0.19544442181727273,
+   "section_mi": 0.5356266889542285,
+   "section_null": 0.34018226713695576
+  },
+  {
+   "tag": "english_index",
+   "tokens": 23143,
+   "types": 5297,
+   "page_excess": 0.15280251185961857,
+   "page_mi": 2.6866537150887084,
+   "page_null": 2.53385120322909,
+   "section_excess": 0.07844852291101578,
+   "section_mi": 0.6918785482505311,
+   "section_null": 0.6134300253395153
+  },
+  {
+   "tag": "english_law",
+   "tokens": 23143,
+   "types": 3631,
+   "page_excess": 0.18301015735255977,
+   "page_mi": 2.2564270893655625,
+   "page_null": 2.0734169320130027,
+   "section_excess": 0.12331115341912369,
+   "section_mi": 0.5556666927738373,
+   "section_null": 0.4323555393547136
+  },
+  {
+   "tag": "english_med",
+   "tokens": 23143,
+   "types": 2785,
+   "page_excess": 0.127947969686121,
+   "page_mi": 2.0198319509912777,
+   "page_null": 1.8918839813051567,
+   "section_excess": 0.08893409139061575,
+   "section_mi": 0.4313113206577255,
+   "section_null": 0.34237722926710973
+  },
+  {
+   "tag": "english_recipes",
+   "tokens": 23143,
+   "types": 1804,
+   "page_excess": 0.40683776938621086,
+   "page_mi": 1.9634827594405067,
+   "page_null": 1.5566449900542958,
+   "section_excess": 0.24796114547265388,
+   "section_mi": 0.4754672485842684,
+   "section_null": 0.22750610311161454
+  },
+  {
+   "tag": "english_recipes2",
+   "tokens": 23143,
+   "types": 3453,
+   "page_excess": 0.19335011054880624,
+   "page_mi": 2.2550057317271133,
+   "page_null": 2.061655621178307,
+   "section_excess": 0.1939275062807298,
+   "section_mi": 0.6058623454050437,
+   "section_null": 0.4119348391243139
+  },
+  {
+   "tag": "english_tech",
+   "tokens": 23143,
+   "types": 2413,
+   "page_excess": 0.26939015166798064,
+   "page_mi": 1.9682109239772823,
+   "page_null": 1.6988207723093016,
+   "section_excess": 0.18057618829762806,
+   "section_mi": 0.4789148767809947,
+   "section_null": 0.29833868848336664
+  },
+  {
+   "tag": "german_pharm",
+   "tokens": 23143,
+   "types": 6277,
+   "page_excess": 0.29885857697447094,
+   "page_mi": 3.2899716319810715,
+   "page_null": 2.9911130550066005,
+   "section_excess": 0.2161359545299828,
+   "section_mi": 0.9408901250534822,
+   "section_null": 0.7247541705234994
+  },
+  {
+   "tag": "german_recipes",
+   "tokens": 23143,
+   "types": 3056,
+   "page_excess": 0.19717616791335657,
+   "page_mi": 2.111591111248147,
+   "page_null": 1.9144149433347903,
+   "section_excess": 0.15433864460052266,
+   "section_mi": 0.5182627434853234,
+   "section_null": 0.36392409888480076
+  },
+  {
+   "tag": "italian_recipes",
+   "tokens": 23143,
+   "types": 3602,
+   "page_excess": 0.1285912259946298,
+   "page_mi": 2.2939234041348264,
+   "page_null": 2.1653321781401966,
+   "section_excess": 0.10888751505277688,
+   "section_mi": 0.5377266570082727,
+   "section_null": 0.42883914195549583
+  },
+  {
+   "tag": "latin_agri",
+   "tokens": 23143,
+   "types": 8330,
+   "page_excess": 0.09074791888045741,
+   "page_mi": 3.6773179847699824,
+   "page_null": 3.586570065889525,
+   "section_excess": 0.13041168891649757,
+   "section_mi": 1.0706615934195256,
+   "section_null": 0.940249904503028
+  },
+  {
+   "tag": "latin_arch",
+   "tokens": 23143,
+   "types": 6960,
+   "page_excess": 0.21922212848673794,
+   "page_mi": 3.394587432796489,
+   "page_null": 3.175365304309751,
+   "section_excess": 0.19441467978359084,
+   "section_mi": 0.9885082144495047,
+   "section_null": 0.7940935346659138
+  },
+  {
+   "tag": "latin_law",
+   "tokens": 23143,
+   "types": 4318,
+   "page_excess": 0.4362287277371726,
+   "page_mi": 2.9695438312682048,
+   "page_null": 2.533315103531032,
+   "section_excess": 0.2449080611492529,
+   "section_mi": 0.7625761733961492,
+   "section_null": 0.5176681122468964
+  },
+  {
+   "tag": "latin_nat",
+   "tokens": 23143,
+   "types": 9657,
+   "page_excess": 0.1337685161088098,
+   "page_mi": 4.026514262478368,
+   "page_null": 3.892745746369558,
+   "section_excess": 0.16390310733357527,
+   "section_mi": 1.2298997271214924,
+   "section_null": 1.0659966197879172
+  },
+  {
+   "tag": "latin_recipes",
+   "tokens": 5864,
+   "types": 1493,
+   "page_excess": 0.09972664268505982,
+   "page_mi": 3.192664870524242,
+   "page_null": 3.0929382278391824,
+   "section_excess": 0.21979205080920616,
+   "section_mi": 0.9126492608464651,
+   "section_null": 0.692857210037259
+  }
+ ],
+ "manuscript": {
+  "ZL": {
+   "tag": "ZL",
+   "tokens": 23143,
+   "types": 4823,
+   "pages": 82,
+   "sections": [
+    "B",
+    "C",
+    "H",
+    "S",
+    "T"
+   ],
+   "real_page": {
+    "mi": 2.508643000052009,
+    "null": 2.266320600179716,
+    "excess": 0.24232239987229276,
+    "null_sd": 0.003470438882056712,
+    "z": 69.82471327334929
+   },
+   "real_section": {
+    "mi": 0.5976299585690085,
+    "null": 0.4399427623295356,
+    "excess": 0.15768719623947286,
+    "null_sd": 0.00449318483105164,
+    "z": 35.09474953038285
+   },
+   "real_joint": {
+    "mi": 2.508643000052009,
+    "null": 2.266320600179716,
+    "excess": 0.24232239987229276,
+    "null_sd": 0.003470438882056712,
+    "z": 69.82471327334929
+   },
+   "page_within_section": 0.0846352036328199,
+   "section_share_of_total": 0.6507330577882036,
+   "arith82": {
+    "mi": 2.6276315474289276,
+    "null": 2.404797493718733,
+    "excess": 0.2228340537101947,
+    "null_sd": 0.0032248181502365263,
+    "z": 69.09972697029468
+   },
+   "arith5": {
+    "mi": 0.6725098405009817,
+    "null": 0.5449468188219252,
+    "excess": 0.12756302167905653,
+    "null_sd": 0.0022362757722550596,
+    "z": 57.042616685160446
+   },
+   "clustering_real_pages": {
+    "blocks": 82,
+    "expected": 0.016354712216698056,
+    "doubletons": 526,
+    "same": 22,
+    "same_share": 0.04182509505703422,
+    "ratio": 2.5573727316541266
+   },
+   "clustering_arith82": {
+    "blocks": 82,
+    "expected": 0.01215246469933399,
+    "doubletons": 526,
+    "same": 17,
+    "same_share": 0.03231939163498099,
+    "ratio": 2.6594927395059402
+   }
+  },
+  "IT": {
+   "tag": "IT",
+   "tokens": 22822,
+   "types": 4820,
+   "pages": 82,
+   "sections": [
+    "B",
+    "C",
+    "H",
+    "S",
+    "T"
+   ],
+   "real_page": {
+    "mi": 2.560100694367377,
+    "null": 2.3117263288311314,
+    "excess": 0.2483743655362458,
+    "null_sd": 0.001998659603895419,
+    "z": 124.27046859413191
+   },
+   "real_section": {
+    "mi": 0.6106865822339558,
+    "null": 0.45062467931811784,
+    "excess": 0.16006190291583794,
+    "null_sd": 0.003663580966885917,
+    "z": 43.69001377684639
+   },
+   "real_joint": {
+    "mi": 2.560100694367377,
+    "null": 2.3117263288311314,
+    "excess": 0.2483743655362458,
+    "null_sd": 0.001998659603895419,
+    "z": 124.27046859413191
+   },
+   "page_within_section": 0.08831246262040787,
+   "section_share_of_total": 0.6444380947698073,
+   "arith82": {
+    "mi": 2.675101985497906,
+    "null": 2.452314846055024,
+    "excess": 0.22278713944288198,
+    "null_sd": 0.0019900182429042333,
+    "z": 111.95231010432666
+   },
+   "arith5": {
+    "mi": 0.6814377611258889,
+    "null": 0.5525963811606253,
+    "excess": 0.12884137996526368,
+    "null_sd": 0.0030618179531758396,
+    "z": 42.08002629014056
+   },
+   "clustering_real_pages": {
+    "blocks": 82,
+    "expected": 0.01631216531414596,
+    "doubletons": 563,
+    "same": 27,
+    "same_share": 0.047957371225577264,
+    "ratio": 2.939975797326458
+   },
+   "clustering_arith82": {
+    "blocks": 82,
+    "expected": 0.012151871136068278,
+    "doubletons": 563,
+    "same": 22,
+    "same_share": 0.03907637655417407,
+    "ratio": 3.2156674570215347
+   }
+  }
+ },
+ "real_page_range": [
+  0.09074791888045741,
+  0.4362287277371726
+ ],
+ "real_page_median": 0.17924955553701638,
+ "real_section_range": [
+  0.06353177955642209,
+  0.28225031953703206
+ ],
+ "real_section_median": 0.14432606678600282,
+ "zl_page_rank": 19,
+ "of": 24,
+ "zl_section_rank": 11,
+ "it_page_rank": 19,
+ "it_section_rank": 11,
+ "real_clustering_range": [
+  4.8875928770140105,
+  24.014388019030413
+ ],
+ "real_clustering_median": 11.303319461989785,
+ "zl_clustering_rank": 1
+}
