@@ -1,0 +1,261 @@
+{
+ "corpus": "ZL",
+ "sections": {
+  "B": {
+   "breadth": {
+    "own": 1.60849
+   },
+   "own_held": {
+    "gen_sd": 10.0,
+    "gen_types": 944,
+    "real_tokens": 2936,
+    "real_types": 848,
+    "reps": [
+     {
+      "tokens": 2936,
+      "types": 954
+     },
+     {
+      "tokens": 2936,
+      "types": 934
+     }
+    ]
+   },
+   "own_in": {
+    "gen_sd": 25.0,
+    "gen_types": 1666,
+    "real_tokens": 6259,
+    "real_types": 1403,
+    "reps": [
+     {
+      "tokens": 6259,
+      "types": 1641
+     },
+     {
+      "tokens": 6259,
+      "types": 1691
+     }
+    ]
+   },
+   "ratios": {
+    "own_held": 1.11321,
+    "own_in": 1.18746,
+    "rest_held": 1.51769
+   },
+   "rest_held": {
+    "gen_sd": 10.0,
+    "gen_types": 1287,
+    "real_tokens": 2936,
+    "real_types": 848,
+    "reps": [
+     {
+      "tokens": 2936,
+      "types": 1297
+     },
+     {
+      "tokens": 2936,
+      "types": 1277
+     }
+    ]
+   },
+   "section": "B",
+   "section_tokens": 6259,
+   "section_types": 1403,
+   "test_pages": 353,
+   "test_tokens": 2936,
+   "train_tokens": 3323
+  },
+  "H": {
+   "breadth": {
+    "own": 1.87435
+   },
+   "own_held": {
+    "gen_sd": 6.5,
+    "gen_types": 836.5,
+    "real_tokens": 1753,
+    "real_types": 788,
+    "reps": [
+     {
+      "tokens": 1753,
+      "types": 830
+     },
+     {
+      "tokens": 1753,
+      "types": 843
+     }
+    ]
+   },
+   "own_in": {
+    "gen_sd": 4.0,
+    "gen_types": 1451,
+    "real_tokens": 3476,
+    "real_types": 1327,
+    "reps": [
+     {
+      "tokens": 3476,
+      "types": 1447
+     },
+     {
+      "tokens": 3476,
+      "types": 1455
+     }
+    ]
+   },
+   "ratios": {
+    "own_held": 1.06155,
+    "own_in": 1.09344,
+    "rest_held": 1.05901
+   },
+   "rest_held": {
+    "gen_sd": 7.5,
+    "gen_types": 834.5,
+    "real_tokens": 1753,
+    "real_types": 788,
+    "reps": [
+     {
+      "tokens": 1753,
+      "types": 827
+     },
+     {
+      "tokens": 1753,
+      "types": 842
+     }
+    ]
+   },
+   "section": "H",
+   "section_tokens": 3476,
+   "section_types": 1327,
+   "test_pages": 192,
+   "test_tokens": 1753,
+   "train_tokens": 1723
+  },
+  "S": {
+   "breadth": {
+    "own": 1.83851
+   },
+   "own_held": {
+    "gen_sd": 6.5,
+    "gen_types": 1998.5,
+    "real_tokens": 5090,
+    "real_types": 1750,
+    "reps": [
+     {
+      "tokens": 5090,
+      "types": 2005
+     },
+     {
+      "tokens": 5090,
+      "types": 1992
+     }
+    ]
+   },
+   "own_in": {
+    "gen_sd": 28.0,
+    "gen_types": 3479,
+    "real_tokens": 10889,
+    "real_types": 3087,
+    "reps": [
+     {
+      "tokens": 10889,
+      "types": 3451
+     },
+     {
+      "tokens": 10889,
+      "types": 3507
+     }
+    ]
+   },
+   "ratios": {
+    "own_held": 1.142,
+    "own_in": 1.12698,
+    "rest_held": 1.06886
+   },
+   "rest_held": {
+    "gen_sd": 61.5,
+    "gen_types": 1870.5,
+    "real_tokens": 5090,
+    "real_types": 1750,
+    "reps": [
+     {
+      "tokens": 5090,
+      "types": 1932
+     },
+     {
+      "tokens": 5090,
+      "types": 1809
+     }
+    ]
+   },
+   "section": "S",
+   "section_tokens": 10889,
+   "section_types": 3087,
+   "test_pages": 510,
+   "test_tokens": 5090,
+   "train_tokens": 5799
+  },
+  "T": {
+   "breadth": {
+    "own": 1.81021
+   },
+   "own_held": {
+    "gen_sd": 9.5,
+    "gen_types": 562.5,
+    "real_tokens": 1050,
+    "real_types": 468,
+    "reps": [
+     {
+      "tokens": 1050,
+      "types": 572
+     },
+     {
+      "tokens": 1050,
+      "types": 553
+     }
+    ]
+   },
+   "own_in": {
+    "gen_sd": 12.0,
+    "gen_types": 933,
+    "real_tokens": 2081,
+    "real_types": 854,
+    "reps": [
+     {
+      "tokens": 2081,
+      "types": 945
+     },
+     {
+      "tokens": 2081,
+      "types": 921
+     }
+    ]
+   },
+   "ratios": {
+    "own_held": 1.20192,
+    "own_in": 1.09251,
+    "rest_held": 1.21047
+   },
+   "rest_held": {
+    "gen_sd": 1.5,
+    "gen_types": 566.5,
+    "real_tokens": 1050,
+    "real_types": 468,
+    "reps": [
+     {
+      "tokens": 1050,
+      "types": 565
+     },
+     {
+      "tokens": 1050,
+      "types": 568
+     }
+    ]
+   },
+   "section": "T",
+   "section_tokens": 2081,
+   "section_types": 854,
+   "test_pages": 92,
+   "test_tokens": 1050,
+   "train_tokens": 1031
+  }
+ }
+}

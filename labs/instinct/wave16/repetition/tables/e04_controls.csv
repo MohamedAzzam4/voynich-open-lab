@@ -1,0 +1,9 @@
+arm,real_types,gen_types,ratio
+B_to_B,848,944,1.1132
+B_to_B_lenB,848,921.5,1.0867
+corpus_to_B,848,1287,1.5177
+corpus_to_B_lenB,848,1184.5,1.3968
+matched_rest_to_B,848,1263,1.4894
+matched_S_to_B,848,1256.5,1.4817
+S_to_S,1750,1998.5,1.142
+B_to_S,1750,1364.5,0.7797

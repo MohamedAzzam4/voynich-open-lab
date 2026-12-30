@@ -1,0 +1,256 @@
+{
+ "B_pooling": {
+  "own": {
+   "gen_sd": 4.5,
+   "gen_types": 958.5,
+   "real_tokens": 2909,
+   "real_types": 850,
+   "reps": [
+    {
+     "tokens": 2909,
+     "types": 954
+    },
+    {
+     "tokens": 2909,
+     "types": 963
+    }
+   ]
+  },
+  "rest": {
+   "gen_sd": 6.0,
+   "gen_types": 1321,
+   "real_tokens": 2909,
+   "real_types": 850,
+   "reps": [
+    {
+     "tokens": 2909,
+     "types": 1315
+    },
+    {
+     "tokens": 2909,
+     "types": 1327
+    }
+   ]
+  }
+ },
+ "corpus": "IT",
+ "sections": {
+  "B": {
+   "hapax": 0.65571,
+   "k2": 158,
+   "ol": {
+    "hit_share": 0.20594,
+    "hit_tokens": 1283,
+    "hit_types": 335,
+    "tokens": 6230
+   },
+   "page_top10": 0.30029,
+   "page_ttr": 0.62119,
+   "pages": 19,
+   "tokens": 6230,
+   "top10": 0.23644,
+   "ttr": 0.22472,
+   "types": 1400,
+   "z": {
+    "hapax": {
+     "null_mean": 0.60496,
+     "null_sd": 0.00919,
+     "obs": 0.65571,
+     "z": 5.52471
+    },
+    "k2": {
+     "null_mean": 307.075,
+     "null_sd": 15.12347,
+     "obs": 158,
+     "z": -9.85719
+    },
+    "top10": {
+     "null_mean": 0.14759,
+     "null_sd": 0.00426,
+     "obs": 0.23644,
+     "z": 20.85288
+    },
+    "types": {
+     "null_mean": 1812.325,
+     "null_sd": 29.58411,
+     "obs": 1400,
+     "z": -13.93738
+    }
+   }
+  },
+  "C": {
+   "hapax": 0.78873,
+   "k2": 35,
+   "ol": {
+    "hit_share": 0.1106,
+    "hit_tokens": 48,
+    "hit_types": 34,
+    "tokens": 434
+   },
+   "page_top10": 0.1926,
+   "page_ttr": 0.7541,
+   "pages": 1,
+   "tokens": 434,
+   "top10": 0.18894,
+   "ttr": 0.65438,
+   "types": 284,
+   "z": {
+    "hapax": {
+     "null_mean": 0.77341,
+     "null_sd": 0.01779,
+     "obs": 0.78873,
+     "z": 0.86145
+    },
+    "k2": {
+     "null_mean": 32.45,
+     "null_sd": 5.09387,
+     "obs": 35,
+     "z": 0.5006
+    },
+    "top10": {
+     "null_mean": 0.16901,
+     "null_sd": 0.01527,
+     "obs": 0.18894,
+     "z": 1.30511
+    },
+    "types": {
+     "null_mean": 283.775,
+     "null_sd": 9.32332,
+     "obs": 284,
+     "z": 0.02413
+    }
+   }
+  },
+  "H": {
+   "hapax": 0.71715,
+   "k2": 153,
+   "ol": {
+    "hit_share": 0.09244,
+    "hit_tokens": 318,
+    "hit_types": 176,
+    "tokens": 3440
+   },
+   "page_top10": null,
+   "page_ttr": null,
+   "pages": 0,
+   "tokens": 3440,
+   "top10": 0.16163,
+   "ttr": 0.39157,
+   "types": 1347,
+   "z": {
+    "hapax": {
+     "null_mean": 0.65181,
+     "null_sd": 0.00978,
+     "obs": 0.71715,
+     "z": 6.67908
+    },
+    "k2": {
+     "null_mean": 183.1,
+     "null_sd": 11.32431,
+     "obs": 153,
+     "z": -2.658
+    },
+    "top10": {
+     "null_mean": 0.14927,
+     "null_sd": 0.00461,
+     "obs": 0.16163,
+     "z": 2.68362
+    },
+    "types": {
+     "null_mean": 1241,
+     "null_sd": 18.27977,
+     "obs": 1347,
+     "z": 5.79876
+    }
+   }
+  },
+  "S": {
+   "hapax": 0.69047,
+   "k2": 349,
+   "ol": {
+    "hit_share": 0.10289,
+    "hit_tokens": 1099,
+    "hit_types": 429,
+    "tokens": 10681
+   },
+   "page_top10": 0.20031,
+   "page_ttr": 0.75984,
+   "pages": 23,
+   "tokens": 10681,
+   "top10": 0.13407,
+   "ttr": 0.28977,
+   "types": 3095,
+   "z": {
+    "hapax": {
+     "null_mean": 0.54046,
+     "null_sd": 0.00852,
+     "obs": 0.69047,
+     "z": 17.60066
+    },
+    "k2": {
+     "null_mean": 483.675,
+     "null_sd": 21.04803,
+     "obs": 349,
+     "z": -6.39846
+    },
+    "top10": {
+     "null_mean": 0.14753,
+     "null_sd": 0.00316,
+     "obs": 0.13407,
+     "z": -4.26408
+    },
+    "types": {
+     "null_mean": 2467.425,
+     "null_sd": 33.59233,
+     "obs": 3095,
+     "z": 18.68209
+    }
+   }
+  },
+  "T": {
+   "hapax": 0.6963,
+   "k2": 95,
+   "ol": {
+    "hit_share": 0.1296,
+    "hit_tokens": 264,
+    "hit_types": 132,
+    "tokens": 2037
+   },
+   "page_top10": 0.21136,
+   "page_ttr": 0.73411,
+   "pages": 5,
+   "tokens": 2037,
+   "top10": 0.15268,
+   "ttr": 0.42514,
+   "types": 866,
+   "z": {
+    "hapax": {
+     "null_mean": 0.68485,
+     "null_sd": 0.01008,
+     "obs": 0.6963,
+     "z": 1.13623
+    },
+    "k2": {
+     "null_mean": 121.375,
+     "null_sd": 10.08387,
+     "obs": 95,
+     "z": -2.61556
+    },
+    "top10": {
+     "null_mean": 0.15095,
+     "null_sd": 0.00675,
+     "obs": 0.15268,
+     "z": 0.2562
+    },
+    "types": {
+     "null_mean": 876.825,
+     "null_sd": 13.63431,
+     "obs": 866,
+     "z": -0.79395
+    }
+   }
+  }
+ },
+ "tokens": 22822,
+ "types": 4820
+}

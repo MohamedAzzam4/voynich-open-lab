@@ -1,0 +1,152 @@
+{
+ "B_to_B": {
+  "gen_sd": 10.0,
+  "gen_types": 944,
+  "real_tokens": 2936,
+  "real_types": 848,
+  "reps": [
+   {
+    "tokens": 2936,
+    "types": 954
+   },
+   {
+    "tokens": 2936,
+    "types": 934
+   }
+  ]
+ },
+ "B_to_B_lenB": {
+  "gen_sd": 5.5,
+  "gen_types": 921.5,
+  "real_tokens": 2936,
+  "real_types": 848,
+  "reps": [
+   {
+    "tokens": 2936,
+    "types": 927
+   },
+   {
+    "tokens": 2936,
+    "types": 916
+   }
+  ]
+ },
+ "B_to_S": {
+  "gen_sd": 6.5,
+  "gen_types": 1364.5,
+  "real_tokens": 5090,
+  "real_types": 1750,
+  "reps": [
+   {
+    "tokens": 5090,
+    "types": 1358
+   },
+   {
+    "tokens": 5090,
+    "types": 1371
+   }
+  ]
+ },
+ "S_to_S": {
+  "gen_sd": 6.5,
+  "gen_types": 1998.5,
+  "real_tokens": 5090,
+  "real_types": 1750,
+  "reps": [
+   {
+    "tokens": 5090,
+    "types": 2005
+   },
+   {
+    "tokens": 5090,
+    "types": 1992
+   }
+  ]
+ },
+ "b_test_tokens": 2936,
+ "b_test_types": 848,
+ "b_train_tokens": 3323,
+ "corpus": "ZL",
+ "corpus_to_B": {
+  "gen_sd": 10.0,
+  "gen_types": 1287,
+  "real_tokens": 2936,
+  "real_types": 848,
+  "reps": [
+   {
+    "tokens": 2936,
+    "types": 1297
+   },
+   {
+    "tokens": 2936,
+    "types": 1277
+   }
+  ]
+ },
+ "corpus_to_B_lenB": {
+  "gen_sd": 4.5,
+  "gen_types": 1184.5,
+  "real_tokens": 2936,
+  "real_types": 848,
+  "reps": [
+   {
+    "tokens": 2936,
+    "types": 1189
+   },
+   {
+    "tokens": 2936,
+    "types": 1180
+   }
+  ]
+ },
+ "matched_S_to_B": {
+  "gen_sd": 5.5,
+  "gen_types": 1256.5,
+  "real_tokens": 2936,
+  "real_types": 848,
+  "reps": [
+   {
+    "tokens": 2936,
+    "types": 1262
+   },
+   {
+    "tokens": 2936,
+    "types": 1251
+   }
+  ]
+ },
+ "matched_S_tokens": 3323,
+ "matched_rest_to_B": {
+  "gen_sd": 8.0,
+  "gen_types": 1263,
+  "real_tokens": 2936,
+  "real_types": 848,
+  "reps": [
+   {
+    "tokens": 2936,
+    "types": 1255
+   },
+   {
+    "tokens": 2936,
+    "types": 1271
+   }
+  ]
+ },
+ "matched_rest_tokens": 3323,
+ "novel": {
+  "own": {
+   "in_a": 0.79734,
+   "in_b": 0.75375,
+   "novel": 0.17575,
+   "tokens": 2936
+  },
+  "rest": {
+   "in_a": 0.61717,
+   "in_b": 0.61342,
+   "novel": 0.33924,
+   "tokens": 2936
+  }
+ },
+ "s_test_tokens": 5090,
+ "s_test_types": 1750
+}

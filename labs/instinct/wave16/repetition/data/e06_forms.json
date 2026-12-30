@@ -1,0 +1,543 @@
+{
+ "corpus": "ZL",
+ "sections": {
+  "B": {
+   "over_1p5_share": 0.42547,
+   "over_1p5_tokens": 2663,
+   "tokens": 6259,
+   "top": [
+    {
+     "count": 37,
+     "ratio": 12.47619,
+     "rest": 8,
+     "type": "sol"
+    },
+    {
+     "count": 104,
+     "ratio": 8.76706,
+     "rest": 32,
+     "type": "qol"
+    },
+    {
+     "count": 26,
+     "ratio": 8.76706,
+     "rest": 8,
+     "type": "olkain"
+    },
+    {
+     "count": 19,
+     "ratio": 7.32194,
+     "rest": 7,
+     "type": "olkedy"
+    },
+    {
+     "count": 15,
+     "ratio": 5.78048,
+     "rest": 7,
+     "type": "olshedy"
+    },
+    {
+     "count": 10,
+     "ratio": 5.39511,
+     "rest": 5,
+     "type": "tal"
+    },
+    {
+     "count": 16,
+     "ratio": 5.39511,
+     "rest": 8,
+     "type": "olor"
+    },
+    {
+     "count": 28,
+     "ratio": 5.03544,
+     "rest": 15,
+     "type": "dol"
+    },
+    {
+     "count": 14,
+     "ratio": 4.72072,
+     "rest": 8,
+     "type": "olchey"
+    },
+    {
+     "count": 22,
+     "ratio": 4.56509,
+     "rest": 13,
+     "type": "olchedy"
+    },
+    {
+     "count": 11,
+     "ratio": 4.23902,
+     "rest": 7,
+     "type": "shecthy"
+    },
+    {
+     "count": 11,
+     "ratio": 4.23902,
+     "rest": 7,
+     "type": "rol"
+    },
+    {
+     "count": 20,
+     "ratio": 4.15009,
+     "rest": 13,
+     "type": "sheckhy"
+    },
+    {
+     "count": 102,
+     "ratio": 4.04633,
+     "rest": 68,
+     "type": "qokal"
+    },
+    {
+     "count": 12,
+     "ratio": 4.04633,
+     "rest": 8,
+     "type": "olky"
+    },
+    {
+     "count": 12,
+     "ratio": 4.04633,
+     "rest": 8,
+     "type": "oldy"
+    },
+    {
+     "count": 27,
+     "ratio": 3.83337,
+     "rest": 19,
+     "type": "oly"
+    },
+    {
+     "count": 17,
+     "ratio": 3.82154,
+     "rest": 12,
+     "type": "checthy"
+    },
+    {
+     "count": 160,
+     "ratio": 3.75312,
+     "rest": 115,
+     "type": "qokain"
+    },
+    {
+     "count": 159,
+     "ratio": 3.72966,
+     "rest": 115,
+     "type": "qokedy"
+    }
+   ],
+   "types": 1403
+  },
+  "C": {
+   "over_1p5_share": 0.07306,
+   "over_1p5_tokens": 32,
+   "tokens": 438,
+   "top": [
+    {
+     "count": 15,
+     "ratio": 3.17375,
+     "rest": 245,
+     "type": "or"
+    },
+    {
+     "count": 17,
+     "ratio": 2.48939,
+     "rest": 354,
+     "type": "aiin"
+    },
+    {
+     "count": 10,
+     "ratio": 1.25212,
+     "rest": 414,
+     "type": "ol"
+    }
+   ],
+   "types": 281
+  },
+  "H": {
+   "over_1p5_share": 0.22526,
+   "over_1p5_tokens": 783,
+   "tokens": 3476,
+   "top": [
+    {
+     "count": 13,
+     "ratio": 12.25887,
+     "rest": 6,
+     "type": "kchdy"
+    },
+    {
+     "count": 13,
+     "ratio": 7.35532,
+     "rest": 10,
+     "type": "ytedy"
+    },
+    {
+     "count": 13,
+     "ratio": 6.68666,
+     "rest": 11,
+     "type": "okam"
+    },
+    {
+     "count": 14,
+     "ratio": 5.65794,
+     "rest": 14,
+     "type": "ody"
+    },
+    {
+     "count": 13,
+     "ratio": 5.65794,
+     "rest": 13,
+     "type": "ykar"
+    },
+    {
+     "count": 22,
+     "ratio": 5.41194,
+     "rest": 23,
+     "type": "cheky"
+    },
+    {
+     "count": 53,
+     "ratio": 3.94567,
+     "rest": 76,
+     "type": "chdy"
+    },
+    {
+     "count": 15,
+     "ratio": 3.85769,
+     "rest": 22,
+     "type": "dam"
+    },
+    {
+     "count": 41,
+     "ratio": 3.74154,
+     "rest": 62,
+     "type": "s"
+    },
+    {
+     "count": 19,
+     "ratio": 3.58336,
+     "rest": 30,
+     "type": "oky"
+    },
+    {
+     "count": 15,
+     "ratio": 3.39476,
+     "rest": 25,
+     "type": "shdy"
+    },
+    {
+     "count": 10,
+     "ratio": 3.3282,
+     "rest": 17,
+     "type": "shody"
+    },
+    {
+     "count": 18,
+     "ratio": 3.18259,
+     "rest": 32,
+     "type": "kar"
+    },
+    {
+     "count": 15,
+     "ratio": 3.03104,
+     "rest": 28,
+     "type": "chody"
+    },
+    {
+     "count": 11,
+     "ratio": 2.96368,
+     "rest": 21,
+     "type": "shy"
+    },
+    {
+     "count": 39,
+     "ratio": 2.94213,
+     "rest": 75,
+     "type": "dy"
+    },
+    {
+     "count": 15,
+     "ratio": 2.49615,
+     "rest": 34,
+     "type": "qokchdy"
+    },
+    {
+     "count": 37,
+     "ratio": 2.49219,
+     "rest": 84,
+     "type": "chckhy"
+    },
+    {
+     "count": 33,
+     "ratio": 2.48949,
+     "rest": 75,
+     "type": "okar"
+    },
+    {
+     "count": 11,
+     "ratio": 2.39374,
+     "rest": 26,
+     "type": "chy"
+    }
+   ],
+   "types": 1327
+  },
+  "S": {
+   "over_1p5_share": 0.21187,
+   "over_1p5_tokens": 2307,
+   "tokens": 10889,
+   "top": [
+    {
+     "count": 18,
+     "ratio": 20.25641,
+     "rest": 1,
+     "type": "cheeo"
+    },
+    {
+     "count": 15,
+     "ratio": 16.88034,
+     "rest": 1,
+     "type": "cho"
+    },
+    {
+     "count": 13,
+     "ratio": 14.62963,
+     "rest": 1,
+     "type": "sho"
+    },
+    {
+     "count": 13,
+     "ratio": 14.62963,
+     "rest": 1,
+     "type": "qokeeo"
+    },
+    {
+     "count": 13,
+     "ratio": 14.62963,
+     "rest": 1,
+     "type": "okeeo"
+    },
+    {
+     "count": 38,
+     "ratio": 10.69088,
+     "rest": 4,
+     "type": "cheo"
+    },
+    {
+     "count": 34,
+     "ratio": 9.56552,
+     "rest": 4,
+     "type": "lkeey"
+    },
+    {
+     "count": 18,
+     "ratio": 6.75214,
+     "rest": 3,
+     "type": "otair"
+    },
+    {
+     "count": 11,
+     "ratio": 6.18946,
+     "rest": 2,
+     "type": "chos"
+    },
+    {
+     "count": 10,
+     "ratio": 5.62678,
+     "rest": 2,
+     "type": "shedain"
+    },
+    {
+     "count": 28,
+     "ratio": 5.25166,
+     "rest": 6,
+     "type": "lkain"
+    },
+    {
+     "count": 18,
+     "ratio": 5.0641,
+     "rest": 4,
+     "type": "chedal"
+    },
+    {
+     "count": 39,
+     "ratio": 4.87654,
+     "rest": 9,
+     "type": "lkaiin"
+    },
+    {
+     "count": 30,
+     "ratio": 4.82295,
+     "rest": 7,
+     "type": "lkeedy"
+    },
+    {
+     "count": 12,
+     "ratio": 4.50142,
+     "rest": 3,
+     "type": "qokeol"
+    },
+    {
+     "count": 12,
+     "ratio": 4.50142,
+     "rest": 3,
+     "type": "chodaiin"
+    },
+    {
+     "count": 97,
+     "ratio": 4.19844,
+     "rest": 26,
+     "type": "okeey"
+    },
+    {
+     "count": 11,
+     "ratio": 4.1263,
+     "rest": 3,
+     "type": "qokair"
+    },
+    {
+     "count": 21,
+     "ratio": 3.93875,
+     "rest": 6,
+     "type": "keey"
+    },
+    {
+     "count": 13,
+     "ratio": 3.65741,
+     "rest": 4,
+     "type": "chedain"
+    }
+   ],
+   "types": 3087
+  },
+  "T": {
+   "over_1p5_share": 0.10043,
+   "over_1p5_tokens": 209,
+   "tokens": 2081,
+   "top": [
+    {
+     "count": 10,
+     "ratio": 5.95359,
+     "rest": 17,
+     "type": "ytaiin"
+    },
+    {
+     "count": 11,
+     "ratio": 4.63884,
+     "rest": 24,
+     "type": "ykaiin"
+    },
+    {
+     "count": 24,
+     "ratio": 2.07612,
+     "rest": 117,
+     "type": "qokar"
+    },
+    {
+     "count": 17,
+     "ratio": 1.89075,
+     "rest": 91,
+     "type": "okar"
+    },
+    {
+     "count": 10,
+     "ratio": 1.87428,
+     "rest": 54,
+     "type": "sheol"
+    },
+    {
+     "count": 40,
+     "ratio": 1.8402,
+     "rest": 220,
+     "type": "or"
+    },
+    {
+     "count": 28,
+     "ratio": 1.81661,
+     "rest": 156,
+     "type": "dar"
+    },
+    {
+     "count": 18,
+     "ratio": 1.65618,
+     "rest": 110,
+     "type": "dal"
+    },
+    {
+     "count": 37,
+     "ratio": 1.63529,
+     "rest": 229,
+     "type": "ar"
+    },
+    {
+     "count": 14,
+     "ratio": 1.61017,
+     "rest": 88,
+     "type": "otal"
+    },
+    {
+     "count": 14,
+     "ratio": 1.40292,
+     "rest": 101,
+     "type": "otar"
+    },
+    {
+     "count": 12,
+     "ratio": 1.38015,
+     "rest": 88,
+     "type": "chol"
+    },
+    {
+     "count": 15,
+     "ratio": 1.33172,
+     "rest": 114,
+     "type": "chdy"
+    },
+    {
+     "count": 23,
+     "ratio": 1.30778,
+     "rest": 178,
+     "type": "shey"
+    },
+    {
+     "count": 10,
+     "ratio": 1.28115,
+     "rest": 79,
+     "type": "qokey"
+    },
+    {
+     "count": 11,
+     "ratio": 1.27968,
+     "rest": 87,
+     "type": "sheey"
+    },
+    {
+     "count": 12,
+     "ratio": 1.19072,
+     "rest": 102,
+     "type": "dy"
+    },
+    {
+     "count": 39,
+     "ratio": 1.18892,
+     "rest": 332,
+     "type": "aiin"
+    },
+    {
+     "count": 10,
+     "ratio": 1.16334,
+     "rest": 87,
+     "type": "ain"
+    },
+    {
+     "count": 43,
+     "ratio": 1.1483,
+     "rest": 379,
+     "type": "shedy"
+    }
+   ],
+   "types": 854
+  }
+ }
+}
