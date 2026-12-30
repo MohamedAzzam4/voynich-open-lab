@@ -195,7 +195,8 @@ def main():
         notes="thresholds and the reading of the p<0.01 clause fixed in PREREGISTRATION-3.md",
     )
     print(json.dumps({k: {kk: {x: v[kk][x] for x in ('qo_pct','o_pct','gap_pts','qo_n','o_n','pairs_usable','gap_halfwidth_95') if x in v[kk]}
-                          for kk in v} for k, v in out.items()
+                          for kk in v if isinstance(v.get(kk), dict)}
+                      for k, v in out.items()
                       if isinstance(v, dict) and "short" in v}, indent=1))
     print("null", out["null_currier_B"])
     print("power", power, "verdict", verdict, "ratio", out["ratio_short_over_long"])

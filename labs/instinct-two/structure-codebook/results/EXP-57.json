@@ -2,7 +2,7 @@
   "exp_id": "EXP-57",
   "lane": "structure",
   "claim": "Is the line-internal sandhi reset a property of the written line or of the word pair?",
-  "pre_registered": "structure/PREREGISTRATION.md",
+  "pre_registered": "structure-codebook/PREREGISTRATION.md",
   "scope": "ZL3b default parse, prose P loci, Currier B (87 pages) as the reference, all-prose and IT2a Currier B for replication, R/C loci as corroboration; line classes short <=4, medium 5-9, long >=10 words; ending-class conditional with the bare o- control",
   "metrics": {
     "currier_B": {
@@ -290,6 +290,6 @@
     ],
     "permutations": 5000
   },
-  "code_sha": "06ea016e58d7df7d",
+  "code_sha": "ad562e9244f047ea",
   "notes": "thresholds and the reading of the p<0.01 clause fixed in PREREGISTRATION-3.md"
 }

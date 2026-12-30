@@ -2,7 +2,7 @@
   "exp_id": "EXP-58",
   "lane": "structure",
   "claim": "Is there one mapping shared across the manuscript, or does each page carry its own table?",
-  "pre_registered": "structure/PREREGISTRATION.md",
+  "pre_registered": "structure-codebook/PREREGISTRATION.md",
   "scope": "ZL3b default parse, prose loci, Currier B pages with >= 40 prose tokens (87 pages), page pairs binned by leaf, quire adjacency and section",
   "metrics": {
     "pages": 87,
@@ -296,6 +296,6 @@
     ],
     "permutations": 5000
   },
-  "code_sha": "06ea016e58d7df7d",
+  "code_sha": "ad562e9244f047ea",
   "notes": "closed prediction is the exact multinomial expectation, validated against a 1,000-draw simulation; per-page prediction is a Dirichlet-perturbed table fitted to the observed distinct-types-per-page"
 }
