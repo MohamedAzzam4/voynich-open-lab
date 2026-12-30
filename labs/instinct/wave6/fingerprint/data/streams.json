@@ -1,0 +1,57 @@
+{
+ "latin_conf": {
+  "lines": 30679,
+  "tokens": 135590,
+  "file": "data/sources/latin_conf.txt"
+ },
+ "italian": {
+  "lines": 35894,
+  "tokens": 239302,
+  "file": "data/sources/italian.txt"
+ },
+ "german_effi": {
+  "lines": 14575,
+  "tokens": 95599,
+  "file": "data/sources/german_effi.txt"
+ },
+ "german_prozess": {
+  "lines": 11544,
+  "tokens": 73871,
+  "file": "data/sources/german_prozess.txt"
+ },
+ "spanish": {
+  "lines": 42364,
+  "tokens": 383633,
+  "file": "data/sources/spanish.txt"
+ },
+ "english_pp": {
+  "lines": 18290,
+  "tokens": 128559,
+  "file": "data/sources/english_pp.txt"
+ },
+ "arabic": {
+  "lines": 6236,
+  "tokens": 78248,
+  "file": "data/sources/arabic.txt"
+ },
+ "hebrew": {
+  "lines": 2075,
+  "tokens": 30038,
+  "file": "data/sources/hebrew.txt"
+ },
+ "wordlist": {
+  "lines": 3307,
+  "tokens": 23143,
+  "file": "data/sources/wordlist.txt"
+ },
+ "arabic_pointed": {
+  "lines": 6236,
+  "tokens": 78248,
+  "file": "data/sources/arabic_pointed.txt"
+ },
+ "hebrew_pointed": {
+  "lines": 2075,
+  "tokens": 30038,
+  "file": "data/sources/hebrew_pointed.txt"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "types": {
+  "lo": 3059,
+  "hi": 6778,
+  "voynich": 4823,
+  "inside": true,
+  "nearest": "italian"
+ },
+ "hapax_share": {
+  "lo": 0.4782608695652174,
+  "hi": 0.6500442608439068,
+  "voynich": 0.681733360978644,
+  "inside": false,
+  "nearest": "arabic"
+ },
+ "hapax_token_share": {
+  "lo": 0.06321565916259776,
+  "hi": 0.1903815408546861,
+  "voynich": 0.14207319707903038,
+  "inside": true,
+  "nearest": "latin_conf"
+ },
+ "growth": {
+  "lo": 0.8788228505481823,
+  "hi": 1.096774193548387,
+  "voynich": 1.2160633484162895,
+  "inside": false,
+  "nearest": "english_pp"
+ },
+ "zipf_slope": {
+  "lo": -1.0609729213838892,
+  "hi": -0.8319185098579615,
+  "voynich": -1.0669323465699028,
+  "inside": false,
+  "nearest": "german_prozess"
+ },
+ "top10_share": {
+  "lo": 12.319059758890377,
+  "hi": 29.188091431534374,
+  "voynich": 14.686946376874216,
+  "inside": true,
+  "nearest": "arabic"
+ },
+ "top100_share": {
+  "lo": 32.852266344034916,
+  "hi": 58.39346670699564,
+  "voynich": 48.865747742297884,
+  "inside": true,
+  "nearest": "italian"
+ },
+ "count_dispersion": {
+  "lo": 4.0697981174706594,
+  "hi": 7.376230801844594,
+  "voynich": 4.391489168375515,
+  "inside": true,
+  "nearest": "hebrew"
+ },
+ "rep3": {
+  "lo": 242,
+  "hi": 1239,
+  "voynich": 110,
+  "inside": false,
+  "nearest": "latin_caesar"
+ },
+ "rep3_token_share": {
+  "lo": 0.026424920435914746,
+  "hi": 0.16528329123060267,
+  "voynich": 0.013169446883230905,
+  "inside": false,
+  "nearest": "latin_caesar"
+ },
+ "distinct3_per_token": {
+  "lo": 0.6313788186492676,
+  "hi": 0.8828587477855075,
+  "voynich": 0.7818346800328393,
+  "inside": true,
+  "nearest": "hebrew"
+ },
+ "type_page_breadth": {
+  "lo": 2.4920330480967836,
+  "hi": 4.410918600849951,
+  "voynich": 3.019075264358283,
+  "inside": true,
+  "nearest": "spanish"
+ },
+ "single_page_type_share": {
+  "lo": 0.4946060804184374,
+  "hi": 0.6805070733051626,
+  "voynich": 0.6862948372382335,
+  "inside": false,
+  "nearest": "latin_conf"
+ }
+}

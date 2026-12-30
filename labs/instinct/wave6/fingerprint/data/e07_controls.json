@@ -1,0 +1,32 @@
+{
+ "unigram_latin": {
+  "types": 5056,
+  "hapax_share": 0.37341772151898733,
+  "hapax_token_share": 0.08157974333491769,
+  "growth": 0.9860477595921653,
+  "zipf_slope": -0.7962471654591953,
+  "top10_share": 12.461651471287214,
+  "top100_share": 33.10288208097481,
+  "count_dispersion": 3.5241631335152466,
+  "rep3": 1,
+  "rep3_token_share": 0.00012099213551119177,
+  "distinct3_per_token": 0.7142116406688848,
+  "type_page_breadth": 3.7747231012658227,
+  "single_page_type_share": 0.3767800632911392
+ },
+ "cipher_latin": {
+  "types": 6713,
+  "hapax_share": 0.6138835096082228,
+  "hapax_token_share": 0.17806680205677744,
+  "growth": 1.0862111801242236,
+  "zipf_slope": -0.8319185098579615,
+  "top10_share": 12.319059758890377,
+  "top100_share": 32.852266344034916,
+  "count_dispersion": 4.0697981174706594,
+  "rep3": 242,
+  "rep3_token_share": 0.026424920435914746,
+  "distinct3_per_token": 0.8828587477855075,
+  "type_page_breadth": 2.721584984358707,
+  "single_page_type_share": 0.6232682854163564
+ }
+}
