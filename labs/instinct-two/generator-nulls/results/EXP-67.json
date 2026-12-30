@@ -1,0 +1,40 @@
+{
+  "exp_id": "EXP-67",
+  "lane": "generator-nulls",
+  "claim": "The section separation survives removing physical page geometry, or it is layout.",
+  "pre_registered": "docstring of exp67.py, committed before the first measurement",
+  "scope": {
+    "corpus": "data/ZL3b-n.txt",
+    "hand": "2",
+    "loci": "prose",
+    "sections": [
+      "balneological",
+      "herbal"
+    ],
+    "pages": 37,
+    "quires": 6,
+    "excluded": "astronomical: 3 pages, two on partial canvases, one unavailable"
+  },
+  "metrics": {
+    "real": {
+      "physical_only": 0.35135135135135137,
+      "words_raw": 1.0,
+      "words_minus_physical": 0.972972972972973
+    },
+    "control": {
+      "physical_only": 0.35135135135135137,
+      "words_raw": 0.8108108108108109,
+      "words_minus_physical": 0.7297297297297297
+    },
+    "gap": 0.2432432432432433
+  },
+  "nulls": {
+    "note": "the generator copies folio identity, quire and line count"
+  },
+  "verdict": "CONTENT",
+  "seeds": {
+    "classifier": 11
+  },
+  "code_sha": "09c0984c18d5dd4ad9d5f4e6a4ba762e6ed9c6f9399e63c32f3bf4610515c930",
+  "notes": "Geometry measured from the pinned IIIF images: page box, headroom, left and right margins, text-block width and height, ink density, line count."
+}
