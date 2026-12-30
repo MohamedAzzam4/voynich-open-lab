@@ -225,7 +225,7 @@ removed, the corpus's letter-level structure is over-tight (BMI high, types low)
 word-level structure is loose. Round 3 has to move them together, which is the
 "per-page covariance" wall of section 8, now with a mechanism that can address it.
 
-## 12. Round 3 (EXP-50, pre-registered before the run)
+## 12. Round 3 (EXP-54, pre-registered before the run)
 
 `PRE_REGISTRATION-R3.md`, committed at `c1dd22e` before the first fresh-seed build.
 Fresh seeds 31–35.

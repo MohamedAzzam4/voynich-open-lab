@@ -1,4 +1,4 @@
-# Pre-registration — round 3 (EXP-50), generator and nulls
+# Pre-registration — round 3 (EXP-54), generator and nulls
 
 Committed **before** the run it describes. Written 30 December 2026, 08:31 CET, after
 three tuning builds on seed 11 and before any fresh-seed build.

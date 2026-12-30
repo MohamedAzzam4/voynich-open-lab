@@ -1,5 +1,5 @@
 {
-  "exp_id": "EXP-50",
+  "exp_id": "EXP-54",
   "lane": "gen",
   "claim": "Round 3 (pre-registered): H2-fitted letter mix held, letter-mix strength 0.22, lift_exp 1.10, rare-inventory rate 0.20. Target A15 and B15 below 0.65 with BMI>=0.24, linefill<=-0.18, types within 3% of 4,911.",
   "pre_registered": "labs/instinct-two/gen/PRE_REGISTRATION-R3.md (committed before the run, c1dd22e)",

@@ -20,7 +20,8 @@ question, one owner. A lane claims its id here before it runs the experiment.
 | EXP-51 | structure-codebook | Does the prose around the object-bound label layer behave differently from prose with no label layer, and does the junction rule cross the layer boundary? | done (post hoc) | structure-codebook/results/EXP-51.json |
 | EXP-52 | generator-nulls | POST HOC, proposed by the generator lane: how far from the real text do the trivial nulls sit, so the AUC target has a floor? | done (post hoc) | generator-nulls/results/EXP-44.json (nulls block) |
 | EXP-53 | generator-nulls | POST HOC, round 2: fit each page's letter mix to the real per-page H2, use the ending-class sandhi and add a length constraint. | done (post hoc), FALSIFIED (0.811 A, 0.743 B) | generator-nulls/results/EXP-53.json |
-| EXP-54 | any | Reserved. Claim it here before use. | open | - |
+| EXP-54 | generator-nulls | PRE-REGISTERED round 3: letter mix at 0.22, boundary lift 1.10, rare inventory 0.20, per-page H2 fit, ending-class sandhi. | done, FALSIFIED (0.763 A, 0.753 B; types and BMI gates met, line fill failed) | generator-nulls/results/EXP-54.json |
+| EXP-55 | any | Reserved. Claim it here before use. | open | - |
 
 Rules:
 
