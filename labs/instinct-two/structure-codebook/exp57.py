@@ -1,4 +1,4 @@
-"""EXP-52: is the sandhi wall the same in short lines and long lines?
+"""EXP-57: is the sandhi wall the same in short lines and long lines?
 
 Pre-registered in PREREGISTRATION-2.md. Statistic: the published sandhi gap computed on
 within-line pairs inside each line-length bin. Reading: a per-line generator should scale
@@ -97,7 +97,7 @@ def main():
     out["short_vs_long"] = {"2-4": short, "12+": long_}
 
     common.write(
-        "EXP-52",
+        "EXP-57",
         "Is the sandhi wall the same in short lines and long lines, or does it scale with the "
         "written line?",
         "ZL3b, ParseSpec default, prose loci; Currier B page set as the reference, with "

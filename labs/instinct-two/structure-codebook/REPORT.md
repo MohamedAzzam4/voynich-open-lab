@@ -257,7 +257,7 @@ and the top label words are `o`, `y`, `s`, `otedy`, `otaly`.
 I would not build on the 0/37 without more label-adjacent prose; the register difference in
 the first table is the solid half of this test.
 
-## EXP-52: does the wall scale with the written line?
+## EXP-57: does the wall scale with the written line?
 
 Pre-registered in `PREREGISTRATION-2.md`. The sandhi gap (share of `qo-` targets whose
 predecessor ends `-y`, minus the same for bare `o-` targets) inside each line-length bin,
@@ -290,7 +290,7 @@ Verdict under the registered rule: **CIPHER_per_boundary**. Two honest qualifica
 What it does establish: the junction rule is applied at every word boundary inside a line,
 whatever the line's length, and it is not a device that fills lines.
 
-## EXP-53: codebook consistency across distance
+## EXP-58: codebook consistency across distance
 
 Pre-registered in `PREREGISTRATION-2.md`. 87 Currier B pages in reading order, 3,741 page
 pairs. The registered statistic was the ratio of excess shared types at distance 1–5 to

@@ -1,4 +1,4 @@
-"""EXP-53: do distant pages share types at the rate a closed codebook predicts?
+"""EXP-58: do distant pages share types at the rate a closed codebook predicts?
 
 Pre-registered in PREREGISTRATION-2.md. Two statistics:
   1. excess shared types between page pairs, binned by page distance, against a null that
@@ -139,7 +139,7 @@ def main():
            "verdict": verdict}
 
     common.write(
-        "EXP-53",
+        "EXP-58",
         "Do distant pages share types at the rate a closed codebook predicts, or do they "
         "drift like a per-page process?",
         "ZL3b, ParseSpec default, prose loci, Currier B pages with >= 40 prose tokens "

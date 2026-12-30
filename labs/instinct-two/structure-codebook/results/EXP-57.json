@@ -1,8 +1,8 @@
 {
-  "exp_id": "EXP-52",
+  "exp_id": "EXP-57",
   "lane": "structure",
   "claim": "Is the sandhi wall the same in short lines and long lines, or does it scale with the written line?",
-  "pre_registered": "structure/PREREGISTRATION.md",
+  "pre_registered": "structure-codebook/PREREGISTRATION.md",
   "scope": "ZL3b, ParseSpec default, prose loci; Currier B page set as the reference, with all-prose and herbal-only ($I=H) variants; lines binned by words per line, within-line pairs only",
   "metrics": {
     "currier_B": {
@@ -253,6 +253,6 @@
     ],
     "permutations": 5000
   },
-  "code_sha": "06ea016e58d7df7d",
+  "code_sha": "ad562e9244f047ea",
   "notes": "lines of one word contribute no pairs and are excluded; bins are words per line"
 }

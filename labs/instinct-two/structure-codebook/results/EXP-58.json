@@ -1,8 +1,8 @@
 {
-  "exp_id": "EXP-53",
+  "exp_id": "EXP-58",
   "lane": "structure",
   "claim": "Do distant pages share types at the rate a closed codebook predicts, or do they drift like a per-page process?",
-  "pre_registered": "structure/PREREGISTRATION.md",
+  "pre_registered": "structure-codebook/PREREGISTRATION.md",
   "scope": "ZL3b, ParseSpec default, prose loci, Currier B pages with >= 40 prose tokens (87 pages), reading order as page order",
   "metrics": {
     "pages": 87,
@@ -122,6 +122,6 @@
     ],
     "permutations": 5000
   },
-  "code_sha": "06ea016e58d7df7d",
+  "code_sha": "ad562e9244f047ea",
   "notes": "page order = corpus order; distance in pages"
 }

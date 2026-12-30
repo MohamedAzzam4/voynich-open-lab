@@ -1,10 +1,10 @@
-# Pre-registration: EXP-52 (line unit) and EXP-53 (codebook consistency)
+# Pre-registration: EXP-57 (line unit) and EXP-58 (codebook consistency)
 
 Written and committed **before** either experiment was run. Corpus, parse and scope as in
 `PREREGISTRATION.md`: ZL3b, `ParseSpec()` default, prose loci, Currier B page set
 (87 pages, 23,510 tokens) as the reference, with the section-controlled variants named below.
 
-## EXP-52. Is the sandhi wall the same in short lines and long lines?
+## EXP-57. Is the sandhi wall the same in short lines and long lines?
 
 Question: is the junction rule a per-boundary rule (so its strength is the same whatever the
 line length) or a per-line device (so it weakens or disappears in short lines)?
@@ -37,7 +37,7 @@ boundary table reproduced the gap without any line-length term). A flat result c
 the per-line generator reading, not for the cipher reading on its own: a syllabary cipher and a
 word-boundary generator both predict flatness.
 
-## EXP-53. Do distant pages share types at the rate a closed codebook predicts?
+## EXP-58. Do distant pages share types at the rate a closed codebook predicts?
 
 Question: is the type inventory one closed table shared by the whole manuscript (a codebook),
 or does it drift page by page (a per-page process)?
