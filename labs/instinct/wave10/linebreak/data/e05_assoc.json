@@ -1,0 +1,348 @@
+{
+ "joint_form": {
+  "logloss": 0.188257,
+  "logloss_split": [
+   0.18836,
+   0.188154
+  ]
+ },
+ "joint_form_plus_paircount": {
+  "logloss": 0.186366,
+  "logloss_split": [
+   0.185945,
+   0.186788
+  ],
+  "pair_coef": -0.991856
+ },
+ "by_pair_frequency": [
+  {
+   "band": "1-1",
+   "n": 17738,
+   "rate": 0.123577
+  },
+  {
+   "band": "2-2",
+   "n": 2026,
+   "rate": 0.05232
+  },
+  {
+   "band": "3-5",
+   "n": 1791,
+   "rate": 0.037409
+  },
+  {
+   "band": "6-20",
+   "n": 1336,
+   "rate": 0.01497
+  },
+  {
+   "band": "21-inf",
+   "n": 170,
+   "rate": 0.0
+  }
+ ],
+ "pair_count_mean": {
+  "at_break": 0.747129,
+  "interior": 0.925549
+ },
+ "within_form": [
+  {
+   "stratum": "y->Q",
+   "n": 3084,
+   "n_break": 138,
+   "log_count_break": 0.91568,
+   "log_count_interior": 1.105765
+  },
+  {
+   "stratum": "y->o",
+   "n": 1979,
+   "n_break": 105,
+   "log_count_break": 0.740329,
+   "log_count_interior": 0.817469
+  },
+  {
+   "stratum": "y->x",
+   "n": 1884,
+   "n_break": 286,
+   "log_count_break": 0.734807,
+   "log_count_interior": 0.771256
+  },
+  {
+   "stratum": "n->o",
+   "n": 1249,
+   "n_break": 28,
+   "log_count_break": 0.757139,
+   "log_count_interior": 0.967429
+  },
+  {
+   "stratum": "y->C",
+   "n": 1093,
+   "n_break": 27,
+   "log_count_break": 0.738199,
+   "log_count_interior": 0.840687
+  },
+  {
+   "stratum": "n->C",
+   "n": 982,
+   "n_break": 6,
+   "log_count_break": 1.085043,
+   "log_count_interior": 0.995242
+  },
+  {
+   "stratum": "r->o",
+   "n": 923,
+   "n_break": 26,
+   "log_count_break": 0.750996,
+   "log_count_interior": 0.857111
+  },
+  {
+   "stratum": "y->d",
+   "n": 852,
+   "n_break": 161,
+   "log_count_break": 0.778612,
+   "log_count_interior": 0.885142
+  },
+  {
+   "stratum": "y->G",
+   "n": 842,
+   "n_break": 239,
+   "log_count_break": 0.717064,
+   "log_count_interior": 0.761935
+  },
+  {
+   "stratum": "r->a",
+   "n": 744,
+   "n_break": 0,
+   "log_count_break": null,
+   "log_count_interior": 1.399289
+  },
+  {
+   "stratum": "l->o",
+   "n": 649,
+   "n_break": 27,
+   "log_count_break": 0.748854,
+   "log_count_interior": 0.836355
+  },
+  {
+   "stratum": "l->C",
+   "n": 604,
+   "n_break": 7,
+   "log_count_break": 0.850092,
+   "log_count_interior": 1.160498
+  },
+  {
+   "stratum": "y->S",
+   "n": 551,
+   "n_break": 35,
+   "log_count_break": 0.693147,
+   "log_count_interior": 0.837368
+  },
+  {
+   "stratum": "n->S",
+   "n": 522,
+   "n_break": 11,
+   "log_count_break": 0.850167,
+   "log_count_interior": 0.983217
+  },
+  {
+   "stratum": "r->C",
+   "n": 514,
+   "n_break": 7,
+   "log_count_break": 0.693147,
+   "log_count_interior": 0.848897
+  },
+  {
+   "stratum": "l->x",
+   "n": 487,
+   "n_break": 99,
+   "log_count_break": 0.742044,
+   "log_count_interior": 0.82488
+  },
+  {
+   "stratum": "l->G",
+   "n": 439,
+   "n_break": 43,
+   "log_count_break": 0.712006,
+   "log_count_interior": 0.933212
+  },
+  {
+   "stratum": "l->S",
+   "n": 413,
+   "n_break": 9,
+   "log_count_break": 0.860267,
+   "log_count_interior": 1.207719
+  },
+  {
+   "stratum": "r->S",
+   "n": 389,
+   "n_break": 4,
+   "log_count_break": 0.693147,
+   "log_count_interior": 0.87799
+  },
+  {
+   "stratum": "n->x",
+   "n": 365,
+   "n_break": 83,
+   "log_count_break": 0.733936,
+   "log_count_interior": 0.791545
+  },
+  {
+   "stratum": "l->Q",
+   "n": 305,
+   "n_break": 47,
+   "log_count_break": 0.830385,
+   "log_count_interior": 0.773197
+  },
+  {
+   "stratum": "n->Q",
+   "n": 278,
+   "n_break": 29,
+   "log_count_break": 0.707129,
+   "log_count_interior": 0.775612
+  },
+  {
+   "stratum": "r->x",
+   "n": 273,
+   "n_break": 54,
+   "log_count_break": 0.715673,
+   "log_count_interior": 0.744388
+  },
+  {
+   "stratum": "o->x",
+   "n": 246,
+   "n_break": 9,
+   "log_count_break": 0.693147,
+   "log_count_interior": 0.893558
+  },
+  {
+   "stratum": "l->d",
+   "n": 244,
+   "n_break": 47,
+   "log_count_break": 0.994787,
+   "log_count_interior": 0.980875
+  },
+  {
+   "stratum": "n->a",
+   "n": 217,
+   "n_break": 1,
+   "log_count_break": 0.693147,
+   "log_count_interior": 0.973383
+  },
+  {
+   "stratum": "s->a",
+   "n": 210,
+   "n_break": 0,
+   "log_count_break": null,
+   "log_count_interior": 1.408736
+  },
+  {
+   "stratum": "r->Q",
+   "n": 184,
+   "n_break": 28,
+   "log_count_break": 0.707628,
+   "log_count_interior": 0.727604
+  },
+  {
+   "stratum": "m->x",
+   "n": 179,
+   "n_break": 172,
+   "log_count_break": 0.739228,
+   "log_count_interior": 0.693147
+  },
+  {
+   "stratum": "n->d",
+   "n": 176,
+   "n_break": 30,
+   "log_count_break": 0.803008,
+   "log_count_interior": 0.882741
+  }
+ ],
+ "collocation_by_sandhi_class": {
+  "b_starts_qo": [
+   {
+    "band": "1-1",
+    "n": 1304,
+    "rate": 0.080521
+   },
+   {
+    "band": "2-2",
+    "n": 368,
+    "rate": 0.048913
+   },
+   {
+    "band": "3-5",
+    "n": 339,
+    "rate": 0.053097
+   },
+   {
+    "band": "6-20",
+    "n": 453,
+    "rate": 0.019868
+   }
+  ],
+  "b_does_not": [
+   {
+    "band": "1-1",
+    "n": 7268,
+    "rate": 0.101954
+   },
+   {
+    "band": "2-2",
+    "n": 1416,
+    "rate": 0.055085
+   },
+   {
+    "band": "3-5",
+    "n": 1416,
+    "rate": 0.034605
+   },
+   {
+    "band": "6-20",
+    "n": 877,
+    "rate": 0.012543
+   },
+   {
+    "band": "21-inf",
+    "n": 149,
+    "rate": 0.0
+   }
+  ]
+ },
+ "successor_entropy": {
+  "all": 9.787485,
+  "by_final": {
+   "y": {
+    "n": 10386,
+    "H": 9.540343
+   },
+   "r": {
+    "n": 3227,
+    "H": 8.515318
+   },
+   "d": {
+    "n": 368,
+    "H": 7.621846
+   },
+   "n": {
+    "n": 3918,
+    "H": 8.888207
+   },
+   "o": {
+    "n": 522,
+    "H": 7.384927
+   },
+   "s": {
+    "n": 548,
+    "H": 6.768115
+   },
+   "l": {
+    "n": 3252,
+    "H": 8.706419
+   },
+   "m": {
+    "n": 543,
+    "H": 8.059364
+   }
+  }
+ }
+}

@@ -1,0 +1,259 @@
+{
+ "constant": {
+  "logloss": 0.332583,
+  "logloss_split": [
+   0.333259,
+   0.331907
+  ]
+ },
+ "position_tokens": {
+  "logloss": 0.242614,
+  "logloss_split": [
+   0.238763,
+   0.246466
+  ]
+ },
+ "position_chars": {
+  "logloss": 0.242656,
+  "logloss_split": [
+   0.238968,
+   0.246344
+  ]
+ },
+ "form_only": {
+  "logloss": 0.253573,
+  "logloss_split": [
+   0.257477,
+   0.249669
+  ],
+  "beta": {
+   "fin_y": -1.7937,
+   "fin_m": 2.2334,
+   "fin_n": -1.4196,
+   "fin_l": -1.936,
+   "fin_r": -1.5463,
+   "fin_s": -0.8246,
+   "fin_d": -1.2095,
+   "fin_other": -1.9267,
+   "ons_G": 0.7537,
+   "ons_Q": -1.1132,
+   "ons_C": -2.5252,
+   "ons_S": -1.5302,
+   "ons_o": -1.5423,
+   "ons_a": -3.1905,
+   "ons_d": 0.5062,
+   "ons_x": 0.2183,
+   "len_a": -0.0798,
+   "len_b": 0.2225
+  }
+ },
+ "position_tokens_plus_form": {
+  "logloss": 0.188257,
+  "logloss_split": [
+   0.18836,
+   0.188154
+  ],
+  "beta": {
+   "pos_1": -3.231,
+   "pos_2": -3.6124,
+   "pos_3": -2.7703,
+   "pos_4": -1.9923,
+   "pos_5": -1.4053,
+   "pos_6": -1.1014,
+   "pos_7": -1.114,
+   "pos_8": -0.3951,
+   "pos_9": 0.155,
+   "pos_10": 0.8704,
+   "pos_11": 1.4907,
+   "pos_12": 1.9029,
+   "pos_13": 2.3931,
+   "pos_14": 2.7203,
+   "fin_y": -1.3985,
+   "fin_m": 1.9255,
+   "fin_n": -1.175,
+   "fin_l": -1.5295,
+   "fin_r": -1.2857,
+   "fin_s": -0.2971,
+   "fin_d": -0.8599,
+   "fin_other": -1.4691,
+   "ons_G": 1.2205,
+   "ons_Q": -0.7149,
+   "ons_C": -2.0577,
+   "ons_S": -0.7498,
+   "ons_o": -1.2935,
+   "ons_a": -3.2386,
+   "ons_d": 0.4344,
+   "ons_x": 0.3103,
+   "len_a": 0.0629,
+   "len_b": 0.317
+  }
+ },
+ "position_chars_plus_form": {
+  "logloss": 0.189795,
+  "logloss_split": [
+   0.191569,
+   0.18802
+  ]
+ },
+ "position_tokens_plus_form_plus_chars": {
+  "logloss": 0.186017,
+  "logloss_split": [
+   0.186141,
+   0.185893
+  ],
+  "char_coef": 2.053625
+ },
+ "corr_tokens_chars": 0.949148,
+ "table": [
+  {
+   "bucket": "1-5",
+   "cond": "next_gallows",
+   "n": 740,
+   "rate": 0.152703
+  },
+  {
+   "bucket": "1-5",
+   "cond": "next_ch",
+   "n": 2045,
+   "rate": 0.002445
+  },
+  {
+   "bucket": "1-5",
+   "cond": "prev_m",
+   "n": 55,
+   "rate": 0.309091
+  },
+  {
+   "bucket": "1-5",
+   "cond": "prev_y",
+   "n": 5554,
+   "rate": 0.018185
+  },
+  {
+   "bucket": "1-5",
+   "cond": "all",
+   "n": 12056,
+   "rate": 0.018082
+  },
+  {
+   "bucket": "6-7",
+   "cond": "next_gallows",
+   "n": 329,
+   "rate": 0.334347
+  },
+  {
+   "bucket": "6-7",
+   "cond": "next_ch",
+   "n": 632,
+   "rate": 0.006329
+  },
+  {
+   "bucket": "6-7",
+   "cond": "prev_m",
+   "n": 48,
+   "rate": 0.5625
+  },
+  {
+   "bucket": "6-7",
+   "cond": "prev_y",
+   "n": 2021,
+   "rate": 0.063335
+  },
+  {
+   "bucket": "6-7",
+   "cond": "all",
+   "n": 4257,
+   "rate": 0.061781
+  },
+  {
+   "bucket": "8-9",
+   "cond": "next_gallows",
+   "n": 350,
+   "rate": 0.368571
+  },
+  {
+   "bucket": "8-9",
+   "cond": "next_ch",
+   "n": 475,
+   "rate": 0.023158
+  },
+  {
+   "bucket": "8-9",
+   "cond": "prev_m",
+   "n": 96,
+   "rate": 0.75
+  },
+  {
+   "bucket": "8-9",
+   "cond": "prev_y",
+   "n": 1635,
+   "rate": 0.152905
+  },
+  {
+   "bucket": "8-9",
+   "cond": "all",
+   "n": 3601,
+   "rate": 0.149681
+  },
+  {
+   "bucket": "10-11",
+   "cond": "next_gallows",
+   "n": 232,
+   "rate": 0.508621
+  },
+  {
+   "bucket": "10-11",
+   "cond": "next_ch",
+   "n": 190,
+   "rate": 0.136842
+  },
+  {
+   "bucket": "10-11",
+   "cond": "prev_m",
+   "n": 199,
+   "rate": 0.899497
+  },
+  {
+   "bucket": "10-11",
+   "cond": "prev_y",
+   "n": 899,
+   "rate": 0.377086
+  },
+  {
+   "bucket": "10-11",
+   "cond": "all",
+   "n": 2293,
+   "rate": 0.370693
+  },
+  {
+   "bucket": "12-19",
+   "cond": "next_gallows",
+   "n": 69,
+   "rate": 0.73913
+  },
+  {
+   "bucket": "12-19",
+   "cond": "next_ch",
+   "n": 54,
+   "rate": 0.296296
+  },
+  {
+   "bucket": "12-19",
+   "cond": "prev_m",
+   "n": 145,
+   "rate": 0.97931
+  },
+  {
+   "bucket": "12-19",
+   "cond": "prev_y",
+   "n": 277,
+   "rate": 0.635379
+  },
+  {
+   "bucket": "12-19",
+   "cond": "all",
+   "n": 854,
+   "rate": 0.603044
+  }
+ ]
+}

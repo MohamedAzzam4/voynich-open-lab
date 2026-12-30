@@ -1,0 +1,364 @@
+{
+ "ZL": {
+  "pages": 82,
+  "lines": 2467,
+  "tokens": 23143,
+  "types": 4823,
+  "baseline": 0.106598,
+  "cls": 803,
+  "coverage": 0.518443,
+  "never_interior": 670,
+  "tok_mean": 9.38103,
+  "tok_sd": 2.681576,
+  "tok_cv": 0.285851,
+  "tok_hist": {
+   "1": 15,
+   "2": 13,
+   "3": 31,
+   "4": 77,
+   "5": 123,
+   "6": 141,
+   "7": 140,
+   "8": 237,
+   "9": 318,
+   "10": 444,
+   "11": 413,
+   "12": 289,
+   "13": 145,
+   "14": 59,
+   "15": 15,
+   "16": 6,
+   "19": 1
+  },
+  "char_mean": 47.711796,
+  "char_sd": 13.215621,
+  "char_cv": 0.276989,
+  "char_q": {
+   "0.01": 12,
+   "0.05": 22,
+   "0.25": 40,
+   "0.5": 50,
+   "0.75": 58,
+   "0.95": 65,
+   "0.99": 69
+  },
+  "char_max": 73,
+  "glyph_mean": 43.285772,
+  "sep": {
+   "space": 18827,
+   "gap": 219,
+   "comma": 1630
+  },
+  "sep_share": {
+   "space": 0.910573,
+   "gap": 0.010592,
+   "comma": 0.078835
+  },
+  "endp": 475,
+  "startp": 475,
+  "code": {
+   "@": 100,
+   "+": 2347,
+   "=": 10,
+   "*": 10
+  }
+ },
+ "IT": {
+  "pages": 82,
+  "lines": 2466,
+  "tokens": 22822,
+  "types": 4820,
+  "baseline": 0.108054,
+  "cls": 771,
+  "coverage": 0.517437,
+  "never_interior": 628,
+  "tok_mean": 9.254663,
+  "tok_sd": 2.602487,
+  "tok_cv": 0.281208,
+  "tok_hist": {
+   "1": 16,
+   "2": 13,
+   "3": 32,
+   "4": 82,
+   "5": 125,
+   "6": 123,
+   "7": 174,
+   "8": 224,
+   "9": 334,
+   "10": 478,
+   "11": 416,
+   "12": 279,
+   "13": 120,
+   "14": 40,
+   "15": 7,
+   "16": 3
+  },
+  "char_mean": 47.731549,
+  "char_sd": 13.222199,
+  "char_cv": 0.277012,
+  "char_q": {
+   "0.01": 12,
+   "0.05": 22,
+   "0.25": 40,
+   "0.5": 50,
+   "0.75": 58,
+   "0.95": 65,
+   "0.99": 69
+  },
+  "char_max": 73,
+  "glyph_mean": 43.303325,
+  "sep": {
+   "space": 20143,
+   "gap": 213
+  },
+  "sep_share": {
+   "space": 0.989536,
+   "gap": 0.010464
+  },
+  "endp": 491,
+  "startp": 491,
+  "code": {
+   "@": 100,
+   "+": 2346,
+   "=": 10,
+   "*": 10
+  }
+ },
+ "grad_end": {
+  "6": {
+   "n": 2208,
+   "p_m": 0.002717,
+   "p_y": 0.472373,
+   "mean_len": 5.137228
+  },
+  "5": {
+   "n": 2331,
+   "p_m": 0.003432,
+   "p_y": 0.486057,
+   "mean_len": 5.175461
+  },
+  "4": {
+   "n": 2408,
+   "p_m": 0.005399,
+   "p_y": 0.469684,
+   "mean_len": 5.103821
+  },
+  "3": {
+   "n": 2439,
+   "p_m": 0.00697,
+   "p_y": 0.444034,
+   "mean_len": 5.02706
+  },
+  "2": {
+   "n": 2452,
+   "p_m": 0.014274,
+   "p_y": 0.446982,
+   "mean_len": 5.062806
+  },
+  "1": {
+   "n": 2467,
+   "p_m": 0.180786,
+   "p_y": 0.423591,
+   "mean_len": 4.755168
+  }
+ },
+ "grad_start": {
+  "1": {
+   "n": 2467,
+   "p_gallows": 0.241184,
+   "p_ch": 0.025537,
+   "mean_len": 5.535063
+  },
+  "2": {
+   "n": 2452,
+   "p_gallows": 0.049755,
+   "p_ch": 0.1823,
+   "mean_len": 5.095432
+  },
+  "3": {
+   "n": 2439,
+   "p_gallows": 0.054941,
+   "p_ch": 0.165232,
+   "mean_len": 5.264453
+  },
+  "4": {
+   "n": 2408,
+   "p_gallows": 0.050249,
+   "p_ch": 0.174419,
+   "mean_len": 5.223837
+  },
+  "5": {
+   "n": 2331,
+   "p_gallows": 0.056199,
+   "p_ch": 0.159159,
+   "mean_len": 5.155727
+  },
+  "6": {
+   "n": 2208,
+   "p_gallows": 0.053895,
+   "p_ch": 0.180707,
+   "mean_len": 5.178442
+  }
+ },
+ "paired_last": {
+  "1": {
+   "n": 2452,
+   "last_m": 0.181892,
+   "prev_m": 0.014274,
+   "last_y": 0.422104,
+   "last_gallows": 0.045269,
+   "prev_gallows": 0.066884,
+   "last_len": 4.749184,
+   "prev_len": 5.062806
+  },
+  "2": {
+   "n": 2439,
+   "last_m": 0.182862,
+   "prev_m": 0.00697,
+   "last_y": 0.419844,
+   "last_gallows": 0.0451,
+   "prev_gallows": 0.059861,
+   "last_len": 4.747027,
+   "prev_len": 5.02706
+  },
+  "3": {
+   "n": 2408,
+   "last_m": 0.183555,
+   "prev_m": 0.005399,
+   "last_y": 0.421512,
+   "last_gallows": 0.045681,
+   "prev_gallows": 0.062292,
+   "last_len": 4.72799,
+   "prev_len": 5.103821
+  },
+  "4": {
+   "n": 2331,
+   "last_m": 0.187044,
+   "prev_m": 0.003432,
+   "last_y": 0.419991,
+   "last_gallows": 0.046332,
+   "prev_gallows": 0.059202,
+   "last_len": 4.6997,
+   "prev_len": 5.175461
+  },
+  "5": {
+   "n": 2208,
+   "last_m": 0.192935,
+   "prev_m": 0.002717,
+   "last_y": 0.415308,
+   "last_gallows": 0.046649,
+   "prev_gallows": 0.057971,
+   "last_len": 4.663949,
+   "prev_len": 5.137228
+  }
+ },
+ "paired_first": {
+  "1": {
+   "n": 2452,
+   "first_gallows": 0.242659,
+   "later_gallows": 0.049755,
+   "first_ch": 0.025693,
+   "later_ch": 0.1823
+  },
+  "2": {
+   "n": 2439,
+   "first_gallows": 0.243542,
+   "later_gallows": 0.054941,
+   "first_ch": 0.02583,
+   "later_ch": 0.165232
+  },
+  "3": {
+   "n": 2408,
+   "first_gallows": 0.244601,
+   "later_gallows": 0.050249,
+   "first_ch": 0.025332,
+   "later_ch": 0.174419
+  },
+  "4": {
+   "n": 2331,
+   "first_gallows": 0.246675,
+   "later_gallows": 0.056199,
+   "first_ch": 0.024882,
+   "later_ch": 0.159159
+  }
+ },
+ "sep_profiles": {
+  "after_space": {
+   "n": 18827,
+   "gallows": 0.046901,
+   "ch": 0.166197,
+   "qo": 0.196845,
+   "m": 0.025602,
+   "y": 0.464758,
+   "mean_len": 5.127795
+  },
+  "after_comma": {
+   "n": 1630,
+   "gallows": 0.193252,
+   "ch": 0.114724,
+   "qo": 0.030675,
+   "m": 0.039877,
+   "y": 0.402454,
+   "mean_len": 3.932515
+  },
+  "after_gap": {
+   "n": 219,
+   "gallows": 0.004566,
+   "ch": 0.082192,
+   "qo": 0.073059,
+   "m": 0.004566,
+   "y": 0.465753,
+   "mean_len": 5.018265
+  },
+  "before_space": {
+   "n": 18827,
+   "gallows": 0.081585,
+   "ch": 0.151963,
+   "qo": 0.193977,
+   "m": 0.004887,
+   "y": 0.476284,
+   "mean_len": 5.299251
+  },
+  "before_comma": {
+   "n": 1630,
+   "gallows": 0.082822,
+   "ch": 0.116564,
+   "qo": 0.083436,
+   "m": 0.005521,
+   "y": 0.188344,
+   "mean_len": 3.222699
+  },
+  "line_initial": {
+   "n": 2467,
+   "gallows": 0.241184,
+   "ch": 0.025537,
+   "qo": 0.124037,
+   "m": 0.001621,
+   "y": 0.376571,
+   "mean_len": 5.535063
+  },
+  "line_final": {
+   "n": 2467,
+   "gallows": 0.044994,
+   "ch": 0.124848,
+   "qo": 0.105391,
+   "m": 0.180786,
+   "y": 0.423591,
+   "mean_len": 4.755168
+  }
+ },
+ "comma_proxy": {
+  "first_under_comma": -8.151761,
+  "first_under_space": -8.241064,
+  "last_under_comma": -8.044818,
+  "last_under_space": -8.174079
+ },
+ "censoring": {
+  "interior_comma": 1630,
+  "interior_space": 18827,
+  "interior_gap": 219,
+  "line_end_with_comma": 0,
+  "line_end_with_separator_known": 0,
+  "note": "IVTFF writes a separator only between two words on the same line, so a comma that fell at a line end is invisible in both transcriptions. IT2a records no commas at all: its 5,215 commas are the locus-header commas, one per line."
+ }
+}
