@@ -10,14 +10,16 @@ question, one owner. A lane claims its id here before it runs the experiment.
 | EXP-41 | content-tests | Do Herbal <-> Quire 20 pairs share real 2- and 3-gram phrases once recipe length and unigram profile are matched? | done | content-tests/results/EXP-41.json |
 | EXP-42 | coordinator | Cross-lab replication both ways: does every headline claim on `origin/Instinct` and `origin/gemini-neon` survive independent code? | in progress | RECONCILE.md, tests/ |
 | EXP-43 | content-tests | Predictive bifolio test: train the pairing rule on 8 quires, predict the 9th. In-sample fit or mechanism? | done | content-tests/results/EXP-43.json |
-| EXP-44 | generator-nulls | Merged generator: Instinct round-11 chassis plus the two-class boundary harmony matrix and the end-of-line term, pre-registered AUC below 0.65 on both protocols. | claimed | generator-nulls/results/EXP-44.json |
+| EXP-44 | generator-nulls | Does a generator built only from the agreed constraint set stay below 15-feature AUC 0.65 on both pre-registered protocols? | done, FALSIFIED (0.779 protocol A, 0.760 protocol B) | generator-nulls/results/EXP-44.json |
 | EXP-45 | structure-codebook | Is the sandhi wall a self-compatibility loop that also generates the 0.9% adjacent-repeat rate, and does a loop model reproduce the cross-line collapse? | done | structure-codebook/results/EXP-45.json |
 | EXP-46 | structure-codebook | Type inventory: the text carries ~37% more types than a stationary process. Which channel supplies them, and is it page-local? | done | structure-codebook/results/EXP-46.json |
-| EXP-47 | visual | Reproduce the Quire 20 red-vs-hollow star test and the f49v margin column from the page images, with the PDF handling that the earlier branch could not ship. | done | visual/results/EXP-47.json |
-| EXP-48 | visual | Jar labels (40 `Lc` loci): second reader, wider net over illustration labels, and the 2.1x prose-perplexity ratio on a pinned language model. | done | visual/results/EXP-48.json |
+| EXP-47 | visual | Reproduce the Quire 20 red-vs-hollow star test and the f49v margin column from the page images, with the PDF handling that the earlier branch could not ship. | done (split) | visual/results/EXP-47.json |
+| EXP-48 | visual | Jar labels (40 `Lc` loci): second reader, wider net over illustration labels, and the 2.1x prose-perplexity ratio on a pinned language model. | done (partial) | visual/results/EXP-48.json |
 | EXP-49 | structure-codebook | Which formal model (verbose cipher, codebook with a key, constrained grammar, hoax) survives the arrangement layer? | done | structure-codebook/results/EXP-49.json |
 | EXP-50 | structure-codebook | POST HOC, exploratory: does a closed position-conditioned word table plus a junction rule plus a repeat rate reproduce the arrangement block and the character statistics? | done (post hoc) | structure-codebook/results/EXP-50.json |
 | EXP-51 | structure-codebook | Does the prose around the object-bound label layer behave differently from prose with no label layer, and does the junction rule cross the layer boundary? | done (post hoc) | structure-codebook/results/EXP-51.json |
+| EXP-52 | generator-nulls | POST HOC, proposed by the generator lane: how far from the real text do the trivial nulls sit, so the AUC target has a floor? | done (post hoc) | generator-nulls/results/EXP-44.json (nulls block) |
+| EXP-53 | any | Reserved. Claim it here before use. | open | - |
 
 Rules:
 
