@@ -1,0 +1,5081 @@
+{
+ "B": {
+  "breadth4.heldout.breadth": 1.60849,
+  "heaps.beta": 0.67299,
+  "held.novel": 0.17427,
+  "line.len_pos_ratio": 2.1398,
+  "line.li_gallows": 0.16376,
+  "line.m_law": 0.98305,
+  "line.mi_cross": 0.12307,
+  "line.mi_in": 0.31611,
+  "support.doubleton": 0.10335,
+  "support.hapax": 0.66572,
+  "support.mean_len": 4.99664,
+  "support.top10": 0.23422,
+  "support.top100": 0.6255,
+  "support.types": 1403,
+  "word.page_ttr100": 0.73402
+ },
+ "arms": {
+  "cap10_drop": {
+   "bound": 10,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.0268,
+     "pass_": true,
+     "value": 1.57747
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.45721,
+     "pass_": true,
+     "value": 0.70408
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.11227,
+     "pass_": true,
+     "value": 0.17365
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.19943,
+     "pass_": true,
+     "value": 1.42637
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.13476,
+     "pass_": true,
+     "value": 0.16799
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.10232,
+     "pass_": true,
+     "value": 0.98803
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.04927,
+     "pass_": true,
+     "value": 0.09757
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.70551,
+     "pass_": false,
+     "value": 0.23614
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": -0.15641,
+     "pass_": false,
+     "value": 0.11824
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.49572,
+     "pass_": true,
+     "value": 0.68867
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.42789,
+     "pass_": true,
+     "value": 5.08191
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.11496,
+     "pass_": false,
+     "value": 0.26404
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.08575,
+     "pass_": true,
+     "value": 0.63173
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": 0.12976,
+     "pass_": true,
+     "value": 1527.66667
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.12839,
+     "pass_": true,
+     "value": 0.7357
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.doubleton",
+    "support.top10"
+   ],
+   "kind": "drop",
+   "n": 3,
+   "passed": 12,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.56973,
+     1.58459
+    ],
+    "heaps.beta": [
+     0.67228,
+     0.7582
+    ],
+    "held.novel": [
+     0.17021,
+     0.17948
+    ],
+    "line.len_pos_ratio": [
+     1.33715,
+     1.57913
+    ],
+    "line.li_gallows": [
+     0.16492,
+     0.1726
+    ],
+    "line.m_law": [
+     0.98077,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.09015,
+     0.10202
+    ],
+    "line.mi_in": [
+     0.22095,
+     0.24973
+    ],
+    "support.doubleton": [
+     0.11292,
+     0.12671
+    ],
+    "support.hapax": [
+     0.67966,
+     0.69378
+    ],
+    "support.mean_len": [
+     5.06551,
+     5.10417
+    ],
+    "support.top10": [
+     0.26138,
+     0.26841
+    ],
+    "support.top100": [
+     0.62853,
+     0.63461
+    ],
+    "support.types": [
+     1512,
+     1539
+    ],
+    "word.page_ttr100": [
+     0.73293,
+     0.73922
+    ]
+   },
+   "total": 15
+  },
+  "cap10_redraw": {
+   "bound": 10,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.02529,
+     "pass_": true,
+     "value": 1.57694
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.46668,
+     "pass_": true,
+     "value": 0.68462
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.10799,
+     "pass_": true,
+     "value": 0.1728
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.2505,
+     "pass_": true,
+     "value": 1.47955
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.117,
+     "pass_": true,
+     "value": 0.16411
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.10393,
+     "pass_": true,
+     "value": 0.98742
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.05575,
+     "pass_": true,
+     "value": 0.10007
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.75873,
+     "pass_": false,
+     "value": 0.23346
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": 0.27949,
+     "pass_": true,
+     "value": 0.112
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.39323,
+     "pass_": true,
+     "value": 0.69537
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.39196,
+     "pass_": true,
+     "value": 5.0989
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.11619,
+     "pass_": false,
+     "value": 0.2642
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.09487,
+     "pass_": true,
+     "value": 0.62981
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": 0.07729,
+     "pass_": true,
+     "value": 1545.33333
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.1302,
+     "pass_": true,
+     "value": 0.73594
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.top10"
+   ],
+   "kind": "redraw",
+   "n": 3,
+   "passed": 13,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.57242,
+     1.58472
+    ],
+    "heaps.beta": [
+     0.65827,
+     0.73134
+    ],
+    "held.novel": [
+     0.16622,
+     0.18305
+    ],
+    "line.len_pos_ratio": [
+     1.36585,
+     1.61422
+    ],
+    "line.li_gallows": [
+     0.15762,
+     0.17292
+    ],
+    "line.m_law": [
+     0.96226,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.09757,
+     0.10229
+    ],
+    "line.mi_in": [
+     0.21886,
+     0.25041
+    ],
+    "support.doubleton": [
+     0.10288,
+     0.11734
+    ],
+    "support.hapax": [
+     0.68794,
+     0.70671
+    ],
+    "support.mean_len": [
+     5.07381,
+     5.11919
+    ],
+    "support.top10": [
+     0.26154,
+     0.26745
+    ],
+    "support.top100": [
+     0.62374,
+     0.63317
+    ],
+    "support.types": [
+     1520,
+     1565
+    ],
+    "word.page_ttr100": [
+     0.7349,
+     0.73647
+    ]
+   },
+   "total": 15
+  },
+  "cap11_drop": {
+   "bound": 11,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.04463,
+     "pass_": true,
+     "value": 1.58371
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.41205,
+     "pass_": true,
+     "value": 0.71563
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.12473,
+     "pass_": true,
+     "value": 0.17613
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.17896,
+     "pass_": true,
+     "value": 1.40506
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.15013,
+     "pass_": true,
+     "value": 0.17134
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.08628,
+     "pass_": true,
+     "value": 0.99415
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.06087,
+     "pass_": true,
+     "value": 0.10204
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.73255,
+     "pass_": false,
+     "value": 0.23478
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": 0.30396,
+     "pass_": true,
+     "value": 0.11165
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.35842,
+     "pass_": true,
+     "value": 0.69747
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.37574,
+     "pass_": true,
+     "value": 5.10657
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.10141,
+     "pass_": false,
+     "value": 0.26229
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.10323,
+     "pass_": true,
+     "value": 0.62806
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": 0.02978,
+     "pass_": true,
+     "value": 1561.33333
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.14592,
+     "pass_": true,
+     "value": 0.73797
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.top10"
+   ],
+   "kind": "drop",
+   "n": 3,
+   "passed": 13,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.56959,
+     1.59815
+    ],
+    "heaps.beta": [
+     0.69598,
+     0.72683
+    ],
+    "held.novel": [
+     0.1723,
+     0.17824
+    ],
+    "line.len_pos_ratio": [
+     1.25694,
+     1.54901
+    ],
+    "line.li_gallows": [
+     0.16248,
+     0.18421
+    ],
+    "line.m_law": [
+     0.98246,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.10132,
+     0.10345
+    ],
+    "line.mi_in": [
+     0.2045,
+     0.26073
+    ],
+    "support.doubleton": [
+     0.10792,
+     0.11693
+    ],
+    "support.hapax": [
+     0.69221,
+     0.70434
+    ],
+    "support.mean_len": [
+     5.09363,
+     5.13069
+    ],
+    "support.top10": [
+     0.25403,
+     0.26682
+    ],
+    "support.top100": [
+     0.62119,
+     0.63269
+    ],
+    "support.types": [
+     1553,
+     1566
+    ],
+    "word.page_ttr100": [
+     0.73202,
+     0.74626
+    ]
+   },
+   "total": 15
+  },
+  "cap11_redraw": {
+   "bound": 11,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.03831,
+     "pass_": true,
+     "value": 1.5815
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.37374,
+     "pass_": true,
+     "value": 0.72542
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.1305,
+     "pass_": true,
+     "value": 0.17727
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.21568,
+     "pass_": true,
+     "value": 1.4433
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.12066,
+     "pass_": true,
+     "value": 0.16491
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.08775,
+     "pass_": true,
+     "value": 0.99359
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.07146,
+     "pass_": true,
+     "value": 0.10613
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.82289,
+     "pass_": false,
+     "value": 0.23024
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": 0.22844,
+     "pass_": true,
+     "value": 0.11273
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.33698,
+     "pass_": true,
+     "value": 0.69876
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.35727,
+     "pass_": true,
+     "value": 5.1153
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.12773,
+     "pass_": false,
+     "value": 0.2657
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.09995,
+     "pass_": true,
+     "value": 0.62875
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": 0.02879,
+     "pass_": true,
+     "value": 1561.66667
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.13263,
+     "pass_": true,
+     "value": 0.73625
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.top10"
+   ],
+   "kind": "redraw",
+   "n": 3,
+   "passed": 13,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.57396,
+     1.58922
+    ],
+    "heaps.beta": [
+     0.70611,
+     0.74573
+    ],
+    "held.novel": [
+     0.16835,
+     0.18487
+    ],
+    "line.len_pos_ratio": [
+     1.33333,
+     1.58229
+    ],
+    "line.li_gallows": [
+     0.15831,
+     0.17305
+    ],
+    "line.m_law": [
+     0.98077,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.10103,
+     0.10985
+    ],
+    "line.mi_in": [
+     0.21803,
+     0.24608
+    ],
+    "support.doubleton": [
+     0.10483,
+     0.11671
+    ],
+    "support.hapax": [
+     0.68762,
+     0.70472
+    ],
+    "support.mean_len": [
+     5.09283,
+     5.14411
+    ],
+    "support.top10": [
+     0.2633,
+     0.27049
+    ],
+    "support.top100": [
+     0.6279,
+     0.62981
+    ],
+    "support.types": [
+     1543,
+     1574
+    ],
+    "word.page_ttr100": [
+     0.73359,
+     0.73761
+    ]
+   },
+   "total": 15
+  },
+  "cap11_table": {
+   "bound": 11,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.18458,
+     "pass_": true,
+     "value": 1.63273
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.49699,
+     "pass_": true,
+     "value": 0.69391
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.15434,
+     "pass_": true,
+     "value": 0.18201
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.25957,
+     "pass_": true,
+     "value": 1.48899
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.12487,
+     "pass_": true,
+     "value": 0.16583
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.10131,
+     "pass_": true,
+     "value": 0.98842
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.06883,
+     "pass_": true,
+     "value": 0.10511
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -1.46398,
+     "pass_": false,
+     "value": 0.198
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": 0.35991,
+     "pass_": true,
+     "value": 0.11085
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.34245,
+     "pass_": true,
+     "value": 0.69843
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.43009,
+     "pass_": true,
+     "value": 5.01475
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": 0.02569,
+     "pass_": true,
+     "value": 0.24583
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.20537,
+     "pass_": true,
+     "value": 0.60659
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": -0.14544,
+     "pass_": false,
+     "value": 1620.33333
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.29937,
+     "pass_": true,
+     "value": 0.75779
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.types"
+   ],
+   "kind": "redraw_table",
+   "n": 3,
+   "passed": 13,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.62398,
+     1.64407
+    ],
+    "heaps.beta": [
+     0.67001,
+     0.73318
+    ],
+    "held.novel": [
+     0.18175,
+     0.18252
+    ],
+    "line.len_pos_ratio": [
+     1.45578,
+     1.51839
+    ],
+    "line.li_gallows": [
+     0.15087,
+     0.18991
+    ],
+    "line.m_law": [
+     0.98113,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.10367,
+     0.10699
+    ],
+    "line.mi_in": [
+     0.18272,
+     0.21118
+    ],
+    "support.doubleton": [
+     0.10193,
+     0.12423
+    ],
+    "support.hapax": [
+     0.67897,
+     0.71464
+    ],
+    "support.mean_len": [
+     4.99696,
+     5.03483
+    ],
+    "support.top10": [
+     0.23838,
+     0.25212
+    ],
+    "support.top100": [
+     0.59802,
+     0.61655
+    ],
+    "support.types": [
+     1609,
+     1626
+    ],
+    "word.page_ttr100": [
+     0.74969,
+     0.76396
+    ]
+   },
+   "total": 15
+  },
+  "cap12_drop": {
+   "bound": 12,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.048,
+     "pass_": true,
+     "value": 1.58489
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.43302,
+     "pass_": true,
+     "value": 0.71027
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.12365,
+     "pass_": true,
+     "value": 0.17591
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.23253,
+     "pass_": true,
+     "value": 1.46085
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.10374,
+     "pass_": true,
+     "value": 0.16122
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.08576,
+     "pass_": true,
+     "value": 0.99435
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.04668,
+     "pass_": true,
+     "value": 0.09657
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.74707,
+     "pass_": false,
+     "value": 0.23405
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": 0.28741,
+     "pass_": true,
+     "value": 0.10581
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.24101,
+     "pass_": true,
+     "value": 0.70455
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.31943,
+     "pass_": true,
+     "value": 5.1332
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.09812,
+     "pass_": false,
+     "value": 0.26186
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.10677,
+     "pass_": true,
+     "value": 0.62731
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": -0.00091,
+     "pass_": false,
+     "value": 1571.66667
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.14556,
+     "pass_": true,
+     "value": 0.73792
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.top10",
+    "support.types"
+   ],
+   "kind": "drop",
+   "n": 3,
+   "passed": 12,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.57123,
+     1.59939
+    ],
+    "heaps.beta": [
+     0.68087,
+     0.73364
+    ],
+    "held.novel": [
+     0.16975,
+     0.18005
+    ],
+    "line.len_pos_ratio": [
+     1.2859,
+     1.54861
+    ],
+    "line.li_gallows": [
+     0.14815,
+     0.16929
+    ],
+    "line.m_law": [
+     0.98305,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.09032,
+     0.10632
+    ],
+    "line.mi_in": [
+     0.20821,
+     0.2573
+    ],
+    "support.doubleton": [
+     0.10192,
+     0.10964
+    ],
+    "support.hapax": [
+     0.69515,
+     0.70962
+    ],
+    "support.mean_len": [
+     5.09762,
+     5.15274
+    ],
+    "support.top10": [
+     0.25691,
+     0.2673
+    ],
+    "support.top100": [
+     0.62007,
+     0.63461
+    ],
+    "support.types": [
+     1560,
+     1587
+    ],
+    "word.page_ttr100": [
+     0.73534,
+     0.74201
+    ]
+   },
+   "total": 15
+  },
+  "cap12_redraw": {
+   "bound": 12,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.04398,
+     "pass_": true,
+     "value": 1.58348
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.4408,
+     "pass_": true,
+     "value": 0.70828
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.15365,
+     "pass_": true,
+     "value": 0.18187
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.24112,
+     "pass_": true,
+     "value": 1.46979
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.0923,
+     "pass_": true,
+     "value": 0.15872
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.10033,
+     "pass_": true,
+     "value": 0.98879
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.05229,
+     "pass_": true,
+     "value": 0.09873
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.86969,
+     "pass_": false,
+     "value": 0.22788
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": 0.36247,
+     "pass_": true,
+     "value": 0.10688
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.22642,
+     "pass_": true,
+     "value": 0.70543
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.30152,
+     "pass_": true,
+     "value": 5.14166
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.12814,
+     "pass_": false,
+     "value": 0.26575
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.11034,
+     "pass_": true,
+     "value": 0.62656
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": -0.0118,
+     "pass_": false,
+     "value": 1575.33333
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.13206,
+     "pass_": true,
+     "value": 0.73618
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.top10",
+    "support.types"
+   ],
+   "kind": "redraw",
+   "n": 3,
+   "passed": 12,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.57109,
+     1.59578
+    ],
+    "heaps.beta": [
+     0.67432,
+     0.72946
+    ],
+    "held.novel": [
+     0.17917,
+     0.18619
+    ],
+    "line.len_pos_ratio": [
+     1.3468,
+     1.68562
+    ],
+    "line.li_gallows": [
+     0.15608,
+     0.16163
+    ],
+    "line.m_law": [
+     0.98305,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.09597,
+     0.10197
+    ],
+    "line.mi_in": [
+     0.21194,
+     0.24478
+    ],
+    "support.doubleton": [
+     0.09171,
+     0.12023
+    ],
+    "support.hapax": [
+     0.6902,
+     0.7198
+    ],
+    "support.mean_len": [
+     5.11855,
+     5.16185
+    ],
+    "support.top10": [
+     0.26298,
+     0.26953
+    ],
+    "support.top100": [
+     0.6239,
+     0.63125
+    ],
+    "support.types": [
+     1572,
+     1581
+    ],
+    "word.page_ttr100": [
+     0.73322,
+     0.7378
+    ]
+   },
+   "total": 15
+  },
+  "cap14_drop": {
+   "bound": 14,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.04372,
+     "pass_": true,
+     "value": 1.58339
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.40905,
+     "pass_": true,
+     "value": 0.71639
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.15714,
+     "pass_": true,
+     "value": 0.18256
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.22844,
+     "pass_": true,
+     "value": 1.45659
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.10483,
+     "pass_": true,
+     "value": 0.16146
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.08482,
+     "pass_": true,
+     "value": 0.99471
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.06608,
+     "pass_": true,
+     "value": 0.10405
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.80261,
+     "pass_": false,
+     "value": 0.23126
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": 0.41562,
+     "pass_": true,
+     "value": 0.11006
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.24952,
+     "pass_": true,
+     "value": 0.70404
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.26075,
+     "pass_": true,
+     "value": 5.16094
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.12034,
+     "pass_": false,
+     "value": 0.26474
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.10804,
+     "pass_": true,
+     "value": 0.62705
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": -0.01972,
+     "pass_": false,
+     "value": 1578
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.12695,
+     "pass_": true,
+     "value": 0.73552
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.top10",
+    "support.types"
+   ],
+   "kind": "drop",
+   "n": 3,
+   "passed": 12,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.57879,
+     1.58993
+    ],
+    "heaps.beta": [
+     0.69144,
+     0.73723
+    ],
+    "held.novel": [
+     0.17958,
+     0.18648
+    ],
+    "line.len_pos_ratio": [
+     1.28781,
+     1.61749
+    ],
+    "line.li_gallows": [
+     0.14776,
+     0.18194
+    ],
+    "line.m_law": [
+     0.98413,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.09499,
+     0.11082
+    ],
+    "line.mi_in": [
+     0.21249,
+     0.25192
+    ],
+    "support.doubleton": [
+     0.10764,
+     0.11372
+    ],
+    "support.hapax": [
+     0.6925,
+     0.71006
+    ],
+    "support.mean_len": [
+     5.14938,
+     5.18022
+    ],
+    "support.top10": [
+     0.25915,
+     0.27065
+    ],
+    "support.top100": [
+     0.62614,
+     0.6279
+    ],
+    "support.types": [
+     1570,
+     1590
+    ],
+    "word.page_ttr100": [
+     0.73168,
+     0.73987
+    ]
+   },
+   "total": 15
+  },
+  "cap14_redraw": {
+   "bound": 14,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.04463,
+     "pass_": true,
+     "value": 1.58371
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.40349,
+     "pass_": true,
+     "value": 0.71782
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.15229,
+     "pass_": true,
+     "value": 0.1816
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.24315,
+     "pass_": true,
+     "value": 1.4719
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.10018,
+     "pass_": true,
+     "value": 0.16044
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.0846,
+     "pass_": true,
+     "value": 0.99479
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.06025,
+     "pass_": true,
+     "value": 0.1018
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.79101,
+     "pass_": false,
+     "value": 0.23184
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": 0.47576,
+     "pass_": true,
+     "value": 0.1085
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.23918,
+     "pass_": true,
+     "value": 0.70466
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.2549,
+     "pass_": true,
+     "value": 5.16371
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.1224,
+     "pass_": false,
+     "value": 0.26501
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.11159,
+     "pass_": true,
+     "value": 0.6263
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": -0.02269,
+     "pass_": false,
+     "value": 1579
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.12906,
+     "pass_": true,
+     "value": 0.73579
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.top10",
+    "support.types"
+   ],
+   "kind": "redraw",
+   "n": 3,
+   "passed": 12,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.5795,
+     1.58977
+    ],
+    "heaps.beta": [
+     0.69144,
+     0.73583
+    ],
+    "held.novel": [
+     0.17584,
+     0.18812
+    ],
+    "line.len_pos_ratio": [
+     1.31369,
+     1.61749
+    ],
+    "line.li_gallows": [
+     0.14644,
+     0.18063
+    ],
+    "line.m_law": [
+     0.98438,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.09463,
+     0.1089
+    ],
+    "line.mi_in": [
+     0.21321,
+     0.25192
+    ],
+    "support.doubleton": [
+     0.10764,
+     0.10963
+    ],
+    "support.hapax": [
+     0.69392,
+     0.71051
+    ],
+    "support.mean_len": [
+     5.15338,
+     5.18054
+    ],
+    "support.top10": [
+     0.25963,
+     0.27081
+    ],
+    "support.top100": [
+     0.62358,
+     0.62822
+    ],
+    "support.types": [
+     1570,
+     1589
+    ],
+    "word.page_ttr100": [
+     0.73299,
+     0.73942
+    ]
+   },
+   "total": 15
+  },
+  "cap16_drop": {
+   "bound": 16,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.04766,
+     "pass_": true,
+     "value": 1.58477
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.40905,
+     "pass_": true,
+     "value": 0.71639
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.17198,
+     "pass_": true,
+     "value": 0.18551
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.239,
+     "pass_": true,
+     "value": 1.46758
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.11205,
+     "pass_": true,
+     "value": 0.16303
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.08482,
+     "pass_": true,
+     "value": 0.99471
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.05017,
+     "pass_": true,
+     "value": 0.09791
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.79605,
+     "pass_": false,
+     "value": 0.23159
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": 0.47622,
+     "pass_": true,
+     "value": 0.10919
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.26637,
+     "pass_": true,
+     "value": 0.70302
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.24623,
+     "pass_": true,
+     "value": 5.16781
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.11292,
+     "pass_": false,
+     "value": 0.26378
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.11515,
+     "pass_": true,
+     "value": 0.62555
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": -0.01972,
+     "pass_": false,
+     "value": 1578
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.13905,
+     "pass_": true,
+     "value": 0.73708
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.top10",
+    "support.types"
+   ],
+   "kind": "drop",
+   "n": 3,
+   "passed": 12,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.57993,
+     1.59297
+    ],
+    "heaps.beta": [
+     0.68432,
+     0.73607
+    ],
+    "held.novel": [
+     0.18501,
+     0.18639
+    ],
+    "line.len_pos_ratio": [
+     1.30255,
+     1.59288
+    ],
+    "line.li_gallows": [
+     0.14776,
+     0.18134
+    ],
+    "line.m_law": [
+     0.98413,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.09599,
+     0.09994
+    ],
+    "line.mi_in": [
+     0.21425,
+     0.25225
+    ],
+    "support.doubleton": [
+     0.10479,
+     0.11293
+    ],
+    "support.hapax": [
+     0.69274,
+     0.70833
+    ],
+    "support.mean_len": [
+     5.15753,
+     5.17782
+    ],
+    "support.top10": [
+     0.25915,
+     0.26969
+    ],
+    "support.top100": [
+     0.62135,
+     0.62901
+    ],
+    "support.types": [
+     1565,
+     1585
+    ],
+    "word.page_ttr100": [
+     0.73491,
+     0.73937
+    ]
+   },
+   "total": 15
+  },
+  "cap16_redraw": {
+   "bound": 16,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.04766,
+     "pass_": true,
+     "value": 1.58477
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.40905,
+     "pass_": true,
+     "value": 0.71639
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.17198,
+     "pass_": true,
+     "value": 0.18551
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.239,
+     "pass_": true,
+     "value": 1.46758
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.11205,
+     "pass_": true,
+     "value": 0.16303
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.08482,
+     "pass_": true,
+     "value": 0.99471
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.05017,
+     "pass_": true,
+     "value": 0.09791
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.79605,
+     "pass_": false,
+     "value": 0.23159
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": 0.47622,
+     "pass_": true,
+     "value": 0.10919
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.26637,
+     "pass_": true,
+     "value": 0.70302
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.24623,
+     "pass_": true,
+     "value": 5.16781
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.11292,
+     "pass_": false,
+     "value": 0.26378
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.11515,
+     "pass_": true,
+     "value": 0.62555
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": -0.01972,
+     "pass_": false,
+     "value": 1578
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.13905,
+     "pass_": true,
+     "value": 0.73708
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.top10",
+    "support.types"
+   ],
+   "kind": "redraw",
+   "n": 3,
+   "passed": 12,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.57993,
+     1.59297
+    ],
+    "heaps.beta": [
+     0.68432,
+     0.73607
+    ],
+    "held.novel": [
+     0.18501,
+     0.18639
+    ],
+    "line.len_pos_ratio": [
+     1.30255,
+     1.59288
+    ],
+    "line.li_gallows": [
+     0.14776,
+     0.18134
+    ],
+    "line.m_law": [
+     0.98413,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.09599,
+     0.09994
+    ],
+    "line.mi_in": [
+     0.21425,
+     0.25225
+    ],
+    "support.doubleton": [
+     0.10479,
+     0.11293
+    ],
+    "support.hapax": [
+     0.69274,
+     0.70833
+    ],
+    "support.mean_len": [
+     5.15753,
+     5.17782
+    ],
+    "support.top10": [
+     0.25915,
+     0.26969
+    ],
+    "support.top100": [
+     0.62135,
+     0.62901
+    ],
+    "support.types": [
+     1565,
+     1585
+    ],
+    "word.page_ttr100": [
+     0.73491,
+     0.73937
+    ]
+   },
+   "total": 15
+  },
+  "cap16_table": {
+   "bound": 16,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.20457,
+     "pass_": true,
+     "value": 1.63973
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.49795,
+     "pass_": true,
+     "value": 0.69366
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.17176,
+     "pass_": true,
+     "value": 0.18547
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.26016,
+     "pass_": true,
+     "value": 1.48961
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.12521,
+     "pass_": true,
+     "value": 0.1659
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.1,
+     "pass_": true,
+     "value": 0.98892
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.06429,
+     "pass_": true,
+     "value": 0.10336
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -1.49665,
+     "pass_": false,
+     "value": 0.19635
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": 0.24895,
+     "pass_": true,
+     "value": 0.11244
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.2814,
+     "pass_": true,
+     "value": 0.70211
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.48088,
+     "pass_": true,
+     "value": 5.03877
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": 0.03805,
+     "pass_": true,
+     "value": 0.24423
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.2206,
+     "pass_": true,
+     "value": 0.60339
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": -0.23553,
+     "pass_": false,
+     "value": 1650.66667
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.31516,
+     "pass_": true,
+     "value": 0.75983
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.types"
+   ],
+   "kind": "redraw_table",
+   "n": 3,
+   "passed": 13,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.63851,
+     1.64161
+    ],
+    "heaps.beta": [
+     0.64391,
+     0.74239
+    ],
+    "held.novel": [
+     0.18297,
+     0.18954
+    ],
+    "line.len_pos_ratio": [
+     1.44504,
+     1.5734
+    ],
+    "line.li_gallows": [
+     0.14927,
+     0.19041
+    ],
+    "line.m_law": [
+     0.98214,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.08783,
+     0.11251
+    ],
+    "line.mi_in": [
+     0.18293,
+     0.20512
+    ],
+    "support.doubleton": [
+     0.10559,
+     0.12523
+    ],
+    "support.hapax": [
+     0.68513,
+     0.72262
+    ],
+    "support.mean_len": [
+     5.01869,
+     5.06694
+    ],
+    "support.top10": [
+     0.2379,
+     0.2478
+    ],
+    "support.top100": [
+     0.59386,
+     0.61527
+    ],
+    "support.types": [
+     1629,
+     1662
+    ],
+    "word.page_ttr100": [
+     0.7521,
+     0.76656
+    ]
+   },
+   "total": 15
+  },
+  "cap7_drop": {
+   "bound": 7,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": -0.03682,
+     "pass_": false,
+     "value": 1.55518
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.40144,
+     "pass_": true,
+     "value": 0.66794
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": -0.05076,
+     "pass_": false,
+     "value": 0.14128
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.33999,
+     "pass_": true,
+     "value": 1.57273
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.0693,
+     "pass_": true,
+     "value": 0.15371
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.07095,
+     "pass_": true,
+     "value": 1.0
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.04432,
+     "pass_": true,
+     "value": 0.09566
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.82946,
+     "pass_": false,
+     "value": 0.22991
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": -0.48578,
+     "pass_": false,
+     "value": 0.12295
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": -0.05514,
+     "pass_": false,
+     "value": 0.65543
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.0859,
+     "pass_": true,
+     "value": 4.852
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.23467,
+     "pass_": false,
+     "value": 0.27954
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": -0.07087,
+     "pass_": false,
+     "value": 0.66464
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": 0.27726,
+     "pass_": true,
+     "value": 1328
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": -0.03801,
+     "pass_": false,
+     "value": 0.71421
+    }
+   },
+   "failed": [
+    "breadth4.heldout.breadth",
+    "held.novel",
+    "line.mi_in",
+    "support.doubleton",
+    "support.hapax",
+    "support.top10",
+    "support.top100",
+    "word.page_ttr100"
+   ],
+   "kind": "drop",
+   "n": 3,
+   "passed": 7,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.55293,
+     1.55928
+    ],
+    "heaps.beta": [
+     0.64823,
+     0.68809
+    ],
+    "held.novel": [
+     0.13408,
+     0.1471
+    ],
+    "line.len_pos_ratio": [
+     1.44199,
+     1.76872
+    ],
+    "line.li_gallows": [
+     0.14608,
+     0.15867
+    ],
+    "line.m_law": [
+     1.0,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.08486,
+     0.10266
+    ],
+    "line.mi_in": [
+     0.22197,
+     0.24431
+    ],
+    "support.doubleton": [
+     0.1197,
+     0.12777
+    ],
+    "support.hapax": [
+     0.64919,
+     0.65909
+    ],
+    "support.mean_len": [
+     4.84119,
+     4.87298
+    ],
+    "support.top10": [
+     0.27448,
+     0.28359
+    ],
+    "support.top100": [
+     0.65314,
+     0.67199
+    ],
+    "support.types": [
+     1310,
+     1354
+    ],
+    "word.page_ttr100": [
+     0.70939,
+     0.71837
+    ]
+   },
+   "total": 15
+  },
+  "cap7_redraw": {
+   "bound": 7,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": -0.0772,
+     "pass_": false,
+     "value": 1.54104
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.39393,
+     "pass_": true,
+     "value": 0.66602
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": -0.05696,
+     "pass_": false,
+     "value": 0.14005
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.42406,
+     "pass_": true,
+     "value": 1.66026
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.05136,
+     "pass_": true,
+     "value": 0.14979
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.11932,
+     "pass_": true,
+     "value": 0.98155
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.03856,
+     "pass_": true,
+     "value": 0.09344
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.73295,
+     "pass_": false,
+     "value": 0.23476
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": -1.11282,
+     "pass_": false,
+     "value": 0.13191
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": -0.17321,
+     "pass_": false,
+     "value": 0.64831
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.09209,
+     "pass_": true,
+     "value": 4.85493
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.24495,
+     "pass_": false,
+     "value": 0.28087
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": -0.08532,
+     "pass_": false,
+     "value": 0.66768
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": 0.22579,
+     "pass_": true,
+     "value": 1310.66667
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": -0.05755,
+     "pass_": false,
+     "value": 0.71169
+    }
+   },
+   "failed": [
+    "breadth4.heldout.breadth",
+    "held.novel",
+    "line.mi_in",
+    "support.doubleton",
+    "support.hapax",
+    "support.top10",
+    "support.top100",
+    "word.page_ttr100"
+   ],
+   "kind": "redraw",
+   "n": 3,
+   "passed": 7,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.53561,
+     1.54402
+    ],
+    "heaps.beta": [
+     0.63849,
+     0.70118
+    ],
+    "held.novel": [
+     0.13461,
+     0.14401
+    ],
+    "line.len_pos_ratio": [
+     1.54708,
+     1.72987
+    ],
+    "line.li_gallows": [
+     0.13625,
+     0.15846
+    ],
+    "line.m_law": [
+     0.96078,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.08809,
+     0.10245
+    ],
+    "line.mi_in": [
+     0.22211,
+     0.24356
+    ],
+    "support.doubleton": [
+     0.12277,
+     0.13712
+    ],
+    "support.hapax": [
+     0.63561,
+     0.65509
+    ],
+    "support.mean_len": [
+     4.83224,
+     4.88576
+    ],
+    "support.top10": [
+     0.27688,
+     0.28343
+    ],
+    "support.top100": [
+     0.66273,
+     0.67343
+    ],
+    "support.types": [
+     1287,
+     1325
+    ],
+    "word.page_ttr100": [
+     0.71066,
+     0.71253
+    ]
+   },
+   "total": 15
+  },
+  "cap8_drop": {
+   "bound": 8,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.0205,
+     "pass_": true,
+     "value": 1.57526
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.40351,
+     "pass_": true,
+     "value": 0.66847
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.05279,
+     "pass_": true,
+     "value": 0.16184
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.33467,
+     "pass_": true,
+     "value": 1.56719
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.06779,
+     "pass_": true,
+     "value": 0.15338
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.10134,
+     "pass_": true,
+     "value": 0.98841
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.08499,
+     "pass_": true,
+     "value": 0.11135
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.59038,
+     "pass_": false,
+     "value": 0.24193
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": -0.47855,
+     "pass_": false,
+     "value": 0.12284
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.19283,
+     "pass_": true,
+     "value": 0.67039
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.29224,
+     "pass_": true,
+     "value": 4.94957
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.1405,
+     "pass_": false,
+     "value": 0.26735
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.03607,
+     "pass_": true,
+     "value": 0.64217
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": 0.37626,
+     "pass_": true,
+     "value": 1444.66667
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.07603,
+     "pass_": true,
+     "value": 0.72894
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.doubleton",
+    "support.top10"
+   ],
+   "kind": "drop",
+   "n": 3,
+   "passed": 12,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.57163,
+     1.58182
+    ],
+    "heaps.beta": [
+     0.61751,
+     0.7132
+    ],
+    "held.novel": [
+     0.15753,
+     0.16481
+    ],
+    "line.len_pos_ratio": [
+     1.48078,
+     1.66806
+    ],
+    "line.li_gallows": [
+     0.14416,
+     0.16777
+    ],
+    "line.m_law": [
+     0.98246,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.10844,
+     0.1171
+    ],
+    "line.mi_in": [
+     0.23274,
+     0.25007
+    ],
+    "support.doubleton": [
+     0.113,
+     0.12958
+    ],
+    "support.hapax": [
+     0.65915,
+     0.67937
+    ],
+    "support.mean_len": [
+     4.93705,
+     4.96805
+    ],
+    "support.top10": [
+     0.26138,
+     0.27417
+    ],
+    "support.top100": [
+     0.63812,
+     0.64675
+    ],
+    "support.types": [
+     1420,
+     1469
+    ],
+    "word.page_ttr100": [
+     0.72734,
+     0.73039
+    ]
+   },
+   "total": 15
+  },
+  "cap8_redraw": {
+   "bound": 8,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": -0.01233,
+     "pass_": false,
+     "value": 1.56376
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.48475,
+     "pass_": true,
+     "value": 0.69704
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": -0.00032,
+     "pass_": false,
+     "value": 0.1513
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.37416,
+     "pass_": true,
+     "value": 1.60831
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.08774,
+     "pass_": true,
+     "value": 0.15773
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.08552,
+     "pass_": true,
+     "value": 0.99444
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.0685,
+     "pass_": true,
+     "value": 0.10498
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.65215,
+     "pass_": false,
+     "value": 0.23882
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": -0.28485,
+     "pass_": false,
+     "value": 0.12007
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.21802,
+     "pass_": true,
+     "value": 0.67191
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.30552,
+     "pass_": true,
+     "value": 4.95585
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.18779,
+     "pass_": false,
+     "value": 0.27347
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.00947,
+     "pass_": true,
+     "value": 0.64776
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": 0.44456,
+     "pass_": true,
+     "value": 1421.66667
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.03869,
+     "pass_": true,
+     "value": 0.72412
+    }
+   },
+   "failed": [
+    "breadth4.heldout.breadth",
+    "held.novel",
+    "line.mi_in",
+    "support.doubleton",
+    "support.top10"
+   ],
+   "kind": "redraw",
+   "n": 3,
+   "passed": 10,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.54881,
+     1.57814
+    ],
+    "heaps.beta": [
+     0.67171,
+     0.73512
+    ],
+    "held.novel": [
+     0.14751,
+     0.15461
+    ],
+    "line.len_pos_ratio": [
+     1.5598,
+     1.68385
+    ],
+    "line.li_gallows": [
+     0.15405,
+     0.16489
+    ],
+    "line.m_law": [
+     0.98333,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.0885,
+     0.12696
+    ],
+    "line.mi_in": [
+     0.2303,
+     0.24482
+    ],
+    "support.doubleton": [
+     0.11597,
+     0.12527
+    ],
+    "support.hapax": [
+     0.66289,
+     0.68264
+    ],
+    "support.mean_len": [
+     4.93497,
+     4.98402
+    ],
+    "support.top10": [
+     0.26873,
+     0.2804
+    ],
+    "support.top100": [
+     0.64387,
+     0.65138
+    ],
+    "support.types": [
+     1412,
+     1440
+    ],
+    "word.page_ttr100": [
+     0.72128,
+     0.72559
+    ]
+   },
+   "total": 15
+  },
+  "cap9_drop": {
+   "bound": 9,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.01017,
+     "pass_": true,
+     "value": 1.57164
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.49804,
+     "pass_": true,
+     "value": 0.69264
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.05699,
+     "pass_": true,
+     "value": 0.16268
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.30857,
+     "pass_": true,
+     "value": 1.54001
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.13774,
+     "pass_": true,
+     "value": 0.16864
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.12271,
+     "pass_": true,
+     "value": 0.98026
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.08017,
+     "pass_": true,
+     "value": 0.10949
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.53841,
+     "pass_": false,
+     "value": 0.24454
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": -0.0669,
+     "pass_": false,
+     "value": 0.11696
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.43599,
+     "pass_": true,
+     "value": 0.68506
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.46174,
+     "pass_": true,
+     "value": 5.02972
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.13514,
+     "pass_": false,
+     "value": 0.26666
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.05837,
+     "pass_": true,
+     "value": 0.63748
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": 0.21589,
+     "pass_": true,
+     "value": 1498.66667
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.10617,
+     "pass_": true,
+     "value": 0.73283
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.doubleton",
+    "support.top10"
+   ],
+   "kind": "drop",
+   "n": 3,
+   "passed": 12,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.55948,
+     1.57982
+    ],
+    "heaps.beta": [
+     0.67622,
+     0.7045
+    ],
+    "held.novel": [
+     0.15924,
+     0.16661
+    ],
+    "line.len_pos_ratio": [
+     1.4666,
+     1.67173
+    ],
+    "line.li_gallows": [
+     0.164,
+     0.1721
+    ],
+    "line.m_law": [
+     0.96,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.10388,
+     0.11622
+    ],
+    "line.mi_in": [
+     0.22669,
+     0.25824
+    ],
+    "support.doubleton": [
+     0.10845,
+     0.12541
+    ],
+    "support.hapax": [
+     0.68155,
+     0.68929
+    ],
+    "support.mean_len": [
+     5.00991,
+     5.05033
+    ],
+    "support.top10": [
+     0.26282,
+     0.27257
+    ],
+    "support.top100": [
+     0.63365,
+     0.64116
+    ],
+    "support.types": [
+     1470,
+     1523
+    ],
+    "word.page_ttr100": [
+     0.73216,
+     0.73373
+    ]
+   },
+   "total": 15
+  },
+  "cap9_redraw": {
+   "bound": 9,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": -0.0043,
+     "pass_": false,
+     "value": 1.56657
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.45135,
+     "pass_": true,
+     "value": 0.70558
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.07478,
+     "pass_": true,
+     "value": 0.16621
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.29977,
+     "pass_": true,
+     "value": 1.53086
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.1249,
+     "pass_": true,
+     "value": 0.16584
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.10216,
+     "pass_": true,
+     "value": 0.9881
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.05097,
+     "pass_": true,
+     "value": 0.09822
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.67522,
+     "pass_": false,
+     "value": 0.23766
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": -0.21865,
+     "pass_": false,
+     "value": 0.11913
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.45196,
+     "pass_": true,
+     "value": 0.68603
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.48336,
+     "pass_": true,
+     "value": 5.03994
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.15036,
+     "pass_": false,
+     "value": 0.26863
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.05558,
+     "pass_": true,
+     "value": 0.63807
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": 0.21985,
+     "pass_": true,
+     "value": 1497.33333
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.08937,
+     "pass_": true,
+     "value": 0.73066
+    }
+   },
+   "failed": [
+    "breadth4.heldout.breadth",
+    "line.mi_in",
+    "support.doubleton",
+    "support.top10"
+   ],
+   "kind": "redraw",
+   "n": 3,
+   "passed": 11,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.55812,
+     1.57249
+    ],
+    "heaps.beta": [
+     0.67828,
+     0.71994
+    ],
+    "held.novel": [
+     0.16098,
+     0.1692
+    ],
+    "line.len_pos_ratio": [
+     1.51126,
+     1.54447
+    ],
+    "line.li_gallows": [
+     0.15984,
+     0.1746
+    ],
+    "line.m_law": [
+     0.96429,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.08778,
+     0.10593
+    ],
+    "line.mi_in": [
+     0.22314,
+     0.25383
+    ],
+    "support.doubleton": [
+     0.1114,
+     0.12625
+    ],
+    "support.hapax": [
+     0.67774,
+     0.70007
+    ],
+    "support.mean_len": [
+     5.01757,
+     5.054
+    ],
+    "support.top10": [
+     0.26106,
+     0.27321
+    ],
+    "support.top100": [
+     0.63157,
+     0.64148
+    ],
+    "support.types": [
+     1470,
+     1517
+    ],
+    "word.page_ttr100": [
+     0.72857,
+     0.73206
+    ]
+   },
+   "total": 15
+  },
+  "lenlaw": {
+   "bound": null,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.20352,
+     "pass_": true,
+     "value": 1.63936
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.41415,
+     "pass_": true,
+     "value": 0.67119
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.13604,
+     "pass_": true,
+     "value": 0.17837
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": -0.23997,
+     "pass_": false,
+     "value": 0.96887
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.12941,
+     "pass_": true,
+     "value": 0.16682
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.11909,
+     "pass_": true,
+     "value": 0.98164
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.05917,
+     "pass_": true,
+     "value": 0.10139
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.4893,
+     "pass_": false,
+     "value": 0.24701
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": -0.2993,
+     "pass_": false,
+     "value": 0.12028
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.37516,
+     "pass_": true,
+     "value": 0.68139
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.4855,
+     "pass_": true,
+     "value": 5.04095
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": 0.29801,
+     "pass_": true,
+     "value": 0.21058
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.25631,
+     "pass_": true,
+     "value": 0.59589
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": -0.18009,
+     "pass_": false,
+     "value": 1632
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.44792,
+     "pass_": true,
+     "value": 0.77697
+    }
+   },
+   "failed": [
+    "line.len_pos_ratio",
+    "line.mi_in",
+    "support.doubleton",
+    "support.types"
+   ],
+   "kind": "lenlaw",
+   "n": 3,
+   "passed": 11,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.6242,
+     1.66719
+    ],
+    "heaps.beta": [
+     0.63346,
+     0.74642
+    ],
+    "held.novel": [
+     0.17457,
+     0.18515
+    ],
+    "line.len_pos_ratio": [
+     0.92968,
+     0.9932
+    ],
+    "line.li_gallows": [
+     0.15718,
+     0.17857
+    ],
+    "line.m_law": [
+     0.96078,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.09702,
+     0.10952
+    ],
+    "line.mi_in": [
+     0.23811,
+     0.25733
+    ],
+    "support.doubleton": [
+     0.11787,
+     0.12225
+    ],
+    "support.hapax": [
+     0.66932,
+     0.68777
+    ],
+    "support.mean_len": [
+     5.02029,
+     5.05208
+    ],
+    "support.top10": [
+     0.20642,
+     0.21681
+    ],
+    "support.top100": [
+     0.58252,
+     0.61144
+    ],
+    "support.types": [
+     1595,
+     1665
+    ],
+    "word.page_ttr100": [
+     0.76944,
+     0.78117
+    ]
+   },
+   "total": 15
+  },
+  "lenlaw_table": {
+   "bound": null,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.46017,
+     "pass_": true,
+     "value": 1.72925
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.45837,
+     "pass_": true,
+     "value": 0.6825
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.25402,
+     "pass_": true,
+     "value": 0.2018
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": -0.07793,
+     "pass_": false,
+     "value": 1.13759
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.16873,
+     "pass_": true,
+     "value": 0.1754
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.11393,
+     "pass_": true,
+     "value": 0.98361
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.07681,
+     "pass_": true,
+     "value": 0.10819
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -1.15616,
+     "pass_": false,
+     "value": 0.21348
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": -0.71492,
+     "pass_": false,
+     "value": 0.12622
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.2467,
+     "pass_": true,
+     "value": 0.67364
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.43156,
+     "pass_": true,
+     "value": 5.01545
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": 0.46544,
+     "pass_": true,
+     "value": 0.1889
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.47353,
+     "pass_": true,
+     "value": 0.53912
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": -0.61171,
+     "pass_": false,
+     "value": 1777.33333
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.29031,
+     "pass_": true,
+     "value": 0.81078
+    }
+   },
+   "failed": [
+    "line.len_pos_ratio",
+    "line.mi_in",
+    "support.doubleton",
+    "support.types"
+   ],
+   "kind": "lenlaw_table",
+   "n": 3,
+   "passed": 11,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.72672,
+     1.73272
+    ],
+    "heaps.beta": [
+     0.66,
+     0.70221
+    ],
+    "held.novel": [
+     0.19883,
+     0.20428
+    ],
+    "line.len_pos_ratio": [
+     1.10593,
+     1.16264
+    ],
+    "line.li_gallows": [
+     0.15942,
+     0.18592
+    ],
+    "line.m_law": [
+     0.96721,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.09768,
+     0.11938
+    ],
+    "line.mi_in": [
+     0.20607,
+     0.22654
+    ],
+    "support.doubleton": [
+     0.12542,
+     0.12675
+    ],
+    "support.hapax": [
+     0.66724,
+     0.68424
+    ],
+    "support.mean_len": [
+     5.00831,
+     5.02956
+    ],
+    "support.top10": [
+     0.18725,
+     0.1914
+    ],
+    "support.top100": [
+     0.53299,
+     0.54434
+    ],
+    "support.types": [
+     1755,
+     1794
+    ],
+    "word.page_ttr100": [
+     0.80836,
+     0.81432
+    ]
+   },
+   "total": 15
+  },
+  "lenlaw_w21": {
+   "bound": null,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.2064,
+     "pass_": true,
+     "value": 1.64037
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.48991,
+     "pass_": true,
+     "value": 0.69572
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.08784,
+     "pass_": true,
+     "value": 0.1688
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.06426,
+     "pass_": true,
+     "value": 1.28564
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.07738,
+     "pass_": true,
+     "value": 0.15547
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.13915,
+     "pass_": true,
+     "value": 0.97399
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.08606,
+     "pass_": true,
+     "value": 0.11176
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -4.94784,
+     "pass_": false,
+     "value": 0.02279
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": -0.35478,
+     "pass_": false,
+     "value": 0.12107
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.21471,
+     "pass_": true,
+     "value": 0.67171
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.31171,
+     "pass_": true,
+     "value": 4.95878
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": 0.14621,
+     "pass_": true,
+     "value": 0.23023
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.2193,
+     "pass_": true,
+     "value": 0.60367
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": 0.0278,
+     "pass_": true,
+     "value": 1562
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.38583,
+     "pass_": true,
+     "value": 0.76895
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.doubleton"
+   ],
+   "kind": "lenlaw_w21",
+   "n": 3,
+   "passed": 13,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.63644,
+     1.64619
+    ],
+    "heaps.beta": [
+     0.66927,
+     0.74583
+    ],
+    "held.novel": [
+     0.16403,
+     0.17342
+    ],
+    "line.len_pos_ratio": [
+     1.24605,
+     1.31105
+    ],
+    "line.li_gallows": [
+     0.13506,
+     0.17135
+    ],
+    "line.m_law": [
+     0.93478,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.09189,
+     0.12527
+    ],
+    "line.mi_in": [
+     0.02133,
+     0.02361
+    ],
+    "support.doubleton": [
+     0.11076,
+     0.13238
+    ],
+    "support.hapax": [
+     0.66061,
+     0.68109
+    ],
+    "support.mean_len": [
+     4.94296,
+     4.9706
+    ],
+    "support.top10": [
+     0.22959,
+     0.23055
+    ],
+    "support.top100": [
+     0.60026,
+     0.60537
+    ],
+    "support.types": [
+     1541,
+     1574
+    ],
+    "word.page_ttr100": [
+     0.76746,
+     0.77007
+    ]
+   },
+   "total": 15
+  },
+  "unbound": {
+   "bound": null,
+   "checks": {
+    "breadth4.heldout.breadth": {
+     "band": [
+      1.56808,
+      1.91832
+     ],
+     "label": "next-glyph breadth at order 4 (B 1.608)",
+     "margin": 0.04766,
+     "pass_": true,
+     "value": 1.58477
+    },
+    "heaps.beta": {
+     "band": [
+      0.5653,
+      0.82098
+     ],
+     "label": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+     "margin": 0.40905,
+     "pass_": true,
+     "value": 0.71639
+    },
+    "held.novel": {
+     "band": [
+      0.15136,
+      0.34993
+     ],
+     "label": "novel-form share (B 0.174)",
+     "margin": 0.17198,
+     "pass_": true,
+     "value": 0.18551
+    },
+    "line.len_pos_ratio": {
+     "band": [
+      1.21873,
+      2.25994
+     ],
+     "label": "line-final over line-initial length (B 2.14)",
+     "margin": 0.239,
+     "pass_": true,
+     "value": 1.46758
+    },
+    "line.li_gallows": {
+     "band": [
+      0.13859,
+      0.35673
+     ],
+     "label": "line-initial gallows rate (B 0.164)",
+     "margin": 0.11205,
+     "pass_": true,
+     "value": 0.16303
+    },
+    "line.m_law": {
+     "band": [
+      0.64565,
+      1.02706
+     ],
+     "label": "P(line-final | -m) (B 0.983 on 59 tokens)",
+     "margin": 0.08482,
+     "pass_": true,
+     "value": 0.99471
+    },
+    "line.mi_cross": {
+     "band": [
+      0.07856,
+      0.46433
+     ],
+     "label": "cross-break boundary MI (B 0.123)",
+     "margin": 0.05017,
+     "pass_": true,
+     "value": 0.09791
+    },
+    "line.mi_in": {
+     "band": [
+      0.27162,
+      0.32191
+     ],
+     "label": "in-line boundary MI (B 0.316)",
+     "margin": -0.79605,
+     "pass_": false,
+     "value": 0.23159
+    },
+    "support.doubleton": {
+     "band": [
+      0.1017,
+      0.116
+     ],
+     "label": "doubleton share of types (B 0.103)",
+     "margin": 0.47622,
+     "pass_": true,
+     "value": 0.10919
+    },
+    "support.hapax": {
+     "band": [
+      0.65876,
+      0.71909
+     ],
+     "label": "hapax share of types (B 0.666)",
+     "margin": 0.26637,
+     "pass_": true,
+     "value": 0.70302
+    },
+    "support.mean_len": {
+     "band": [
+      4.81138,
+      5.28424
+     ],
+     "label": "mean word length in glyphs (B 5.00)",
+     "margin": 0.24623,
+     "pass_": true,
+     "value": 5.16781
+    },
+    "support.top10": {
+     "band": [
+      0.11969,
+      0.24916
+     ],
+     "label": "token mass in the top 10 types (B 0.234)",
+     "margin": -0.11292,
+     "pass_": false,
+     "value": 0.26378
+    },
+    "support.top100": {
+     "band": [
+      0.43961,
+      0.64975
+     ],
+     "label": "top-100 coverage (B 0.626)",
+     "margin": 0.11515,
+     "pass_": true,
+     "value": 0.62555
+    },
+    "support.types": {
+     "band": [
+      1234.64,
+      1571.36
+     ],
+     "label": "types in 6,259 tokens (B 1,403)",
+     "margin": -0.01972,
+     "pass_": false,
+     "value": 1578
+    },
+    "word.page_ttr100": {
+     "band": [
+      0.71912,
+      0.84828
+     ],
+     "label": "page types per token at 100 (B 0.734)",
+     "margin": 0.13905,
+     "pass_": true,
+     "value": 0.73708
+    }
+   },
+   "failed": [
+    "line.mi_in",
+    "support.top10",
+    "support.types"
+   ],
+   "kind": "plain",
+   "n": 3,
+   "passed": 12,
+   "spread": {
+    "breadth4.heldout.breadth": [
+     1.57993,
+     1.59297
+    ],
+    "heaps.beta": [
+     0.68432,
+     0.73607
+    ],
+    "held.novel": [
+     0.18501,
+     0.18639
+    ],
+    "line.len_pos_ratio": [
+     1.30255,
+     1.59288
+    ],
+    "line.li_gallows": [
+     0.14776,
+     0.18134
+    ],
+    "line.m_law": [
+     0.98413,
+     1.0
+    ],
+    "line.mi_cross": [
+     0.09599,
+     0.09994
+    ],
+    "line.mi_in": [
+     0.21425,
+     0.25225
+    ],
+    "support.doubleton": [
+     0.10479,
+     0.11293
+    ],
+    "support.hapax": [
+     0.69274,
+     0.70833
+    ],
+    "support.mean_len": [
+     5.15753,
+     5.17782
+    ],
+    "support.top10": [
+     0.25915,
+     0.26969
+    ],
+    "support.top100": [
+     0.62135,
+     0.62901
+    ],
+    "support.types": [
+     1565,
+     1585
+    ],
+    "word.page_ttr100": [
+     0.73491,
+     0.73937
+    ]
+   },
+   "total": 15
+  }
+ },
+ "band": {
+  "breadth4.heldout.breadth": [
+   1.56808,
+   1.91832
+  ],
+  "heaps.beta": [
+   0.5653,
+   0.82098
+  ],
+  "held.novel": [
+   0.15136,
+   0.34993
+  ],
+  "line.len_pos_ratio": [
+   1.21873,
+   2.25994
+  ],
+  "line.li_gallows": [
+   0.13859,
+   0.35673
+  ],
+  "line.m_law": [
+   0.64565,
+   1.02706
+  ],
+  "line.mi_cross": [
+   0.07856,
+   0.46433
+  ],
+  "line.mi_in": [
+   0.27162,
+   0.32191
+  ],
+  "support.doubleton": [
+   0.1017,
+   0.116
+  ],
+  "support.hapax": [
+   0.65876,
+   0.71909
+  ],
+  "support.mean_len": [
+   4.81138,
+   5.28424
+  ],
+  "support.top10": [
+   0.11969,
+   0.24916
+  ],
+  "support.top100": [
+   0.43961,
+   0.64975
+  ],
+  "support.types": [
+   1234.64,
+   1571.36
+  ],
+  "word.page_ttr100": [
+   0.71912,
+   0.84828
+  ]
+ },
+ "targets": {
+  "breadth4.heldout.breadth": "next-glyph breadth at order 4 (B 1.608)",
+  "heaps.beta": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+  "held.novel": "novel-form share (B 0.174)",
+  "line.len_pos_ratio": "line-final over line-initial length (B 2.14)",
+  "line.li_gallows": "line-initial gallows rate (B 0.164)",
+  "line.m_law": "P(line-final | -m) (B 0.983 on 59 tokens)",
+  "line.mi_cross": "cross-break boundary MI (B 0.123)",
+  "line.mi_in": "in-line boundary MI (B 0.316)",
+  "support.doubleton": "doubleton share of types (B 0.103)",
+  "support.hapax": "hapax share of types (B 0.666)",
+  "support.mean_len": "mean word length in glyphs (B 5.00)",
+  "support.top10": "token mass in the top 10 types (B 0.234)",
+  "support.top100": "top-100 coverage (B 0.626)",
+  "support.types": "types in 6,259 tokens (B 1,403)",
+  "word.page_ttr100": "page types per token at 100 (B 0.734)"
+ }
+}

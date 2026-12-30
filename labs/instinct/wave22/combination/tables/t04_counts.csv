@@ -1,0 +1,23 @@
+arm,kind,bound,passed,failed
+cap10_drop,drop,10,12,line.mi_in; support.doubleton; support.top10
+cap10_redraw,redraw,10,13,line.mi_in; support.top10
+cap11_drop,drop,11,13,line.mi_in; support.top10
+cap11_redraw,redraw,11,13,line.mi_in; support.top10
+cap11_table,redraw_table,11,13,line.mi_in; support.types
+cap12_drop,drop,12,12,line.mi_in; support.top10; support.types
+cap12_redraw,redraw,12,12,line.mi_in; support.top10; support.types
+cap14_drop,drop,14,12,line.mi_in; support.top10; support.types
+cap14_redraw,redraw,14,12,line.mi_in; support.top10; support.types
+cap16_drop,drop,16,12,line.mi_in; support.top10; support.types
+cap16_redraw,redraw,16,12,line.mi_in; support.top10; support.types
+cap16_table,redraw_table,16,13,line.mi_in; support.types
+cap7_drop,drop,7,7,breadth4.heldout.breadth; held.novel; line.mi_in; support.doubleton; support.hapax; support.top10; support.top100; word.page_ttr100
+cap7_redraw,redraw,7,7,breadth4.heldout.breadth; held.novel; line.mi_in; support.doubleton; support.hapax; support.top10; support.top100; word.page_ttr100
+cap8_drop,drop,8,12,line.mi_in; support.doubleton; support.top10
+cap8_redraw,redraw,8,10,breadth4.heldout.breadth; held.novel; line.mi_in; support.doubleton; support.top10
+cap9_drop,drop,9,12,line.mi_in; support.doubleton; support.top10
+cap9_redraw,redraw,9,11,breadth4.heldout.breadth; line.mi_in; support.doubleton; support.top10
+lenlaw,lenlaw,,11,line.len_pos_ratio; line.mi_in; support.doubleton; support.types
+lenlaw_table,lenlaw_table,,11,line.len_pos_ratio; line.mi_in; support.doubleton; support.types
+lenlaw_w21,lenlaw_w21,,13,line.mi_in; support.doubleton
+unbound,plain,,12,line.mi_in; support.top10; support.types

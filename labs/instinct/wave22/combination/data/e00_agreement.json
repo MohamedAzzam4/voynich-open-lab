@@ -1,0 +1,20 @@
+{
+ "max_abs_deviation": {
+  "breadth4.heldout.breadth": 0.0,
+  "heaps.beta": 0.0,
+  "held.novel": 0.0,
+  "line.len_pos_ratio": 0.0,
+  "line.li_gallows": 0.0,
+  "line.m_law": 0.0,
+  "line.mi_cross": 0.0,
+  "line.mi_in": 0.0,
+  "support.doubleton": 0.0,
+  "support.hapax": 0.0,
+  "support.mean_len": 0.0,
+  "support.top10": 0.0,
+  "support.top100": 0.0,
+  "support.types": 0,
+  "word.page_ttr100": 0.0
+ },
+ "n": 15
+}

@@ -1,0 +1,407 @@
+{
+ "breadth4.heldout.breadth": {
+  "band": [
+   1.56808,
+   1.91832
+  ],
+  "bounds_that_pass": {
+   "drop": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ],
+   "redraw": [
+    10,
+    11,
+    12,
+    14,
+    16
+   ]
+  },
+  "movable": true,
+  "unreachable": false
+ },
+ "heaps.beta": {
+  "band": [
+   0.5653,
+   0.82098
+  ],
+  "bounds_that_pass": {
+   "drop": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ],
+   "redraw": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ]
+  },
+  "movable": true,
+  "unreachable": false
+ },
+ "held.novel": {
+  "band": [
+   0.15136,
+   0.34993
+  ],
+  "bounds_that_pass": {
+   "drop": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ],
+   "redraw": [
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ]
+  },
+  "movable": true,
+  "unreachable": false
+ },
+ "intersection": {
+  "drop": [
+   11
+  ],
+  "drop_unreachable": [
+   "support.top10",
+   "line.mi_in"
+  ],
+  "redraw": [
+   10,
+   11
+  ],
+  "redraw_unreachable": [
+   "support.top10",
+   "line.mi_in"
+  ]
+ },
+ "line.len_pos_ratio": {
+  "band": [
+   1.21873,
+   2.25994
+  ],
+  "bounds_that_pass": {
+   "drop": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ],
+   "redraw": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ]
+  },
+  "movable": true,
+  "unreachable": false
+ },
+ "line.li_gallows": {
+  "band": [
+   0.13859,
+   0.35673
+  ],
+  "bounds_that_pass": {
+   "drop": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ],
+   "redraw": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ]
+  },
+  "movable": true,
+  "unreachable": false
+ },
+ "line.m_law": {
+  "band": [
+   0.64565,
+   1.02706
+  ],
+  "bounds_that_pass": {
+   "drop": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ],
+   "redraw": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ]
+  },
+  "movable": true,
+  "unreachable": false
+ },
+ "line.mi_cross": {
+  "band": [
+   0.07856,
+   0.46433
+  ],
+  "bounds_that_pass": {
+   "drop": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ],
+   "redraw": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ]
+  },
+  "movable": true,
+  "unreachable": false
+ },
+ "line.mi_in": {
+  "band": [
+   0.27162,
+   0.32191
+  ],
+  "bounds_that_pass": {
+   "drop": [],
+   "redraw": []
+  },
+  "movable": false,
+  "unreachable": true
+ },
+ "support.doubleton": {
+  "band": [
+   0.1017,
+   0.116
+  ],
+  "bounds_that_pass": {
+   "drop": [
+    11,
+    12,
+    14,
+    16
+   ],
+   "redraw": [
+    10,
+    11,
+    12,
+    14,
+    16
+   ]
+  },
+  "movable": true,
+  "unreachable": false
+ },
+ "support.hapax": {
+  "band": [
+   0.65876,
+   0.71909
+  ],
+  "bounds_that_pass": {
+   "drop": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ],
+   "redraw": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ]
+  },
+  "movable": true,
+  "unreachable": false
+ },
+ "support.mean_len": {
+  "band": [
+   4.81138,
+   5.28424
+  ],
+  "bounds_that_pass": {
+   "drop": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ],
+   "redraw": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ]
+  },
+  "movable": true,
+  "unreachable": false
+ },
+ "support.top10": {
+  "band": [
+   0.11969,
+   0.24916
+  ],
+  "bounds_that_pass": {
+   "drop": [],
+   "redraw": []
+  },
+  "movable": false,
+  "unreachable": true
+ },
+ "support.top100": {
+  "band": [
+   0.43961,
+   0.64975
+  ],
+  "bounds_that_pass": {
+   "drop": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ],
+   "redraw": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ]
+  },
+  "movable": true,
+  "unreachable": false
+ },
+ "support.types": {
+  "band": [
+   1234.64,
+   1571.36
+  ],
+  "bounds_that_pass": {
+   "drop": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "redraw": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  "movable": true,
+  "unreachable": false
+ },
+ "word.page_ttr100": {
+  "band": [
+   0.71912,
+   0.84828
+  ],
+  "bounds_that_pass": {
+   "drop": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ],
+   "redraw": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16
+   ]
+  },
+  "movable": true,
+  "unreachable": false
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "identical": true,
+ "n": 15,
+ "targets": {
+  "breadth4.heldout.breadth": "next-glyph breadth at order 4 (B 1.608)",
+  "heaps.beta": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+  "held.novel": "novel-form share (B 0.174)",
+  "line.len_pos_ratio": "line-final over line-initial length (B 2.14)",
+  "line.li_gallows": "line-initial gallows rate (B 0.164)",
+  "line.m_law": "P(line-final | -m) (B 0.983 on 59 tokens)",
+  "line.mi_cross": "cross-break boundary MI (B 0.123)",
+  "line.mi_in": "in-line boundary MI (B 0.316)",
+  "support.doubleton": "doubleton share of types (B 0.103)",
+  "support.hapax": "hapax share of types (B 0.666)",
+  "support.mean_len": "mean word length in glyphs (B 5.00)",
+  "support.top10": "token mass in the top 10 types (B 0.234)",
+  "support.top100": "top-100 coverage (B 0.626)",
+  "support.types": "types in 6,259 tokens (B 1,403)",
+  "word.page_ttr100": "page types per token at 100 (B 0.734)"
+ },
+ "wave21_targets": {
+  "breadth4.heldout.breadth": "next-glyph breadth at order 4 (B 1.608)",
+  "heaps.beta": "type-discovery slope 1,000 to 6,259 tokens (B 0.673)",
+  "held.novel": "novel-form share (B 0.174)",
+  "line.len_pos_ratio": "line-final over line-initial length (B 2.14)",
+  "line.li_gallows": "line-initial gallows rate (B 0.164)",
+  "line.m_law": "P(line-final | -m) (B 0.983 on 59 tokens)",
+  "line.mi_cross": "cross-break boundary MI (B 0.123)",
+  "line.mi_in": "in-line boundary MI (B 0.316)",
+  "support.doubleton": "doubleton share of types (B 0.103)",
+  "support.hapax": "hapax share of types (B 0.666)",
+  "support.mean_len": "mean word length in glyphs (B 5.00)",
+  "support.top10": "token mass in the top 10 types (B 0.234)",
+  "support.top100": "top-100 coverage (B 0.626)",
+  "support.types": "types in 6,259 tokens (B 1,403)",
+  "word.page_ttr100": "page types per token at 100 (B 0.734)"
+ }
+}

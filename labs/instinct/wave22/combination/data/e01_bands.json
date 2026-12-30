@@ -1,0 +1,272 @@
+{
+ "B": {
+  "breadth4.heldout.breadth": 1.60849,
+  "heaps.beta": 0.67299,
+  "held.novel": 0.17427,
+  "line.len_pos_ratio": 2.1398,
+  "line.li_gallows": 0.16376,
+  "line.m_law": 0.98305,
+  "line.mi_cross": 0.12307,
+  "line.mi_in": 0.31611,
+  "support.doubleton": 0.10335,
+  "support.hapax": 0.66572,
+  "support.mean_len": 4.99664,
+  "support.top10": 0.23422,
+  "support.top100": 0.6255,
+  "support.types": 1403,
+  "word.page_ttr100": 0.73402
+ },
+ "agreement_with_wave21_max_abs": {
+  "breadth4.heldout.breadth": 0.0,
+  "heaps.beta": 0.0,
+  "held.novel": 0.0,
+  "line.len_pos_ratio": 0.0,
+  "line.li_gallows": 0.0,
+  "line.m_law": 0.0,
+  "line.mi_cross": 0.0,
+  "line.mi_in": 0.0,
+  "support.doubleton": 0.0,
+  "support.hapax": 0.0,
+  "support.mean_len": 0.0,
+  "support.top10": 0.0,
+  "support.top100": 0.0,
+  "support.types": 0.0,
+  "word.page_ttr100": 0.0
+ },
+ "band": {
+  "breadth4.heldout.breadth": [
+   1.56808,
+   1.91832
+  ],
+  "heaps.beta": [
+   0.5653,
+   0.82098
+  ],
+  "held.novel": [
+   0.15136,
+   0.34993
+  ],
+  "line.len_pos_ratio": [
+   1.21873,
+   2.25994
+  ],
+  "line.li_gallows": [
+   0.13859,
+   0.35673
+  ],
+  "line.m_law": [
+   0.64565,
+   1.02706
+  ],
+  "line.mi_cross": [
+   0.07856,
+   0.46433
+  ],
+  "line.mi_in": [
+   0.27162,
+   0.32191
+  ],
+  "support.doubleton": [
+   0.1017,
+   0.116
+  ],
+  "support.hapax": [
+   0.65876,
+   0.71909
+  ],
+  "support.mean_len": [
+   4.81138,
+   5.28424
+  ],
+  "support.top10": [
+   0.11969,
+   0.24916
+  ],
+  "support.top100": [
+   0.43961,
+   0.64975
+  ],
+  "support.types": [
+   1234.64,
+   1571.36
+  ],
+  "word.page_ttr100": [
+   0.71912,
+   0.84828
+  ]
+ },
+ "manuscript": {
+  "breadth4.heldout.breadth": {
+   "hi": 1.87791,
+   "lo": 1.60849,
+   "n": 4,
+   "values": [
+    1.60849,
+    1.83851,
+    1.87791,
+    1.81795
+   ]
+  },
+  "heaps.beta": {
+   "hi": 0.79148,
+   "lo": 0.5948,
+   "n": 4,
+   "values": [
+    0.67299,
+    0.5948,
+    0.74919,
+    0.79148
+   ]
+  },
+  "held.novel": {
+   "hi": 0.32702,
+   "lo": 0.17427,
+   "n": 4,
+   "values": [
+    0.17427,
+    0.22292,
+    0.26391,
+    0.32702
+   ]
+  },
+  "line.len_pos_ratio": {
+   "hi": 2.1398,
+   "lo": 1.33887,
+   "n": 4,
+   "values": [
+    2.1398,
+    1.33887,
+    1.4835,
+    1.35097
+   ]
+  },
+  "line.li_gallows": {
+   "hi": 0.33156,
+   "lo": 0.16376,
+   "n": 4,
+   "values": [
+    0.16376,
+    0.2703,
+    0.33156,
+    0.21212
+   ]
+  },
+  "line.m_law": {
+   "hi": 0.98305,
+   "lo": 0.68966,
+   "n": 4,
+   "values": [
+    0.98305,
+    0.82085,
+    0.68966,
+    0.76471
+   ]
+  },
+  "line.mi_cross": {
+   "hi": 0.41982,
+   "lo": 0.12307,
+   "n": 4,
+   "values": [
+    0.12307,
+    0.13488,
+    0.24191,
+    0.41982
+   ]
+  },
+  "line.mi_in": {
+   "hi": 0.31611,
+   "lo": 0.27742,
+   "n": 4,
+   "values": [
+    0.31611,
+    0.27742,
+    0.2775,
+    0.28066
+   ]
+  },
+  "support.doubleton": {
+   "hi": 0.11435,
+   "lo": 0.10335,
+   "n": 4,
+   "values": [
+    0.10335,
+    0.11435,
+    0.11228,
+    0.10422
+   ]
+  },
+  "support.hapax": {
+   "hi": 0.71213,
+   "lo": 0.66572,
+   "n": 4,
+   "values": [
+    0.66572,
+    0.69161,
+    0.71213,
+    0.69672
+   ]
+  },
+  "support.mean_len": {
+   "hi": 5.22968,
+   "lo": 4.86594,
+   "n": 4,
+   "values": [
+    4.99664,
+    5.22968,
+    4.86594,
+    4.95435
+   ]
+  },
+  "support.top10": {
+   "hi": 0.23422,
+   "lo": 0.13463,
+   "n": 4,
+   "values": [
+    0.23422,
+    0.13463,
+    0.16226,
+    0.16338
+   ]
+  },
+  "support.top100": {
+   "hi": 0.6255,
+   "lo": 0.46386,
+   "n": 4,
+   "values": [
+    0.6255,
+    0.46386,
+    0.49482,
+    0.51514
+   ]
+  },
+  "support.types": {
+   "band": [
+    1234.64,
+    1571.36
+   ],
+   "hi": 3087,
+   "lo": 854,
+   "n": 4,
+   "note": "band is B +-12%, not the section range",
+   "values": [
+    1403,
+    3087,
+    1327,
+    854
+   ]
+  },
+  "word.page_ttr100": {
+   "hi": 0.83338,
+   "lo": 0.73402,
+   "n": 4,
+   "values": [
+    0.73402,
+    0.83338,
+    0.82698,
+    0.81376
+   ]
+  }
+ },
+ "rule": "band = [min, max] of the four fittable sections, widened 0.15 of its own width each side; types = B +-12%",
+ "source": "wave21/saturation/data/e01_reference.json"
+}

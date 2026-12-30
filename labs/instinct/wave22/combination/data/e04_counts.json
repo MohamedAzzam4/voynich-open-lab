@@ -1,0 +1,231 @@
+{
+ "cap10_drop": {
+  "bound": 10,
+  "failed": [
+   "line.mi_in",
+   "support.doubleton",
+   "support.top10"
+  ],
+  "kind": "drop",
+  "passed": 12
+ },
+ "cap10_redraw": {
+  "bound": 10,
+  "failed": [
+   "line.mi_in",
+   "support.top10"
+  ],
+  "kind": "redraw",
+  "passed": 13
+ },
+ "cap11_drop": {
+  "bound": 11,
+  "failed": [
+   "line.mi_in",
+   "support.top10"
+  ],
+  "kind": "drop",
+  "passed": 13
+ },
+ "cap11_redraw": {
+  "bound": 11,
+  "failed": [
+   "line.mi_in",
+   "support.top10"
+  ],
+  "kind": "redraw",
+  "passed": 13
+ },
+ "cap11_table": {
+  "bound": 11,
+  "failed": [
+   "line.mi_in",
+   "support.types"
+  ],
+  "kind": "redraw_table",
+  "passed": 13
+ },
+ "cap12_drop": {
+  "bound": 12,
+  "failed": [
+   "line.mi_in",
+   "support.top10",
+   "support.types"
+  ],
+  "kind": "drop",
+  "passed": 12
+ },
+ "cap12_redraw": {
+  "bound": 12,
+  "failed": [
+   "line.mi_in",
+   "support.top10",
+   "support.types"
+  ],
+  "kind": "redraw",
+  "passed": 12
+ },
+ "cap14_drop": {
+  "bound": 14,
+  "failed": [
+   "line.mi_in",
+   "support.top10",
+   "support.types"
+  ],
+  "kind": "drop",
+  "passed": 12
+ },
+ "cap14_redraw": {
+  "bound": 14,
+  "failed": [
+   "line.mi_in",
+   "support.top10",
+   "support.types"
+  ],
+  "kind": "redraw",
+  "passed": 12
+ },
+ "cap16_drop": {
+  "bound": 16,
+  "failed": [
+   "line.mi_in",
+   "support.top10",
+   "support.types"
+  ],
+  "kind": "drop",
+  "passed": 12
+ },
+ "cap16_redraw": {
+  "bound": 16,
+  "failed": [
+   "line.mi_in",
+   "support.top10",
+   "support.types"
+  ],
+  "kind": "redraw",
+  "passed": 12
+ },
+ "cap16_table": {
+  "bound": 16,
+  "failed": [
+   "line.mi_in",
+   "support.types"
+  ],
+  "kind": "redraw_table",
+  "passed": 13
+ },
+ "cap7_drop": {
+  "bound": 7,
+  "failed": [
+   "breadth4.heldout.breadth",
+   "held.novel",
+   "line.mi_in",
+   "support.doubleton",
+   "support.hapax",
+   "support.top10",
+   "support.top100",
+   "word.page_ttr100"
+  ],
+  "kind": "drop",
+  "passed": 7
+ },
+ "cap7_redraw": {
+  "bound": 7,
+  "failed": [
+   "breadth4.heldout.breadth",
+   "held.novel",
+   "line.mi_in",
+   "support.doubleton",
+   "support.hapax",
+   "support.top10",
+   "support.top100",
+   "word.page_ttr100"
+  ],
+  "kind": "redraw",
+  "passed": 7
+ },
+ "cap8_drop": {
+  "bound": 8,
+  "failed": [
+   "line.mi_in",
+   "support.doubleton",
+   "support.top10"
+  ],
+  "kind": "drop",
+  "passed": 12
+ },
+ "cap8_redraw": {
+  "bound": 8,
+  "failed": [
+   "breadth4.heldout.breadth",
+   "held.novel",
+   "line.mi_in",
+   "support.doubleton",
+   "support.top10"
+  ],
+  "kind": "redraw",
+  "passed": 10
+ },
+ "cap9_drop": {
+  "bound": 9,
+  "failed": [
+   "line.mi_in",
+   "support.doubleton",
+   "support.top10"
+  ],
+  "kind": "drop",
+  "passed": 12
+ },
+ "cap9_redraw": {
+  "bound": 9,
+  "failed": [
+   "breadth4.heldout.breadth",
+   "line.mi_in",
+   "support.doubleton",
+   "support.top10"
+  ],
+  "kind": "redraw",
+  "passed": 11
+ },
+ "lenlaw": {
+  "bound": null,
+  "failed": [
+   "line.len_pos_ratio",
+   "line.mi_in",
+   "support.doubleton",
+   "support.types"
+  ],
+  "kind": "lenlaw",
+  "passed": 11
+ },
+ "lenlaw_table": {
+  "bound": null,
+  "failed": [
+   "line.len_pos_ratio",
+   "line.mi_in",
+   "support.doubleton",
+   "support.types"
+  ],
+  "kind": "lenlaw_table",
+  "passed": 11
+ },
+ "lenlaw_w21": {
+  "bound": null,
+  "failed": [
+   "line.mi_in",
+   "support.doubleton"
+  ],
+  "kind": "lenlaw_w21",
+  "passed": 13
+ },
+ "unbound": {
+  "bound": null,
+  "failed": [
+   "line.mi_in",
+   "support.top10",
+   "support.types"
+  ],
+  "kind": "plain",
+  "passed": 12
+ }
+}
