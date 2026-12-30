@@ -82,13 +82,16 @@ a backoff to the final glyph: 123 slots).
 it is what a writer needs in order not to start a line with a word he wants at
 the end of one. It costs eight columns.
 
-One correction to wave 10's code, reported rather than quietly fixed:
-`w10lib.gen_hazard` appends each page's last line twice — it breaks out of the
-loop after appending `cur`, then appends `cur` again after the loop. Wave 10's
-generated corpora therefore carry 82 duplicate lines (3.3 per cent) and about
-750 duplicate tokens. Its published scores are not recomputed here, because that
-would mix a code fix into a comparison; `w11lib.gen_hazard` is a copy without the
-bug, and every number in this report uses it.
+One note on wave 10's code, recorded because this lane hit it. The version of
+`w10lib.gen_hazard` in the archive this lane worked from appends each page's last
+line twice: it breaks out of the loop after appending `cur`, then appends `cur`
+again after the loop, which puts 82 duplicate lines (3.3 per cent) and about 750
+duplicate tokens into a generated corpus. **That is already fixed on the branch.**
+Wave 10's own lane caught it and shipped a replacement zip, the fix is on
+`Instinct` at commit `65e6325`, and the generated line counts wave 10 publishes
+are the corrected ones. So nothing in wave 10's report is inflated and none of its
+numbers are recomputed here. `w11lib.gen_hazard` is this lane's own copy without
+the bug, and every number in this report uses it.
 
 ## 2. The `-m` law, restated
 
