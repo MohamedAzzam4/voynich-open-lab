@@ -1,0 +1,1750 @@
+{
+ "_summary": {
+  "iid": {
+   "inventory": {
+    "manu_z": {
+     "it2a": -1.646674,
+     "voynich": -1.914401
+    },
+    "resid_sd": 0.321001,
+    "slope": -0.208218
+   },
+   "manu": {
+    "it2a": {
+     "mean": 5.470834,
+     "of": 25,
+     "rank": 2,
+     "sd": 1.536664,
+     "z": -1.539619
+    },
+    "voynich": {
+     "mean": 5.470834,
+     "of": 25,
+     "rank": 2,
+     "sd": 1.536664,
+     "z": -1.700382
+    }
+   },
+   "manu_retention": {
+    "it2a": 0.322066,
+    "voynich": 0.349905
+   },
+   "real_ratio": {
+    "max": 8.487145,
+    "mean": 5.470834,
+    "median": 5.846587,
+    "min": 2.000532
+   },
+   "real_retention": {
+    "max": 0.499867,
+    "median": 0.171209,
+    "min": 0.117825
+   }
+  },
+  "line": {
+   "inventory": {
+    "manu_z": {
+     "it2a": -1.20645,
+     "voynich": -1.772548
+    },
+    "resid_sd": 0.334158,
+    "slope": -0.259923
+   },
+   "manu": {
+    "it2a": {
+     "mean": 4.611496,
+     "of": 25,
+     "rank": 3,
+     "sd": 1.633129,
+     "z": -1.022812
+    },
+    "voynich": {
+     "mean": 4.611496,
+     "of": 25,
+     "rank": 2,
+     "sd": 1.633129,
+     "z": -1.327542
+    }
+   },
+   "manu_retention": {
+    "it2a": 0.340007,
+    "voynich": 0.409258
+   },
+   "real_ratio": {
+    "max": 8.827068,
+    "mean": 4.611496,
+    "median": 4.477739,
+    "min": 1.945652
+   },
+   "real_retention": {
+    "max": 0.513967,
+    "median": 0.223327,
+    "min": 0.113288
+   }
+  }
+ },
+ "arabic": {
+  "gen": {
+   "lines": 2242,
+   "max": 22,
+   "mean": 10.32248,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 797,
+  "n_real": 678,
+  "real": {
+   "lines": 1873,
+   "max": 78,
+   "mean": 12.356113,
+   "min": 2,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 3.013496,
+    "gen": {
+     "attested": 124,
+     "mass": 938.0,
+     "null": 0.57756,
+     "null_sd": 0.091726,
+     "raw": 1.158588
+    },
+    "gen_excess": 0.581028,
+    "ratio": 6.186485,
+    "real": {
+     "attested": 540,
+     "mass": 4990.0,
+     "null": 0.450647,
+     "null_sd": 0.047726,
+     "raw": 4.045171
+    },
+    "real_excess": 3.594524,
+    "retention": 0.161643,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 1.19898,
+    "gen": {
+     "attested": 124,
+     "mass": 938.0,
+     "null": 0.44447,
+     "null_sd": 0.057614,
+     "raw": 0.789566
+    },
+    "gen_excess": 0.345097,
+    "ratio": 4.47433,
+    "real": {
+     "attested": 540,
+     "mass": 4990.0,
+     "null": 0.373124,
+     "null_sd": 0.03995,
+     "raw": 1.917201
+    },
+    "real_excess": 1.544077,
+    "retention": 0.223497,
+    "rung": "line"
+   }
+  }
+ },
+ "english_herbal": {
+  "gen": {
+   "lines": 3071,
+   "max": 21,
+   "mean": 7.535982,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 693,
+  "n_real": 662,
+  "real": {
+   "lines": 2971,
+   "max": 17,
+   "mean": 7.789633,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 1.735784,
+    "gen": {
+     "attested": 562,
+     "mass": 5988.0,
+     "null": 0.300056,
+     "null_sd": 0.023011,
+     "raw": 0.672329
+    },
+    "gen_excess": 0.372273,
+    "ratio": 5.662661,
+    "real": {
+     "attested": 950,
+     "mass": 10086.0,
+     "null": 0.259436,
+     "null_sd": 0.020691,
+     "raw": 2.367494
+    },
+    "real_excess": 2.108058,
+    "retention": 0.176595,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.725959,
+    "gen": {
+     "attested": 562,
+     "mass": 5988.0,
+     "null": 0.215932,
+     "null_sd": 0.016531,
+     "raw": 0.424472
+    },
+    "gen_excess": 0.20854,
+    "ratio": 4.481145,
+    "real": {
+     "attested": 950,
+     "mass": 10086.0,
+     "null": 0.209003,
+     "null_sd": 0.015826,
+     "raw": 1.143502
+    },
+    "real_excess": 0.934499,
+    "retention": 0.223157,
+    "rung": "line"
+   }
+  }
+ },
+ "english_index": {
+  "gen": {
+   "lines": 3610,
+   "max": 20,
+   "mean": 6.410803,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 708,
+  "n_real": 580,
+  "real": {
+   "lines": 3348,
+   "max": 16,
+   "mean": 6.912485,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 1.117481,
+    "gen": {
+     "attested": 414,
+     "mass": 4696.0,
+     "null": 0.267179,
+     "null_sd": 0.030934,
+     "raw": 0.675817
+    },
+    "gen_excess": 0.408637,
+    "ratio": 3.734653,
+    "real": {
+     "attested": 560,
+     "mass": 6736.0,
+     "null": 0.188115,
+     "null_sd": 0.021369,
+     "raw": 1.714233
+    },
+    "real_excess": 1.526119,
+    "retention": 0.267762,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.44705,
+    "gen": {
+     "attested": 414,
+     "mass": 4696.0,
+     "null": 0.183921,
+     "null_sd": 0.021175,
+     "raw": 0.379312
+    },
+    "gen_excess": 0.195391,
+    "ratio": 3.287971,
+    "real": {
+     "attested": 560,
+     "mass": 6736.0,
+     "null": 0.145733,
+     "null_sd": 0.013706,
+     "raw": 0.788174
+    },
+    "real_excess": 0.642441,
+    "retention": 0.304139,
+    "rung": "line"
+   }
+  }
+ },
+ "english_law": {
+  "gen": {
+   "lines": 3542,
+   "max": 21,
+   "mean": 6.533879,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 680,
+  "n_real": 633,
+  "real": {
+   "lines": 3490,
+   "max": 16,
+   "mean": 6.631232,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 1.514427,
+    "gen": {
+     "attested": 538,
+     "mass": 5938.0,
+     "null": 0.272562,
+     "null_sd": 0.022003,
+     "raw": 0.682998
+    },
+    "gen_excess": 0.410436,
+    "ratio": 4.689802,
+    "real": {
+     "attested": 826,
+     "mass": 9562.0,
+     "null": 0.223471,
+     "null_sd": 0.021804,
+     "raw": 2.148334
+    },
+    "real_excess": 1.924863,
+    "retention": 0.213229,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.607094,
+    "gen": {
+     "attested": 538,
+     "mass": 5938.0,
+     "null": 0.191186,
+     "null_sd": 0.021455,
+     "raw": 0.423473
+    },
+    "gen_excess": 0.232287,
+    "ratio": 3.613557,
+    "real": {
+     "attested": 826,
+     "mass": 9562.0,
+     "null": 0.163994,
+     "null_sd": 0.014439,
+     "raw": 1.003374
+    },
+    "real_excess": 0.839381,
+    "retention": 0.276736,
+    "rung": "line"
+   }
+  }
+ },
+ "english_med": {
+  "gen": {
+   "lines": 3133,
+   "max": 20,
+   "mean": 7.38685,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 728,
+  "n_real": 707,
+  "real": {
+   "lines": 3037,
+   "max": 18,
+   "mean": 7.620349,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 2.029005,
+    "gen": {
+     "attested": 612,
+     "mass": 6604.0,
+     "null": 0.280544,
+     "null_sd": 0.020428,
+     "raw": 0.718574
+    },
+    "gen_excess": 0.438031,
+    "ratio": 5.632108,
+    "real": {
+     "attested": 1002,
+     "mass": 11250.0,
+     "null": 0.255463,
+     "null_sd": 0.018917,
+     "raw": 2.722499
+    },
+    "real_excess": 2.467036,
+    "retention": 0.177553,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.85305,
+    "gen": {
+     "attested": 612,
+     "mass": 6604.0,
+     "null": 0.205598,
+     "null_sd": 0.019637,
+     "raw": 0.459191
+    },
+    "gen_excess": 0.253593,
+    "ratio": 4.363857,
+    "real": {
+     "attested": 1002,
+     "mass": 11250.0,
+     "null": 0.200873,
+     "null_sd": 0.018225,
+     "raw": 1.307516
+    },
+    "real_excess": 1.106642,
+    "retention": 0.229155,
+    "rung": "line"
+   }
+  }
+ },
+ "english_pp": {
+  "gen": {
+   "lines": 3251,
+   "max": 21,
+   "mean": 7.118733,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 701,
+  "n_real": 651,
+  "real": {
+   "lines": 3197,
+   "max": 19,
+   "mean": 7.238974,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 1.870715,
+    "gen": {
+     "attested": 584,
+     "mass": 5348.0,
+     "null": 0.320916,
+     "null_sd": 0.025285,
+     "raw": 0.69279
+    },
+    "gen_excess": 0.371874,
+    "ratio": 6.030507,
+    "real": {
+     "attested": 824,
+     "mass": 8954.0,
+     "null": 0.291902,
+     "null_sd": 0.024533,
+     "raw": 2.534491
+    },
+    "real_excess": 2.242589,
+    "retention": 0.165824,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.802592,
+    "gen": {
+     "attested": 584,
+     "mass": 5348.0,
+     "null": 0.2307,
+     "null_sd": 0.017874,
+     "raw": 0.426517
+    },
+    "gen_excess": 0.195817,
+    "ratio": 5.098676,
+    "real": {
+     "attested": 824,
+     "mass": 8954.0,
+     "null": 0.219353,
+     "null_sd": 0.016396,
+     "raw": 1.217763
+    },
+    "real_excess": 0.99841,
+    "retention": 0.196129,
+    "rung": "line"
+   }
+  }
+ },
+ "english_recipes": {
+  "gen": {
+   "lines": 3978,
+   "max": 19,
+   "mean": 5.817748,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 640,
+  "n_real": 641,
+  "real": {
+   "lines": 3962,
+   "max": 15,
+   "mean": 5.841242,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 2.628571,
+    "gen": {
+     "attested": 712,
+     "mass": 6588.0,
+     "null": 0.365044,
+     "null_sd": 0.024019,
+     "raw": 1.092784
+    },
+    "gen_excess": 0.72774,
+    "ratio": 4.611965,
+    "real": {
+     "attested": 1226,
+     "mass": 16186.0,
+     "null": 0.344562,
+     "null_sd": 0.025094,
+     "raw": 3.700872
+    },
+    "real_excess": 3.35631,
+    "retention": 0.216827,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.703712,
+    "gen": {
+     "attested": 712,
+     "mass": 6588.0,
+     "null": 0.242311,
+     "null_sd": 0.01777,
+     "raw": 0.607157
+    },
+    "gen_excess": 0.364845,
+    "ratio": 2.928795,
+    "real": {
+     "attested": 1226,
+     "mass": 16186.0,
+     "null": 0.184354,
+     "null_sd": 0.012044,
+     "raw": 1.252911
+    },
+    "real_excess": 1.068557,
+    "retention": 0.341437,
+    "rung": "line"
+   }
+  }
+ },
+ "english_recipes2": {
+  "gen": {
+   "lines": 3676,
+   "max": 21,
+   "mean": 6.295702,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 715,
+  "n_real": 675,
+  "real": {
+   "lines": 3449,
+   "max": 16,
+   "mean": 6.710061,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 2.135967,
+    "gen": {
+     "attested": 486,
+     "mass": 5286.0,
+     "null": 0.292287,
+     "null_sd": 0.024454,
+     "raw": 0.677551
+    },
+    "gen_excess": 0.385263,
+    "ratio": 6.544174,
+    "real": {
+     "attested": 906,
+     "mass": 9826.0,
+     "null": 0.245113,
+     "null_sd": 0.02279,
+     "raw": 2.766344
+    },
+    "real_excess": 2.521231,
+    "retention": 0.152808,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.71981,
+    "gen": {
+     "attested": 486,
+     "mass": 5286.0,
+     "null": 0.204796,
+     "null_sd": 0.01945,
+     "raw": 0.402916
+    },
+    "gen_excess": 0.19812,
+    "ratio": 4.633202,
+    "real": {
+     "attested": 906,
+     "mass": 9826.0,
+     "null": 0.190942,
+     "null_sd": 0.015778,
+     "raw": 1.108872
+    },
+    "real_excess": 0.91793,
+    "retention": 0.215833,
+    "rung": "line"
+   }
+  }
+ },
+ "english_tech": {
+  "gen": {
+   "lines": 2857,
+   "max": 20,
+   "mean": 8.100455,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 664,
+  "n_real": 657,
+  "real": {
+   "lines": 2664,
+   "max": 17,
+   "mean": 8.687312,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 1.495972,
+    "gen": {
+     "attested": 710,
+     "mass": 8574.0,
+     "null": 0.24378,
+     "null_sd": 0.018175,
+     "raw": 0.67436
+    },
+    "gen_excess": 0.43058,
+    "ratio": 4.47432,
+    "real": {
+     "attested": 1026,
+     "mass": 12958.0,
+     "null": 0.209931,
+     "null_sd": 0.01429,
+     "raw": 2.136483
+    },
+    "real_excess": 1.926552,
+    "retention": 0.223498,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.708007,
+    "gen": {
+     "attested": 710,
+     "mass": 8574.0,
+     "null": 0.177959,
+     "null_sd": 0.01256,
+     "raw": 0.468342
+    },
+    "gen_excess": 0.290383,
+    "ratio": 3.43818,
+    "real": {
+     "attested": 1026,
+     "mass": 12958.0,
+     "null": 0.168789,
+     "null_sd": 0.014416,
+     "raw": 1.167179
+    },
+    "real_excess": 0.99839,
+    "retention": 0.290852,
+    "rung": "line"
+   }
+  }
+ },
+ "german_effi": {
+  "gen": {
+   "lines": 3789,
+   "max": 19,
+   "mean": 6.107944,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 665,
+  "n_real": 590,
+  "real": {
+   "lines": 3533,
+   "max": 15,
+   "mean": 6.550524,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 1.644989,
+    "gen": {
+     "attested": 324,
+     "mass": 2536.0,
+     "null": 0.505375,
+     "null_sd": 0.04041,
+     "raw": 0.820266
+    },
+    "gen_excess": 0.314891,
+    "ratio": 6.224,
+    "real": {
+     "attested": 676,
+     "mass": 6276.0,
+     "null": 0.387442,
+     "null_sd": 0.024353,
+     "raw": 2.347321
+    },
+    "real_excess": 1.959879,
+    "retention": 0.160668,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.590738,
+    "gen": {
+     "attested": 324,
+     "mass": 2536.0,
+     "null": 0.333441,
+     "null_sd": 0.024608,
+     "raw": 0.481835
+    },
+    "gen_excess": 0.148393,
+    "ratio": 4.980889,
+    "real": {
+     "attested": 676,
+     "mass": 6276.0,
+     "null": 0.26506,
+     "null_sd": 0.016774,
+     "raw": 1.004191
+    },
+    "real_excess": 0.739131,
+    "retention": 0.200767,
+    "rung": "line"
+   }
+  }
+ },
+ "german_pharm": {
+  "gen": {
+   "lines": 5622,
+   "max": 17,
+   "mean": 4.116507,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 850,
+  "n_real": 714,
+  "real": {
+   "lines": 5550,
+   "max": 14,
+   "mean": 4.16991,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 2.200912,
+    "gen": {
+     "attested": 112,
+     "mass": 856.0,
+     "null": 0.545664,
+     "null_sd": 0.07912,
+     "raw": 0.930633
+    },
+    "gen_excess": 0.384969,
+    "ratio": 6.717111,
+    "real": {
+     "attested": 328,
+     "mass": 2830.0,
+     "null": 0.389662,
+     "null_sd": 0.040404,
+     "raw": 2.975543
+    },
+    "real_excess": 2.585881,
+    "retention": 0.148874,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.621884,
+    "gen": {
+     "attested": 112,
+     "mass": 856.0,
+     "null": 0.323124,
+     "null_sd": 0.041662,
+     "raw": 0.402577
+    },
+    "gen_excess": 0.079453,
+    "ratio": 8.827052,
+    "real": {
+     "attested": 328,
+     "mass": 2830.0,
+     "null": 0.23436,
+     "null_sd": 0.036345,
+     "raw": 0.935697
+    },
+    "real_excess": 0.701337,
+    "retention": 0.113288,
+    "rung": "line"
+   }
+  }
+ },
+ "german_prozess": {
+  "gen": {
+   "lines": 3625,
+   "max": 19,
+   "mean": 6.384276,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 691,
+  "n_real": 616,
+  "real": {
+   "lines": 3576,
+   "max": 15,
+   "mean": 6.471756,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 1.669102,
+    "gen": {
+     "attested": 384,
+     "mass": 3206.0,
+     "null": 0.404323,
+     "null_sd": 0.030888,
+     "raw": 0.718609
+    },
+    "gen_excess": 0.314286,
+    "ratio": 6.31078,
+    "real": {
+     "attested": 656,
+     "mass": 6316.0,
+     "null": 0.394928,
+     "null_sd": 0.028727,
+     "raw": 2.378316
+    },
+    "real_excess": 1.983388,
+    "retention": 0.158459,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.660393,
+    "gen": {
+     "attested": 384,
+     "mass": 3206.0,
+     "null": 0.277299,
+     "null_sd": 0.017915,
+     "raw": 0.421499
+    },
+    "gen_excess": 0.1442,
+    "ratio": 5.579706,
+    "real": {
+     "attested": 656,
+     "mass": 6316.0,
+     "null": 0.265774,
+     "null_sd": 0.022483,
+     "raw": 1.070367
+    },
+    "real_excess": 0.804593,
+    "retention": 0.179221,
+    "rung": "line"
+   }
+  }
+ },
+ "german_recipes": {
+  "gen": {
+   "lines": 4896,
+   "max": 17,
+   "mean": 4.72692,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 642,
+  "n_real": 620,
+  "real": {
+   "lines": 4944,
+   "max": 15,
+   "mean": 4.681028,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 2.112314,
+    "gen": {
+     "attested": 460,
+     "mass": 4480.0,
+     "null": 0.348166,
+     "null_sd": 0.025459,
+     "raw": 0.91719
+    },
+    "gen_excess": 0.569024,
+    "ratio": 4.712171,
+    "real": {
+     "attested": 830,
+     "mass": 10172.0,
+     "null": 0.309956,
+     "null_sd": 0.025705,
+     "raw": 2.991293
+    },
+    "real_excess": 2.681337,
+    "retention": 0.212216,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.569218,
+    "gen": {
+     "attested": 460,
+     "mass": 4480.0,
+     "null": 0.214532,
+     "null_sd": 0.017915,
+     "raw": 0.455601
+    },
+    "gen_excess": 0.24107,
+    "ratio": 3.361218,
+    "real": {
+     "attested": 830,
+     "mass": 10172.0,
+     "null": 0.155491,
+     "null_sd": 0.013845,
+     "raw": 0.965779
+    },
+    "real_excess": 0.810288,
+    "retention": 0.297511,
+    "rung": "line"
+   }
+  }
+ },
+ "hebrew": {
+  "gen": {
+   "lines": 1778,
+   "max": 23,
+   "mean": 13.01631,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 792,
+  "n_real": 748,
+  "real": {
+   "lines": 1631,
+   "max": 34,
+   "mean": 14.189454,
+   "min": 3,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 1.612564,
+    "gen": {
+     "attested": 154,
+     "mass": 1364.0,
+     "null": 0.346581,
+     "null_sd": 0.035552,
+     "raw": 1.958287
+    },
+    "gen_excess": 1.611706,
+    "ratio": 2.000532,
+    "real": {
+     "attested": 500,
+     "mass": 4884.0,
+     "null": 0.460979,
+     "null_sd": 0.044705,
+     "raw": 3.685248
+    },
+    "real_excess": 3.22427,
+    "retention": 0.499867,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.741098,
+    "gen": {
+     "attested": 154,
+     "mass": 1364.0,
+     "null": 0.317876,
+     "null_sd": 0.037028,
+     "raw": 1.101566
+    },
+    "gen_excess": 0.78369,
+    "ratio": 1.945652,
+    "real": {
+     "attested": 500,
+     "mass": 4884.0,
+     "null": 0.327919,
+     "null_sd": 0.038532,
+     "raw": 1.852707
+    },
+    "real_excess": 1.524788,
+    "retention": 0.513967,
+    "rung": "line"
+   }
+  }
+ },
+ "it2a": {
+  "gen": {
+   "lines": 2511,
+   "max": 17,
+   "mean": 9.088809,
+   "min": 1,
+   "tokens": 22822
+  },
+  "n_gen": 648,
+  "n_real": 622,
+  "real": {
+   "lines": 2466,
+   "max": 16,
+   "mean": 9.254663,
+   "min": 1,
+   "tokens": 22822
+  },
+  "rungs": {
+   "iid": {
+    "gap": 0.740667,
+    "gen": {
+     "attested": 194,
+     "mass": 1442.0,
+     "null": 0.57679,
+     "null_sd": 0.058594,
+     "raw": 0.928658
+    },
+    "gen_excess": 0.351868,
+    "ratio": 3.104955,
+    "real": {
+     "attested": 292,
+     "mass": 2700.0,
+     "null": 0.522651,
+     "null_sd": 0.0563,
+     "raw": 1.615186
+    },
+    "real_excess": 1.092535,
+    "retention": 0.322066,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.42417,
+    "gen": {
+     "attested": 194,
+     "mass": 1442.0,
+     "null": 0.429591,
+     "null_sd": 0.048857,
+     "raw": 0.64811
+    },
+    "gen_excess": 0.218519,
+    "ratio": 2.941108,
+    "real": {
+     "attested": 292,
+     "mass": 2700.0,
+     "null": 0.351812,
+     "null_sd": 0.041563,
+     "raw": 0.994501
+    },
+    "real_excess": 0.642689,
+    "retention": 0.340008,
+    "rung": "line"
+   }
+  }
+ },
+ "italian": {
+  "gen": {
+   "lines": 3564,
+   "max": 23,
+   "mean": 6.493547,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 743,
+  "n_real": 684,
+  "real": {
+   "lines": 3488,
+   "max": 16,
+   "mean": 6.635034,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 1.76628,
+    "gen": {
+     "attested": 282,
+     "mass": 2406.0,
+     "null": 0.369885,
+     "null_sd": 0.03458,
+     "raw": 0.875932
+    },
+    "gen_excess": 0.506047,
+    "ratio": 4.490345,
+    "real": {
+     "attested": 562,
+     "mass": 5236.0,
+     "null": 0.3132,
+     "null_sd": 0.030415,
+     "raw": 2.585527
+    },
+    "real_excess": 2.272327,
+    "retention": 0.2227,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.635959,
+    "gen": {
+     "attested": 282,
+     "mass": 2406.0,
+     "null": 0.273412,
+     "null_sd": 0.030545,
+     "raw": 0.481321
+    },
+    "gen_excess": 0.20791,
+    "ratio": 4.058821,
+    "real": {
+     "attested": 562,
+     "mass": 5236.0,
+     "null": 0.225498,
+     "null_sd": 0.019927,
+     "raw": 1.069367
+    },
+    "real_excess": 0.843869,
+    "retention": 0.246377,
+    "rung": "line"
+   }
+  }
+ },
+ "italian_recipes": {
+  "gen": {
+   "lines": 3176,
+   "max": 21,
+   "mean": 7.286839,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 735,
+  "n_real": 723,
+  "real": {
+   "lines": 3037,
+   "max": 16,
+   "mean": 7.620349,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 2.456411,
+    "gen": {
+     "attested": 452,
+     "mass": 3992.0,
+     "null": 0.349263,
+     "null_sd": 0.031562,
+     "raw": 0.801918
+    },
+    "gen_excess": 0.452654,
+    "ratio": 6.426681,
+    "real": {
+     "attested": 906,
+     "mass": 9190.0,
+     "null": 0.320084,
+     "null_sd": 0.026248,
+     "raw": 3.229148
+    },
+    "real_excess": 2.909065,
+    "retention": 0.155601,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.8936,
+    "gen": {
+     "attested": 452,
+     "mass": 3992.0,
+     "null": 0.259177,
+     "null_sd": 0.026969,
+     "raw": 0.481145
+    },
+    "gen_excess": 0.221968,
+    "ratio": 5.025802,
+    "real": {
+     "attested": 906,
+     "mass": 9190.0,
+     "null": 0.234667,
+     "null_sd": 0.019986,
+     "raw": 1.350235
+    },
+    "real_excess": 1.115568,
+    "retention": 0.198973,
+    "rung": "line"
+   }
+  }
+ },
+ "latin_agri": {
+  "gen": {
+   "lines": 2393,
+   "max": 19,
+   "mean": 9.671124,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 832,
+  "n_real": 710,
+  "real": {
+   "lines": 1470,
+   "max": 87,
+   "mean": 15.743537,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 2.416506,
+    "gen": {
+     "attested": 68,
+     "mass": 506.0,
+     "null": 0.632662,
+     "null_sd": 0.094911,
+     "raw": 0.955416
+    },
+    "gen_excess": 0.322754,
+    "ratio": 8.487148,
+    "real": {
+     "attested": 250,
+     "mass": 2022.0,
+     "null": 0.441454,
+     "null_sd": 0.06534,
+     "raw": 3.180714
+    },
+    "real_excess": 2.73926,
+    "retention": 0.117825,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 1.282133,
+    "gen": {
+     "attested": 68,
+     "mass": 506.0,
+     "null": 0.44956,
+     "null_sd": 0.069699,
+     "raw": 0.61829
+    },
+    "gen_excess": 0.16873,
+    "ratio": 8.598727,
+    "real": {
+     "attested": 250,
+     "mass": 2022.0,
+     "null": 0.400886,
+     "null_sd": 0.052643,
+     "raw": 1.851748
+    },
+    "real_excess": 1.450863,
+    "retention": 0.116296,
+    "rung": "line"
+   }
+  }
+ },
+ "latin_arch": {
+  "gen": {
+   "lines": 2629,
+   "max": 20,
+   "mean": 8.802967,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 833,
+  "n_real": 701,
+  "real": {
+   "lines": 1747,
+   "max": 97,
+   "mean": 13.247281,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 2.03304,
+    "gen": {
+     "attested": 112,
+     "mass": 1040.0,
+     "null": 0.455255,
+     "null_sd": 0.054822,
+     "raw": 1.106643
+    },
+    "gen_excess": 0.651388,
+    "ratio": 4.121089,
+    "real": {
+     "attested": 324,
+     "mass": 2980.0,
+     "null": 0.34653,
+     "null_sd": 0.04318,
+     "raw": 3.030958
+    },
+    "real_excess": 2.684428,
+    "retention": 0.242654,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 1.003974,
+    "gen": {
+     "attested": 112,
+     "mass": 1040.0,
+     "null": 0.357977,
+     "null_sd": 0.044527,
+     "raw": 0.759086
+    },
+    "gen_excess": 0.40111,
+    "ratio": 3.502992,
+    "real": {
+     "attested": 324,
+     "mass": 2980.0,
+     "null": 0.347274,
+     "null_sd": 0.03352,
+     "raw": 1.752357
+    },
+    "real_excess": 1.405083,
+    "retention": 0.28547,
+    "rung": "line"
+   }
+  }
+ },
+ "latin_caesar": {
+  "gen": {
+   "lines": 2195,
+   "max": 19,
+   "mean": 10.543508,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 934,
+  "n_real": 804,
+  "real": {
+   "lines": 1209,
+   "max": 89,
+   "mean": 19.142266,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 2.000567,
+    "gen": {
+     "attested": 88,
+     "mass": 608.0,
+     "null": 0.623221,
+     "null_sd": 0.100284,
+     "raw": 1.49897
+    },
+    "gen_excess": 0.875749,
+    "ratio": 3.284405,
+    "real": {
+     "attested": 292,
+     "mass": 2264.0,
+     "null": 0.491719,
+     "null_sd": 0.063161,
+     "raw": 3.368035
+    },
+    "real_excess": 2.876316,
+    "retention": 0.304469,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 1.077381,
+    "gen": {
+     "attested": 88,
+     "mass": 608.0,
+     "null": 0.479733,
+     "null_sd": 0.07201,
+     "raw": 1.024268
+    },
+    "gen_excess": 0.544536,
+    "ratio": 2.978532,
+    "real": {
+     "attested": 292,
+     "mass": 2264.0,
+     "null": 0.489141,
+     "null_sd": 0.066531,
+     "raw": 2.111057
+    },
+    "real_excess": 1.621916,
+    "retention": 0.335736,
+    "rung": "line"
+   }
+  }
+ },
+ "latin_conf": {
+  "gen": {
+   "lines": 4367,
+   "max": 18,
+   "mean": 5.299519,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 736,
+  "n_real": 687,
+  "real": {
+   "lines": 4294,
+   "max": 16,
+   "mean": 5.389613,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 1.947816,
+    "gen": {
+     "attested": 202,
+     "mass": 1680.0,
+     "null": 0.464402,
+     "null_sd": 0.037795,
+     "raw": 0.815276
+    },
+    "gen_excess": 0.350874,
+    "ratio": 6.551329,
+    "real": {
+     "attested": 468,
+     "mass": 4252.0,
+     "null": 0.392479,
+     "null_sd": 0.039831,
+     "raw": 2.691169
+    },
+    "real_excess": 2.29869,
+    "retention": 0.152641,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.595473,
+    "gen": {
+     "attested": 202,
+     "mass": 1680.0,
+     "null": 0.278137,
+     "null_sd": 0.034058,
+     "raw": 0.434228
+    },
+    "gen_excess": 0.156091,
+    "ratio": 4.814907,
+    "real": {
+     "attested": 468,
+     "mass": 4252.0,
+     "null": 0.269494,
+     "null_sd": 0.02824,
+     "raw": 1.021058
+    },
+    "real_excess": 0.751564,
+    "retention": 0.207688,
+    "rung": "line"
+   }
+  }
+ },
+ "latin_law": {
+  "gen": {
+   "lines": 2437,
+   "max": 21,
+   "mean": 9.496512,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 891,
+  "n_real": 817,
+  "real": {
+   "lines": 1586,
+   "max": 92,
+   "mean": 14.592055,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 2.803831,
+    "gen": {
+     "attested": 200,
+     "mass": 1426.0,
+     "null": 0.594132,
+     "null_sd": 0.044521,
+     "raw": 0.99932
+    },
+    "gen_excess": 0.405189,
+    "ratio": 7.919814,
+    "real": {
+     "attested": 536,
+     "mass": 5118.0,
+     "null": 0.520407,
+     "null_sd": 0.037728,
+     "raw": 3.729427
+    },
+    "real_excess": 3.20902,
+    "retention": 0.126266,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 1.410025,
+    "gen": {
+     "attested": 200,
+     "mass": 1426.0,
+     "null": 0.477263,
+     "null_sd": 0.046439,
+     "raw": 0.750049
+    },
+    "gen_excess": 0.272786,
+    "ratio": 6.16898,
+    "real": {
+     "attested": 536,
+     "mass": 5118.0,
+     "null": 0.468909,
+     "null_sd": 0.041205,
+     "raw": 2.15172
+    },
+    "real_excess": 1.682811,
+    "retention": 0.162101,
+    "rung": "line"
+   }
+  }
+ },
+ "latin_nat": {
+  "gen": {
+   "lines": 2364,
+   "max": 19,
+   "mean": 9.789763,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 793,
+  "n_real": 673,
+  "real": {
+   "lines": 1436,
+   "max": 74,
+   "mean": 16.116295,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 2.149772,
+    "gen": {
+     "attested": 40,
+     "mass": 256.0,
+     "null": 0.645472,
+     "null_sd": 0.177401,
+     "raw": 1.544328
+    },
+    "gen_excess": 0.898856,
+    "ratio": 3.391675,
+    "real": {
+     "attested": 186,
+     "mass": 1512.0,
+     "null": 0.429599,
+     "null_sd": 0.084513,
+     "raw": 3.478227
+    },
+    "real_excess": 3.048628,
+    "retention": 0.29484,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 1.122695,
+    "gen": {
+     "attested": 40,
+     "mass": 256.0,
+     "null": 0.553771,
+     "null_sd": 0.130992,
+     "raw": 1.016681
+    },
+    "gen_excess": 0.46291,
+    "ratio": 3.425296,
+    "real": {
+     "attested": 186,
+     "mass": 1512.0,
+     "null": 0.411278,
+     "null_sd": 0.068166,
+     "raw": 1.996884
+    },
+    "real_excess": 1.585605,
+    "retention": 0.291946,
+    "rung": "line"
+   }
+  }
+ },
+ "latin_recipes": {
+  "gen": {
+   "lines": 673,
+   "max": 19,
+   "mean": 8.713224,
+   "min": 1,
+   "tokens": 5864
+  },
+  "n_gen": 238,
+  "n_real": 232,
+  "real": {
+   "lines": 548,
+   "max": 67,
+   "mean": 10.70073,
+   "min": 1,
+   "tokens": 5864
+  },
+  "rungs": {
+   "iid": {
+    "gap": 2.637053,
+    "gen": {
+     "attested": 62,
+     "mass": 532.0,
+     "null": 0.505816,
+     "null_sd": 0.08358,
+     "raw": 0.999627
+    },
+    "gen_excess": 0.493811,
+    "ratio": 6.340205,
+    "real": {
+     "attested": 176,
+     "mass": 1896.0,
+     "null": 0.433,
+     "null_sd": 0.087426,
+     "raw": 3.563864
+    },
+    "real_excess": 3.130864,
+    "retention": 0.157724,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 1.132066,
+    "gen": {
+     "attested": 62,
+     "mass": 532.0,
+     "null": 0.38981,
+     "null_sd": 0.068844,
+     "raw": 0.611088
+    },
+    "gen_excess": 0.221278,
+    "ratio": 6.116027,
+    "real": {
+     "attested": 176,
+     "mass": 1896.0,
+     "null": 0.310998,
+     "null_sd": 0.058302,
+     "raw": 1.664343
+    },
+    "real_excess": 1.353344,
+    "retention": 0.163505,
+    "rung": "line"
+   }
+  }
+ },
+ "spanish": {
+  "gen": {
+   "lines": 2717,
+   "max": 22,
+   "mean": 8.517851,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 650,
+  "n_real": 579,
+  "real": {
+   "lines": 2584,
+   "max": 19,
+   "mean": 8.956269,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 1.394267,
+    "gen": {
+     "attested": 546,
+     "mass": 5700.0,
+     "null": 0.272841,
+     "null_sd": 0.027933,
+     "raw": 0.515067
+    },
+    "gen_excess": 0.242226,
+    "ratio": 6.756058,
+    "real": {
+     "attested": 650,
+     "mass": 7898.0,
+     "null": 0.20938,
+     "null_sd": 0.020412,
+     "raw": 1.845874
+    },
+    "real_excess": 1.636493,
+    "retention": 0.148015,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.625214,
+    "gen": {
+     "attested": 546,
+     "mass": 5700.0,
+     "null": 0.205994,
+     "null_sd": 0.020135,
+     "raw": 0.363417
+    },
+    "gen_excess": 0.157423,
+    "ratio": 4.971561,
+    "real": {
+     "attested": 650,
+     "mass": 7898.0,
+     "null": 0.170222,
+     "null_sd": 0.015424,
+     "raw": 0.952859
+    },
+    "real_excess": 0.782637,
+    "retention": 0.201144,
+    "rung": "line"
+   }
+  }
+ },
+ "voynich": {
+  "gen": {
+   "lines": 2529,
+   "max": 18,
+   "mean": 9.151048,
+   "min": 1,
+   "tokens": 23143
+  },
+  "n_gen": 641,
+  "n_real": 613,
+  "real": {
+   "lines": 2467,
+   "max": 19,
+   "mean": 9.38103,
+   "min": 1,
+   "tokens": 23143
+  },
+  "rungs": {
+   "iid": {
+    "gap": 0.734459,
+    "gen": {
+     "attested": 194,
+     "mass": 1496.0,
+     "null": 0.574679,
+     "null_sd": 0.04932,
+     "raw": 0.969991
+    },
+    "gen_excess": 0.395312,
+    "ratio": 2.857922,
+    "real": {
+     "attested": 330,
+     "mass": 3010.0,
+     "null": 0.528985,
+     "null_sd": 0.047032,
+     "raw": 1.658756
+    },
+    "real_excess": 1.12977,
+    "retention": 0.349905,
+    "rung": "iid"
+   },
+   "line": {
+    "gap": 0.371268,
+    "gen": {
+     "attested": 194,
+     "mass": 1496.0,
+     "null": 0.420762,
+     "null_sd": 0.044397,
+     "raw": 0.677971
+    },
+    "gen_excess": 0.257209,
+    "ratio": 2.443451,
+    "real": {
+     "attested": 330,
+     "mass": 3010.0,
+     "null": 0.369053,
+     "null_sd": 0.032178,
+     "raw": 0.99753
+    },
+    "real_excess": 0.628477,
+    "retention": 0.409257,
+    "rung": "line"
+   }
+  }
+ }
+}

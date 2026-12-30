@@ -1,0 +1,402 @@
+{
+ "_check_manu": {
+  "it2a": {
+   "identical": true,
+   "lines": 2532,
+   "tokens": 22822
+  },
+  "voynich": {
+   "identical": true,
+   "lines": 2529,
+   "tokens": 23143
+  }
+ },
+ "it2a/real": {
+  "attested": 292,
+  "buckets": {
+   "over5": {
+    "mass": 1114.0,
+    "pairs": 84,
+    "share_exact": 0.289408,
+    "share_published": 0.2651
+   },
+   "total": {
+    "exact_sum": 4361.002666,
+    "mass": 2700.0,
+    "pairs": 292,
+    "published_sum": 4529.848229
+   },
+   "under1": {
+    "mass": 238.0,
+    "pairs": 36,
+    "share_exact": 0.162796,
+    "share_published": 0.196313
+   },
+   "under5": {
+    "mass": 1348.0,
+    "pairs": 172,
+    "share_exact": 0.547796,
+    "share_published": 0.538588
+   },
+   "zero": {
+    "mass": 0.0,
+    "pairs": 0,
+    "share_exact": 0.0,
+    "share_published": 0.0
+   }
+  },
+  "buckets_seed11": {
+   "over5": {
+    "mass": 1102.0,
+    "pairs": 80,
+    "share_exact": 0.292385,
+    "share_published": 0.26335
+   },
+   "total": {
+    "exact_sum": 4361.002666,
+    "mass": 2700.0,
+    "pairs": 292,
+    "published_sum": 4924.396385
+   },
+   "under1": {
+    "mass": 182.0,
+    "pairs": 30,
+    "share_exact": 0.121737,
+    "share_published": 0.128929
+   },
+   "under5": {
+    "mass": 1406.0,
+    "pairs": 180,
+    "share_exact": 0.579079,
+    "share_published": 0.522056
+   },
+   "zero": {
+    "mass": 10.0,
+    "pairs": 2,
+    "share_exact": 0.006799,
+    "share_published": 0.085665
+   }
+  },
+  "exact": {
+   "e5_excess": 1.411015,
+   "e5_null": 0.412835,
+   "e5_raw": 1.823851,
+   "excess": 1.092535,
+   "null": 0.522651,
+   "null_sd": 0.0563,
+   "raw": 1.615186,
+   "reps": 40
+  },
+  "lines": 2466,
+  "mass": 2700.0,
+  "mean_line": 9.254663,
+  "n": 622,
+  "published": {
+   "assoc": 1.823851,
+   "attested": 292,
+   "excess": 1.411015,
+   "mass": 2700.0,
+   "n": 622,
+   "null": 0.412835,
+   "reps": 5
+  },
+  "reproduced": {
+   "assoc": 1.823851,
+   "excess": 1.411015,
+   "matches_published": true,
+   "null": 0.412835
+  },
+  "tokens": 22822
+ },
+ "it2a/rulegen": {
+  "attested": 194,
+  "buckets": {
+   "over5": {
+    "mass": 602.0,
+    "pairs": 64,
+    "share_exact": 0.172381,
+    "share_published": 0.141177
+   },
+   "total": {
+    "exact_sum": 1339.124971,
+    "mass": 1442.0,
+    "pairs": 194,
+    "published_sum": 1504.211824
+   },
+   "under1": {
+    "mass": 72.0,
+    "pairs": 12,
+    "share_exact": 0.12017,
+    "share_published": 0.15852
+   },
+   "under5": {
+    "mass": 768.0,
+    "pairs": 118,
+    "share_exact": 0.707449,
+    "share_published": 0.700304
+   },
+   "zero": {
+    "mass": 0.0,
+    "pairs": 0,
+    "share_exact": 0.0,
+    "share_published": 0.0
+   }
+  },
+  "buckets_seed11": {
+   "over5": {
+    "mass": 602.0,
+    "pairs": 66,
+    "share_exact": 0.14093,
+    "share_published": 0.111137
+   },
+   "total": {
+    "exact_sum": 1339.124971,
+    "mass": 1442.0,
+    "pairs": 194,
+    "published_sum": 1453.777781
+   },
+   "under1": {
+    "mass": 40.0,
+    "pairs": 8,
+    "share_exact": 0.059468,
+    "share_published": 0.075599
+   },
+   "under5": {
+    "mass": 800.0,
+    "pairs": 120,
+    "share_exact": 0.799602,
+    "share_published": 0.813264
+   },
+   "zero": {
+    "mass": 0.0,
+    "pairs": 0,
+    "share_exact": 0.0,
+    "share_published": 0.0
+   }
+  },
+  "exact": {
+   "e5_excess": 0.583855,
+   "e5_null": 0.424312,
+   "e5_raw": 1.008168,
+   "excess": 0.351868,
+   "null": 0.57679,
+   "null_sd": 0.058594,
+   "raw": 0.928658,
+   "reps": 40
+  },
+  "lines": 2511,
+  "mass": 1442.0,
+  "mean_line": 9.088809,
+  "n": 648,
+  "published": {
+   "assoc": 1.008168,
+   "attested": 194,
+   "excess": 0.583855,
+   "mass": 1442.0,
+   "n": 648,
+   "null": 0.424312,
+   "reps": 5
+  },
+  "reproduced": {
+   "assoc": 1.008168,
+   "excess": 0.583855,
+   "matches_published": true,
+   "null": 0.424312
+  },
+  "tokens": 22822
+ },
+ "voynich/real": {
+  "attested": 330,
+  "buckets": {
+   "over5": {
+    "mass": 1004.0,
+    "pairs": 72,
+    "share_exact": 0.220634,
+    "share_published": 0.169828
+   },
+   "total": {
+    "exact_sum": 4992.854864,
+    "mass": 3010.0,
+    "pairs": 330,
+    "published_sum": 6186.443169
+   },
+   "under1": {
+    "mass": 226.0,
+    "pairs": 36,
+    "share_exact": 0.14692,
+    "share_published": 0.151468
+   },
+   "under5": {
+    "mass": 1756.0,
+    "pairs": 218,
+    "share_exact": 0.610166,
+    "share_published": 0.513951
+   },
+   "zero": {
+    "mass": 24.0,
+    "pairs": 4,
+    "share_exact": 0.022279,
+    "share_published": 0.164753
+   }
+  },
+  "buckets_seed11": {
+   "over5": {
+    "mass": 1022.0,
+    "pairs": 82,
+    "share_exact": 0.189913,
+    "share_published": 0.153716
+   },
+   "total": {
+    "exact_sum": 4992.854864,
+    "mass": 3010.0,
+    "pairs": 330,
+    "published_sum": 6179.686638
+   },
+   "under1": {
+    "mass": 260.0,
+    "pairs": 36,
+    "share_exact": 0.171358,
+    "share_published": 0.16027
+   },
+   "under5": {
+    "mass": 1706.0,
+    "pairs": 208,
+    "share_exact": 0.616561,
+    "share_published": 0.535322
+   },
+   "zero": {
+    "mass": 22.0,
+    "pairs": 4,
+    "share_exact": 0.022169,
+    "share_published": 0.150692
+   }
+  },
+  "exact": {
+   "e5_excess": 1.679224,
+   "e5_null": 0.373828,
+   "e5_raw": 2.053052,
+   "excess": 1.12977,
+   "null": 0.528985,
+   "null_sd": 0.047032,
+   "raw": 1.658756,
+   "reps": 40
+  },
+  "lines": 2467,
+  "mass": 3010.0,
+  "mean_line": 9.38103,
+  "n": 613,
+  "published": {
+   "assoc": 2.053052,
+   "attested": 330,
+   "excess": 1.679224,
+   "mass": 3010.0,
+   "n": 613,
+   "null": 0.373828,
+   "reps": 5
+  },
+  "reproduced": {
+   "assoc": 2.053052,
+   "excess": 1.679224,
+   "matches_published": true,
+   "null": 0.373828
+  },
+  "tokens": 23143
+ },
+ "voynich/rulegen": {
+  "attested": 194,
+  "buckets": {
+   "over5": {
+    "mass": 672.0,
+    "pairs": 68,
+    "share_exact": 0.222399,
+    "share_published": 0.207341
+   },
+   "total": {
+    "exact_sum": 1451.106757,
+    "mass": 1496.0,
+    "pairs": 194,
+    "published_sum": 1435.913509
+   },
+   "under1": {
+    "mass": 42.0,
+    "pairs": 8,
+    "share_exact": 0.083574,
+    "share_published": 0.089385
+   },
+   "under5": {
+    "mass": 782.0,
+    "pairs": 118,
+    "share_exact": 0.694027,
+    "share_published": 0.703275
+   },
+   "zero": {
+    "mass": 0.0,
+    "pairs": 0,
+    "share_exact": 0.0,
+    "share_published": 0.0
+   }
+  },
+  "buckets_seed11": {
+   "over5": {
+    "mass": 678.0,
+    "pairs": 70,
+    "share_exact": 0.22443,
+    "share_published": 0.192486
+   },
+   "total": {
+    "exact_sum": 1451.106757,
+    "mass": 1496.0,
+    "pairs": 194,
+    "published_sum": 1554.832274
+   },
+   "under1": {
+    "mass": 72.0,
+    "pairs": 14,
+    "share_exact": 0.133813,
+    "share_published": 0.163243
+   },
+   "under5": {
+    "mass": 746.0,
+    "pairs": 110,
+    "share_exact": 0.641757,
+    "share_published": 0.644271
+   },
+   "zero": {
+    "mass": 0.0,
+    "pairs": 0,
+    "share_exact": 0.0,
+    "share_published": 0.0
+   }
+  },
+  "exact": {
+   "e5_excess": 0.594174,
+   "e5_null": 0.445152,
+   "e5_raw": 1.039326,
+   "excess": 0.395312,
+   "null": 0.574679,
+   "null_sd": 0.04932,
+   "raw": 0.969991,
+   "reps": 40
+  },
+  "lines": 2529,
+  "mass": 1496.0,
+  "mean_line": 9.151048,
+  "n": 641,
+  "published": {
+   "assoc": 1.039326,
+   "attested": 194,
+   "excess": 0.594174,
+   "mass": 1496.0,
+   "n": 641,
+   "null": 0.445152,
+   "reps": 5
+  },
+  "reproduced": {
+   "assoc": 1.039326,
+   "excess": 0.594174,
+   "matches_published": true,
+   "null": 0.445152
+  },
+  "tokens": 23143
+ }
+}

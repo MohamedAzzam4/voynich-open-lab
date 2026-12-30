@@ -1,0 +1,32 @@
+[
+ {
+  "forced_by": "generator arm at the iid rung with the exact E: 0.970 raw against a null of 0.575, an excess of 0.395, which is 8.0 standard errors above its own floor",
+  "replaces": "the generator is not at the floor; it keeps 35 per cent of the manuscript's excess (0.395 against 1.130)",
+  "sentence": "\"the form generator sits at the shuffle floor, 0.59 against the manuscript's 1.68\"",
+  "where": "wave12/semantics \u00a73, \u00a77 (the d = 1 row) and \u00a78 verdict row 4"
+ },
+ {
+  "forced_by": "the same two arms with the exact E: 0.395 on ZL3b, 0.352 on IT2a",
+  "replaces": "the two numbers, with the same estimator and the same null",
+  "sentence": "\"0.59 | 0.58\"",
+  "where": "wave12/semantics \u00a77 cross-transcription table, the row \"rulegen value for the same\""
+ },
+ {
+  "forced_by": "exact E at every rung: manuscript 1.135 / generator 0.387 (iid), 0.626 / 0.258 (line), 0.497 / 0.194 (edge)",
+  "replaces": "the ratio survives at 2.93, 2.43 and 2.56, but both numbers move and the gap narrows from 1.09 to 0.748 bits",
+  "sentence": "\"the form generator produces 0.59 bits ... the manuscript 1.68 ... ratio 2.8\"",
+  "where": "wave12/semantics \u00a73, the sentence \"The form generator produces 0.59 bits of unrelated collocation where the manuscript produces 1.68\" and the ratio \"2.8\""
+ },
+ {
+  "forced_by": "the manuscript's own real/generator ratio is 2.86 at the iid rung and 2.44 at the line rung against 2.00 to 8.49 and 1.95 to 8.83 in the 24 real corpora (rank 2 of 25, z -1.70 and 2 of 25, z -1.33)",
+  "replaces": "the arm cannot separate the manuscript from a real text; what it measures is how much of any text's association the branch's form model leaves unexplained",
+  "sentence": "\"No. The form generator sits at the shuffle floor on every measure\"",
+  "where": "wave12/semantics \u00a78 verdict row 4, the inference that the form generator's low value is evidence of something beyond form in the manuscript"
+ },
+ {
+  "forced_by": "it2a iid: 0.306 to 0.425, sd 0.044; voynich iid: 0.330 to 0.519, sd 0.061",
+  "replaces": "every generator number is a draw from a distribution; the arm's width is that spread, and this lane reports it",
+  "sentence": "a single generator seed is reported as the generator",
+  "where": "wave12/semantics \u00a71 and \u00a72 (the rulegen surrogate is one draw)"
+ }
+]
