@@ -1,0 +1,40 @@
+{
+  "exp_id": "EXP-65",
+  "lane": "generator-nulls",
+  "claim": "The Hand-2 section separation survives removing page geometry, or it is layout.",
+  "pre_registered": "docstring of exp65.py, committed before the run",
+  "scope": {
+    "corpus": "data/ZL3b-n.txt",
+    "hand": "2",
+    "loci": "prose only",
+    "pages": 42,
+    "quires": 6,
+    "sections": [
+      "astronomical",
+      "balneological",
+      "herbal"
+    ]
+  },
+  "metrics": {
+    "real": {
+      "geometry_only": 0.9047619047619048,
+      "words_raw": 0.9047619047619048,
+      "words_minus_geometry": 0.5
+    },
+    "control": {
+      "geometry_only": 0.9047619047619048,
+      "words_raw": 0.7142857142857143,
+      "words_minus_geometry": 0.2619047619047619
+    },
+    "gap_after_geometry": 0.23809523809523808
+  },
+  "nulls": {
+    "note": "the generator control is geometry-matched: folio, quire and line count copied"
+  },
+  "verdict": "INCONCLUSIVE",
+  "seeds": {
+    "classifier": 11
+  },
+  "code_sha": "e6313174cff6e963dc88bf90ffdd628c3eaebd1549918788a7a5ecc421909526",
+  "notes": "Geometry features are transcription-level proxies for Kummervold's page geometry: line count, characters per line mean and sd, share of short lines, first and last line length, drawing interruptions per page, recto/verso."
+}
