@@ -1,0 +1,11 @@
+corpus,variant,cls,coverage,am_at_line_end
+ZL3b,real,803,0.518443,0.152412
+ZL3b,uniform,473.4,0.205848,0.018499
+ZL3b,greedy,501.4,0.209214,0.021446
+ZL3b,shuffle,506,0.215097,
+ZL3b,length_matched_lastword,370,0.171058,0.025132
+IT2a,real,771,0.517437,0.152474
+IT2a,uniform,494.8,0.213617,0.020937
+IT2a,greedy,518.6,0.218673,0.018832
+IT2a,shuffle,495,0.218535,
+IT2a,length_matched_lastword,347,0.163828,0.022303

@@ -1,0 +1,442 @@
+{
+ "ZL3b": {
+  "lines": 2467,
+  "tokens": 23143,
+  "types": 4823,
+  "line_final": 2467,
+  "baseline": 0.106598,
+  "cut": 0.5,
+  "cls": 803,
+  "cls_share_types": 0.166494,
+  "cls_tokens": 1516,
+  "cls_share_tokens": 0.065506,
+  "cls_final": 1279,
+  "coverage": 0.518443,
+  "never_interior": 670,
+  "never_tokens": 790,
+  "never_coverage": 0.320227,
+  "all_final_n2plus": 61,
+  "bands": [
+   {
+    "lo": 1,
+    "hi": 1,
+    "types": 3288,
+    "tokens": 3288,
+    "members": 609,
+    "expected": 350.494577,
+    "member_tokens": 609,
+    "final_tokens": 609,
+    "share_of_band": 0.185219
+   },
+   {
+    "lo": 2,
+    "hi": 2,
+    "types": 526,
+    "tokens": 1052,
+    "members": 105,
+    "expected": 106.166353,
+    "member_tokens": 210,
+    "final_tokens": 140,
+    "share_of_band": 0.19962
+   },
+   {
+    "lo": 3,
+    "hi": 3,
+    "types": 253,
+    "tokens": 759,
+    "members": 28,
+    "expected": 8.009265,
+    "member_tokens": 84,
+    "final_tokens": 71,
+    "share_of_band": 0.110672
+   },
+   {
+    "lo": 4,
+    "hi": 5,
+    "types": 237,
+    "tokens": 1042,
+    "members": 26,
+    "expected": 9.380564,
+    "member_tokens": 113,
+    "final_tokens": 86,
+    "share_of_band": 0.109705
+   },
+   {
+    "lo": 6,
+    "hi": 9,
+    "types": 191,
+    "tokens": 1373,
+    "members": 16,
+    "expected": 1.678429,
+    "member_tokens": 114,
+    "final_tokens": 84,
+    "share_of_band": 0.08377
+   },
+   {
+    "lo": 10,
+    "hi": 19,
+    "types": 136,
+    "tokens": 1830,
+    "members": 11,
+    "expected": 0.082858,
+    "member_tokens": 123,
+    "final_tokens": 90,
+    "share_of_band": 0.080882
+   },
+   {
+    "lo": 20,
+    "hi": 49,
+    "types": 117,
+    "tokens": 3585,
+    "members": 7,
+    "expected": 0.000191,
+    "member_tokens": 208,
+    "final_tokens": 154,
+    "share_of_band": 0.059829
+   },
+   {
+    "lo": 50,
+    "hi": 1000000000,
+    "types": 75,
+    "tokens": 10214,
+    "members": 1,
+    "expected": 0.0,
+    "member_tokens": 55,
+    "final_tokens": 45,
+    "share_of_band": 0.013333
+   },
+   {
+    "lo": 0,
+    "hi": 0,
+    "types": 4823,
+    "tokens": 23143,
+    "members": 803,
+    "expected": 475.812237,
+    "member_tokens": 1516,
+    "final_tokens": 1279,
+    "share_of_band": 0
+   }
+  ],
+  "diversity": {
+   "final_slots": 2467,
+   "final_types": 1152,
+   "final_ttr": 0.466964,
+   "interior_slots": 20676,
+   "interior_types": 4153,
+   "interior_ttr": 0.200861,
+   "final_repeat": 0.533036,
+   "interior_repeat": 0.799139,
+   "final_hapax_share": 0.246859,
+   "interior_hapax_share": 0.129571,
+   "final_mean_len": 4.755168,
+   "interior_mean_len": 5.125459
+  },
+  "null": {
+   "reps": 200,
+   "cls_mean": 477.715,
+   "cls_sd": 21.091897,
+   "coverage_mean": 0.205772,
+   "coverage_sd": 0.0095,
+   "token_share_mean": 0.027593,
+   "cls_q": [
+    439.9,
+    519.025
+   ],
+   "coverage_q": [
+    0.187667,
+    0.22498
+   ]
+  },
+  "cls_freq": {
+   "hapax": 609,
+   "n2": 105,
+   "n3_5": 54,
+   "n6plus": 35,
+   "tokens_hapax": 609,
+   "tokens_rest": 907
+  },
+  "never_freq": {
+   "hapax": 609,
+   "n2": 35,
+   "n3plus": 26
+  },
+  "coverage_by_band": [
+   {
+    "lo": 1,
+    "hi": 1,
+    "types": 609,
+    "final_tokens": 609,
+    "share": 0.246859
+   },
+   {
+    "lo": 2,
+    "hi": 2,
+    "types": 105,
+    "final_tokens": 140,
+    "share": 0.056749
+   },
+   {
+    "lo": 3,
+    "hi": 3,
+    "types": 28,
+    "final_tokens": 71,
+    "share": 0.02878
+   },
+   {
+    "lo": 4,
+    "hi": 5,
+    "types": 26,
+    "final_tokens": 86,
+    "share": 0.03486
+   },
+   {
+    "lo": 6,
+    "hi": 9,
+    "types": 16,
+    "final_tokens": 84,
+    "share": 0.034049
+   },
+   {
+    "lo": 10,
+    "hi": 19,
+    "types": 11,
+    "final_tokens": 90,
+    "share": 0.036482
+   },
+   {
+    "lo": 20,
+    "hi": 49,
+    "types": 7,
+    "final_tokens": 154,
+    "share": 0.062424
+   },
+   {
+    "lo": 50,
+    "hi": 1000000000,
+    "types": 1,
+    "final_tokens": 45,
+    "share": 0.018241
+   }
+  ]
+ },
+ "IT2a": {
+  "lines": 2466,
+  "tokens": 22822,
+  "types": 4820,
+  "line_final": 2466,
+  "baseline": 0.108054,
+  "cut": 0.5,
+  "cls": 771,
+  "cls_share_types": 0.159959,
+  "cls_tokens": 1541,
+  "cls_share_tokens": 0.067523,
+  "cls_final": 1276,
+  "coverage": 0.517437,
+  "never_interior": 628,
+  "never_tokens": 758,
+  "never_coverage": 0.30738,
+  "all_final_n2plus": 65,
+  "bands": [
+   {
+    "lo": 1,
+    "hi": 1,
+    "types": 3238,
+    "tokens": 3238,
+    "members": 563,
+    "expected": 349.877662,
+    "member_tokens": 563,
+    "final_tokens": 563,
+    "share_of_band": 0.173873
+   },
+   {
+    "lo": 2,
+    "hi": 2,
+    "types": 563,
+    "tokens": 1126,
+    "members": 115,
+    "expected": 115.097412,
+    "member_tokens": 230,
+    "final_tokens": 155,
+    "share_of_band": 0.204263
+   },
+   {
+    "lo": 3,
+    "hi": 3,
+    "types": 252,
+    "tokens": 756,
+    "members": 29,
+    "expected": 8.1884,
+    "member_tokens": 87,
+    "final_tokens": 73,
+    "share_of_band": 0.115079
+   },
+   {
+    "lo": 4,
+    "hi": 5,
+    "types": 234,
+    "tokens": 1025,
+    "members": 23,
+    "expected": 9.699243,
+    "member_tokens": 98,
+    "final_tokens": 71,
+    "share_of_band": 0.098291
+   },
+   {
+    "lo": 6,
+    "hi": 9,
+    "types": 204,
+    "tokens": 1461,
+    "members": 20,
+    "expected": 1.989456,
+    "member_tokens": 138,
+    "final_tokens": 101,
+    "share_of_band": 0.098039
+   },
+   {
+    "lo": 10,
+    "hi": 19,
+    "types": 135,
+    "tokens": 1814,
+    "members": 15,
+    "expected": 0.086507,
+    "member_tokens": 204,
+    "final_tokens": 143,
+    "share_of_band": 0.111111
+   },
+   {
+    "lo": 20,
+    "hi": 49,
+    "types": 123,
+    "tokens": 3776,
+    "members": 5,
+    "expected": 0.000232,
+    "member_tokens": 167,
+    "final_tokens": 125,
+    "share_of_band": 0.04065
+   },
+   {
+    "lo": 50,
+    "hi": 1000000000,
+    "types": 71,
+    "tokens": 9626,
+    "members": 1,
+    "expected": 0.0,
+    "member_tokens": 54,
+    "final_tokens": 45,
+    "share_of_band": 0.014085
+   },
+   {
+    "lo": 0,
+    "hi": 0,
+    "types": 4820,
+    "tokens": 22822,
+    "members": 771,
+    "expected": 484.938912,
+    "member_tokens": 1541,
+    "final_tokens": 1276,
+    "share_of_band": 0
+   }
+  ],
+  "diversity": {
+   "final_slots": 2466,
+   "final_types": 1133,
+   "final_ttr": 0.459448,
+   "interior_slots": 20356,
+   "interior_types": 4192,
+   "interior_ttr": 0.205934,
+   "final_repeat": 0.540552,
+   "interior_repeat": 0.794066,
+   "final_hapax_share": 0.228305,
+   "interior_hapax_share": 0.131411,
+   "final_mean_len": 4.703569,
+   "interior_mean_len": 5.212566
+  },
+  "null": {
+   "reps": 200,
+   "cls_mean": 487.495,
+   "cls_sd": 21.957244,
+   "coverage_mean": 0.210687,
+   "coverage_sd": 0.00984,
+   "token_share_mean": 0.028995,
+   "cls_q": [
+    444.925,
+    531.025
+   ],
+   "coverage_q": [
+    0.190582,
+    0.229116
+   ]
+  },
+  "cls_freq": {
+   "hapax": 563,
+   "n2": 115,
+   "n3_5": 52,
+   "n6plus": 41,
+   "tokens_hapax": 563,
+   "tokens_rest": 978
+  },
+  "never_freq": {
+   "hapax": 563,
+   "n2": 40,
+   "n3plus": 25
+  },
+  "coverage_by_band": [
+   {
+    "lo": 1,
+    "hi": 1,
+    "types": 563,
+    "final_tokens": 563,
+    "share": 0.228305
+   },
+   {
+    "lo": 2,
+    "hi": 2,
+    "types": 115,
+    "final_tokens": 155,
+    "share": 0.062855
+   },
+   {
+    "lo": 3,
+    "hi": 3,
+    "types": 29,
+    "final_tokens": 73,
+    "share": 0.029603
+   },
+   {
+    "lo": 4,
+    "hi": 5,
+    "types": 23,
+    "final_tokens": 71,
+    "share": 0.028792
+   },
+   {
+    "lo": 6,
+    "hi": 9,
+    "types": 20,
+    "final_tokens": 101,
+    "share": 0.040957
+   },
+   {
+    "lo": 10,
+    "hi": 19,
+    "types": 15,
+    "final_tokens": 143,
+    "share": 0.057989
+   },
+   {
+    "lo": 20,
+    "hi": 49,
+    "types": 5,
+    "final_tokens": 125,
+    "share": 0.050689
+   },
+   {
+    "lo": 50,
+    "hi": 1000000000,
+    "types": 1,
+    "final_tokens": 45,
+    "share": 0.018248
+   }
+  ]
+ }
+}

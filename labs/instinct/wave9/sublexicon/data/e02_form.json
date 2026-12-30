@@ -1,0 +1,420 @@
+{
+ "ZL3b": {
+  "observed": {
+   "cls": 803,
+   "coverage": 0.518443
+  },
+  "models": {
+   "global": {
+    "groups": 1,
+    "types": 4823,
+    "obs": 803,
+    "expected": 475.812237,
+    "coverage_obs": 0.518443,
+    "coverage_expected": 0.204926,
+    "dispersion": 3.627366,
+    "df": 1535,
+    "excess": 327.187763,
+    "excess_of_excess": 1.0
+   },
+   "last_glyph": {
+    "groups": 12,
+    "types": 4748,
+    "obs": 790,
+    "expected": 467.52116,
+    "coverage_obs": 0.513174,
+    "coverage_expected": 0.201439,
+    "dispersion": 2.410941,
+    "df": 1512,
+    "excess": 322.47884,
+    "excess_of_excess": 0.985608
+   },
+   "suffix2": {
+    "groups": 29,
+    "types": 4240,
+    "obs": 628,
+    "expected": 413.288689,
+    "coverage_obs": 0.436563,
+    "coverage_expected": 0.178694,
+    "dispersion": 1.65629,
+    "df": 1423,
+    "excess": 214.711311,
+    "excess_of_excess": 0.656233
+   },
+   "suffix3": {
+    "groups": 76,
+    "types": 3550,
+    "obs": 410,
+    "expected": 340.45229,
+    "coverage_obs": 0.31212,
+    "coverage_expected": 0.147692,
+    "dispersion": 1.167685,
+    "df": 1231,
+    "excess": 69.54771,
+    "excess_of_excess": 0.212562
+   },
+   "length": {
+    "groups": 10,
+    "types": 4765,
+    "obs": 791,
+    "expected": 469.704487,
+    "coverage_obs": 0.513579,
+    "coverage_expected": 0.202437,
+    "dispersion": 3.1979,
+    "df": 1534,
+    "excess": 321.295513,
+    "excess_of_excess": 0.981991
+   },
+   "length+suffix2": {
+    "groups": 87,
+    "types": 3453,
+    "obs": 435,
+    "expected": 329.13811,
+    "coverage_obs": 0.327118,
+    "coverage_expected": 0.143651,
+    "dispersion": 1.504612,
+    "df": 1260,
+    "excess": 105.86189,
+    "excess_of_excess": 0.323551
+   },
+   "length+suffix3": {
+    "groups": 102,
+    "types": 1903,
+    "obs": 138,
+    "expected": 169.016627,
+    "coverage_obs": 0.104175,
+    "coverage_expected": 0.074793,
+    "dispersion": 1.127038,
+    "df": 809,
+    "excess": -31.016627,
+    "excess_of_excess": -0.094798
+   },
+   "bo_suffix2": {
+    "obs": 803,
+    "expected": 613.088131,
+    "coverage_expected": 0.383316,
+    "m": 20.0,
+    "levels": 1,
+    "excess": 189.911869,
+    "excess_of_excess": 0.580437
+   },
+   "bo_suffix3": {
+    "obs": 803,
+    "expected": 565.96037,
+    "coverage_expected": 0.339547,
+    "m": 20.0,
+    "levels": 1,
+    "excess": 237.03963,
+    "excess_of_excess": 0.724476
+   },
+   "bo_len+suffix3": {
+    "obs": 803,
+    "expected": 566.403241,
+    "coverage_expected": 0.344815,
+    "m": 20.0,
+    "levels": 2,
+    "excess": 236.596759,
+    "excess_of_excess": 0.723122
+   },
+   "bo_len": {
+    "obs": 803,
+    "expected": 431.747121,
+    "coverage_expected": 0.187109,
+    "m": 20.0,
+    "levels": 1,
+    "excess": 371.252879,
+    "excess_of_excess": 1.134678
+   }
+  },
+  "stem": {
+   "cls": 0.516812,
+   "never": 0.498507,
+   "all": 0.362637,
+   "cls_n": 803,
+   "never_n": 670,
+   "cls_null_mean": 0.301096,
+   "cls_null_sd": 0.015864,
+   "cls_z": 13.597635,
+   "never_null_mean": 0.273507,
+   "never_null_sd": 0.016222,
+   "never_z": 13.870171
+  },
+  "stem_within": {
+   "dy": {
+    "cls": 98,
+    "cls_stem": 0.489796,
+    "other": 712,
+    "other_stem": 0.297753
+   },
+   "in": {
+    "cls": 64,
+    "cls_stem": 0.015625,
+    "other": 520,
+    "other_stem": 0.057692
+   },
+   "ey": {
+    "cls": 12,
+    "cls_stem": 0.0,
+    "other": 429,
+    "other_stem": 0.137529
+   },
+   "ar": {
+    "cls": 25,
+    "cls_stem": 0.32,
+    "other": 321,
+    "other_stem": 0.420561
+   },
+   "hy": {
+    "cls": 33,
+    "cls_stem": 0.060606,
+    "other": 283,
+    "other_stem": 0.106007
+   },
+   "al": {
+    "cls": 32,
+    "cls_stem": 0.5,
+    "other": 209,
+    "other_stem": 0.502392
+   },
+   "ol": {
+    "cls": 17,
+    "cls_stem": 0.647059,
+    "other": 214,
+    "other_stem": 0.565421
+   },
+   "or": {
+    "cls": 25,
+    "cls_stem": 0.68,
+    "other": 184,
+    "other_stem": 0.608696
+   },
+   "am": {
+    "cls": 141,
+    "cls_stem": 0.567376,
+    "other": 21,
+    "other_stem": 0.333333
+   },
+   "ky": {
+    "cls": 19,
+    "cls_stem": 0.578947,
+    "other": 70,
+    "other_stem": 0.528571
+   },
+   "ed": {
+    "cls": 6,
+    "cls_stem": 0.333333,
+    "other": 77,
+    "other_stem": 0.233766
+   }
+  }
+ },
+ "IT2a": {
+  "observed": {
+   "cls": 771,
+   "coverage": 0.517437
+  },
+  "models": {
+   "global": {
+    "groups": 1,
+    "types": 4820,
+    "obs": 771,
+    "expected": 484.938912,
+    "coverage_obs": 0.517437,
+    "coverage_expected": 0.209453,
+    "dispersion": 3.588685,
+    "df": 1582,
+    "excess": 286.061088,
+    "excess_of_excess": 1.0
+   },
+   "last_glyph": {
+    "groups": 10,
+    "types": 4729,
+    "obs": 745,
+    "expected": 475.243405,
+    "coverage_obs": 0.505272,
+    "coverage_expected": 0.205399,
+    "dispersion": 2.354782,
+    "df": 1562,
+    "excess": 269.756595,
+    "excess_of_excess": 0.943003
+   },
+   "suffix2": {
+    "groups": 27,
+    "types": 4270,
+    "obs": 612,
+    "expected": 425.419031,
+    "coverage_obs": 0.441606,
+    "coverage_expected": 0.184455,
+    "dispersion": 1.635409,
+    "df": 1485,
+    "excess": 186.580969,
+    "excess_of_excess": 0.652242
+   },
+   "suffix3": {
+    "groups": 74,
+    "types": 3569,
+    "obs": 398,
+    "expected": 350.633143,
+    "coverage_obs": 0.31468,
+    "coverage_expected": 0.152662,
+    "dispersion": 1.199383,
+    "df": 1286,
+    "excess": 47.366857,
+    "excess_of_excess": 0.165583
+   },
+   "length": {
+    "groups": 10,
+    "types": 4774,
+    "obs": 762,
+    "expected": 479.968444,
+    "coverage_obs": 0.513788,
+    "coverage_expected": 0.207438,
+    "dispersion": 3.115713,
+    "df": 1582,
+    "excess": 282.031556,
+    "excess_of_excess": 0.985914
+   },
+   "length+suffix2": {
+    "groups": 83,
+    "types": 3433,
+    "obs": 415,
+    "expected": 334.618143,
+    "coverage_obs": 0.321979,
+    "coverage_expected": 0.146619,
+    "dispersion": 1.480628,
+    "df": 1313,
+    "excess": 80.381857,
+    "excess_of_excess": 0.280995
+   },
+   "length+suffix3": {
+    "groups": 102,
+    "types": 1946,
+    "obs": 135,
+    "expected": 178.850252,
+    "coverage_obs": 0.12571,
+    "coverage_expected": 0.079312,
+    "dispersion": 1.16073,
+    "df": 844,
+    "excess": -43.850252,
+    "excess_of_excess": -0.15329
+   },
+   "bo_suffix2": {
+    "obs": 771,
+    "expected": 618.932497,
+    "coverage_expected": 0.392959,
+    "m": 20.0,
+    "levels": 1,
+    "excess": 152.067503,
+    "excess_of_excess": 0.531591
+   },
+   "bo_suffix3": {
+    "obs": 771,
+    "expected": 567.186719,
+    "coverage_expected": 0.344006,
+    "m": 20.0,
+    "levels": 1,
+    "excess": 203.813281,
+    "excess_of_excess": 0.712482
+   },
+   "bo_len+suffix3": {
+    "obs": 771,
+    "expected": 564.94498,
+    "coverage_expected": 0.34925,
+    "m": 20.0,
+    "levels": 2,
+    "excess": 206.05502,
+    "excess_of_excess": 0.720318
+   },
+   "bo_len": {
+    "obs": 771,
+    "expected": 418.520669,
+    "coverage_expected": 0.182193,
+    "m": 20.0,
+    "levels": 1,
+    "excess": 352.479331,
+    "excess_of_excess": 1.232182
+   }
+  },
+  "stem": {
+   "cls": 0.516213,
+   "never": 0.496815,
+   "all": 0.35332,
+   "cls_n": 771,
+   "never_n": 628,
+   "cls_null_mean": 0.293301,
+   "cls_null_sd": 0.016568,
+   "cls_z": 13.454624,
+   "never_null_mean": 0.271943,
+   "never_null_sd": 0.018018,
+   "never_z": 12.480662
+  },
+  "stem_within": {
+   "dy": {
+    "cls": 90,
+    "cls_stem": 0.455556,
+    "other": 722,
+    "other_stem": 0.295014
+   },
+   "in": {
+    "cls": 58,
+    "cls_stem": 0.0,
+    "other": 536,
+    "other_stem": 0.039179
+   },
+   "ey": {
+    "cls": 12,
+    "cls_stem": 0.0,
+    "other": 416,
+    "other_stem": 0.125
+   },
+   "ar": {
+    "cls": 24,
+    "cls_stem": 0.333333,
+    "other": 313,
+    "other_stem": 0.412141
+   },
+   "hy": {
+    "cls": 33,
+    "cls_stem": 0.060606,
+    "other": 290,
+    "other_stem": 0.086207
+   },
+   "al": {
+    "cls": 26,
+    "cls_stem": 0.576923,
+    "other": 210,
+    "other_stem": 0.485714
+   },
+   "ol": {
+    "cls": 12,
+    "cls_stem": 0.666667,
+    "other": 223,
+    "other_stem": 0.560538
+   },
+   "or": {
+    "cls": 23,
+    "cls_stem": 0.695652,
+    "other": 194,
+    "other_stem": 0.613402
+   },
+   "am": {
+    "cls": 135,
+    "cls_stem": 0.562963,
+    "other": 21,
+    "other_stem": 0.428571
+   },
+   "ky": {
+    "cls": 19,
+    "cls_stem": 0.526316,
+    "other": 71,
+    "other_stem": 0.507042
+   },
+   "ed": {
+    "cls": 7,
+    "cls_stem": 0.285714,
+    "other": 79,
+    "other_stem": 0.202532
+   }
+  }
+ }
+}

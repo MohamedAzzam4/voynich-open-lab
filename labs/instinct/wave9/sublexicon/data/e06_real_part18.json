@@ -1,0 +1,405 @@
+{
+ "manuscript": {
+  "own": {
+   "lines": 2467,
+   "tokens": 23143,
+   "types": 4823,
+   "line_final": 2467,
+   "baseline": 0.106598,
+   "cut": 0.5,
+   "cls": 803,
+   "cls_share_types": 0.166494,
+   "cls_tokens": 1516,
+   "cls_share_tokens": 0.065506,
+   "cls_final": 1279,
+   "coverage": 0.518443,
+   "never_interior": 670,
+   "never_tokens": 790,
+   "never_coverage": 0.320227,
+   "all_final_n2plus": 61
+  },
+  "tag": "manuscript",
+  "own_null": {
+   "reps": 200,
+   "cls_mean": 477.715,
+   "cls_sd": 21.091897,
+   "coverage_mean": 0.205772,
+   "coverage_sd": 0.0095,
+   "token_share_mean": 0.027593,
+   "cls_q": [
+    439.9,
+    519.025
+   ],
+   "coverage_q": [
+    0.187667,
+    0.22498
+   ]
+  },
+  "rewrapped": null
+ },
+ "latin_agri": {
+  "own": {
+   "lines": 1470,
+   "tokens": 23143,
+   "types": 8330,
+   "line_final": 1470,
+   "baseline": 0.063518,
+   "cut": 0.5,
+   "cls": 896,
+   "cls_share_types": 0.107563,
+   "cls_tokens": 1282,
+   "cls_share_tokens": 0.055395,
+   "cls_final": 1025,
+   "coverage": 0.697279,
+   "never_interior": 661,
+   "never_tokens": 719,
+   "never_coverage": 0.489116,
+   "all_final_n2plus": 44,
+   "null": {
+    "reps": 150,
+    "cls_mean": 522.373333,
+    "cls_sd": 21.824666,
+    "coverage_mean": 0.367905,
+    "coverage_sd": 0.015282,
+    "token_share_mean": 0.030488,
+    "cls_q": [
+     479.0,
+     561.275
+    ],
+    "coverage_q": [
+     0.338214,
+     0.393384
+    ]
+   }
+  },
+  "rewrapped": {
+   "lines": 2467,
+   "tokens": 23143,
+   "types": 8330,
+   "line_final": 2467,
+   "baseline": 0.106598,
+   "cut": 0.5,
+   "cls": 876,
+   "cls_share_types": 0.105162,
+   "cls_tokens": 1227,
+   "cls_share_tokens": 0.053018,
+   "cls_final": 933,
+   "coverage": 0.378192,
+   "never_interior": 607,
+   "never_tokens": 621,
+   "never_coverage": 0.251723,
+   "all_final_n2plus": 14,
+   "null": {
+    "reps": 150,
+    "cls_mean": 885.28,
+    "cls_sd": 27.97293,
+    "coverage_mean": 0.381767,
+    "coverage_sd": 0.012709,
+    "token_share_mean": 0.053163,
+    "cls_q": [
+     836.0,
+     940.1
+    ],
+    "coverage_q": [
+     0.356192,
+     0.406354
+    ]
+   }
+  },
+  "tag": "latin_agri",
+  "tokens": 23143,
+  "types": 8330
+ },
+ "latin_arch": {
+  "own": {
+   "lines": 1747,
+   "tokens": 23143,
+   "types": 6960,
+   "line_final": 1747,
+   "baseline": 0.075487,
+   "cut": 0.5,
+   "cls": 588,
+   "cls_share_types": 0.084483,
+   "cls_tokens": 1559,
+   "cls_share_tokens": 0.067364,
+   "cls_final": 1336,
+   "coverage": 0.76474,
+   "never_interior": 409,
+   "never_tokens": 482,
+   "never_coverage": 0.275902,
+   "all_final_n2plus": 26,
+   "null": {
+    "reps": 150,
+    "cls_mean": 509.913333,
+    "cls_sd": 20.176382,
+    "coverage_mean": 0.306338,
+    "coverage_sd": 0.012631,
+    "token_share_mean": 0.030466,
+    "cls_q": [
+     471.45,
+     546.0
+    ],
+    "coverage_q": [
+     0.283758,
+     0.33018
+    ]
+   }
+  },
+  "rewrapped": {
+   "lines": 2467,
+   "tokens": 23143,
+   "types": 6960,
+   "line_final": 2467,
+   "baseline": 0.106598,
+   "cut": 0.5,
+   "cls": 701,
+   "cls_share_types": 0.100718,
+   "cls_tokens": 956,
+   "cls_share_tokens": 0.041308,
+   "cls_final": 740,
+   "coverage": 0.299959,
+   "never_interior": 493,
+   "never_tokens": 504,
+   "never_coverage": 0.204297,
+   "all_final_n2plus": 10,
+   "null": {
+    "reps": 150,
+    "cls_mean": 725.766667,
+    "cls_sd": 23.887436,
+    "coverage_mean": 0.315441,
+    "coverage_sd": 0.010974,
+    "token_share_mean": 0.044413,
+    "cls_q": [
+     677.45,
+     769.1
+    ],
+    "coverage_q": [
+     0.294467,
+     0.336005
+    ]
+   }
+  },
+  "tag": "latin_arch",
+  "tokens": 23143,
+  "types": 6960
+ },
+ "latin_law": {
+  "own": {
+   "lines": 1586,
+   "tokens": 23143,
+   "types": 4318,
+   "line_final": 1586,
+   "baseline": 0.06853,
+   "cut": 0.5,
+   "cls": 367,
+   "cls_share_types": 0.084993,
+   "cls_tokens": 1034,
+   "cls_share_tokens": 0.044679,
+   "cls_final": 880,
+   "coverage": 0.554855,
+   "never_interior": 233,
+   "never_tokens": 671,
+   "never_coverage": 0.423077,
+   "all_final_n2plus": 25,
+   "null": {
+    "reps": 150,
+    "cls_mean": 260.786667,
+    "cls_sd": 14.883253,
+    "coverage_mean": 0.174426,
+    "coverage_sd": 0.0101,
+    "token_share_mean": 0.016822,
+    "cls_q": [
+     232.725,
+     288.275
+    ],
+    "coverage_q": [
+     0.155218,
+     0.193458
+    ]
+   }
+  },
+  "rewrapped": {
+   "lines": 2467,
+   "tokens": 23143,
+   "types": 4318,
+   "line_final": 2467,
+   "baseline": 0.106598,
+   "cut": 0.5,
+   "cls": 423,
+   "cls_share_types": 0.097962,
+   "cls_tokens": 648,
+   "cls_share_tokens": 0.028,
+   "cls_final": 455,
+   "coverage": 0.184435,
+   "never_interior": 247,
+   "never_tokens": 253,
+   "never_coverage": 0.102554,
+   "all_final_n2plus": 6,
+   "null": {
+    "reps": 150,
+    "cls_mean": 414.606667,
+    "cls_sd": 19.663237,
+    "coverage_mean": 0.185016,
+    "coverage_sd": 0.00945,
+    "token_share_mean": 0.027786,
+    "cls_q": [
+     378.725,
+     456.0
+    ],
+    "coverage_q": [
+     0.168514,
+     0.202381
+    ]
+   }
+  },
+  "tag": "latin_law",
+  "tokens": 23143,
+  "types": 4318
+ },
+ "latin_nat": {
+  "own": {
+   "lines": 1436,
+   "tokens": 23143,
+   "types": 9657,
+   "line_final": 1436,
+   "baseline": 0.062049,
+   "cut": 0.5,
+   "cls": 832,
+   "cls_share_types": 0.086155,
+   "cls_tokens": 1176,
+   "cls_share_tokens": 0.050815,
+   "cls_final": 950,
+   "coverage": 0.66156,
+   "never_interior": 643,
+   "never_tokens": 656,
+   "never_coverage": 0.456825,
+   "all_final_n2plus": 13,
+   "null": {
+    "reps": 150,
+    "cls_mean": 597.08,
+    "cls_sd": 23.812613,
+    "coverage_mean": 0.426746,
+    "coverage_sd": 0.017496,
+    "token_share_mean": 0.033071,
+    "cls_q": [
+     554.175,
+     641.55
+    ],
+    "coverage_q": [
+     0.394394,
+     0.45867
+    ]
+   }
+  },
+  "rewrapped": {
+   "lines": 2467,
+   "tokens": 23143,
+   "types": 9657,
+   "line_final": 2467,
+   "baseline": 0.106598,
+   "cut": 0.5,
+   "cls": 1031,
+   "cls_share_types": 0.106762,
+   "cls_tokens": 1348,
+   "cls_share_tokens": 0.058247,
+   "cls_final": 1070,
+   "coverage": 0.433725,
+   "never_interior": 770,
+   "never_tokens": 774,
+   "never_coverage": 0.313741,
+   "all_final_n2plus": 4,
+   "null": {
+    "reps": 150,
+    "cls_mean": 1031.626667,
+    "cls_sd": 31.452221,
+    "coverage_mean": 0.438627,
+    "coverage_sd": 0.01392,
+    "token_share_mean": 0.058476,
+    "cls_q": [
+     978.425,
+     1087.275
+    ],
+    "coverage_q": [
+     0.412789,
+     0.465049
+    ]
+   }
+  },
+  "tag": "latin_nat",
+  "tokens": 23143,
+  "types": 9657
+ },
+ "latin_recipes": {
+  "own": {
+   "lines": 548,
+   "tokens": 5864,
+   "types": 1493,
+   "line_final": 548,
+   "baseline": 0.093452,
+   "cut": 0.5,
+   "cls": 168,
+   "cls_share_types": 0.112525,
+   "cls_tokens": 395,
+   "cls_share_tokens": 0.06736,
+   "cls_final": 311,
+   "coverage": 0.567518,
+   "never_interior": 119,
+   "never_tokens": 132,
+   "never_coverage": 0.240876,
+   "all_final_n2plus": 9,
+   "null": {
+    "reps": 150,
+    "cls_mean": 128.94,
+    "cls_sd": 10.844991,
+    "coverage_mean": 0.250961,
+    "coverage_sd": 0.022095,
+    "token_share_mean": 0.031659,
+    "cls_q": [
+     108.725,
+     150.825
+    ],
+    "coverage_q": [
+     0.210675,
+     0.296487
+    ]
+   }
+  },
+  "rewrapped": {
+   "lines": 621,
+   "tokens": 5864,
+   "types": 1493,
+   "line_final": 621,
+   "baseline": 0.1059,
+   "cut": 0.5,
+   "cls": 145,
+   "cls_share_types": 0.09712,
+   "cls_tokens": 209,
+   "cls_share_tokens": 0.035641,
+   "cls_final": 157,
+   "coverage": 0.252818,
+   "never_interior": 96,
+   "never_tokens": 100,
+   "never_coverage": 0.161031,
+   "all_final_n2plus": 3,
+   "null": {
+    "reps": 150,
+    "cls_mean": 147.52,
+    "cls_sd": 11.500055,
+    "coverage_mean": 0.256221,
+    "coverage_sd": 0.020389,
+    "token_share_mean": 0.036702,
+    "cls_q": [
+     126.9,
+     173.55
+    ],
+    "coverage_q": [
+     0.218559,
+     0.298792
+    ]
+   }
+  },
+  "tag": "latin_recipes",
+  "tokens": 5864,
+  "types": 1493
+ }
+}
