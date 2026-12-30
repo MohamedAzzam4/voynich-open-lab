@@ -1,0 +1,43 @@
+{
+ "lang": "latin",
+ "order": 4,
+ "real_score_per_char": -0.6581012658601846,
+ "voy_score_per_char": -1.2813222449413768,
+ "pct_in_vocab": 11.959999999999999,
+ "pct_in_vocab_len3": 10.651162790697674,
+ "sample": "futad arus um ucullo ves vema bmid a rem vesna dema hum em a rulm tcullo vum umi bum bum nuo daullm vira em arullo ven beuma bid numullo du eello eciia ecied meseca bum nullo ecullo em eruo nulm a tium bullo gum eullo anumulva enum e a ves gea eanum v d eeullo venuma avia vena ertea ectes teba eja nulo tem red nullo ved ees vena nulo ed ciena anulo gidullo es d gia aculo veva genusid",
+ "mapping": {
+  "o": "e",
+  "e": "i",
+  "y": "a",
+  "a": "u",
+  "d": "n",
+  "i": "l",
+  "ch": "t",
+  "l": "s",
+  "k": "r",
+  "r": "m",
+  "n": "o",
+  "q": "p",
+  "t": "c",
+  "sh": "v",
+  "s": "d",
+  "p": "y",
+  "m": "x",
+  "cth": "b",
+  "ckh": "h",
+  "f": "f",
+  "cph": "g",
+  "h": "w",
+  "tsh": "z",
+  "c": "q",
+  "sch": "j",
+  "g": "k",
+  "_": " "
+ },
+ "control": {
+  "score_per_char": -0.6944471495056451,
+  "word_recovery": 96.2,
+  "sample": "in principio creavit deus clum et terram terra autem erat inanis et vacua et tenebr erant super faciem abwssi et spiritus dei ferebatur super aquas"
+ }
+}

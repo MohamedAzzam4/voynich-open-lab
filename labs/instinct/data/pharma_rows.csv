@@ -1,0 +1,43 @@
+page,row,jar_label,n_fragment_labels,fragment_labels_in_order
+f88r,1,otorchety,5,osal | orald | oldar | otoky | otaly
+f88r,2,otaldy,5,oram | dary | okol | sorory | otyda
+f88r,3,ofyskydal,2,"otor,am | ofaldo"
+f88v,1,okalyd,4,cheocthy | cpheor | otar.arody | otokol
+f88v,2,otoram,3,otor[a:y] | cheosdy | okaiin
+f88v,3,daramdal,3,otydary | otdordy | dararda[?:]
+f89r1,1,okchshy,4,qkol | oldam | otoldy | ararchodaiin
+f89r1,2,ykyd,3,"chol,ches | otorain | okaiin,dan"
+f89r1,3,ykocfhy,3,saldam | [s:r]ydarary | yd{cpo}dy
+f89r2,1,odory,4,doly | opchosam | saloiinsheol | opcheor
+f89r2,2,otold[:y],2,okol.shol.dy | opchoroiin
+f89r2,3,korainy,5,sodar | cheys | cheody | oporain | okshdchos
+f89r2,4,okain,4,ofakal | otalsy<!faint> | ytarem | otolarol
+f89v2,1,choeesy,5,okam | darcheor | chokaro | sheol | chokam
+f89v2,2,otory,3,otair.chody | dykaran | opcheedey
+f89v2,3,<!58a>opaloiiry,4,<!58b>otaram | <!59a>chtchy | <!60>sada? | <!61>daseky
+f89v1,1,okoraldy,3,oto{ikh}y | otchar | darshody
+f89v1,2,koeeorain,3,"otorshos | opol,olaiin | opaldaiin"
+f99r,1,<!68a>okaradag,13,"<!68b>okar,y | <!69>darar | <!70>oky | <!71>salo | <!72>aro | <!72>ain | <!73>okor | <!74>ralol | <!75>skeeal | <!76>okary | <!77>okolo | <!78>otalam | <!79>otoldy"
+f99r,2,<!80a>oparal,8,<!80b>oaro | <!81>aloly | <!82>aora[?:r] | <!83>choky | <!84>oky | <!85a>okeoly | <!85b>yteold | <!86a>cheotchy
+f99r,3,<!87a>tsholdy,8,"<!87b>okos | <!87c>oekey | <!88>dar | <!89>chockhi[a:y] | <!90>r,cheyet | <!91>saiiny | <!92>sory | <!93>dam"
+f99r,4,<!94a>yteoldy,1,<!94b>tolsasy
+f99v,1,<!95a>okaramy,8,<!95b>otoldy | <!96>otor<->chy | <!97>oldy | <!98>dar<->ary | <!99>otaly | <!100>olsy | <!101>arol | <!102>otoky
+f99v,2,<!103a>okoldody,6,<!103b>oeeesary | <!104>daiiinc | <!105>sary | <!106>saiino | <!107>otolsar | <!108>osary
+f99v,3,<!109a>darolaly,6,<!109b>okechy | <!110>otal | <!110b>chor.olekor | <!111>okeodor | <!112>olky | <!113>doldam
+f99v,4,<!114a>oralas,0,
+f99v,5,,1,<!114b>koleearol
+f100r,1,,11,"<!115>chosaroshol | <!116>sochorcfhy | <!117>otear | <!118>chofa[r:n]y | <!119>sar,char<->daiindy | <!120>o[r:s]aro | <!121>chalsain | <!122>soity | <!123>sosam | <!124>dakocth | <!125>sofam"
+f100r,2,,6,<!126/1st half>okeeos | <!127>shockhey | <!126/2nd half>orol | <!128>olcheom | <!130>oteol | <!129>okols
+f100v,1,,13,<!131>tolchd | <!132>chols | <!133>opchor | <!134>solsy | <!135>soleesos | <!136>ykchochdy | <!137>ykchdy | <!138>dchdy | <!139>dalsy | <!140>okcheor | <!141>ytchol | <!142>dykchal | <!143>chos.ctharal
+f101v,1,,18,[s:r]airaly | otaldy | otol | ytal | dokor | orar | otarar | ot[o:a]ly | soraly | okol | arom | oraram | oraeep | dytolg | olkor | dolary | odor | olaran
+f102r1,1,<!201a>daarod,1,<!201b>otodeeodor
+f102r1,2,<!202a>okolaly,0,
+f102r1,3,<!203a>ddardsh,0,
+f102r2,1,kodaiig,0,
+f102r2,2,ok[?:o]rolda,0,
+f102r2,3,loeekadag<!top word>,0,
+f102r2,4,,2,<!212>koldarod | <!213>odalydary
+f102v2,1,<!214a>porshols,14,<!214c>oror | <!215>chor | <!216>sachy | <!217>okeo[s:r] | <!218>okol | <!219>otory | <!220>ok? | <!221>okody | <!222>cheor | <!223>okoroeey | <!224>opchy | <!225>sarol | <!226>olrodar | <!227>to[d:?]?
+f102v2,2,<!229a>okolky,5,<!229>osain | <!230>aiky | <!231>okeeoraiin | <!232>okockhy | <!233>os
+f102v1,1,<!234a>keoraiiin,5,<!234b>okeody | <!235>okeody | <!236>daiisaly | <!237>ypary | <!238>opchyt{cy}
+f102v1,2,<!239a>d?indy,3,<!239b>ypcholdy | <!240>loralody | <!241>opchdard

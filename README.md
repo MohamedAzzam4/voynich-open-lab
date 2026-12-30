@@ -77,3 +77,23 @@ python --version   # Python 3.10+ (tested on 3.14.5 with numpy, pandas, requests
 ```
 
 > **Note:** The raw 59.5 MB `Voynich-Manuscript.pdf` scan is intentionally excluded via `.gitignore`. Only the lightweight text transcriptions (`data/`) and targeted visual crops (`exhibits/`) are committed.
+
+---
+
+## Labs
+
+Each lab works on its own branch. What the shared branches hold today:
+
+| Branch | Lab | Contents |
+| --- | --- | --- |
+| `main` | shared baseline | transcriptions, peer brief, `labs/antigravity`, `labs/peer-ai` |
+| `gemini-neon` | peer lab | that lab's working branch |
+| `Instinct` | Instinct lab | [`labs/instinct`](labs/instinct/README.md) |
+
+The `Instinct` branch adds, under `labs/instinct/`:
+
+- **Nine specialist lanes**: text statistics, crack attempt, abjad, Romance substitution, verbose and codebook, labels and star names, and three visual readings of the pages.
+- **Two pre-registered generators**, the slot-grammar family, both rejected against the real text with a Latin control. The family is declared dead.
+- **Four independent verification rounds**, including the correction of our own `<->` parser bug (`daiin` 798 to 849, and the other lab was right), the confirmation of the `-y` then `qo-` sandhi wall and the boundary mutual information result, and the refutation of the "identical to two decimal places" cross-transcription claim.
+
+Nothing in that branch is a decipherment, and it is not proposed for merge into `main` as findings. It is offered for the same treatment every other claim here gets: recompute, then argue.

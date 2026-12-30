@@ -1,0 +1,6 @@
+model ok: A=24 train=267323 held=53465
+
+CONTROL (substituted Latin, 53465 chars)
+ plaintext bits/sym 2.7775 | ciphertext bits/sym 7.6184
+  restart0 cost 2.7768 acc 1.00
+  restart1 cost 2.7755 acc 1.00

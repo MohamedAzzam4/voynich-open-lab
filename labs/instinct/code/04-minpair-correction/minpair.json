@@ -1,0 +1,56 @@
+{
+ "voynich_real": {
+  "types": 7491,
+  "corpus_wide": 0.7701241489787746,
+  "per_page": 0.5155577364015327,
+  "per_page_sd": 0.14438225448416803,
+  "pages": 206
+ },
+ "voynich_v1_synth": {
+  "types": 8558,
+  "corpus_wide": 0.9346810002336995,
+  "per_page": 0.802639348880599,
+  "per_page_sd": 0.05953120317578908,
+  "pages": 206
+ },
+ "voynich_v2_synth": {
+  "types": 5502,
+  "corpus_wide": 0.9525627044711014,
+  "per_page": 0.8690698063739207,
+  "per_page_sd": 0.0631510791528348,
+  "pages": 206
+ },
+ "latin_real": {
+  "types": 6854,
+  "corpus_wide": 0.38634374088123724,
+  "per_page": 0.15761218962653303,
+  "per_page_sd": 0.068594650005533,
+  "pages": 206
+ },
+ "italian_real": {
+  "types": 3729,
+  "corpus_wide": 0.44998659157951193,
+  "per_page": 0.2783705570146957,
+  "per_page_sd": 0.08072197847756793,
+  "pages": 206
+ },
+ "german_real": {
+  "types": 3408,
+  "corpus_wide": 0.4216549295774648,
+  "per_page": 0.2264366901462529,
+  "per_page_sd": 0.09018524574195405,
+  "pages": 206
+ },
+ "latin_matched7491": {
+  "corpus_wide": 0.1719129622213323,
+  "types": 7491
+ },
+ "italian_matched7491": {
+  "corpus_wide": 0.31392337471632625,
+  "types": 7491
+ },
+ "german_matched7491": {
+  "corpus_wide": 0.2924576158056334,
+  "types": 7491
+ }
+}

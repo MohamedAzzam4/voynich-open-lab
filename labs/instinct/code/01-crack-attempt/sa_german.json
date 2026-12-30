@@ -1,0 +1,43 @@
+{
+ "lang": "german",
+ "order": 4,
+ "real_score_per_char": -0.6007186719990923,
+ "voy_score_per_char": -1.321100841527988,
+ "pct_in_vocab": 26.32,
+ "pct_in_vocab_len3": 20.511627906976745,
+ "sample": "podaz ahor on obollt wer wena mniz a hen wersa zena jon en a holn dbollt won oni mon mon sot zaolln wiha en ahollt wes meona miz sonollt zo eellt ebiia ebiez nereba mon sollt ebollt en ehot soln a dion mollt fon eollt asonolwa eson e a wer fea eason w z eeollt wesona awia wesa ehdea ebder dema eva solt den hez sollt wez eer wesa solt ez biesa asolt fizollt er z fia abolt wewa fesoriz",
+ "mapping": {
+  "o": "e",
+  "e": "i",
+  "y": "a",
+  "a": "o",
+  "d": "s",
+  "i": "l",
+  "ch": "d",
+  "l": "r",
+  "k": "h",
+  "r": "n",
+  "n": "t",
+  "q": "g",
+  "t": "b",
+  "sh": "w",
+  "s": "z",
+  "p": "u",
+  "m": "k",
+  "cth": "m",
+  "ckh": "j",
+  "f": "p",
+  "cph": "f",
+  "h": "y",
+  "tsh": "x",
+  "c": "c",
+  "sch": "v",
+  "g": "q",
+  "_": " "
+ },
+ "control": {
+  "score_per_char": -0.6027581826147181,
+  "word_recovery": 99.92,
+  "sample": "am anfang schuf gott himmel und erde und die erde war wust und leer und es war finster auf der tiefe und der geist gottes"
+ }
+}

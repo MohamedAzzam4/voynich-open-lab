@@ -1,0 +1,43 @@
+{
+ "lang": "italian",
+ "order": 4,
+ "real_score_per_char": -0.6301762022776265,
+ "voy_score_per_char": -1.335651622777988,
+ "pct_in_vocab": 28.04,
+ "pct_in_vocab_len3": 22.232558139534884,
+ "sample": "gesif imen er eletto pan pari cruf i mar pandi fari ver ar i metr sletto per eru cer cer deo fiettr pumi ar imetto pad caeri cuf deretto fe aatto aluui aluaf ranali cer detto aletto ar ameo detr i suer cetto zer aetto ideretpi ader a i pan zai aider p f aaetto paderi ipui padi amsai alsan saci ahi deto sar maf detto paf aan padi deto af luadi ideto zufetto an f zui ileto papi zadenuf",
+ "mapping": {
+  "o": "a",
+  "e": "u",
+  "y": "i",
+  "a": "e",
+  "d": "d",
+  "i": "t",
+  "ch": "s",
+  "l": "n",
+  "k": "m",
+  "r": "r",
+  "n": "o",
+  "q": "k",
+  "t": "l",
+  "sh": "p",
+  "s": "f",
+  "p": "b",
+  "m": "j",
+  "cth": "c",
+  "ckh": "v",
+  "f": "g",
+  "cph": "z",
+  "h": "x",
+  "tsh": "w",
+  "c": "q",
+  "sch": "h",
+  "g": "y",
+  "_": " "
+ },
+ "control": {
+  "score_per_char": -0.8856047587137806,
+  "word_recovery": 71.96000000000001,
+  "sample": "neb principio iddio creo ib ciebo e ba terra e ba terra era una cosa deserta e vacua e tenezre erano sopra ba faccia debb"
+ }
+}
