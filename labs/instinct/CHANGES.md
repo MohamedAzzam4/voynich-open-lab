@@ -515,10 +515,10 @@ section and its content, the wave that forced the change, and what the document 
 Sentences are identified, not quoted verbatim, so nothing here can drift out of sync with the
 source text.
 
-Amended at base `87787e8411f0f6a6accd161b25759a600f34c97b`, which pushed this section, to add the
-three changes the first pass left out: the Appendix A row, the count of null kinds in §0.4 and its
-lessons, and a thirteenth method rule. Those are §8.1's last three rows, §8.2's last two, and notes
-8 and 10.
+Amended twice. At base `87787e8411f0f6a6accd161b25759a600f34c97b`, which pushed this section, to
+add the three changes the first pass left out: the Appendix A row, the count of null kinds in §0.4
+and its lessons, and a thirteenth method rule. At base `a702319b`, to add the wave 18 row the
+appendix was also missing. Those are §8.1's last four rows, §8.2's last two, and notes 8 and 10.
 
 Nothing here is a decipherment.
 
@@ -541,7 +541,7 @@ Nothing here is a decipherment.
 | §5 gains a sixth table, §5.6, with seven rows and a closing sentence that nothing in waves 4 to 14 is withdrawn; the section preamble names six tables. Two rows of §5.5 gain pointers to it. | wave 23 lane A, §6, §8 |
 | §6: twenty-five disagreements become twenty-seven, and 6.26 and 6.27 are new. 6.24 gains one sentence saying wave 23's fourteen and wave 22's thirteen are not in conflict. | wave 23 |
 | §8: eight items become nine. Item 1 is replaced by the arm that holds all fifteen, a new item 2 is the overrule of the closure's weight, items 2 to 8 renumber to 3 to 9, and item 6 gains the boundary table's answer. | wave 23 |
-| Appendix A gains one row, the wave 23 lane, naming `wave23/` and `boundaryfit/data/e0*.json` with `boundaryfit/tables/t0*.csv`. | wave 23 lane A, §2-§8 |
+| Appendix A gains two rows: the wave 23 lane, naming `wave23/` and `boundaryfit/data/e0*.json` with `boundaryfit/tables/t0*.csv`, and the wave 18 lane, naming `wave18/rulegen/` with its data and table files and saying that the wave's other lane was the front-document rewrite and has no folder. | wave 23 lane A, §2-§8; wave 18 rulegen |
 | §0.4's count of null kinds goes from five to six, with the sixth being a permutation or resampling at the object's own size, and the composition list gains the trigram's middle word. The lessons paragraph goes from two to three. | waves 19, 22, 23 |
 | §7 gains a thirteenth rule, that a number which moves with the fit's form or an estimator's setting is quoted with both. | waves 22, 23 |
 | The other rows of §5.1 to §5.5 are untouched. | none |
@@ -628,17 +628,21 @@ Nothing here is a decipherment.
 8. **The appendix, §0 and §7, corrected in the second pass.** The wave's blocks were the title and
    opening, §1 to §6 and §8, so the first pass left §0, §7 and the appendices alone and said so.
    The second pass added the wave 23 row to Appendix A and corrected two counts in §0.4, the kinds
-   of null (five to six) and the lessons (two to three), and added §7's rule 13. Appendix A is still
-   short of wave 18, which has no row either, and of wave 24, whose lane report did not exist at
-   this base: no `labs/instinct/wave24/` directory is on any branch at `87787e84`, so the row is
-   left for the wave 24 fold rather than written against a folder name nothing supports.
+   of null (five to six) and the lessons (two to three), and added §7's rule 13. The third pass
+   added the wave 18 row, and with it every wave folder on the branch that has a lane now has a row:
+   the folders were checked one by one against the table. Appendix A is still short of wave 24,
+   whose lane report did not exist at any of these bases, and the row is left for the wave 24 fold
+   rather than written against a folder name nothing supports.
 9. **One check the lane did not run and the document does not claim.** Wave 14 verified its
    corpus-level statements on IT2a and found the fraction closed the same, 81 against 80 per cent.
    Wave 23 generates on ZL only and does not repeat that check at B's size, so no sentence here says
    the B-size closure holds on the second transcription.
 
-10. **The wave 24 row is not in Appendix A, and the reason is that wave 24 has no lane report yet.**
-    No `labs/instinct/wave24/` path exists on `Instinct` or on any other branch at this base, so a
-    row naming its folder and files would be an invented path. The row to add when lane A's report
-    lands, in the appendix's format: the one arm for all fifteen, `wave24/`, with that lane's
-    `data/e0*.json` and `tables/t0*.csv`.
+10. **The wave 24 row is the only row still missing, and the reason is that wave 24 has no lane
+    report yet.** No `labs/instinct/wave24/` path exists on `Instinct` or on any other branch at
+    these bases, so a row naming its folder and files would be an invented path. Wave 24 lane A's
+    folder will be `labs/instinct/wave24/singlearm` unless its own report names something else, and
+    the row belongs in the wave 24 fold with the rest of that wave's content. The wave 18 row, the
+    other gap, is closed: `wave18/rulegen/` is on the branch with `data/e01_reproduce.json` to
+    `e06_withdraw.json` and `tables/t01_reproduce.csv` to `t05_controls.csv`, and its second lane,
+    the front-document rewrite, has no folder, which the row says rather than inventing a path.

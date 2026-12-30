@@ -1830,6 +1830,7 @@ Each item is bounded and has a number attached. Nothing here requires a decipher
 | type surplus, line-length decomposition | `wave15/` | `inventory/data/e0*.json`, `linelength/data/e0*.json` |
 | section B, page width, cv | `wave16/` | `repetition/data/e0*.json`, `pagewidth/data/e0*.json` |
 | B at its own size, the corrected distributional signal | `wave17/` | `register/data/e0*.json`, `distributional/data/e0*.json`, `distributional/data/e06_withdraw.json` |
+| the rule generator re-measured with the exact expectation; the wave's other lane was the front-document rewrite and has no folder | `wave18/rulegen/` | `data/e01_reproduce.json` to `data/e06_withdraw.json`, `tables/t01_reproduce.csv` to `tables/t05_controls.csv` |
 | the residual, the novel-form share, the breadth, the phrase stock | `wave19/` | `residual/data/e0*.json`, `residual/tables/t04_matched.csv`, `phrasestock/data/e0*.json`, `phrasestock/data/e08_withdraw.json` |
 | the transcription merge, the quire word-length item, the length-position ratio | `wave20/` | `transcription/data/e0*.json`, `transcription/tables/e0*.csv`, `wordlength/data/e0*.json` |
 | the headroom, type discovery, the eight candidates | `wave21/` | `saturation/data/e0*.json`, `saturation/tables/t0*.csv` |
