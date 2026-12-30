@@ -1,0 +1,19 @@
+ZL3b lang=A  within n=9773  P(y|qo)=49.72% (n=438)  P(y|o)=27.40% (n=443) gap=22.3
+             cross  n=1443  P(y|qo)=32.85% (n=68)  P(y|o)=30.88% (n=84) gap=2.0
+             forward P(qo|y)=0.142 (n=3078)   bMI=0.1450 bits
+ZL3b lang=B  within n=21219  P(y|qo)=77.96% (n=2957)  P(y|o)=37.35% (n=1948) gap=40.6
+             cross  n=2413  P(y|qo)=45.25% (n=138)  P(y|o)=38.65% (n=109) gap=6.6
+             forward P(qo|y)=0.310 (n=9541)   bMI=0.2464 bits
+ZL3b lang=None  within n=33436  P(y|qo)=72.44% (n=3436)  P(y|o)=35.58% (n=2696) gap=36.9
+             cross  n=4131  P(y|qo)=40.38% (n=210)  P(y|o)=36.61% (n=246) gap=3.8
+             forward P(qo|y)=0.254 (n=13534)   bMI=0.1940 bits
+IT2a lang=A  within n=9572  P(y|qo)=49.04% (n=433)  P(y|o)=27.95% (n=445) gap=21.1
+             cross  n=1443  P(y|qo)=33.33% (n=69)  P(y|o)=32.10% (n=87) gap=1.2
+             forward P(qo|y)=0.143 (n=3032)   bMI=0.1176 bits
+IT2a lang=B  within n=20541  P(y|qo)=77.94% (n=2943)  P(y|o)=37.95% (n=1893) gap=40.0
+             cross  n=2390  P(y|qo)=45.07% (n=137)  P(y|o)=38.43% (n=103) gap=6.6
+             forward P(qo|y)=0.313 (n=9392)   bMI=0.2340 bits
+IT2a lang=None  within n=32516  P(y|qo)=72.23% (n=3415)  P(y|o)=35.86% (n=2627) gap=36.4
+             cross  n=4108  P(y|qo)=40.46% (n=210)  P(y|o)=36.89% (n=242) gap=3.6
+             forward P(qo|y)=0.257 (n=13311)   bMI=0.1772 bits
+shuffle null bMI (Currier B prose): mean 0.0171  95% [0.0149, 0.0192]
