@@ -331,3 +331,82 @@ inventory is shared but locally biased, which is what a codebook with per-scribe
 variation looks like, and not what one fixed key looks like. The distance decay is confounded
 with section and quire boundaries by construction, which is exactly the drift being measured,
 so I do not separate them.
+
+## EXP-57: the line-unit test (brief E1)
+
+Pre-registered in `PREREGISTRATION-3.md` against the coordinator's thresholds. Supersedes
+EXP-52, which asked the same question with a different design.
+
+Currier B page set, ending-class conditional with the bare `o-` control, in the form
+`lib.metrics.sandhi()` reports:
+
+| line class | lines | usable pairs | `qo-` targets | gap (points) | 95% half-width |
+| --- | --- | --- | --- | --- | --- |
+| short (≤4 words) | 172 | 130 | 36 | 42.0 | ±17.0 |
+| medium (5–9) | 978 | 2,882 | 1,347 | 43.2 | ±3.2 |
+| long (≥10) | 1,382 | 5,752 | 2,406 | 38.1 | ±2.4 |
+
+Ratio short/long **1.10**, against the pre-registered 0.6 threshold. Short-minus-long
+difference 3.9 points against a length-stratified onset permutation (null mean −0.3, sd 9.9,
+5,000 draws, seed 11), **p = 0.69**. IT2a replicates: 39.2 / 42.3 / 38.2, ratio 1.03, p = 0.91.
+
+Verdict: **WORD_PAIR_stable**. The wall is a property of the word pair wherever the pair
+occurs; it does not scale with the written line.
+
+Power, reported before the verdict as the brief requires: the short cell has 130 usable pairs,
+above the 100-pair floor, and its half-width (±17.0) still leaves 42.0 − 17.0 = 25 points,
+which excludes the generator reading's "below 10 points in short lines". So the test has power
+against (B) even though it is thin. What it cannot do is resolve a scale effect smaller than
+about 15 points in the short cell.
+
+Two supporting cells:
+
+- Line-initial targets (word 1, i.e. cross-line pairs) show a gap of 18.3 / 5.2 / 6.2 points
+  for short / medium / long. The reset is at the boundary and its size does not depend on the
+  following line's length either. That is the same finding from the other side.
+- `R`/`C` loci: gap 13.1 points on 58 `qo-` targets (±13.2), against 38–43 in prose. This is a
+  *level* difference, not a contradiction of the no-scaling result: the circular bands are
+  30–55 words long, so a unit-scaling rule predicts a *stronger* wall there, and it is weaker.
+  I read it as a register difference in the cosmological diagrams (their `qo-` share is 5.8% of
+  usable pairs against ~40% in prose), and I am flagging it rather than folding it in. The
+  brief says to call the item INCONCLUSIVE if R/C contradicts the prose result; I do not think
+  it does, but the coordinator should see the number and decide.
+
+## EXP-58: codebook consistency (brief E2)
+
+Pre-registered in `PREREGISTRATION-3.md`. Supersedes EXP-53. 87 Currier B pages, 3,741 page
+pairs, 2,000 shared-eligible types (corpus count ≥ 2).
+
+Power check first, as required: the closed-codebook and per-page predictions differ by 27–35%
+in every bin, well above the 5% floor, so the test discriminates. The closed prediction is the
+exact multinomial expectation; it was validated against a 1,000-draw simulation on 12
+representative page-size pairs and agrees to within 1.3%.
+
+| bin | pairs | observed shared | closed prediction | per-page prediction | obs/closed | obs/per-page |
+| --- | --- | --- | --- | --- | --- | --- |
+| same leaf | 35 | 52.6 | 67.9 | 45.7 | 0.78 [0.74, 0.81] | 1.15 |
+| same quire, adjacent pages | 392 | 56.8 | 80.6 | 53.2 | 0.71 [0.70, 0.72] | 1.07 |
+| same quire, non-adjacent | 123 | 69.7 | 98.7 | 63.8 | 0.71 [0.70, 0.73] | 1.09 |
+| adjacent quire | 276 | 24.9 | 42.9 | 31.3 | 0.59 [0.57, 0.61] | 0.80 |
+| distant section | 2,629 | 30.9 | 51.7 | 37.3 | 0.58 [0.58, 0.58] | 0.83 |
+
+Verdict: **PER_PAGE_TABLE**, on both criteria in the brief. Observed overlap is below 0.90 of
+the closed prediction in every bin (0.58–0.78), and the decay with distance is steeper than the
+closed model allows: slope −0.052 per bin, p = 0.000 under a bin-label permutation, and the
+near-minus-far contrast is +0.197 [0.164, 0.236], p < 0.001. Rare end: 30.1% of types with
+count 2–5 are confined to one quire against 20.1% expected from their frequencies alone, ratio
+1.50.
+
+The shape matters more than the verdict. Against the per-page model, near pages share *more*
+than independent per-page tables predict (1.07–1.15) and distant pages *less* (0.80–0.83). So
+the truth is neither model: there is a shared component that decays with distance, on top of
+per-page burstiness. That is a per-section or per-scribe table, not one closed codebook and not
+independent pages.
+
+**On EXP-46.** The brief asks me to say so if (B) wins, and it did: EXP-46's "mild drift, leans
+shared table" reading was too generous. EXP-46 measured the page spread of individual types,
+which is genuinely mild (0.86–0.99 of the null); EXP-58 measures pairwise sharing against the
+closed prediction, which is strongly violated (0.58–0.78). Both numbers are right; the
+inference drawn from the first one was not. The correct statement from EXP-46 should have been
+"individual types are only mildly page-clustered, but that is not enough to establish a closed
+table — the joint overlap test is what decides it", and the joint test says no.

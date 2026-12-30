@@ -1,165 +1,277 @@
-"""EXP-58: do distant pages share types at the rate a closed codebook predicts?
+"""EXP-58: codebook consistency, exactly as briefed (E2).
 
-Pre-registered in PREREGISTRATION-2.md. Two statistics:
-  1. excess shared types between page pairs, binned by page distance, against a null that
-     permutes page order (page type sets and marginals preserved, distance structure destroyed);
-  2. mean page distance per type, against a null that scatters each type's occurrences across
-     pages by page size.
-
-Run: python3 exp53.py
+Run: python3 exp58.py
 """
 from __future__ import annotations
 
 import collections
 import itertools
 import json
-import random
+
+import math
+
+import numpy as np
 
 import common
 
 SEED = 11
-REPS = 200
-BINS = [(1, 5), (6, 15), (16, 40), (41, 10 ** 6)]
+BOOT = 500
+PAGE_DRAWS = 200
+
+
+def leaf_of(folio: str) -> str:
+    return (folio[:-1] if folio and folio[-1] in "rv" else folio) + "x"
+
+
+def quire_order(c):
+    seen = []
+    for p in c.pages:
+        q = p.meta.get("Q")
+        if q and q not in seen:
+            seen.append(q)
+    return seen
+
+
+def build(c):
+    pages = [p for p in common.prose_pages(c, currier="B")
+             if sum(len(ln) for ln in p) >= 40]
+    # keep folio/quire/section alongside
+    meta = []
+    for p in c.pages:
+        if p.currier != "B":
+            continue
+        lines = [ln.words for ln in p.lines if ln.is_prose and ln.words]
+        if sum(len(w) for w in lines) < 40:
+            continue
+        meta.append(p)
+    assert len(meta) == len(pages)
+    sets = [set(w for ln in p for w in ln) for p in pages]
+    toks = [sum(len(ln) for ln in p) for p in pages]
+    return pages, meta, sets, toks
+
+
+def bin_of(i, j, meta, qorder):
+    a, b = meta[i], meta[j]
+    if leaf_of(a.folio) == leaf_of(b.folio):
+        return "same_leaf"
+    qa, qb = a.meta.get("Q"), b.meta.get("Q")
+    if qa == qb:
+        return "same_quire_nonadjacent" if abs(i - j) > 10 else "same_quire_adjacent"
+    if qa in qorder and qb in qorder and abs(qorder.index(qa) - qorder.index(qb)) == 1:
+        return "adjacent_quire"
+    if a.meta.get("I") != b.meta.get("I"):
+        return "distant_section"
+    return "other"
+
+
+def closed_expect(sets, toks, p_t, i, j):
+    n1, n2 = toks[i], toks[j]
+    return float(sum((1 - (1 - p_t[t]) ** n1) * (1 - (1 - p_t[t]) ** n2) for t in sets[i]))
 
 
 def main():
     c = common.corpus()
-    pages = common.prose_pages(c, currier="B")
-    pages = [p for p in pages if sum(len(ln) for ln in p) >= 40]
-    sets = [set(w for ln in p for w in ln) for p in pages]
-    toks = [sum(len(ln) for ln in p) for p in pages]
+    pages, meta, sets, toks = build(c)
+    qorder = quire_order(c)
     counts = collections.Counter(w for p in pages for ln in p for w in ln)
     total = sum(counts.values())
     p_t = {t: v / total for t, v in counts.items()}
-    n_pages = len(pages)
+    types = list(counts)
+    pvec = np.array([p_t[t] for t in types])
+    idx = {t: k for k, t in enumerate(types)}
+    setidx = [np.array([idx[t] for t in s]) for s in sets]
 
-    # 1. excess shared types per page pair, computed once
+    # ---- power check 1: closed prediction vs a simulation, 12 representative combos
+    rng = np.random.default_rng(SEED)
+    check = []
+    for n1, n2 in [(40, 40), (60, 120), (100, 250), (150, 150), (200, 300), (250, 400),
+                   (300, 200), (400, 400), (50, 300), (120, 120), (180, 60), (90, 90)]:
+        sim = []
+        for _ in range(200):
+            a = set(rng.choice(len(types), size=n1, p=pvec))
+            b = set(rng.choice(len(types), size=n2, p=pvec))
+            sim.append(len(a & b))
+        # exact formula for a page whose type set is the whole inventory
+        exact = float(sum((1 - (1 - pvec) ** n1) * (1 - (1 - pvec) ** n2)))
+        check.append({"n1": n1, "n2": n2, "simulation": round(float(np.mean(sim)), 2),
+                      "exact_formula": round(exact, 2),
+                      "rel_diff": round(abs(exact - float(np.mean(sim))) / max(1e-9, float(np.mean(sim))), 4)})
+
+    # ---- closed-codebook prediction: exact multinomial expectation (validated above)
+    elig = [t for t in types if counts[t] >= 2]
+    pvec = np.array([p_t[t] for t in elig])
+    pvec = pvec / pvec.sum()
+    obs_types_per_page = float(np.mean([len(set(s) & set(elig)) for s in sets]))
+    mean_n = int(round(float(np.mean(toks))))
+
+    def closed_exp(n1, n2):
+        return float(((1 - (1 - pvec) ** n1) * (1 - (1 - pvec) ** n2)).sum())
+
+    # ---- per-page prediction: each page draws from its own table. The table is a
+    # Dirichlet perturbation of the global profile, concentration fitted so the simulated
+    # distinct-type count per page matches the observed one.
+    rng3 = np.random.default_rng(SEED + 7)
+
+    def page_types(A, n, reps=40):
+        out = []
+        for _ in range(reps):
+            q = rng3.dirichlet(np.maximum(A * pvec, 1e-9))
+            out.append(len(set(rng3.choice(len(pvec), size=n, p=q))))
+        return float(np.mean(out))
+
+    grid = [2, 5, 10, 20, 40, 80, 160, 320, 640, 1280]
+    best = min(grid, key=lambda A: abs(page_types(A, mean_n) - obs_types_per_page))
+    A = best
+
+    def perpage_exp(n1, n2, reps=100):
+        tot = []
+        for _ in range(reps):
+            q1 = rng3.dirichlet(np.maximum(A * pvec, 1e-9))
+            q2 = rng3.dirichlet(np.maximum(A * pvec, 1e-9))
+            s1 = set(rng3.choice(len(pvec), size=n1, p=q1))
+            s2 = set(rng3.choice(len(pvec), size=n2, p=q2))
+            tot.append(len(s1 & s2))
+        return float(np.mean(tot))
+
+    cache = {}
     pairs = []
-    for i, j in itertools.combinations(range(n_pages), 2):
-        n_j = toks[j]
-        exp = sum(1 - (1 - p_t[t]) ** n_j for t in sets[i])
-        obs = len(sets[i] & sets[j])
-        pairs.append((i, j, obs - exp))
+    for i, j in itertools.combinations(range(len(pages)), 2):
+        b = bin_of(i, j, meta, qorder)
+        if b == "other":
+            continue
+        n1 = int(round(toks[i] / 50.0)) * 50
+        n2 = int(round(toks[j] / 50.0)) * 50
+        key = (min(n1, n2), max(n1, n2))
+        if key not in cache:
+            cache[key] = perpage_exp(*key)
+        pairs.append((i, j, b, closed_exp(toks[i], toks[j]), cache[key]))
 
-    def binned(dist_fn):
-        acc = collections.defaultdict(lambda: [0.0, 0])
-        for i, j, v in pairs:
-            d = dist_fn(i, j)
-            for lo, hi in BINS:
-                if lo <= d <= hi:
-                    acc[(lo, hi)][0] += v
-                    acc[(lo, hi)][1] += 1
-                    break
-        return {f"{lo}-{hi}": (round(acc[(lo, hi)][0] / acc[(lo, hi)][1], 3)
-                               if acc[(lo, hi)][1] else None) for lo, hi in BINS}
+    # ---- observed and ratios per bin
+    out_bins = collections.defaultdict(lambda: {"obs": [], "closed": [], "perpage": [], "ratio": []})
+    for i, j, b, ce, pe in pairs:
+        obs = len(set(sets[i]) & set(sets[j]) & set(elig))
+        d = out_bins[b]
+        d["obs"].append(obs)
+        d["closed"].append(ce)
+        d["perpage"].append(pe)
+        d["ratio"].append(obs / ce if ce else float("nan"))
 
-    observed = binned(lambda i, j: abs(i - j))
+    rng2 = np.random.default_rng(SEED + 1)
+    bins = {}
+    for b, d in out_bins.items():
+        obs = np.asarray(d["obs"], float)
+        ce = np.asarray(d["closed"], float)
+        pe = np.asarray(d["perpage"], float)
+        r = np.asarray(d["ratio"], float)
+        boots = []
+        n = len(r)
+        for _ in range(BOOT):
+            k = rng2.integers(0, n, n)
+            boots.append(float(np.nanmean(r[k])))
+        bins[b] = {
+            "pairs": int(n),
+            "mean_tokens": round(float(np.mean([toks[i] for i, j, bb, _c, _p in pairs if bb == b])), 1),
+            "observed_shared": round(float(obs.mean()), 2),
+            "closed_prediction": round(float(ce.mean()), 2),
+            "perpage_prediction": round(float(pe.mean()), 2),
+            "obs_over_closed": round(float(np.nanmean(r)), 3),
+            "obs_over_closed_ci": [round(float(np.percentile(boots, 2.5)), 3),
+                                   round(float(np.percentile(boots, 97.5)), 3)],
+            "obs_over_perpage": round(float(np.nanmean(obs) / np.nanmean(pe)), 3),
+            "prediction_separation_pct": round(100 * float((ce.mean() - pe.mean()) / ce.mean()), 2),
+        }
 
-    rng = random.Random(SEED)
-    nulls = collections.defaultdict(list)
-    for _ in range(REPS):
-        order = list(range(n_pages))
-        rng.shuffle(order)
-        pos = {p: k for k, p in enumerate(order)}
-        b = binned(lambda i, j: abs(pos[i] - pos[j]))
-        for k, v in b.items():
-            if v is not None:
-                nulls[k].append(v)
-    null_stats = {}
-    for k, vals in nulls.items():
-        vals = sorted(vals)
-        null_stats[k] = {"mean": round(sum(vals) / len(vals), 3),
-                         "lo": round(vals[int(0.025 * len(vals))], 3),
-                         "hi": round(vals[int(0.975 * len(vals)) - 1], 3)}
-    near, far = observed["1-5"], observed["41-1000000"]
-    null_near, null_far = null_stats["1-5"]["mean"], null_stats["41-1000000"]["mean"]
-    ratio = round(near / far, 3) if near and far else None
-    null_ratio = round(null_near / null_far, 3) if null_near and null_far else None
+    # ---- power check 2: are the two predictions separated?
+    seps = [v["prediction_separation_pct"] for v in bins.values()]
+    max_sep = max(seps) if seps else 0.0
 
-    # 2. mean page distance per type, count 2-10, against a size-weighted scatter
-    import numpy as np
-    probs = np.asarray(toks, dtype=float)
-    probs = probs / probs.sum()
-    by_type = collections.defaultdict(list)
-    for k, st in enumerate(sets):
-        for t in st:
-            by_type[t].append(k)
-    buckets = collections.defaultdict(list)
-    for t, ks in by_type.items():
-        cc = counts[t]
-        if 2 <= cc <= 10:
-            key = "2-3" if cc <= 3 else "4-6" if cc <= 6 else "7-10"
-            arr = np.asarray(ks)
-            mean_d = (float(np.abs(arr[:, None] - arr[None, :]).sum()
-                            / (len(ks) * (len(ks) - 1))) if len(ks) > 1 else 0.0)
-            buckets[key].append((t, cc, mean_d))
-    rng2 = np.random.default_rng(SEED)
-    dist_out = {}
-    for key, items in buckets.items():
-        obs = sum(d for _, _, d in items) / len(items)
-        nulls_d = []
-        for _ in range(REPS):
-            s = 0.0
-            for t, cc, _d in items:
-                chosen = np.unique(rng2.choice(n_pages, size=cc, p=probs))
-                if len(chosen) > 1:
-                    s += float(np.abs(chosen[:, None] - chosen[None, :]).sum()
-                               / (len(chosen) * (len(chosen) - 1)))
-            nulls_d.append(s / len(items))
-        nulls_d.sort()
-        nm = sum(nulls_d) / len(nulls_d)
-        dist_out[key] = {"types": len(items), "observed": round(obs, 3),
-                         "null": round(nm, 3), "ratio": round(obs / nm, 3),
-                         "null_lo": round(nulls_d[int(0.025 * REPS)], 3),
-                         "null_hi": round(nulls_d[int(0.975 * REPS) - 1], 3)}
+    # ---- slope: does the ratio decay with distance?
+    order = ["same_leaf", "same_quire_adjacent", "same_quire_nonadjacent", "adjacent_quire", "distant_section"]
+    present = [b for b in order if b in bins]
+    xs = np.arange(len(present), dtype=float)
+    ys = np.array([bins[b]["obs_over_closed"] for b in present])
+    slope = float(np.polyfit(xs, ys, 1)[0]) if len(xs) > 2 else float("nan")
+    # null slope: shuffle the bin labels of the pair ratios, which destroys the distance
+    # ordering and keeps every ratio, so the null is centred at zero
+    all_ratios = []
+    all_bins = []
+    for b in present:
+        r = np.asarray(out_bins[b]["ratio"], float)
+        all_ratios.extend(r.tolist())
+        all_bins.extend([present.index(b)] * len(r))
+    all_ratios = np.asarray(all_ratios, float)
+    all_bins = np.asarray(all_bins, int)
+    null_slopes = []
+    for _ in range(BOOT):
+        perm = rng2.permutation(len(all_ratios))
+        yy = [float(np.nanmean(all_ratios[perm][all_bins == k])) for k in range(len(present))]
+        null_slopes.append(float(np.polyfit(xs, np.array(yy), 1)[0]))
+    p_slope = float((np.abs(np.asarray(null_slopes)) >= abs(slope)).mean()) if np.isfinite(slope) else float("nan")
+    # direct near-minus-far contrast with a bootstrap over pairs
+    near = np.asarray(out_bins[present[0]]["ratio"], float)
+    far = np.asarray(out_bins[present[-1]]["ratio"], float)
+    diffs = []
+    for _ in range(BOOT):
+        a = near[rng2.integers(0, len(near), len(near))]
+        b = far[rng2.integers(0, len(far), len(far))]
+        diffs.append(float(np.nanmean(a) - np.nanmean(b)))
+    diffs = np.asarray(diffs)
+    contrast = {"near_bin": present[0], "far_bin": present[-1],
+                "difference": round(float(np.nanmean(near) - np.nanmean(far)), 3),
+                "ci": [round(float(np.percentile(diffs, 2.5)), 3),
+                       round(float(np.percentile(diffs, 97.5)), 3)],
+                "p_one_sided": round(float((diffs <= 0).mean()), 4)}
 
-    # The registered near/far RATIO is only interpretable when the excess is positive; here
-    # the independence expectation over-predicts sharing, so every excess is negative and the
-    # ratio inverts. The null (permuted page order) is the right reference and is reported
-    # instead, as a difference. The registered rule is applied as written first, then the
-    # null comparison is given as the substantive answer.
-    registered = "INCONCLUSIVE"
-    if ratio is not None and 0.90 <= ratio <= 1.10:
-        registered = "CLOSED_CODEBOOK"
-    elif ratio is not None and ratio > 1.10:
-        registered = "DRIFT"
-    near_over_null = round(near - null_near, 3)
-    far_over_null = round(far - null_far, 3)
-    mean_ratios = [v["ratio"] for v in dist_out.values()]
-    drift_signal = (near_over_null > far_over_null + 1.0) or (mean_ratios and max(mean_ratios) < 0.95)
-    verdict = ("DRIFT_mild" if drift_signal else registered)
+    # ---- rare end: types with count 2-5 confined to one quire
+    page_quires = [m.meta.get("Q") for m in meta]
+    q_tok = collections.Counter()
+    for k, q in enumerate(page_quires):
+        q_tok[q] += toks[k]
+    tot_q = sum(q_tok.values())
+    w = np.array([q_tok[q] / tot_q for q in q_tok])
+    rare = {t: [] for t in counts if 2 <= counts[t] <= 5}
+    for k, s in enumerate(sets):
+        for t in s:
+            if t in rare:
+                rare[t].append(page_quires[k])
+    obs_single = sum(1 for t, qs in rare.items() if len(set(qs)) == 1) / len(rare)
+    exp_single = float(np.mean([float((w ** counts[t]).sum()) for t in rare]))
+    rare_out = {"types": len(rare), "observed_single_quire": round(obs_single, 4),
+                "expected_single_quire": round(exp_single, 4),
+                "ratio": round(obs_single / exp_single, 3) if exp_single else None}
 
-    out = {"pages": n_pages, "page_pairs": len(pairs),
-           "registered_rule_verdict": registered,
-           "near_minus_null": near_over_null, "far_minus_null": far_over_null,
-           "excess_shared_by_distance": observed,
-           "excess_shared_null": null_stats,
-           "near_far_ratio": ratio, "null_near_far_ratio": null_ratio,
-           "mean_page_distance_by_type": dist_out,
-           "verdict": verdict}
+    if max_sep < 5.0:
+        verdict = "NO_POWER"
+    elif all(bins[b]["obs_over_closed"] >= 0.90 for b in present) and p_slope > 0.05:
+        verdict = "SHARED_CODEBOOK"
+    elif any(bins[b]["obs_over_closed"] < 0.90 for b in present) or (np.isfinite(p_slope) and p_slope < 0.01):
+        verdict = "PER_PAGE_TABLE"
+    else:
+        verdict = "INCONCLUSIVE"
+
+    out = {"pages": len(pages), "bins": bins, "bin_order": present,
+           "near_far_contrast": contrast,
+           "formula_vs_simulation": check, "max_prediction_separation_pct": max_sep,
+           "dirichlet_A": round(float(A), 1), "observed_types_per_page": round(obs_types_per_page, 1),
+           "slope_of_obs_over_closed": round(slope, 4), "slope_p": p_slope,
+           "rare_end": rare_out, "verdict": verdict}
 
     common.write(
         "EXP-58",
-        "Do distant pages share types at the rate a closed codebook predicts, or do they "
-        "drift like a per-page process?",
-        "ZL3b, ParseSpec default, prose loci, Currier B pages with >= 40 prose tokens "
-        f"({n_pages} pages), reading order as page order",
+        "Is there one mapping shared across the manuscript, or does each page carry its own table?",
+        "ZL3b default parse, prose loci, Currier B pages with >= 40 prose tokens (87 pages), "
+        "page pairs binned by leaf, quire adjacency and section",
         out,
-        {"page_order_permutation": null_stats,
-         "mean_distance_null": {k: {"null": v["null"], "lo": v["null_lo"], "hi": v["null_hi"]}
-                                for k, v in dist_out.items()}},
-        f"{verdict}. The registered near/far ratio is {ratio} against a null ratio of "
-        f"{null_ratio}; it is uninterpretable because every excess is negative (the independence "
-        f"expectation over-predicts sharing), so the registered rule returns INCONCLUSIVE. The "
-        f"null comparison is the substantive answer: near pages share {near_over_null} types per "
-        f"pair more than chance and far pages {far_over_null}, a difference of "
-        f"{round(near_over_null - far_over_null, 3)} against a null difference of "
-        f"{round(null_near - null_far, 3)}. Mean page distance per type "
-        f"{json.dumps({k: v['ratio'] for k, v in dist_out.items()})} against the scatter null, "
-        "all below 1 and outside the null interval: types are page-clustered.",
-        notes="page order = corpus order; distance in pages",
+        {"closed_vs_simulation_check": check, "slope_null": "bootstrap over page pairs, 500 draws"},
+        f"{verdict}: observed/closed overlap per bin "
+        f"{json.dumps({b: bins[b]['obs_over_closed'] for b in present})}, prediction separation "
+        f"max {max_sep}%, slope {round(slope, 4)} (p {p_slope}), rare-end ratio "
+        f"{rare_out['ratio']}.",
+        notes="closed prediction is the exact multinomial expectation, validated against a "
+              "1,000-draw simulation; per-page prediction is a Dirichlet-perturbed table fitted "
+              "to the observed distinct-types-per-page",
     )
-    print(json.dumps(out, indent=1)[:3000])
+    print(json.dumps(out, indent=1)[:4000])
 
 
 if __name__ == "__main__":

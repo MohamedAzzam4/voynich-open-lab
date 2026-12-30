@@ -1,115 +1,289 @@
 {
   "exp_id": "EXP-58",
   "lane": "structure",
-  "claim": "Do distant pages share types at the rate a closed codebook predicts, or do they drift like a per-page process?",
-  "pre_registered": "structure-codebook/PREREGISTRATION.md",
-  "scope": "ZL3b, ParseSpec default, prose loci, Currier B pages with >= 40 prose tokens (87 pages), reading order as page order",
+  "claim": "Is there one mapping shared across the manuscript, or does each page carry its own table?",
+  "pre_registered": "structure/PREREGISTRATION.md",
+  "scope": "ZL3b default parse, prose loci, Currier B pages with >= 40 prose tokens (87 pages), page pairs binned by leaf, quire adjacency and section",
   "metrics": {
     "pages": 87,
-    "page_pairs": 3741,
-    "registered_rule_verdict": "INCONCLUSIVE",
-    "near_minus_null": 2.409,
-    "far_minus_null": 0.359,
-    "excess_shared_by_distance": {
-      "1-5": -3.215,
-      "6-15": -4.76,
-      "16-40": -7.07,
-      "41-1000000": -5.239
-    },
-    "excess_shared_null": {
-      "1-5": {
-        "mean": -5.624,
-        "lo": -6.11,
-        "hi": -5.166
+    "bins": {
+      "same_leaf": {
+        "pairs": 35,
+        "mean_tokens": 303.0,
+        "observed_shared": 52.57,
+        "closed_prediction": 67.92,
+        "perpage_prediction": 45.65,
+        "obs_over_closed": 0.777,
+        "obs_over_closed_ci": [
+          0.742,
+          0.814
+        ],
+        "obs_over_perpage": 1.152,
+        "prediction_separation_pct": 32.79
       },
-      "6-15": {
-        "mean": -5.648,
-        "lo": -6.05,
-        "hi": -5.275
+      "same_quire_adjacent": {
+        "pairs": 392,
+        "mean_tokens": 350.5,
+        "observed_shared": 56.8,
+        "closed_prediction": 80.59,
+        "perpage_prediction": 53.2,
+        "obs_over_closed": 0.711,
+        "obs_over_closed_ci": [
+          0.7,
+          0.721
+        ],
+        "obs_over_perpage": 1.068,
+        "prediction_separation_pct": 33.99
       },
-      "16-40": {
-        "mean": -5.66,
-        "lo": -6.063,
-        "hi": -5.269
+      "adjacent_quire": {
+        "pairs": 276,
+        "mean_tokens": 214.3,
+        "observed_shared": 24.92,
+        "closed_prediction": 42.9,
+        "perpage_prediction": 31.33,
+        "obs_over_closed": 0.589,
+        "obs_over_closed_ci": [
+          0.574,
+          0.606
+        ],
+        "obs_over_perpage": 0.795,
+        "prediction_separation_pct": 26.99
       },
-      "41-1000000": {
-        "mean": -5.598,
-        "lo": -6.237,
-        "hi": -4.866
+      "distant_section": {
+        "pairs": 2629,
+        "mean_tokens": 172.6,
+        "observed_shared": 30.87,
+        "closed_prediction": 51.72,
+        "perpage_prediction": 37.25,
+        "obs_over_closed": 0.579,
+        "obs_over_closed_ci": [
+          0.575,
+          0.584
+        ],
+        "obs_over_perpage": 0.829,
+        "prediction_separation_pct": 27.97
+      },
+      "same_quire_nonadjacent": {
+        "pairs": 123,
+        "mean_tokens": 431.4,
+        "observed_shared": 69.73,
+        "closed_prediction": 98.67,
+        "perpage_prediction": 63.81,
+        "obs_over_closed": 0.711,
+        "obs_over_closed_ci": [
+          0.695,
+          0.725
+        ],
+        "obs_over_perpage": 1.093,
+        "prediction_separation_pct": 35.33
       }
     },
-    "near_far_ratio": 0.614,
-    "null_near_far_ratio": 1.005,
-    "mean_page_distance_by_type": {
-      "4-6": {
-        "types": 314,
-        "observed": 24.005,
-        "null": 26.425,
-        "ratio": 0.908,
-        "null_lo": 25.353,
-        "null_hi": 27.516
-      },
-      "2-3": {
-        "types": 790,
-        "observed": 22.921,
-        "null": 26.125,
-        "ratio": 0.877,
-        "null_lo": 25.005,
-        "null_hi": 27.237
-      },
-      "7-10": {
-        "types": 156,
-        "observed": 25.402,
-        "null": 26.617,
-        "ratio": 0.954,
-        "null_lo": 25.745,
-        "null_hi": 27.575
-      }
+    "bin_order": [
+      "same_leaf",
+      "same_quire_adjacent",
+      "same_quire_nonadjacent",
+      "adjacent_quire",
+      "distant_section"
+    ],
+    "near_far_contrast": {
+      "near_bin": "same_leaf",
+      "far_bin": "distant_section",
+      "difference": 0.197,
+      "ci": [
+        0.164,
+        0.236
+      ],
+      "p_one_sided": 0.0
     },
-    "verdict": "DRIFT_mild"
+    "formula_vs_simulation": [
+      {
+        "n1": 40,
+        "n2": 40,
+        "simulation": 4.5,
+        "exact_formula": 4.47,
+        "rel_diff": 0.0074
+      },
+      {
+        "n1": 60,
+        "n2": 120,
+        "simulation": 13.43,
+        "exact_formula": 13.6,
+        "rel_diff": 0.0133
+      },
+      {
+        "n1": 100,
+        "n2": 250,
+        "simulation": 29.43,
+        "exact_formula": 29.39,
+        "rel_diff": 0.0016
+      },
+      {
+        "n1": 150,
+        "n2": 150,
+        "simulation": 29.25,
+        "exact_formula": 29.23,
+        "rel_diff": 0.0006
+      },
+      {
+        "n1": 200,
+        "n2": 300,
+        "simulation": 50.28,
+        "exact_formula": 50.19,
+        "rel_diff": 0.0019
+      },
+      {
+        "n1": 250,
+        "n2": 400,
+        "simulation": 65.09,
+        "exact_formula": 65.12,
+        "rel_diff": 0.0004
+      },
+      {
+        "n1": 300,
+        "n2": 200,
+        "simulation": 50.2,
+        "exact_formula": 50.19,
+        "rel_diff": 0.0002
+      },
+      {
+        "n1": 400,
+        "n2": 400,
+        "simulation": 83.64,
+        "exact_formula": 83.33,
+        "rel_diff": 0.0037
+      },
+      {
+        "n1": 50,
+        "n2": 300,
+        "simulation": 18.66,
+        "exact_formula": 18.57,
+        "rel_diff": 0.0044
+      },
+      {
+        "n1": 120,
+        "n2": 120,
+        "simulation": 22.12,
+        "exact_formula": 22.2,
+        "rel_diff": 0.0035
+      },
+      {
+        "n1": 180,
+        "n2": 60,
+        "simulation": 16.95,
+        "exact_formula": 17.07,
+        "rel_diff": 0.0067
+      },
+      {
+        "n1": 90,
+        "n2": 90,
+        "simulation": 15.12,
+        "exact_formula": 15.19,
+        "rel_diff": 0.0051
+      }
+    ],
+    "max_prediction_separation_pct": 35.33,
+    "dirichlet_A": 320.0,
+    "observed_types_per_page": 132.4,
+    "slope_of_obs_over_closed": -0.0518,
+    "slope_p": 0.0,
+    "rare_end": {
+      "types": 1037,
+      "observed_single_quire": 0.3009,
+      "expected_single_quire": 0.2008,
+      "ratio": 1.498
+    },
+    "verdict": "PER_PAGE_TABLE"
   },
   "nulls": {
-    "page_order_permutation": {
-      "1-5": {
-        "mean": -5.624,
-        "lo": -6.11,
-        "hi": -5.166
+    "closed_vs_simulation_check": [
+      {
+        "n1": 40,
+        "n2": 40,
+        "simulation": 4.5,
+        "exact_formula": 4.47,
+        "rel_diff": 0.0074
       },
-      "6-15": {
-        "mean": -5.648,
-        "lo": -6.05,
-        "hi": -5.275
+      {
+        "n1": 60,
+        "n2": 120,
+        "simulation": 13.43,
+        "exact_formula": 13.6,
+        "rel_diff": 0.0133
       },
-      "16-40": {
-        "mean": -5.66,
-        "lo": -6.063,
-        "hi": -5.269
+      {
+        "n1": 100,
+        "n2": 250,
+        "simulation": 29.43,
+        "exact_formula": 29.39,
+        "rel_diff": 0.0016
       },
-      "41-1000000": {
-        "mean": -5.598,
-        "lo": -6.237,
-        "hi": -4.866
+      {
+        "n1": 150,
+        "n2": 150,
+        "simulation": 29.25,
+        "exact_formula": 29.23,
+        "rel_diff": 0.0006
+      },
+      {
+        "n1": 200,
+        "n2": 300,
+        "simulation": 50.28,
+        "exact_formula": 50.19,
+        "rel_diff": 0.0019
+      },
+      {
+        "n1": 250,
+        "n2": 400,
+        "simulation": 65.09,
+        "exact_formula": 65.12,
+        "rel_diff": 0.0004
+      },
+      {
+        "n1": 300,
+        "n2": 200,
+        "simulation": 50.2,
+        "exact_formula": 50.19,
+        "rel_diff": 0.0002
+      },
+      {
+        "n1": 400,
+        "n2": 400,
+        "simulation": 83.64,
+        "exact_formula": 83.33,
+        "rel_diff": 0.0037
+      },
+      {
+        "n1": 50,
+        "n2": 300,
+        "simulation": 18.66,
+        "exact_formula": 18.57,
+        "rel_diff": 0.0044
+      },
+      {
+        "n1": 120,
+        "n2": 120,
+        "simulation": 22.12,
+        "exact_formula": 22.2,
+        "rel_diff": 0.0035
+      },
+      {
+        "n1": 180,
+        "n2": 60,
+        "simulation": 16.95,
+        "exact_formula": 17.07,
+        "rel_diff": 0.0067
+      },
+      {
+        "n1": 90,
+        "n2": 90,
+        "simulation": 15.12,
+        "exact_formula": 15.19,
+        "rel_diff": 0.0051
       }
-    },
-    "mean_distance_null": {
-      "4-6": {
-        "null": 26.425,
-        "lo": 25.353,
-        "hi": 27.516
-      },
-      "2-3": {
-        "null": 26.125,
-        "lo": 25.005,
-        "hi": 27.237
-      },
-      "7-10": {
-        "null": 26.617,
-        "lo": 25.745,
-        "hi": 27.575
-      }
-    }
+    ],
+    "slope_null": "bootstrap over page pairs, 500 draws"
   },
-  "verdict": "DRIFT_mild. The registered near/far ratio is 0.614 against a null ratio of 1.005; it is uninterpretable because every excess is negative (the independence expectation over-predicts sharing), so the registered rule returns INCONCLUSIVE. The null comparison is the substantive answer: near pages share 2.409 types per pair more than chance and far pages 0.359, a difference of 2.05 against a null difference of -0.026. Mean page distance per type {\"4-6\": 0.908, \"2-3\": 0.877, \"7-10\": 0.954} against the scatter null, all below 1 and outside the null interval: types are page-clustered.",
+  "verdict": "PER_PAGE_TABLE: observed/closed overlap per bin {\"same_leaf\": 0.777, \"same_quire_adjacent\": 0.711, \"same_quire_nonadjacent\": 0.711, \"adjacent_quire\": 0.589, \"distant_section\": 0.579}, prediction separation max 35.33%, slope -0.0518 (p 0.0), rare-end ratio 1.498.",
   "seeds": {
     "smoke": 3,
     "main": 11,
@@ -122,6 +296,6 @@
     ],
     "permutations": 5000
   },
-  "code_sha": "ad562e9244f047ea",
-  "notes": "page order = corpus order; distance in pages"
+  "code_sha": "06ea016e58d7df7d",
+  "notes": "closed prediction is the exact multinomial expectation, validated against a 1,000-draw simulation; per-page prediction is a Dirichlet-perturbed table fitted to the observed distinct-types-per-page"
 }

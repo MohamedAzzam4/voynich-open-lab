@@ -10,6 +10,7 @@ question, one owner. A lane claims its id here before it runs the experiment.
 | EXP-41 | content-tests | Do Herbal <-> Quire 20 pairs share real 2- and 3-gram phrases once recipe length and unigram profile are matched? | done | content-tests/results/EXP-41.json |
 | EXP-42 | coordinator | Cross-lab replication both ways: does every headline claim on `origin/Instinct` and `origin/gemini-neon` survive independent code? | in progress | RECONCILE.md, tests/ |
  HEAD
+ HEAD
 | EXP-43 | content-tests | Predictive bifolio test: train the pairing rule on 8 quires, predict the 9th. In-sample fit or mechanism? | done | content-tests/results/EXP-43.json |
 | EXP-44 | generator-nulls | Does a generator built only from the agreed constraint set stay below 15-feature AUC 0.65 on both pre-registered protocols? | done, FALSIFIED (0.779 protocol A, 0.760 protocol B) | generator-nulls/results/EXP-44.json |
 | EXP-45 | structure-codebook | Is the sandhi wall a self-compatibility loop that also generates the 0.9% adjacent-repeat rate, and does a loop model reproduce the cross-line collapse? | done | structure-codebook/results/EXP-45.json |
@@ -24,8 +25,8 @@ question, one owner. A lane claims its id here before it runs the experiment.
 | EXP-54 | generator-nulls | PRE-REGISTERED round 3: letter mix at 0.22, boundary lift 1.10, rare inventory 0.20, per-page H2 fit, ending-class sandhi. | done, FALSIFIED (0.763 A, 0.753 B; types and BMI gates met, line fill failed) | generator-nulls/results/EXP-54.json |
 | EXP-55 | generator-nulls | PRE-REGISTERED round 4: boundary-table sampler, separate closing-word draw, longer close window. | done, FALSIFIED (0.768 A, 0.741 B; type count and mean length pass, boundary MI 0.148 and line fill -0.072 fail) | generator-nulls/results/EXP-55.json |
 | EXP-56 | generator-nulls | The family boundary: across four scored rounds and nine tuning rounds, can any setting move line fill toward -0.197 without pushing mean word length out of band? | done, boundary recorded (best scored A15 0.763, best tuning 0.714) | generator-nulls/REPORT.md section 13 |
-| EXP-57 | structure-codebook | E1, the line-unit test: is the sandhi wall the same in short and long lines, or does it scale with the written line? | claimed, brief at briefs/E1-line-unit.md | structure-codebook/results/EXP-57.json |
-| EXP-58 | structure-codebook | E2, the codebook-consistency test: do distant pages share types at the closed-codebook rate, or drift like a per-page table? | claimed, brief at briefs/E2-codebook-consistency.md | structure-codebook/results/EXP-58.json |
+| EXP-57 | structure-codebook | E1, the line-unit test to the formal brief: does the sandhi gap scale with the written line? | done, WORD_PAIR_stable (short/long ratio 1.10 against a 0.6 threshold, p = 0.69); supersedes the lane's interim version of 30 Dec 08:49 | structure-codebook/results/EXP-57.json |
+| EXP-58 | structure-codebook | E2, the codebook-consistency test to the formal brief: do distant pages share types at the closed-codebook rate? | done, PER_PAGE_TABLE: below 0.90 of the closed prediction in every bin, slope -0.052 per bin; supersedes the interim version of 30 Dec 08:49 | structure-codebook/results/EXP-58.json |
 | EXP-59 | generator-nulls | E3, the content-residue test: does the real text carry topic structure that a generator matched on boundary MI, sandhi, line fill and H2 cannot? | claimed, brief at briefs/E3-content-residue.md | generator-nulls/results/EXP-59.json |
 | EXP-60 | any | Reserved. Claim it here before use. | open | - |
 

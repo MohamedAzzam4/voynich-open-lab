@@ -1,246 +1,283 @@
 {
   "exp_id": "EXP-57",
   "lane": "structure",
-  "claim": "Is the sandhi wall the same in short lines and long lines, or does it scale with the written line?",
-  "pre_registered": "structure-codebook/PREREGISTRATION.md",
-  "scope": "ZL3b, ParseSpec default, prose loci; Currier B page set as the reference, with all-prose and herbal-only ($I=H) variants; lines binned by words per line, within-line pairs only",
+  "claim": "Is the line-internal sandhi reset a property of the written line or of the word pair?",
+  "pre_registered": "structure/PREREGISTRATION.md",
+  "scope": "ZL3b default parse, prose P loci, Currier B (87 pages) as the reference, all-prose and IT2a Currier B for replication, R/C loci as corroboration; line classes short <=4, medium 5-9, long >=10 words; ending-class conditional with the bare o- control",
   "metrics": {
     "currier_B": {
-      "2-4": {
+      "short": {
         "qo_n": 36,
         "o_n": 94,
         "qo_pct": 75.0,
-        "o_pct": 32.98,
-        "gap_pts": 42.02,
-        "gap_se_pts": 8.69,
-        "lines": 155,
-        "pairs": 374,
-        "class_gap": {
-          "n": 116,
-          "p_qo": 0.2241,
-          "baseline": 0.0963,
-          "lift": 2.33
-        }
+        "o_pct": 32.97872340425532,
+        "gap_pts": 42.02127659574468,
+        "ending_class": {
+          "n": 50,
+          "p_qo": 0.52,
+          "baseline": 0.2769,
+          "lift": 1.88
+        },
+        "pairs_total": 374,
+        "pairs_usable": 130,
+        "gap_halfwidth_95": 17.04
       },
-      "5-7": {
-        "qo_n": 406,
-        "o_n": 498,
-        "qo_pct": 82.02,
-        "o_pct": 40.36,
-        "gap_pts": 41.66,
-        "gap_se_pts": 2.91,
-        "lines": 412,
-        "pairs": 2077,
-        "class_gap": {
-          "n": 846,
-          "p_qo": 0.3617,
-          "baseline": 0.1955,
-          "lift": 1.85
-        }
+      "medium": {
+        "qo_n": 1347,
+        "o_n": 1535,
+        "qo_pct": 82.70230141054195,
+        "o_pct": 39.47882736156352,
+        "gap_pts": 43.223474048978424,
+        "ending_class": {
+          "n": 1499,
+          "p_qo": 0.6691,
+          "baseline": 0.4674,
+          "lift": 1.43
+        },
+        "pairs_total": 6364,
+        "pairs_usable": 2882,
+        "gap_halfwidth_95": 3.17
       },
-      "8-11": {
-        "qo_n": 2528,
-        "o_n": 3021,
-        "qo_pct": 78.44,
-        "o_pct": 38.86,
-        "gap_pts": 39.58,
-        "gap_se_pts": 1.21,
-        "lines": 1427,
-        "pairs": 12451,
-        "class_gap": {
-          "n": 4847,
-          "p_qo": 0.3631,
-          "baseline": 0.203,
-          "lift": 1.79
-        }
-      },
-      "12-99": {
-        "qo_n": 819,
-        "o_n": 1362,
-        "qo_pct": 75.09,
-        "o_pct": 35.39,
-        "gap_pts": 39.7,
-        "gap_se_pts": 1.99,
-        "lines": 521,
-        "pairs": 6076,
-        "class_gap": {
-          "n": 2001,
-          "p_qo": 0.2779,
-          "baseline": 0.1348,
-          "lift": 2.06
-        }
-      },
-      "line_lengths": {
-        "10": 446,
-        "11": 415,
-        "9": 325,
-        "12": 292,
-        "8": 241,
-        "13": 146,
-        "6": 145,
-        "7": 142
+      "long": {
+        "qo_n": 2406,
+        "o_n": 3346,
+        "qo_pct": 75.5195344970906,
+        "o_pct": 37.38792588164973,
+        "gap_pts": 38.13160861544087,
+        "ending_class": {
+          "n": 2620,
+          "p_qo": 0.6179,
+          "baseline": 0.4183,
+          "lift": 1.48
+        },
+        "pairs_total": 14240,
+        "pairs_usable": 5752,
+        "gap_halfwidth_95": 2.37
       }
     },
     "all_prose": {
-      "2-4": {
+      "short": {
         "qo_n": 82,
         "o_n": 179,
-        "qo_pct": 58.54,
-        "o_pct": 28.49,
-        "gap_pts": 30.04,
-        "gap_se_pts": 6.4,
-        "lines": 431,
-        "pairs": 1043,
-        "class_gap": {
-          "n": 190,
-          "p_qo": 0.1684,
-          "baseline": 0.0786,
-          "lift": 2.14
-        }
+        "qo_pct": 58.536585365853654,
+        "o_pct": 28.49162011173184,
+        "gap_pts": 30.044965254121813,
+        "ending_class": {
+          "n": 66,
+          "p_qo": 0.4848,
+          "baseline": 0.3142,
+          "lift": 1.54
+        },
+        "pairs_total": 1043,
+        "pairs_usable": 261,
+        "gap_halfwidth_95": 12.55
       },
-      "5-7": {
-        "qo_n": 653,
-        "o_n": 919,
-        "qo_pct": 69.98,
-        "o_pct": 32.86,
-        "gap_pts": 37.12,
-        "gap_se_pts": 2.37,
-        "lines": 970,
-        "pairs": 4878,
-        "class_gap": {
-          "n": 1233,
-          "p_qo": 0.3025,
-          "baseline": 0.1339,
-          "lift": 2.26
-        }
+      "medium": {
+        "qo_n": 1911,
+        "o_n": 2461,
+        "qo_pct": 73.57404500261643,
+        "o_pct": 35.59528646891508,
+        "gap_pts": 37.97875853370135,
+        "ending_class": {
+          "n": 1782,
+          "p_qo": 0.6521,
+          "baseline": 0.4371,
+          "lift": 1.49
+        },
+        "pairs_total": 12414,
+        "pairs_usable": 4372,
+        "gap_halfwidth_95": 2.74
       },
-      "8-11": {
-        "qo_n": 3019,
-        "o_n": 3877,
-        "qo_pct": 74.1,
-        "o_pct": 37.27,
-        "gap_pts": 36.83,
-        "gap_se_pts": 1.11,
-        "lines": 2070,
-        "pairs": 17648,
-        "class_gap": {
-          "n": 5690,
-          "p_qo": 0.335,
-          "baseline": 0.1711,
-          "lift": 1.96
-        }
-      },
-      "12-99": {
-        "qo_n": 920,
-        "o_n": 1621,
-        "qo_pct": 71.41,
-        "o_pct": 33.07,
-        "gap_pts": 38.35,
-        "gap_se_pts": 1.89,
-        "lines": 601,
-        "pairs": 7221,
-        "class_gap": {
-          "n": 2198,
-          "p_qo": 0.268,
-          "baseline": 0.1274,
-          "lift": 2.1
-        }
-      },
-      "line_lengths": {
-        "10": 608,
-        "9": 550,
-        "11": 464,
-        "8": 448,
-        "7": 333,
-        "6": 332,
-        "12": 324,
-        "5": 305
+      "long": {
+        "qo_n": 2681,
+        "o_n": 3956,
+        "qo_pct": 72.54755688176053,
+        "o_pct": 35.56622851365015,
+        "gap_pts": 36.98132836811038,
+        "ending_class": {
+          "n": 2797,
+          "p_qo": 0.6099,
+          "baseline": 0.4039,
+          "lift": 1.51
+        },
+        "pairs_total": 17333,
+        "pairs_usable": 6637,
+        "gap_halfwidth_95": 2.25
       }
     },
-    "herbal_only": {
-      "2-4": {
-        "qo_n": 50,
+    "IT2a_currier_B": {
+      "short": {
+        "qo_n": 40,
         "o_n": 99,
-        "qo_pct": 48.0,
-        "o_pct": 26.26,
-        "gap_pts": 21.74,
-        "gap_se_pts": 8.34,
-        "lines": 292,
-        "pairs": 711,
-        "class_gap": {
-          "n": 90,
-          "p_qo": 0.1,
-          "baseline": 0.0703,
-          "lift": 1.42
-        }
+        "qo_pct": 72.5,
+        "o_pct": 33.33333333333333,
+        "gap_pts": 39.166666666666664,
+        "ending_class": {
+          "n": 54,
+          "p_qo": 0.5185,
+          "baseline": 0.2878,
+          "lift": 1.8
+        },
+        "pairs_total": 388,
+        "pairs_usable": 139,
+        "gap_halfwidth_95": 16.66
       },
-      "5-7": {
-        "qo_n": 237,
-        "o_n": 403,
-        "qo_pct": 50.21,
-        "o_pct": 23.82,
-        "gap_pts": 26.39,
-        "gap_se_pts": 3.88,
-        "lines": 558,
-        "pairs": 2768,
-        "class_gap": {
-          "n": 409,
-          "p_qo": 0.1589,
-          "baseline": 0.0856,
-          "lift": 1.86
-        }
+      "medium": {
+        "qo_n": 1404,
+        "o_n": 1580,
+        "qo_pct": 81.83760683760684,
+        "o_pct": 39.49367088607595,
+        "gap_pts": 42.34393595153089,
+        "ending_class": {
+          "n": 1542,
+          "p_qo": 0.6744,
+          "baseline": 0.4705,
+          "lift": 1.43
+        },
+        "pairs_total": 6513,
+        "pairs_usable": 2984,
+        "gap_halfwidth_95": 3.14
       },
-      "8-11": {
-        "qo_n": 497,
-        "o_n": 1019,
-        "qo_pct": 59.36,
-        "o_pct": 34.94,
-        "gap_pts": 24.42,
-        "gap_se_pts": 2.66,
-        "lines": 671,
-        "pairs": 5498,
-        "class_gap": {
-          "n": 1172,
-          "p_qo": 0.1647,
-          "baseline": 0.0904,
-          "lift": 1.82
-        }
-      },
-      "12-99": {
-        "qo_n": 61,
-        "o_n": 211,
-        "qo_pct": 62.3,
-        "o_pct": 36.97,
-        "gap_pts": 25.33,
-        "gap_se_pts": 7.04,
-        "lines": 83,
-        "pairs": 959,
-        "class_gap": {
-          "n": 288,
-          "p_qo": 0.0972,
-          "baseline": 0.0636,
-          "lift": 1.53
-        }
-      },
-      "line_lengths": {
-        "9": 214,
-        "8": 207,
-        "5": 201,
-        "7": 179,
-        "6": 178,
-        "10": 163,
-        "4": 163,
-        "3": 93
+      "long": {
+        "qo_n": 2336,
+        "o_n": 3276,
+        "qo_pct": 75.7277397260274,
+        "o_pct": 37.51526251526251,
+        "gap_pts": 38.21247721076488,
+        "ending_class": {
+          "n": 2562,
+          "p_qo": 0.6167,
+          "baseline": 0.4163,
+          "lift": 1.48
+        },
+        "pairs_total": 13708,
+        "pairs_usable": 5612,
+        "gap_halfwidth_95": 2.4
       }
     },
-    "verdict": "CIPHER_per_boundary",
-    "short_vs_long": {
-      "2-4": 42.02,
-      "12+": 39.7
+    "cross_line_targets_by_class": {
+      "short": {
+        "qo_n": 14,
+        "o_n": 18,
+        "qo_pct": 57.14285714285714,
+        "o_pct": 38.88888888888889,
+        "gap_pts": 18.25396825396825,
+        "ending_class": {
+          "n": 9,
+          "p_qo": 0.5556,
+          "baseline": 0.4375,
+          "lift": 1.27
+        },
+        "pairs_total": 152,
+        "pairs_usable": 32,
+        "gap_halfwidth_95": 34.34
+      },
+      "medium": {
+        "qo_n": 141,
+        "o_n": 111,
+        "qo_pct": 47.5177304964539,
+        "o_pct": 42.34234234234234,
+        "gap_pts": 5.17538815411156,
+        "ending_class": {
+          "n": 68,
+          "p_qo": 0.6176,
+          "baseline": 0.5595,
+          "lift": 1.1
+        },
+        "pairs_total": 924,
+        "pairs_usable": 252,
+        "gap_halfwidth_95": 12.35
+      },
+      "long": {
+        "qo_n": 146,
+        "o_n": 135,
+        "qo_pct": 41.78082191780822,
+        "o_pct": 35.55555555555556,
+        "gap_pts": 6.225266362252663,
+        "ending_class": {
+          "n": 60,
+          "p_qo": 0.55,
+          "baseline": 0.5196,
+          "lift": 1.06
+        },
+        "pairs_total": 1317,
+        "pairs_usable": 281,
+        "gap_halfwidth_95": 11.37
+      }
+    },
+    "radial_circular": {
+      "qo_n": 58,
+      "o_n": 935,
+      "qo_pct": 50.0,
+      "o_pct": 36.898395721925134,
+      "gap_pts": 13.101604278074868,
+      "ending_class": {
+        "n": 260,
+        "p_qo": 0.0885,
+        "baseline": 0.0584,
+        "lift": 1.51
+      },
+      "pairs_total": 2504,
+      "pairs_usable": 993,
+      "gap_halfwidth_95": 13.23
+    },
+    "null_currier_B": {
+      "observed_difference": 3.89,
+      "null_mean": -0.293,
+      "null_sd": 9.856,
+      "null_2.5": -19.494,
+      "null_97.5": 19.28,
+      "p_two_sided": 0.6942,
+      "draws": 5000,
+      "seed": 11
+    },
+    "null_IT2a": {
+      "observed_difference": 0.954,
+      "null_mean": 0.083,
+      "null_sd": 9.366,
+      "null_2.5": -18.238,
+      "null_97.5": 18.687,
+      "p_two_sided": 0.913,
+      "draws": 5000,
+      "seed": 11
+    },
+    "power": {
+      "min_usable_pairs": 130,
+      "short_halfwidth_95": 17.04,
+      "short_can_exclude_10pts": true
+    },
+    "verdict": "WORD_PAIR_stable",
+    "ratio_short_over_long": 1.102,
+    "IT2a_replication": {
+      "short": 39.166666666666664,
+      "long": 38.21247721076488,
+      "ratio": 1.025,
+      "null_p": 0.913
     }
   },
-  "nulls": {},
-  "verdict": "CIPHER_per_boundary: gap in the 2-4 word bin is 42.02 points and in the 12+ bin 39.7 points on the Currier B page set. Pre-registered reading: below 10 in short lines and above 30 in long lines means the rule scales with the written line; gaps within 10 points of each other mean the rule is a per-boundary property.",
+  "nulls": {
+    "stratified_onset_permutation_currier_B": {
+      "observed_difference": 3.89,
+      "null_mean": -0.293,
+      "null_sd": 9.856,
+      "null_2.5": -19.494,
+      "null_97.5": 19.28,
+      "p_two_sided": 0.6942,
+      "draws": 5000,
+      "seed": 11
+    },
+    "stratified_onset_permutation_IT2a": {
+      "observed_difference": 0.954,
+      "null_mean": 0.083,
+      "null_sd": 9.366,
+      "null_2.5": -18.238,
+      "null_97.5": 18.687,
+      "p_two_sided": 0.913,
+      "draws": 5000,
+      "seed": 11
+    }
+  },
+  "verdict": "WORD_PAIR_stable: short-line gap 42.02127659574468 points, long-line gap 38.13160861544087, ratio 1.102, short-minus-long difference 3.89 against a stratified null (-0.293 +/- 9.856), p = 0.6942. Power: {\"min_usable_pairs\": 130, \"short_halfwidth_95\": 17.04, \"short_can_exclude_10pts\": true}. IT2a replication {\"short\": 39.166666666666664, \"long\": 38.21247721076488, \"ratio\": 1.025, \"null_p\": 0.913}.",
   "seeds": {
     "smoke": 3,
     "main": 11,
@@ -253,6 +290,6 @@
     ],
     "permutations": 5000
   },
-  "code_sha": "ad562e9244f047ea",
-  "notes": "lines of one word contribute no pairs and are excluded; bins are words per line"
+  "code_sha": "06ea016e58d7df7d",
+  "notes": "thresholds and the reading of the p<0.01 clause fixed in PREREGISTRATION-3.md"
 }
