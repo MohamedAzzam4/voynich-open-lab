@@ -1,0 +1,266 @@
+{
+  "exp_id": "EXP-55",
+  "lane": "gen",
+  "claim": "Round 4 (pre-registered): boundary-table sampler replaces the sandhi multipliers; line fill becomes a separate closing-word draw from a width-matched pool. Target A15 and B15 < 0.65 with BMI >= 0.24, linefill <= -0.18, types within 3% of 4,911.",
+  "pre_registered": "labs/instinct-two/gen/PRE_REGISTRATION-R4.md (committed at e0c3f93 before any build)",
+  "scope": {
+    "corpus": "data/ZL3b-n.txt",
+    "parse": "lib.ivtff default",
+    "pages": "Currier B prose >= 40 words",
+    "n_pages": 87
+  },
+  "metrics": {
+    "A15_mean": 0.7682970009248249,
+    "A15_sd": 0.0322253249652639,
+    "A6_mean": 0.7483260668516316,
+    "B15_mean": 0.7408904743030783,
+    "B15_sd": 0.05430978951276959,
+    "B18_mean": 0.7830360681728101,
+    "types_mean": 4853.4,
+    "BMI_mean": 0.14814,
+    "linefill_mean": -0.072,
+    "len_mean_mean": 5.093400000000001,
+    "per_seed": [
+      {
+        "seed": 36,
+        "A": {
+          "auc15_mean": 0.8098559915444576,
+          "auc15_sd": 0.04354765442942093,
+          "auc6_mean": 0.7845422116527943,
+          "auc6_sd": 0.0363329369759426,
+          "seeds": [
+            3,
+            5,
+            11,
+            13,
+            17
+          ]
+        },
+        "B": {
+          "auc15": 0.8188664288545382,
+          "auc18": 0.843836702338486
+        },
+        "metrics": {
+          "tokens": 23147,
+          "types": 4881,
+          "daiin": 252,
+          "H2_char_boundary": 2.0541,
+          "BMI_within": 0.1528,
+          "linefill_corr": -0.0761,
+          "len_mean": 5.11,
+          "len_sd": 1.733,
+          "hapax_share": 0.7482,
+          "top10_share": 0.1247,
+          "q_init_pct": 16.02,
+          "per_page_letter_tvd": 0.0905
+        }
+      },
+      {
+        "seed": 37,
+        "A": {
+          "auc15_mean": 0.7922843176113092,
+          "auc15_sd": 0.049722092199768995,
+          "auc6_mean": 0.7644867221561633,
+          "auc6_sd": 0.029264565840097494,
+          "seeds": [
+            3,
+            5,
+            11,
+            13,
+            17
+          ]
+        },
+        "B": {
+          "auc15": 0.750561500858766,
+          "auc18": 0.8063152331880037
+        },
+        "metrics": {
+          "tokens": 22746,
+          "types": 4852,
+          "daiin": 255,
+          "H2_char_boundary": 2.0395,
+          "BMI_within": 0.1488,
+          "linefill_corr": -0.0452,
+          "len_mean": 5.089,
+          "len_sd": 1.714,
+          "hapax_share": 0.7541,
+          "top10_share": 0.1304,
+          "q_init_pct": 16.53,
+          "per_page_letter_tvd": 0.0829
+        }
+      },
+      {
+        "seed": 38,
+        "A": {
+          "auc15_mean": 0.7298982692561765,
+          "auc15_sd": 0.06414519544467862,
+          "auc6_mean": 0.7219447747390673,
+          "auc6_sd": 0.04720617154673742,
+          "seeds": [
+            3,
+            5,
+            11,
+            13,
+            17
+          ]
+        },
+        "B": {
+          "auc15": 0.667723609459638,
+          "auc18": 0.7294226449993394
+        },
+        "metrics": {
+          "tokens": 23508,
+          "types": 4850,
+          "daiin": 291,
+          "H2_char_boundary": 2.0249,
+          "BMI_within": 0.1449,
+          "linefill_corr": -0.0683,
+          "len_mean": 5.088,
+          "len_sd": 1.715,
+          "hapax_share": 0.7592,
+          "top10_share": 0.1395,
+          "q_init_pct": 16.39,
+          "per_page_letter_tvd": 0.0881
+        }
+      },
+      {
+        "seed": 39,
+        "A": {
+          "auc15_mean": 0.7567710397674726,
+          "auc15_sd": 0.050582505201732825,
+          "auc6_mean": 0.7347602061038446,
+          "auc6_sd": 0.04379687767420513,
+          "seeds": [
+            3,
+            5,
+            11,
+            13,
+            17
+          ]
+        },
+        "B": {
+          "auc15": 0.724534284581847,
+          "auc18": 0.7735500066058925
+        },
+        "metrics": {
+          "tokens": 23458,
+          "types": 4856,
+          "daiin": 317,
+          "H2_char_boundary": 2.0418,
+          "BMI_within": 0.1428,
+          "linefill_corr": -0.11,
+          "len_mean": 5.082,
+          "len_sd": 1.705,
+          "hapax_share": 0.7529,
+          "top10_share": 0.1359,
+          "q_init_pct": 16.32,
+          "per_page_letter_tvd": 0.0765
+        }
+      },
+      {
+        "seed": 40,
+        "A": {
+          "auc15_mean": 0.7526753864447087,
+          "auc15_sd": 0.06747879534272769,
+          "auc6_mean": 0.7358964196062888,
+          "auc6_sd": 0.054171943203366484,
+          "seeds": [
+            3,
+            5,
+            11,
+            13,
+            17
+          ]
+        },
+        "B": {
+          "auc15": 0.7427665477606025,
+          "auc18": 0.7620557537323293
+        },
+        "metrics": {
+          "tokens": 22651,
+          "types": 4828,
+          "daiin": 318,
+          "H2_char_boundary": 2.0218,
+          "BMI_within": 0.1514,
+          "linefill_corr": -0.0604,
+          "len_mean": 5.098,
+          "len_sd": 1.712,
+          "hapax_share": 0.7604,
+          "top10_share": 0.1409,
+          "q_init_pct": 15.83,
+          "per_page_letter_tvd": 0.0919
+        }
+      }
+    ]
+  },
+  "nulls": {
+    "N1_page_oracle": {
+      "A15": 1.0,
+      "B15": 1.0
+    },
+    "N0_split_half": {
+      "A15": 0.5209,
+      "B15": 0.5199
+    },
+    "N2_global_iid": {
+      "A15": 0.952,
+      "B15": 0.8787
+    }
+  },
+  "ablations": {
+    "sampler_off": {
+      "A15": 0.7362663495838289,
+      "types": 4840,
+      "BMI": 0.2364,
+      "linefill": -0.0545,
+      "len_mean": 5.117
+    },
+    "closing_draw_off": {
+      "A15": 0.8399788611441406,
+      "types": 4859,
+      "BMI": 0.1431,
+      "linefill": -0.0921,
+      "len_mean": 5.052
+    },
+    "both_off": {
+      "A15": 0.7144140573391465,
+      "types": 4814,
+      "BMI": 0.2298,
+      "linefill": -0.1171,
+      "len_mean": 5.063
+    }
+  },
+  "verdict": "FALSIFIED",
+  "seeds": {
+    "reported": [
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "tuning": [
+      11
+    ]
+  },
+  "params": {
+    "zipf": 0.92,
+    "lift_exp": 1.1,
+    "fit_exp": 10,
+    "fit_bonus": 2,
+    "last_window": 10,
+    "close_window": 8,
+    "close_tol": 2,
+    "m_final_boost": 1.0,
+    "grad": 0.15,
+    "p_rare": 0.2,
+    "p_pair": 0.0,
+    "fit_page_h2": 1,
+    "letter_sd": 0.22,
+    "boundary_sampler": 1,
+    "close_draw": 1,
+    "table_eps": 0.12
+  },
+  "code_sha": "gen.py at the round-4 commit",
+  "notes": "Falsified on three gates: A15 0.768, B15 0.741, BMI 0.148 (gate 0.24), linefill -0.072 (gate -0.18). types 4,853 and len_mean 5.093 pass. The boundary-table sampler is strictly worse than the lift multiplier it replaced (BMI 0.148 with the sampler against 0.236 with the sampler off and the lift still in place). Line fill did not move while mean length became exact: the pre-registered boundary condition is met and the pair is reported as the boundary of this generator family."
+}

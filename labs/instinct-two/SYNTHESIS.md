@@ -66,19 +66,23 @@ across pages, and stars are not one per paragraph. The `f49v` margin column repr
 the digit from the images: 26 original-ink glyphs, lag-7 match 36.84% against a 7.76% null
 (p = 0.0001), and it does not couple to the line beside it (p = 0.987). (`EXP-47`)
 
-**No generator built from the agreed constraints yet matches the text, and the distance is
-real.** Three rounds so far. Round 1: 15-feature AUC 0.779 (protocol A) and 0.760 (protocol
-B). Round 2: worse on A (0.811) but it fixed the largest single feature, per-page H2 (single
-feature AUC 0.691 to 0.530), at the cost of over-tightening the letter layer. Round 3, the
-best: 0.763 on A and 0.753 on B, with the type count (4,807 against 4,911) and boundary MI
-(0.243 against 0.247) inside their gates and line fill failed (-0.060 against -0.197). Four
-mechanisms are load-bearing (boundary lift, per-page letter mix, H2 fit, rare inventory),
-two are negative as implemented (collocation, line-final `-m`), and the sandhi multipliers
-now look suspect: removing them improves the score by 0.058. The remaining gap is in line
-fill and the word-level features, not in the letter layer. The nulls are the important part:
-an i.i.d. draw from each page's own word frequencies is separable from the real text at AUC
-1.000, and a global i.i.d. draw at 0.952 / 0.879, so the 0.72 to 0.78 band is genuine
-distance from a trivial process, not a classifier floor. (`EXP-44`, `EXP-53`, `EXP-54`)
+**The generator family has a measured boundary, and it is not where the mechanism was
+missing.** Four pre-registered rounds, scored on fresh seeds: 0.779 (round 1), 0.811
+(round 2), 0.763 (round 3), 0.768 (round 4) on protocol A, against a target below 0.65.
+The best score the family reached at all is 0.714, on a tuning build. Round 3 came
+closest to a matched corpus: type count 4,807 against 4,911 and boundary MI 0.243 against
+0.247 inside their gates, line fill failed at -0.060 against -0.197. Round 4 fixed mean
+word length exactly (5.093 against 5.079) and left line fill at -0.072, then lost boundary
+MI to 0.148 when the boundary-table sampler replaced the lift multiplier. Across four
+scored rounds and nine tuning rounds, line fill cannot be moved toward -0.197 without
+pushing mean length out of band. That is a coupling between two constraints, not a missing
+mechanism, and it is the family's boundary. (`EXP-44`, `EXP-53`, `EXP-54`, `EXP-55`,
+`EXP-56`)
+
+**The nulls are what make the AUC band meaningful.** An i.i.d. draw from each page's own
+word frequencies is separable from the real text at AUC 1.000, and a global i.i.d. draw at
+0.952 / 0.879, so 0.72 to 0.78 is genuine distance from a trivial process, not a
+classifier floor. The page-oracle control holds at 1.000 on every round's corpus.
 
 **No single model survives both blocks.** A constrained grammar with junction, line-edge and
 repeat rules reproduces the whole arrangement block and fails the lexicon (types 2x, H2
@@ -99,7 +103,8 @@ top-10 share, and still misses the type count and the repeat rate. (`EXP-49`, `E
   replication.
 - The "topical source sheet" reading of bifolio symmetry. The halves of a sheet share
   orthography, not content.
-- The generator target itself: below 0.65 on both protocols was not reached in two rounds.
+- The generator target itself: below 0.65 on both protocols was not reached in four rounds,
+  and the family's boundary is now measured rather than suspected.
 
 ---
 

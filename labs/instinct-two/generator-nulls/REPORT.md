@@ -264,3 +264,68 @@ line-final `-m` — both removed in rounds 2–3) and one more is now suspect (t
 multipliers, worth 0.058 of AUC when removed). The remaining gap to 0.65 sits in line
 fill and in the word-level features (mean length, length sd, y-final share), not in the
 letter layer any more.
+
+## 13. Round 4 (EXP-55, pre-registered) — the two mechanism changes, and the boundary
+
+`PRE_REGISTRATION-R4.md`, committed at `e0c3f93` before any build. Fresh seeds 36–40.
+
+| | round 3 | round 4 | gate |
+| --- | --- | --- | --- |
+| Protocol A, 15 features | 0.763 | 0.768 (sd 0.032) | < 0.65 ✘ |
+| Protocol A, 6 features | 0.641 | 0.738 | — |
+| Protocol B, 15 features | 0.753 | 0.741 | < 0.65 ✘ |
+| types | 4,807 | 4,853 | ±3 % ✔ |
+| `BMI_within` | 0.243 | **0.148** | ≥ 0.24 ✘ |
+| `linefill_corr` | −0.060 | −0.072 | ≤ −0.18 ✘ |
+| `len_mean` | 5.03 | **5.093** (real 5.079) | — |
+
+Verdict: **FALSIFIED**, on three gates.
+
+The two changes did opposite things:
+
+- **The closing-word draw worked on length and failed on line fill.** Mean word length
+  is now exact (5.093 against 5.079, the first time any round has been inside 0.02) and
+  line fill is −0.072, no better than round 3. The closing draw fixes the mean because
+  the closing word is chosen from a width-matched pool; it does not fix the correlation
+  because the *body* of the line is unchanged, and the correlation is between the body's
+  width and the closing word's length.
+- **The boundary-table sampler is strictly worse than the multiplier it replaced.** BMI
+  fell from 0.243 to 0.148. The ablation says why: with the sampler off, the lift
+  multiplier still in place, BMI returns to 0.236. Sampling the first-two-letters class
+  from the table and then drawing inside the class applies the boundary preference once,
+  at the class level, where the lift multiplier applies it to every candidate word;
+  the two-stage draw loses strength in the second stage. The structure lane's table is
+  right; sampling it is a worse implementation of it than multiplying by it.
+
+Ablations (seed 36):
+
+| | A15 | types | BMI | line fill | len_mean |
+| --- | --- | --- | --- | --- | --- |
+| round 4 (frozen) | 0.768 | 4,853 | 0.148 | −0.072 | 5.093 |
+| sampler off | 0.736 | 4,840 | 0.236 | −0.055 | 5.117 |
+| closing draw off | 0.840 | 4,859 | 0.143 | −0.092 | 5.052 |
+| both off | **0.714** | 4,814 | 0.230 | −0.117 | 5.063 |
+
+N1 page-oracle on the round-4 corpus: A15 1.000, B15 1.000 — unchanged across all four
+rounds.
+
+## 14. The boundary, stated plainly
+
+The pre-registration's boundary condition is met: `linefill_corr` stayed above −0.10
+(−0.072 frozen, best −0.117 across the three settings) while `len_mean` stayed within
+0.10 of 5.079 (5.052–5.117) in every setting of this round. Across nine tuning rounds
+and four scored rounds, no setting moved line fill toward −0.197 without either pushing
+mean length out of that band or leaving line fill where it was.
+
+**So this is the boundary of this generator family.** Line fill and mean word length are
+coupled through one weight vector: any term strong enough to make the closing word short
+also shortens the body, and any term that keeps the body at the real length leaves the
+closing word at the real length too. A family that decouples them needs the line's word
+lengths to be drawn as a sequence with a position profile before the words are chosen —
+a different model, not a parameter.
+
+The best AUC this family reached is **0.714 on Protocol A** (round-4 setting with both
+new mechanisms off, i.e. round 3 plus the closing draw removed and the lift retained),
+with BMI 0.230 and types 4,814. That is the number to quote for the family, and it does
+not pass 0.65. The two mechanisms that would have to change are named above; neither is
+a tuning knob.
