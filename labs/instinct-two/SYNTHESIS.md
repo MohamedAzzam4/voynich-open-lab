@@ -28,13 +28,14 @@ break, it inverts: P(next starts `qo-` | this word ends `-y`) is 31.1% inside a 
 13.7% across a continuing line break, below the 18.1% corpus baseline. A rule of a spoken
 language has no reason to stop at a line end. A table read line by line does. (`EXP-45`)
 
-**The rule is applied at every word boundary, not by the line.** The gap is flat across
-line length: 42.0 points in lines of 2 to 4 words, 41.7 in 5 to 7, 39.6 in 8 to 11, 39.7 in
-12 or more, all inside the pre-registered 10-point window. That kills the per-line
-generator reading, which needed a gap below 10 points in short lines. It does not favour a
-cipher over a boundary-rule generator, because a 26x26 boundary table with no line-length
-term reproduces the gap at 38.8 points. What it does establish is that the junction rule is
-a property of every word boundary inside a line. (`EXP-57`)
+**The rule is applied at every word boundary, not by the line.** The formal version of the
+test: short-line gap 42.02 points against a long-line gap of 38.13, ratio 1.102 where the
+pre-registered threshold for the word-pair reading was 0.6, difference 3.89 against a
+stratified null of -0.29 +/- 9.86, p = 0.694, and IT2a replicates at a ratio of 1.025. The
+short-line half-width of 17.04 points is enough to exclude the 10-point gap that the per-line
+generator reading needed. Radial and circular text gives 13.1 points (58 `qo-` targets,
+half-width 13.23) against 38 to 43 in prose, which reads as a register difference rather than
+a contradiction: the junction rule is a property of running prose. (`EXP-57`)
 
 **Adjacent repeats need their own mechanism.** The `-dy` class tops both the sandhi lift
 and the repeat rate, but the rank correlation across ending classes is only 0.35, and a
@@ -53,13 +54,15 @@ recto and verso of one leaf. The signal is strong enough to recover a held-out q
 physical collation from text alone, 34/38 and 31/38 against a chance of 9, with a placebo
 at exactly chance. (`EXP-40`, `EXP-41`, `EXP-43`)
 
-**The type inventory is shared, and locally biased.** 4,911 types against 3,588 expected
-from i.i.d. resampling of the same frequencies (ratio 1.369), with 52.1% of the excess at
-word length 7 or more. Types are page-clustered: near pages share 2.4 types per pair more
-than a permuted order predicts, far pages 0.4, and the clustering is stronger for rare types
-(mean page distance 0.877 of the scatter null) than for common ones (0.954). Three
-independent measurements agree, `EXP-46`, `EXP-51` and `EXP-58`, so the inventory is a
-codebook with local variation, not one fixed key.
+**The type inventory is shared, and the sharing decays with distance.** Against the closed
+codebook prediction, observed overlap is 0.777 at the same leaf, 0.711 within a quire, 0.589
+at an adjacent quire and 0.579 at a distant section: a slope of -0.052 per bin, with the two
+predictions separated by 35%. Against the per-page model, near pages share more than
+independent tables predict (1.07 to 1.15) and distant pages share less (0.80 to 0.83). So
+neither a single fixed key nor an invented per-page table is right. There is a shared
+component that decays with distance, which is what a per-section or per-scribe codebook
+looks like, and that downgrades `EXP-46`'s earlier "mild drift" reading. (`EXP-46`,
+`EXP-51`, `EXP-58`)
 
 **Labels are a register, and isolation is the strong form of the result.** Only 7% of
 jar-label words occur anywhere in the prose, against 55 to 80% for every other label type.
@@ -184,8 +187,8 @@ mechanism over a fixed word table.
 After `EXP-49`, `EXP-57` and `EXP-58`, one shape survives both tests: a syllabary-like code
 with local variation in its word table, applied by a boundary rule that stops at line ends
 and at the label layer. A per-line generator is dead, because the junction gap does not
-scale with line length. A single fixed codebook is dead, because types are page-clustered
-and the clustering decays with distance. What is left is closer to (A) than to (B), but it
+scale with line length. A single fixed codebook is dead, because type sharing decays with distance in the shape a
+per-section or per-scribe codebook predicts. What is left is closer to (A) than to (B), but it
 is a codebook with local drift rather than one key, and the absence of shared content across
 a sheet still has to be explained by whoever holds (A).
 
