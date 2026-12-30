@@ -1,0 +1,92 @@
+{
+ "english_recipes": {
+  "lines": 35231,
+  "tokens": 177427,
+  "mean_line": 5.036104567000653,
+  "file": "data/sources/english_recipes.txt"
+ },
+ "english_recipes2": {
+  "lines": 80925,
+  "tokens": 507509,
+  "mean_line": 6.271350015446401,
+  "file": "data/sources/english_recipes2.txt"
+ },
+ "english_herbal": {
+  "lines": 34140,
+  "tokens": 253365,
+  "mean_line": 7.421353251318102,
+  "file": "data/sources/english_herbal.txt"
+ },
+ "english_law": {
+  "lines": 26214,
+  "tokens": 170490,
+  "mean_line": 6.503776607919432,
+  "file": "data/sources/english_law.txt"
+ },
+ "english_tech": {
+  "lines": 18707,
+  "tokens": 144959,
+  "mean_line": 7.748917517506816,
+  "file": "data/sources/english_tech.txt"
+ },
+ "english_index": {
+  "lines": 114963,
+  "tokens": 782843,
+  "mean_line": 6.809521324252151,
+  "file": "data/sources/english_index.txt"
+ },
+ "english_med": {
+  "lines": 31921,
+  "tokens": 239836,
+  "mean_line": 7.513423764919645,
+  "file": "data/sources/english_med.txt"
+ },
+ "italian_recipes": {
+  "lines": 23247,
+  "tokens": 160663,
+  "mean_line": 6.911128317632382,
+  "file": "data/sources/italian_recipes.txt"
+ },
+ "german_recipes": {
+  "lines": 6716,
+  "tokens": 32386,
+  "mean_line": 4.822215604526503,
+  "file": "data/sources/german_recipes.txt"
+ },
+ "german_pharm": {
+  "lines": 91496,
+  "tokens": 365039,
+  "mean_line": 3.989671679636268,
+  "file": "data/sources/german_pharm.txt"
+ },
+ "latin_recipes": {
+  "lines": 548,
+  "tokens": 5864,
+  "mean_line": 10.700729927007298,
+  "file": "data/sources/latin_recipes.txt"
+ },
+ "latin_law": {
+  "lines": 3071,
+  "tokens": 42500,
+  "mean_line": 13.839140345164441,
+  "file": "data/sources/latin_law.txt"
+ },
+ "latin_agri": {
+  "lines": 7221,
+  "tokens": 109824,
+  "mean_line": 15.208973826339841,
+  "file": "data/sources/latin_agri.txt"
+ },
+ "latin_arch": {
+  "lines": 4385,
+  "tokens": 59070,
+  "mean_line": 13.470923603192702,
+  "file": "data/sources/latin_arch.txt"
+ },
+ "latin_nat": {
+  "lines": 2699,
+  "tokens": 43620,
+  "mean_line": 16.16154131159689,
+  "file": "data/sources/latin_nat.txt"
+ }
+}

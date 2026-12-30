@@ -1,0 +1,232 @@
+{
+ "english_recipes": {
+  "url": "https://www.gutenberg.org/cache/epub/65061/pg65061.txt",
+  "file": "data/raw/english_recipes.txt",
+  "kind": "gutenberg",
+  "language": "English",
+  "register": "recipe collection",
+  "note": "Farmer, The Boston Cooking-School Cook Book (1896)",
+  "sha256": "bfcb786c1eaa82ecafbb51ced1eabbb57b434824e84c808e66fe33af49b6f03b",
+  "bytes": 1399054
+ },
+ "english_recipes2": {
+  "url": "https://www.gutenberg.org/cache/epub/10136/pg10136.txt",
+  "file": "data/raw/english_recipes2.txt",
+  "kind": "gutenberg",
+  "language": "English",
+  "register": "recipe / household manual",
+  "note": "Beeton, The Book of Household Management (1861)",
+  "sha256": "8a546e25e6cda0294b70fde4c6735f69460f75db9e586958f9eb87a688722e61",
+  "bytes": 3115955
+ },
+ "english_herbal": {
+  "url": "https://www.gutenberg.org/cache/epub/49513/pg49513.txt",
+  "file": "data/raw/english_herbal.txt",
+  "kind": "gutenberg",
+  "language": "English",
+  "register": "herbal",
+  "note": "Culpeper, The Complete Herbal (1653)",
+  "sha256": "1f9eb3eab5885fe69c5b31a3935e0f3c922ba64200bbd832924ce4ea769a9057",
+  "bytes": 1531434
+ },
+ "english_law": {
+  "url": "https://www.gutenberg.org/cache/epub/30802/pg30802.txt",
+  "file": "data/raw/english_law.txt",
+  "kind": "gutenberg",
+  "language": "English",
+  "register": "legal treatise",
+  "note": "Blackstone, Commentaries on the Laws of England, Book I (1765)",
+  "sha256": "d2fb923193e150a54858a304573a1cc93c3e8dcf33c9e4110d04024377595d67",
+  "bytes": 1036264
+ },
+ "english_tech": {
+  "url": "https://www.gutenberg.org/cache/epub/10998/pg10998.txt",
+  "file": "data/raw/english_tech.txt",
+  "kind": "gutenberg",
+  "language": "English",
+  "register": "technical manual",
+  "note": "Bourne, A Catechism of the Steam Engine (1850)",
+  "sha256": "c0b3b32244c0deb02155f1220c2801c95c3925401bbed396761de669615fc124",
+  "bytes": 861420
+ },
+ "english_index": {
+  "url": "https://www.gutenberg.org/cache/epub/12342/pg12342.txt",
+  "file": "data/raw/english_index.txt",
+  "kind": "gutenberg",
+  "language": "English",
+  "register": "dictionary / index",
+  "note": "Nuttall, The Nuttall Encyclopaedia (1900)",
+  "sha256": "7abd9416ea9e9730746444cac4947e6b6fa6ea29e44ebd85ad1efab7db87768f",
+  "bytes": 4930583
+ },
+ "english_med": {
+  "url": "https://www.gutenberg.org/cache/epub/74359/pg74359.txt",
+  "file": "data/raw/english_med.txt",
+  "kind": "gutenberg",
+  "language": "English",
+  "register": "medical manual",
+  "note": "Buchan, Domestic Medicine (1769)",
+  "sha256": "4f0a1c72a2f3120603b0c94787b5297ab43b8284dc9e0d0711091f3adca519fa",
+  "bytes": 1486693
+ },
+ "italian_recipes": {
+  "url": "https://www.gutenberg.org/cache/epub/59047/pg59047.txt",
+  "file": "data/raw/italian_recipes.txt",
+  "kind": "gutenberg",
+  "language": "Italian",
+  "register": "recipe collection",
+  "note": "Artusi, La scienza in cucina e l'arte di mangiar bene (1891)",
+  "sha256": "7853f55029dfd2e2786337ebd2b0eb54b64fc84ea59693dcceb7d4fa9dbfd4e2",
+  "bytes": 1051036
+ },
+ "german_recipes": {
+  "url": "https://www.gutenberg.org/cache/epub/13921/pg13921.txt",
+  "file": "data/raw/german_recipes.txt",
+  "kind": "gutenberg",
+  "language": "German",
+  "register": "recipe collection",
+  "note": "Heyl, Volks-Kochbuch (1905)",
+  "sha256": "2eb5fc75b8b6c1d65be7cc6836f37ea24bcf1aeab96f6ce087ea7643bd7eeb11",
+  "bytes": 259207
+ },
+ "german_pharm": {
+  "url": "https://www.gutenberg.org/cache/epub/71452/pg71452.txt",
+  "file": "data/raw/german_pharm.txt",
+  "kind": "gutenberg",
+  "language": "German",
+  "register": "pharmacognosy manual",
+  "note": "Tschirch, Handbuch der Pharmakognosie, Bd. 2 (1912)",
+  "sha256": "7c9286d6d9e0dc9867a1e18b6c9b8a08f4a2e0de61572a64705a6bf9592bc664",
+  "bytes": 3034286
+ },
+ "latin_recipes": {
+  "url": [
+   "https://www.thelatinlibrary.com/apicius/apicius1.shtml",
+   "https://www.thelatinlibrary.com/apicius/apicius2.shtml",
+   "https://www.thelatinlibrary.com/apicius/apicius3.shtml",
+   "https://www.thelatinlibrary.com/apicius/apicius4.shtml",
+   "https://www.thelatinlibrary.com/apicius/apicius5.shtml"
+  ],
+  "file": "data/raw/latin_recipes",
+  "kind": "thelatinlibrary",
+  "language": "Latin",
+  "register": "recipe collection",
+  "note": "Apicius, De Re Coquinaria (books 1-5 as digitised)",
+  "sha256": [
+   "d22ef5f8573c68f53d1702a60a6ad9f1f6098b29f316fc855fbd8ba9d43bb567",
+   "23a308a162736b93709995f4fb453ba87ed3319a4fd686245a75a64a7c4bafff",
+   "aa4768f7d0e8561703be2e5fa7250e82402e7430cf59fb2f4e30e73425db1db6",
+   "38db70d89f256dfaea1c7214fc7a2881a364ce5501007efd079bc7d2e7ad6974",
+   "4ce5a7c936376aff5201edeef122103f1624f86e463f1a33bdee9ff47c3646d8"
+  ],
+  "bytes": 62462
+ },
+ "latin_law": {
+  "url": [
+   "https://www.thelatinlibrary.com/gaius1.html",
+   "https://www.thelatinlibrary.com/gaius2.html",
+   "https://www.thelatinlibrary.com/gaius3.html",
+   "https://www.thelatinlibrary.com/gaius4.html"
+  ],
+  "file": "data/raw/latin_law",
+  "kind": "thelatinlibrary",
+  "language": "Latin",
+  "register": "legal textbook",
+  "note": "Gaius, Institutiones",
+  "sha256": [
+   "acc98e6a7fd6cc1d88290eb11d9489650fc6288950d058ee30a810598a678069",
+   "e287f8b492f353602705bd527753a93a8d608691b43e43dd3e73d52b9130fdeb",
+   "63e6e3bed42929f0ab9a630a979ea6f4cf0c52b701fd67533e8ee61951897f93",
+   "8dc7b57d206a372f67e413602f3706f6f877e95878a341261f64c9ee591055ed"
+  ],
+  "bytes": 350408
+ },
+ "latin_agri": {
+  "url": [
+   "https://www.thelatinlibrary.com/columella/columella.rr1.shtml",
+   "https://www.thelatinlibrary.com/columella/columella.rr2.shtml",
+   "https://www.thelatinlibrary.com/columella/columella.rr3.shtml",
+   "https://www.thelatinlibrary.com/columella/columella.rr4.shtml",
+   "https://www.thelatinlibrary.com/columella/columella.rr5.shtml",
+   "https://www.thelatinlibrary.com/columella/columella.rr6.shtml",
+   "https://www.thelatinlibrary.com/columella/columella.rr7.shtml",
+   "https://www.thelatinlibrary.com/columella/columella.rr8.shtml",
+   "https://www.thelatinlibrary.com/columella/columella.rr9.shtml",
+   "https://www.thelatinlibrary.com/columella/columella.rr10.shtml",
+   "https://www.thelatinlibrary.com/columella/columella.rr11.shtml",
+   "https://www.thelatinlibrary.com/columella/columella.rr12.shtml"
+  ],
+  "file": "data/raw/latin_agri",
+  "kind": "thelatinlibrary",
+  "language": "Latin",
+  "register": "agricultural manual",
+  "note": "Columella, De Re Rustica",
+  "sha256": [
+   "660cf5f51c684d60e19230d14ac7676beeb562db32765233be3ad28cb2904b39",
+   "b970ccfa0cefaf4c72d7edd37f787e81b560343e8606616ced18d68092f573c6",
+   "72745148b5945cc85a3d671beb583cdc43a2c9b48aa414c496478500eadacae2",
+   "a238c368e041eec24b1b0be4507d32162720258cb3c1f0cd505e13bedfe2ddda",
+   "ea2e8796e387584e2a15dd424a068e0122543df3be5c03fe71e46bb8c59d5eb2",
+   "1d2d05c4105db853b6c31441a4bb226670a8325ce9b5df03bfbe9260b2e98c49",
+   "3519d89b95e30e46342003baffe90ac295c6ea19b0493762504b0778996e88b5",
+   "21e20e8c1619859f7c6b914a7fa48d6d409c74f32be9e8e26e32b2b4479abd13",
+   "06e2358dab3af2b740f378970be7c99a3f5b3ff1abcc07430eb37d04fda5be74",
+   "bf0484c26289772b94fabd3522c8582a064801e5a040846d6840603f65d673d8",
+   "6df5bdd11e459bb9efa5a8822ba642bbc63bbf31f11156bb5dc1086263e2bc7c",
+   "d378e32a2bc049a47ae5a967fb4348e5189b8a283a4ecc5171f0d34350e21eb6"
+  ],
+  "bytes": 809110
+ },
+ "latin_arch": {
+  "url": [
+   "https://www.thelatinlibrary.com/vitruvius/vitruvius1.html",
+   "https://www.thelatinlibrary.com/vitruvius/vitruvius2.html",
+   "https://www.thelatinlibrary.com/vitruvius/vitruvius3.html",
+   "https://www.thelatinlibrary.com/vitruvius/vitruvius4.html",
+   "https://www.thelatinlibrary.com/vitruvius/vitruvius5.html",
+   "https://www.thelatinlibrary.com/vitruvius/vitruvius6.html",
+   "https://www.thelatinlibrary.com/vitruvius/vitruvius7.html",
+   "https://www.thelatinlibrary.com/vitruvius/vitruvius8.html",
+   "https://www.thelatinlibrary.com/vitruvius/vitruvius9.html",
+   "https://www.thelatinlibrary.com/vitruvius/vitruvius10.html"
+  ],
+  "file": "data/raw/latin_arch",
+  "kind": "thelatinlibrary",
+  "language": "Latin",
+  "register": "technical manual",
+  "note": "Vitruvius, De Architectura",
+  "sha256": [
+   "030918b531483f74110750820e54c1ad0e5d157989d3bfbdf3d6b64970028c71",
+   "123f281a3f7ce7b26633b0519d1b3bbb9d44b09eb3bffe646453e3693c189bba",
+   "05c2f270b5ff668dfc99aa328c2aabb13db52944cec4a975616be1ce16e9ff1f",
+   "7053626ba41869422f7c26982fb8cad88e98bb59ba0b8e7d7c274d20b65ae1e2",
+   "8f739131d7e42196184a20858400fe8a2028877455dc168bce10300d94dbc7b9",
+   "f8f34df6e69defbd98c624a62e21ad963052fbabda1d71b4288474b27b2aade8",
+   "93c37bb0b5612475d41a0207f7aca49e1fdc3de71c9f7684e41ff4551f33b031",
+   "c41f0cd5b22a870e246c3c8fc97cf5524d723054de8bc1dd616eb1670b7b8b95",
+   "94dbd6db9e6f8633bd9f94eafd3e11d696daf27125b524e261bfcbc968c11b41",
+   "364d8804d968d9208bc638644c642bd418e8a1d9757a43096d3d4c53add5bfd4"
+  ],
+  "bytes": 495491
+ },
+ "latin_nat": {
+  "url": [
+   "https://www.thelatinlibrary.com/pliny.nh2.html",
+   "https://www.thelatinlibrary.com/pliny.nh3.html",
+   "https://www.thelatinlibrary.com/pliny.nh4.html",
+   "https://www.thelatinlibrary.com/pliny.nh5.html"
+  ],
+  "file": "data/raw/latin_nat",
+  "kind": "thelatinlibrary",
+  "language": "Latin",
+  "register": "natural history",
+  "note": "Pliny the Elder, Naturalis Historia (books 2-5)",
+  "sha256": [
+   "87deee7e8b8f56865af0cf7c0b03bb3ab1e8a86f5af84533eafdaa0878d34522",
+   "ffc0da221ec92cb1ea90d458367c47a631f0f531e3f513ea15b6312d2967d722",
+   "14dad9ae96c235c6a2546c4fc32aecc6863ad1d50cc3375ab27ce954440a73ed",
+   "2a0569bbd178ac64ef5852858d72dba875de978d8348af52b3cc37affecd700e"
+  ],
+  "bytes": 346070
+ }
+}

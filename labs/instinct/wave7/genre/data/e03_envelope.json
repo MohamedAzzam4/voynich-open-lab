@@ -1,0 +1,1826 @@
+{
+ "rep3|natural": {
+  "voynich": 110,
+  "narrative_lo": 242,
+  "narrative_hi": 1239,
+  "nonnarrative_lo": 107,
+  "nonnarrative_hi": 1790,
+  "all_lo": 107,
+  "all_hi": 1790,
+  "inside_narrative": false,
+  "inside_nonnarrative": true,
+  "inside_all": true,
+  "below_nonnarrative": false,
+  "ratio_to_nonnarrative_min": 1.02803738317757,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    1790
+   ],
+   [
+    "english_recipes2",
+    1221
+   ],
+   [
+    "english_herbal",
+    1323
+   ],
+   [
+    "english_law",
+    958
+   ],
+   [
+    "english_tech",
+    1536
+   ],
+   [
+    "english_index",
+    623
+   ],
+   [
+    "english_med",
+    1513
+   ],
+   [
+    "italian_recipes",
+    1242
+   ],
+   [
+    "german_recipes",
+    947
+   ],
+   [
+    "german_pharm",
+    288
+   ],
+   [
+    "latin_recipes",
+    391
+   ],
+   [
+    "latin_law",
+    940
+   ],
+   [
+    "latin_agri",
+    129
+   ],
+   [
+    "latin_arch",
+    269
+   ],
+   [
+    "latin_nat",
+    107
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    242
+   ],
+   [
+    "latin_conf",
+    428
+   ],
+   [
+    "italian",
+    467
+   ],
+   [
+    "german_effi",
+    425
+   ],
+   [
+    "german_prozess",
+    418
+   ],
+   [
+    "spanish",
+    693
+   ],
+   [
+    "english_pp",
+    828
+   ],
+   [
+    "arabic",
+    1239
+   ],
+   [
+    "hebrew",
+    823
+   ]
+  ]
+ },
+ "rep3_token_share|natural": {
+  "voynich": 0.013169446883230905,
+  "narrative_lo": 0.026424920435914746,
+  "narrative_hi": 0.16528329123060267,
+  "nonnarrative_lo": 0.012022665681202267,
+  "nonnarrative_hi": 0.4308807492462634,
+  "all_lo": 0.012022665681202267,
+  "all_hi": 0.4308807492462634,
+  "inside_narrative": false,
+  "inside_nonnarrative": true,
+  "inside_all": true,
+  "below_nonnarrative": false,
+  "ratio_to_nonnarrative_min": 1.0953849364556196,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    0.4308807492462634
+   ],
+   [
+    "english_recipes2",
+    0.21164874551971327
+   ],
+   [
+    "english_herbal",
+    0.21526944396822675
+   ],
+   [
+    "english_law",
+    0.16269959043153084
+   ],
+   [
+    "english_tech",
+    0.2547340688292442
+   ],
+   [
+    "english_index",
+    0.09526634238937003
+   ],
+   [
+    "english_med",
+    0.26000115121165024
+   ],
+   [
+    "italian_recipes",
+    0.2240380157626333
+   ],
+   [
+    "german_recipes",
+    0.19916012666942035
+   ],
+   [
+    "german_pharm",
+    0.04946816261110302
+   ],
+   [
+    "latin_recipes",
+    0.22550251256281406
+   ],
+   [
+    "latin_law",
+    0.11507158266326731
+   ],
+   [
+    "latin_agri",
+    0.014259633887600534
+   ],
+   [
+    "latin_arch",
+    0.03245496501414322
+   ],
+   [
+    "latin_nat",
+    0.012022665681202267
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    0.026424920435914746
+   ],
+   [
+    "latin_conf",
+    0.0783625730994152
+   ],
+   [
+    "italian",
+    0.06694535320489518
+   ],
+   [
+    "german_effi",
+    0.06047871368536452
+   ],
+   [
+    "german_prozess",
+    0.06200745311259087
+   ],
+   [
+    "spanish",
+    0.10459282130451564
+   ],
+   [
+    "english_pp",
+    0.11676909569798069
+   ],
+   [
+    "arabic",
+    0.16528329123060267
+   ],
+   [
+    "hebrew",
+    0.12403802625622454
+   ]
+  ]
+ },
+ "distinct3_per_token|natural": {
+  "voynich": 0.7818346800328393,
+  "narrative_lo": 0.6313788186492676,
+  "narrative_hi": 0.8828587477855075,
+  "nonnarrative_lo": 0.4607008598712354,
+  "nonnarrative_hi": 0.8710193146955884,
+  "all_lo": 0.4607008598712354,
+  "all_hi": 0.8828587477855075,
+  "inside_narrative": true,
+  "inside_nonnarrative": true,
+  "inside_all": true,
+  "below_nonnarrative": false,
+  "ratio_to_nonnarrative_min": 1.697054961545676,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    0.4607008598712354
+   ],
+   [
+    "english_recipes2",
+    0.6229961543447262
+   ],
+   [
+    "english_herbal",
+    0.6505206757982975
+   ],
+   [
+    "english_law",
+    0.6509095622866525
+   ],
+   [
+    "english_tech",
+    0.6530700427775137
+   ],
+   [
+    "english_index",
+    0.6859525558484207
+   ],
+   [
+    "english_med",
+    0.6208788834636824
+   ],
+   [
+    "italian_recipes",
+    0.6322430108456121
+   ],
+   [
+    "german_recipes",
+    0.5435768915006698
+   ],
+   [
+    "german_pharm",
+    0.5762001469126734
+   ],
+   [
+    "latin_recipes",
+    0.6974761255115962
+   ],
+   [
+    "latin_law",
+    0.8205072808192542
+   ],
+   [
+    "latin_agri",
+    0.8688156245949099
+   ],
+   [
+    "latin_arch",
+    0.8540811476472367
+   ],
+   [
+    "latin_nat",
+    0.8710193146955884
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    0.8828587477855075
+   ],
+   [
+    "latin_conf",
+    0.6313788186492676
+   ],
+   [
+    "italian",
+    0.6856500885797001
+   ],
+   [
+    "german_effi",
+    0.6849155252128073
+   ],
+   [
+    "german_prozess",
+    0.6815019660372467
+   ],
+   [
+    "spanish",
+    0.731668323035043
+   ],
+   [
+    "english_pp",
+    0.6878105690705613
+   ],
+   [
+    "arabic",
+    0.753143499114203
+   ],
+   [
+    "hebrew",
+    0.7880568638465195
+   ]
+  ]
+ },
+ "rep3|7": {
+  "voynich": 55,
+  "narrative_lo": 135,
+  "narrative_hi": 773,
+  "nonnarrative_lo": 59,
+  "nonnarrative_hi": 1670,
+  "all_lo": 59,
+  "all_hi": 1670,
+  "inside_narrative": false,
+  "inside_nonnarrative": false,
+  "inside_all": false,
+  "below_nonnarrative": true,
+  "ratio_to_nonnarrative_min": 0.9322033898305084,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    1670
+   ],
+   [
+    "english_recipes2",
+    1098
+   ],
+   [
+    "english_herbal",
+    1106
+   ],
+   [
+    "english_law",
+    832
+   ],
+   [
+    "english_tech",
+    1253
+   ],
+   [
+    "english_index",
+    493
+   ],
+   [
+    "english_med",
+    1253
+   ],
+   [
+    "italian_recipes",
+    1014
+   ],
+   [
+    "german_recipes",
+    1052
+   ],
+   [
+    "german_pharm",
+    304
+   ],
+   [
+    "latin_recipes",
+    275
+   ],
+   [
+    "latin_law",
+    614
+   ],
+   [
+    "latin_agri",
+    85
+   ],
+   [
+    "latin_arch",
+    169
+   ],
+   [
+    "latin_nat",
+    59
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    135
+   ],
+   [
+    "latin_conf",
+    418
+   ],
+   [
+    "italian",
+    368
+   ],
+   [
+    "german_effi",
+    331
+   ],
+   [
+    "german_prozess",
+    375
+   ],
+   [
+    "spanish",
+    552
+   ],
+   [
+    "english_pp",
+    668
+   ],
+   [
+    "arabic",
+    773
+   ],
+   [
+    "hebrew",
+    525
+   ]
+  ]
+ },
+ "rep3_token_share|7": {
+  "voynich": 0.007380520266182698,
+  "narrative_lo": 0.01808832425892317,
+  "narrative_hi": 0.11742286751361161,
+  "nonnarrative_lo": 0.008166969147005444,
+  "nonnarrative_hi": 0.35196612220205686,
+  "all_lo": 0.008166969147005444,
+  "all_hi": 0.35196612220205686,
+  "inside_narrative": false,
+  "inside_nonnarrative": false,
+  "inside_all": false,
+  "below_nonnarrative": true,
+  "ratio_to_nonnarrative_min": 0.9037037037037038,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    0.35196612220205686
+   ],
+   [
+    "english_recipes2",
+    0.18608590441621295
+   ],
+   [
+    "english_herbal",
+    0.18457350272232306
+   ],
+   [
+    "english_law",
+    0.13726557773744708
+   ],
+   [
+    "english_tech",
+    0.217664851784634
+   ],
+   [
+    "english_index",
+    0.07616454930429523
+   ],
+   [
+    "english_med",
+    0.2148820326678766
+   ],
+   [
+    "italian_recipes",
+    0.18257713248638838
+   ],
+   [
+    "german_recipes",
+    0.191167574107683
+   ],
+   [
+    "german_pharm",
+    0.042407743496672715
+   ],
+   [
+    "latin_recipes",
+    0.17693409742120345
+   ],
+   [
+    "latin_law",
+    0.10689655172413794
+   ],
+   [
+    "latin_agri",
+    0.011070780399274047
+   ],
+   [
+    "latin_arch",
+    0.037689050211736234
+   ],
+   [
+    "latin_nat",
+    0.008166969147005444
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    0.01808832425892317
+   ],
+   [
+    "latin_conf",
+    0.06787658802177858
+   ],
+   [
+    "italian",
+    0.050756200846944946
+   ],
+   [
+    "german_effi",
+    0.04627949183303085
+   ],
+   [
+    "german_prozess",
+    0.05426497277676951
+   ],
+   [
+    "spanish",
+    0.08590441621294616
+   ],
+   [
+    "english_pp",
+    0.09509981851179673
+   ],
+   [
+    "arabic",
+    0.11742286751361161
+   ],
+   [
+    "hebrew",
+    0.09630973986690865
+   ]
+  ]
+ },
+ "distinct3_per_token|7": {
+  "voynich": 0.711359806420948,
+  "narrative_lo": 0.6637860260121851,
+  "narrative_hi": 0.7071684742686773,
+  "nonnarrative_lo": 0.5350213887568596,
+  "nonnarrative_hi": 0.710970919932593,
+  "all_lo": 0.5350213887568596,
+  "all_hi": 0.710970919932593,
+  "inside_narrative": false,
+  "inside_nonnarrative": false,
+  "inside_all": false,
+  "below_nonnarrative": false,
+  "ratio_to_nonnarrative_min": 1.3295913422710384,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    0.5350213887568596
+   ],
+   [
+    "english_recipes2",
+    0.6287862420602341
+   ],
+   [
+    "english_herbal",
+    0.6302121591842026
+   ],
+   [
+    "english_law",
+    0.652162640971352
+   ],
+   [
+    "english_tech",
+    0.6129283152573132
+   ],
+   [
+    "english_index",
+    0.6811562891587088
+   ],
+   [
+    "english_med",
+    0.6149159573089055
+   ],
+   [
+    "italian_recipes",
+    0.6276627922049864
+   ],
+   [
+    "german_recipes",
+    0.6231689927839952
+   ],
+   [
+    "german_pharm",
+    0.6971006351812643
+   ],
+   [
+    "latin_recipes",
+    0.6347203274215553
+   ],
+   [
+    "latin_law",
+    0.6644341701594435
+   ],
+   [
+    "latin_agri",
+    0.7100203085166141
+   ],
+   [
+    "latin_arch",
+    0.6946376874216826
+   ],
+   [
+    "latin_nat",
+    0.710970919932593
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    0.7071684742686773
+   ],
+   [
+    "latin_conf",
+    0.6838352849673768
+   ],
+   [
+    "italian",
+    0.6939031240547898
+   ],
+   [
+    "german_effi",
+    0.695501879618027
+   ],
+   [
+    "german_prozess",
+    0.6916994339541114
+   ],
+   [
+    "spanish",
+    0.6767489089573521
+   ],
+   [
+    "english_pp",
+    0.6751933630039321
+   ],
+   [
+    "arabic",
+    0.6637860260121851
+   ],
+   [
+    "hebrew",
+    0.6681501966037247
+   ]
+  ]
+ },
+ "rep3|9": {
+  "voynich": 72,
+  "narrative_lo": 157,
+  "narrative_hi": 887,
+  "nonnarrative_lo": 77,
+  "nonnarrative_hi": 1837,
+  "all_lo": 77,
+  "all_hi": 1837,
+  "inside_narrative": false,
+  "inside_nonnarrative": false,
+  "inside_all": false,
+  "below_nonnarrative": true,
+  "ratio_to_nonnarrative_min": 0.935064935064935,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    1837
+   ],
+   [
+    "english_recipes2",
+    1223
+   ],
+   [
+    "english_herbal",
+    1246
+   ],
+   [
+    "english_law",
+    943
+   ],
+   [
+    "english_tech",
+    1410
+   ],
+   [
+    "english_index",
+    575
+   ],
+   [
+    "english_med",
+    1413
+   ],
+   [
+    "italian_recipes",
+    1172
+   ],
+   [
+    "german_recipes",
+    1174
+   ],
+   [
+    "german_pharm",
+    346
+   ],
+   [
+    "latin_recipes",
+    316
+   ],
+   [
+    "latin_law",
+    665
+   ],
+   [
+    "latin_agri",
+    87
+   ],
+   [
+    "latin_arch",
+    211
+   ],
+   [
+    "latin_nat",
+    77
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    157
+   ],
+   [
+    "latin_conf",
+    472
+   ],
+   [
+    "italian",
+    410
+   ],
+   [
+    "german_effi",
+    377
+   ],
+   [
+    "german_prozess",
+    408
+   ],
+   [
+    "spanish",
+    600
+   ],
+   [
+    "english_pp",
+    767
+   ],
+   [
+    "arabic",
+    887
+   ],
+   [
+    "hebrew",
+    596
+   ]
+  ]
+ },
+ "rep3_token_share|9": {
+  "voynich": 0.008500472248458247,
+  "narrative_lo": 0.019723317962109008,
+  "narrative_hi": 0.1258958831046169,
+  "nonnarrative_lo": 0.009389410522806823,
+  "nonnarrative_hi": 0.36190899494416356,
+  "all_lo": 0.009389410522806823,
+  "all_hi": 0.36190899494416356,
+  "inside_narrative": false,
+  "inside_nonnarrative": false,
+  "inside_all": false,
+  "below_nonnarrative": true,
+  "ratio_to_nonnarrative_min": 0.9053254437869822,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    0.36190899494416356
+   ],
+   [
+    "english_recipes2",
+    0.18978832157342074
+   ],
+   [
+    "english_herbal",
+    0.19112172898494362
+   ],
+   [
+    "english_law",
+    0.14484138007667094
+   ],
+   [
+    "english_tech",
+    0.22929051613978554
+   ],
+   [
+    "english_index",
+    0.08278237679871103
+   ],
+   [
+    "english_med",
+    0.22540141118951054
+   ],
+   [
+    "italian_recipes",
+    0.19339963331296184
+   ],
+   [
+    "german_recipes",
+    0.1978443246847047
+   ],
+   [
+    "german_pharm",
+    0.04511361742319018
+   ],
+   [
+    "latin_recipes",
+    0.19035087719298247
+   ],
+   [
+    "latin_law",
+    0.10778376576476471
+   ],
+   [
+    "latin_agri",
+    0.010611700650036113
+   ],
+   [
+    "latin_arch",
+    0.04250236124229124
+   ],
+   [
+    "latin_nat",
+    0.009389410522806823
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    0.019723317962109008
+   ],
+   [
+    "latin_conf",
+    0.07078171009500528
+   ],
+   [
+    "italian",
+    0.053225179176620924
+   ],
+   [
+    "german_effi",
+    0.04794710817267626
+   ],
+   [
+    "german_prozess",
+    0.055669759431079505
+   ],
+   [
+    "spanish",
+    0.08822712372909607
+   ],
+   [
+    "english_pp",
+    0.10172787377076505
+   ],
+   [
+    "arabic",
+    0.1258958831046169
+   ],
+   [
+    "hebrew",
+    0.0995610867270404
+   ]
+  ]
+ },
+ "distinct3_per_token|9": {
+  "voynich": 0.774229788705008,
+  "narrative_lo": 0.7181437151622521,
+  "narrative_hi": 0.7691742643563929,
+  "nonnarrative_lo": 0.5756384219850494,
+  "nonnarrative_hi": 0.7737544829970185,
+  "all_lo": 0.5756384219850494,
+  "all_hi": 0.7737544829970185,
+  "inside_narrative": false,
+  "inside_nonnarrative": false,
+  "inside_all": false,
+  "below_nonnarrative": false,
+  "ratio_to_nonnarrative_min": 1.3449932442576191,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    0.5756384219850494
+   ],
+   [
+    "english_recipes2",
+    0.6829710927710323
+   ],
+   [
+    "english_herbal",
+    0.682927883161215
+   ],
+   [
+    "english_law",
+    0.7058289763643434
+   ],
+   [
+    "english_tech",
+    0.6603292572268072
+   ],
+   [
+    "english_index",
+    0.7381929741174437
+   ],
+   [
+    "english_med",
+    0.6634835587434645
+   ],
+   [
+    "italian_recipes",
+    0.6779587780322344
+   ],
+   [
+    "german_recipes",
+    0.6745884284664909
+   ],
+   [
+    "german_pharm",
+    0.757594088925377
+   ],
+   [
+    "latin_recipes",
+    0.6834924965893588
+   ],
+   [
+    "latin_law",
+    0.7226375145832433
+   ],
+   [
+    "latin_agri",
+    0.7732359676792119
+   ],
+   [
+    "latin_arch",
+    0.7537916432614613
+   ],
+   [
+    "latin_nat",
+    0.7737544829970185
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    0.7691742643563929
+   ],
+   [
+    "latin_conf",
+    0.7430756600267899
+   ],
+   [
+    "italian",
+    0.7540509009203646
+   ],
+   [
+    "german_effi",
+    0.7567298967290326
+   ],
+   [
+    "german_prozess",
+    0.7520632588687725
+   ],
+   [
+    "spanish",
+    0.7350386726007864
+   ],
+   [
+    "english_pp",
+    0.7317547422546774
+   ],
+   [
+    "arabic",
+    0.7181437151622521
+   ],
+   [
+    "hebrew",
+    0.726051073758804
+   ]
+  ]
+ },
+ "rep3|20": {
+  "voynich": 102,
+  "narrative_lo": 200,
+  "narrative_hi": 1090,
+  "nonnarrative_lo": 90,
+  "nonnarrative_hi": 2207,
+  "all_lo": 90,
+  "all_hi": 2207,
+  "inside_narrative": false,
+  "inside_nonnarrative": true,
+  "inside_all": true,
+  "below_nonnarrative": false,
+  "ratio_to_nonnarrative_min": 1.1333333333333333,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    2207
+   ],
+   [
+    "english_recipes2",
+    1456
+   ],
+   [
+    "english_herbal",
+    1507
+   ],
+   [
+    "english_law",
+    1132
+   ],
+   [
+    "english_tech",
+    1693
+   ],
+   [
+    "english_index",
+    701
+   ],
+   [
+    "english_med",
+    1670
+   ],
+   [
+    "italian_recipes",
+    1384
+   ],
+   [
+    "german_recipes",
+    1429
+   ],
+   [
+    "german_pharm",
+    448
+   ],
+   [
+    "latin_recipes",
+    392
+   ],
+   [
+    "latin_law",
+    851
+   ],
+   [
+    "latin_agri",
+    109
+   ],
+   [
+    "latin_arch",
+    256
+   ],
+   [
+    "latin_nat",
+    90
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    200
+   ],
+   [
+    "latin_conf",
+    585
+   ],
+   [
+    "italian",
+    531
+   ],
+   [
+    "german_effi",
+    475
+   ],
+   [
+    "german_prozess",
+    510
+   ],
+   [
+    "spanish",
+    733
+   ],
+   [
+    "english_pp",
+    954
+   ],
+   [
+    "arabic",
+    1090
+   ],
+   [
+    "hebrew",
+    757
+   ]
+  ]
+ },
+ "rep3_token_share|20": {
+  "voynich": 0.010611225812647045,
+  "narrative_lo": 0.021750612186104575,
+  "narrative_hi": 0.13592932251404427,
+  "nonnarrative_lo": 0.00974696307677534,
+  "nonnarrative_hi": 0.3850770634272819,
+  "all_lo": 0.00974696307677534,
+  "all_hi": 0.3850770634272819,
+  "inside_narrative": false,
+  "inside_nonnarrative": true,
+  "inside_all": true,
+  "below_nonnarrative": false,
+  "ratio_to_nonnarrative_min": 1.0886699507389161,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    0.3850770634272819
+   ],
+   [
+    "english_recipes2",
+    0.20281365535122678
+   ],
+   [
+    "english_herbal",
+    0.20497431219090603
+   ],
+   [
+    "english_law",
+    0.1538387669851635
+   ],
+   [
+    "english_tech",
+    0.2428578287799491
+   ],
+   [
+    "english_index",
+    0.08849090123397513
+   ],
+   [
+    "english_med",
+    0.23522350794641572
+   ],
+   [
+    "italian_recipes",
+    0.2051663705766553
+   ],
+   [
+    "german_recipes",
+    0.21006385941326164
+   ],
+   [
+    "german_pharm",
+    0.05075142843424401
+   ],
+   [
+    "latin_recipes",
+    0.20773313115996966
+   ],
+   [
+    "latin_law",
+    0.11725164449992798
+   ],
+   [
+    "latin_agri",
+    0.011571517741393384
+   ],
+   [
+    "latin_arch",
+    0.043549238968646466
+   ],
+   [
+    "latin_nat",
+    0.00974696307677534
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    0.021750612186104575
+   ],
+   [
+    "latin_conf",
+    0.07576703317808614
+   ],
+   [
+    "italian",
+    0.05905795361789984
+   ],
+   [
+    "german_effi",
+    0.05324818744898449
+   ],
+   [
+    "german_prozess",
+    0.05958611417871033
+   ],
+   [
+    "spanish",
+    0.09564507610313536
+   ],
+   [
+    "english_pp",
+    0.11076967398089019
+   ],
+   [
+    "arabic",
+    0.13592932251404427
+   ],
+   [
+    "hebrew",
+    0.10865703173764825
+   ]
+  ]
+ },
+ "distinct3_per_token|20": {
+  "voynich": 0.8947846000950611,
+  "narrative_lo": 0.8246986129715249,
+  "narrative_hi": 0.8889945123795532,
+  "nonnarrative_lo": 0.6487490817957914,
+  "nonnarrative_hi": 0.8950438577539644,
+  "all_lo": 0.6487490817957914,
+  "all_hi": 0.8950438577539644,
+  "inside_narrative": false,
+  "inside_nonnarrative": true,
+  "inside_all": true,
+  "below_nonnarrative": false,
+  "ratio_to_nonnarrative_min": 1.3792460370321034,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    0.6487490817957914
+   ],
+   [
+    "english_recipes2",
+    0.7803223436892365
+   ],
+   [
+    "english_herbal",
+    0.7805816013481398
+   ],
+   [
+    "english_law",
+    0.8103962321220239
+   ],
+   [
+    "english_tech",
+    0.7545262066283541
+   ],
+   [
+    "english_index",
+    0.8505811692520416
+   ],
+   [
+    "english_med",
+    0.7604027135634965
+   ],
+   [
+    "italian_recipes",
+    0.7750939809013525
+   ],
+   [
+    "german_recipes",
+    0.7726310331417707
+   ],
+   [
+    "german_pharm",
+    0.8736118912846217
+   ],
+   [
+    "latin_recipes",
+    0.7796725784447476
+   ],
+   [
+    "latin_law",
+    0.8311800544441084
+   ],
+   [
+    "latin_agri",
+    0.8942228751674373
+   ],
+   [
+    "latin_arch",
+    0.8717970876722984
+   ],
+   [
+    "latin_nat",
+    0.8950438577539644
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    0.8889945123795532
+   ],
+   [
+    "latin_conf",
+    0.8570194011148079
+   ],
+   [
+    "italian",
+    0.8697230264010716
+   ],
+   [
+    "german_effi",
+    0.8725316510391912
+   ],
+   [
+    "german_prozess",
+    0.8683403188869204
+   ],
+   [
+    "spanish",
+    0.8455256449034265
+   ],
+   [
+    "english_pp",
+    0.8414639415806076
+   ],
+   [
+    "arabic",
+    0.8246986129715249
+   ],
+   [
+    "hebrew",
+    0.8348528712785723
+   ]
+  ]
+ },
+ "hapax_share": {
+  "voynich": 0.681733360978644,
+  "narrative_lo": 0.4782608695652174,
+  "narrative_hi": 0.6500442608439068,
+  "nonnarrative_lo": 0.3553215077605322,
+  "nonnarrative_hi": 0.7407062234648442,
+  "all_lo": 0.3553215077605322,
+  "all_hi": 0.7407062234648442,
+  "inside_narrative": false,
+  "inside_nonnarrative": true,
+  "inside_all": true,
+  "above_nonnarrative": false,
+  "below_nonnarrative": false,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    0.3553215077605322
+   ],
+   [
+    "english_recipes2",
+    0.5334491746307559
+   ],
+   [
+    "english_herbal",
+    0.4472831953940266
+   ],
+   [
+    "english_law",
+    0.5296061690994216
+   ],
+   [
+    "english_tech",
+    0.4330708661417323
+   ],
+   [
+    "english_index",
+    0.6141212006796299
+   ],
+   [
+    "english_med",
+    0.44129263913824057
+   ],
+   [
+    "italian_recipes",
+    0.5344253192670738
+   ],
+   [
+    "german_recipes",
+    0.5176701570680629
+   ],
+   [
+    "german_pharm",
+    0.6238649036163773
+   ],
+   [
+    "latin_recipes",
+    0.5907568653717348
+   ],
+   [
+    "latin_law",
+    0.5094951366373321
+   ],
+   [
+    "latin_agri",
+    0.6758703481392557
+   ],
+   [
+    "latin_arch",
+    0.6521551724137931
+   ],
+   [
+    "latin_nat",
+    0.7407062234648442
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    0.6138835096082228
+   ],
+   [
+    "latin_conf",
+    0.6479882417784311
+   ],
+   [
+    "italian",
+    0.6011800699300699
+   ],
+   [
+    "german_effi",
+    0.6275
+   ],
+   [
+    "german_prozess",
+    0.5933876141130027
+   ],
+   [
+    "spanish",
+    0.6379159369527145
+   ],
+   [
+    "english_pp",
+    0.4782608695652174
+   ],
+   [
+    "arabic",
+    0.6500442608439068
+   ],
+   [
+    "hebrew",
+    0.6189753960229187
+   ]
+  ]
+ },
+ "doubleton_share": {
+  "voynich": 0.10906075057018454,
+  "narrative_lo": 0.13577071467940474,
+  "narrative_hi": 0.18437397842432168,
+  "nonnarrative_lo": 0.12084498291394843,
+  "nonnarrative_hi": 0.17681079592398788,
+  "all_lo": 0.12084498291394843,
+  "all_hi": 0.18437397842432168,
+  "inside_narrative": false,
+  "inside_nonnarrative": false,
+  "inside_all": false,
+  "above_nonnarrative": false,
+  "below_nonnarrative": true,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    0.15687361419068735
+   ],
+   [
+    "english_recipes2",
+    0.1520417028670721
+   ],
+   [
+    "english_herbal",
+    0.16480748470672904
+   ],
+   [
+    "english_law",
+    0.17681079592398788
+   ],
+   [
+    "english_tech",
+    0.15748031496062992
+   ],
+   [
+    "english_index",
+    0.15707003964508212
+   ],
+   [
+    "english_med",
+    0.15798922800718132
+   ],
+   [
+    "italian_recipes",
+    0.14936146585230428
+   ],
+   [
+    "german_recipes",
+    0.1475785340314136
+   ],
+   [
+    "german_pharm",
+    0.150071690297913
+   ],
+   [
+    "latin_recipes",
+    0.15874079035498995
+   ],
+   [
+    "latin_law",
+    0.1729967577582214
+   ],
+   [
+    "latin_agri",
+    0.14765906362545017
+   ],
+   [
+    "latin_arch",
+    0.14597701149425288
+   ],
+   [
+    "latin_nat",
+    0.12084498291394843
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    0.15298674214211233
+   ],
+   [
+    "latin_conf",
+    0.13577071467940474
+   ],
+   [
+    "italian",
+    0.149256993006993
+   ],
+   [
+    "german_effi",
+    0.13818181818181818
+   ],
+   [
+    "german_prozess",
+    0.15149272144090797
+   ],
+   [
+    "spanish",
+    0.13813485113835378
+   ],
+   [
+    "english_pp",
+    0.18437397842432168
+   ],
+   [
+    "arabic",
+    0.15565063440542934
+   ],
+   [
+    "hebrew",
+    0.14998314796090326
+   ]
+  ]
+ },
+ "tripleton_share": {
+  "voynich": 0.052456976985278875,
+  "narrative_lo": 0.05842366342090759,
+  "narrative_hi": 0.07263228850690934,
+  "nonnarrative_lo": 0.04608056332194263,
+  "nonnarrative_hi": 0.09535804246131702,
+  "all_lo": 0.04608056332194263,
+  "all_hi": 0.09535804246131702,
+  "inside_narrative": false,
+  "inside_nonnarrative": true,
+  "inside_all": true,
+  "above_nonnarrative": false,
+  "below_nonnarrative": false,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    0.082039911308204
+   ],
+   [
+    "english_recipes2",
+    0.0718216044019693
+   ],
+   [
+    "english_herbal",
+    0.09535804246131702
+   ],
+   [
+    "english_law",
+    0.07656293032222528
+   ],
+   [
+    "english_tech",
+    0.08495648570244509
+   ],
+   [
+    "english_index",
+    0.07929016424391165
+   ],
+   [
+    "english_med",
+    0.09120287253141832
+   ],
+   [
+    "italian_recipes",
+    0.07301499167129373
+   ],
+   [
+    "german_recipes",
+    0.08540575916230367
+   ],
+   [
+    "german_pharm",
+    0.07105305082045563
+   ],
+   [
+    "latin_recipes",
+    0.05760214333556597
+   ],
+   [
+    "latin_law",
+    0.08314034275127374
+   ],
+   [
+    "latin_agri",
+    0.06302521008403361
+   ],
+   [
+    "latin_arch",
+    0.06278735632183909
+   ],
+   [
+    "latin_nat",
+    0.04608056332194263
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    0.07254580664382541
+   ],
+   [
+    "latin_conf",
+    0.05842366342090759
+   ],
+   [
+    "italian",
+    0.06228146853146853
+   ],
+   [
+    "german_effi",
+    0.06386363636363636
+   ],
+   [
+    "german_prozess",
+    0.06612385886997287
+   ],
+   [
+    "spanish",
+    0.06304728546409807
+   ],
+   [
+    "english_pp",
+    0.07257273618829684
+   ],
+   [
+    "arabic",
+    0.05975213927412216
+   ],
+   [
+    "hebrew",
+    0.07263228850690934
+   ]
+  ]
+ },
+ "ttr": {
+  "voynich": 0.2083999481484682,
+  "narrative_lo": 0.13217819643088624,
+  "narrative_hi": 0.2928747353411399,
+  "nonnarrative_lo": 0.07795013611027092,
+  "nonnarrative_hi": 0.4172752020049259,
+  "all_lo": 0.07795013611027092,
+  "all_hi": 0.4172752020049259,
+  "inside_narrative": true,
+  "inside_nonnarrative": true,
+  "inside_all": true,
+  "above_nonnarrative": false,
+  "below_nonnarrative": false,
+  "nonnarrative": [
+   [
+    "english_recipes",
+    0.07795013611027092
+   ],
+   [
+    "english_recipes2",
+    0.14920278269887222
+   ],
+   [
+    "english_herbal",
+    0.12007950568206369
+   ],
+   [
+    "english_law",
+    0.156894093246338
+   ],
+   [
+    "english_tech",
+    0.10426478848895994
+   ],
+   [
+    "english_index",
+    0.2288813032018321
+   ],
+   [
+    "english_med",
+    0.12033876334096703
+   ],
+   [
+    "italian_recipes",
+    0.1556410145616385
+   ],
+   [
+    "german_recipes",
+    0.13204856760143455
+   ],
+   [
+    "german_pharm",
+    0.271226720822711
+   ],
+   [
+    "latin_recipes",
+    0.2546043656207367
+   ],
+   [
+    "latin_law",
+    0.18657909519077043
+   ],
+   [
+    "latin_agri",
+    0.3599360497774705
+   ],
+   [
+    "latin_arch",
+    0.30073888432787454
+   ],
+   [
+    "latin_nat",
+    0.4172752020049259
+   ]
+  ],
+  "narrative": [
+   [
+    "latin_caesar",
+    0.29006611070302035
+   ],
+   [
+    "latin_conf",
+    0.23518990623514668
+   ],
+   [
+    "italian",
+    0.19772717452361405
+   ],
+   [
+    "german_effi",
+    0.19012228319578275
+   ],
+   [
+    "german_prozess",
+    0.17512854858920623
+   ],
+   [
+    "spanish",
+    0.19738149764507626
+   ],
+   [
+    "english_pp",
+    0.13217819643088624
+   ],
+   [
+    "arabic",
+    0.2928747353411399
+   ],
+   [
+    "hebrew",
+    0.25640582465540335
+   ]
+  ]
+ }
+}

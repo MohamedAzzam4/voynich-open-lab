@@ -1,0 +1,10 @@
+statistic,voynich,nearest_nonnarrative,nearest_value,gap,between_median,gap_over_between,verdict
+rep3|natural,110.0,latin_nat,107.0,3.0,589.0,0.005,inside
+rep3|7,55.0,latin_nat,59.0,4.0,557.0,0.007,outside
+rep3|9,72.0,latin_nat,77.0,5.0,597.0,0.008,outside
+rep3|20,102.0,latin_agri,109.0,7.0,740.0,0.009,inside
+rep3_token_share|natural,0.013169,latin_agri,0.01426,0.00109,0.116382,0.009,inside
+rep3_token_share|9,0.0085,latin_nat,0.009389,0.000889,0.107006,0.008,outside
+hapax_share,0.681733,latin_agri,0.67587,0.005863,0.096535,0.061,inside
+doubleton_share,0.109061,latin_nat,0.120845,0.011784,0.009902,1.19,outside
+tripleton_share,0.052457,latin_recipes,0.057602,0.005145,0.013318,0.386,inside

@@ -1,0 +1,253 @@
+{
+ "stats": {
+  "voynich": {
+   "tokens": 23143,
+   "types": 4823,
+   "ttr": 0.2083999481484682,
+   "hapax_share": 0.681733360978644,
+   "doubleton_share": 0.10906075057018454,
+   "tripleton_share": 0.052456976985278875,
+   "mean_len": 5.085987123536275
+  },
+  "latin_caesar": {
+   "tokens": 23143,
+   "types": 6713,
+   "ttr": 0.29006611070302035,
+   "hapax_share": 0.6138835096082228,
+   "doubleton_share": 0.15298674214211233,
+   "tripleton_share": 0.07254580664382541,
+   "mean_len": 6.199930864624292
+  },
+  "latin_conf": {
+   "tokens": 23143,
+   "types": 5443,
+   "ttr": 0.23518990623514668,
+   "hapax_share": 0.6479882417784311,
+   "doubleton_share": 0.13577071467940474,
+   "tripleton_share": 0.05842366342090759,
+   "mean_len": 5.272652637946679
+  },
+  "italian": {
+   "tokens": 23143,
+   "types": 4576,
+   "ttr": 0.19772717452361405,
+   "hapax_share": 0.6011800699300699,
+   "doubleton_share": 0.149256993006993,
+   "tripleton_share": 0.06228146853146853,
+   "mean_len": 4.52832389923519
+  },
+  "german_effi": {
+   "tokens": 23143,
+   "types": 4400,
+   "ttr": 0.19012228319578275,
+   "hapax_share": 0.6275,
+   "doubleton_share": 0.13818181818181818,
+   "tripleton_share": 0.06386363636363636,
+   "mean_len": 4.92701896901871
+  },
+  "german_prozess": {
+   "tokens": 23143,
+   "types": 4053,
+   "ttr": 0.17512854858920623,
+   "hapax_share": 0.5933876141130027,
+   "doubleton_share": 0.15149272144090797,
+   "tripleton_share": 0.06612385886997287,
+   "mean_len": 5.10037592360541
+  },
+  "spanish": {
+   "tokens": 23143,
+   "types": 4568,
+   "ttr": 0.19738149764507626,
+   "hapax_share": 0.6379159369527145,
+   "doubleton_share": 0.13813485113835378,
+   "tripleton_share": 0.06304728546409807,
+   "mean_len": 4.35807803655533
+  },
+  "english_pp": {
+   "tokens": 23143,
+   "types": 3059,
+   "ttr": 0.13217819643088624,
+   "hapax_share": 0.4782608695652174,
+   "doubleton_share": 0.18437397842432168,
+   "tripleton_share": 0.07257273618829684,
+   "mean_len": 4.454349047228104
+  },
+  "arabic": {
+   "tokens": 23143,
+   "types": 6778,
+   "ttr": 0.2928747353411399,
+   "hapax_share": 0.6500442608439068,
+   "doubleton_share": 0.15565063440542934,
+   "tripleton_share": 0.05975213927412216,
+   "mean_len": 4.184807501188264
+  },
+  "hebrew": {
+   "tokens": 23143,
+   "types": 5934,
+   "ttr": 0.25640582465540335,
+   "hapax_share": 0.6189753960229187,
+   "doubleton_share": 0.14998314796090326,
+   "tripleton_share": 0.07263228850690934,
+   "mean_len": 3.8716242492330295
+  },
+  "english_recipes": {
+   "tokens": 23143,
+   "types": 1804,
+   "ttr": 0.07795013611027092,
+   "hapax_share": 0.3553215077605322,
+   "doubleton_share": 0.15687361419068735,
+   "tripleton_share": 0.082039911308204,
+   "mean_len": 4.730458453960161
+  },
+  "english_recipes2": {
+   "tokens": 23143,
+   "types": 3453,
+   "ttr": 0.14920278269887222,
+   "hapax_share": 0.5334491746307559,
+   "doubleton_share": 0.1520417028670721,
+   "tripleton_share": 0.0718216044019693,
+   "mean_len": 4.437454089789569
+  },
+  "english_herbal": {
+   "tokens": 23143,
+   "types": 2779,
+   "ttr": 0.12007950568206369,
+   "hapax_share": 0.4472831953940266,
+   "doubleton_share": 0.16480748470672904,
+   "tripleton_share": 0.09535804246131702,
+   "mean_len": 4.227714643736767
+  },
+  "english_law": {
+   "tokens": 23143,
+   "types": 3631,
+   "ttr": 0.156894093246338,
+   "hapax_share": 0.5296061690994216,
+   "doubleton_share": 0.17681079592398788,
+   "tripleton_share": 0.07656293032222528,
+   "mean_len": 4.537441126906624
+  },
+  "english_tech": {
+   "tokens": 23143,
+   "types": 2413,
+   "ttr": 0.10426478848895994,
+   "hapax_share": 0.4330708661417323,
+   "doubleton_share": 0.15748031496062992,
+   "tripleton_share": 0.08495648570244509,
+   "mean_len": 4.30687464892192
+  },
+  "english_index": {
+   "tokens": 23143,
+   "types": 5297,
+   "ttr": 0.2288813032018321,
+   "hapax_share": 0.6141212006796299,
+   "doubleton_share": 0.15707003964508212,
+   "tripleton_share": 0.07929016424391165,
+   "mean_len": 4.648878710625243
+  },
+  "english_med": {
+   "tokens": 23143,
+   "types": 2785,
+   "ttr": 0.12033876334096703,
+   "hapax_share": 0.44129263913824057,
+   "doubleton_share": 0.15798922800718132,
+   "tripleton_share": 0.09120287253141832,
+   "mean_len": 4.504947500324072
+  },
+  "italian_recipes": {
+   "tokens": 23143,
+   "types": 3602,
+   "ttr": 0.1556410145616385,
+   "hapax_share": 0.5344253192670738,
+   "doubleton_share": 0.14936146585230428,
+   "tripleton_share": 0.07301499167129373,
+   "mean_len": 4.83334053493497
+  },
+  "german_recipes": {
+   "tokens": 23143,
+   "types": 3056,
+   "ttr": 0.13204856760143455,
+   "hapax_share": 0.5176701570680629,
+   "doubleton_share": 0.1475785340314136,
+   "tripleton_share": 0.08540575916230367,
+   "mean_len": 5.6393293868556365
+  },
+  "german_pharm": {
+   "tokens": 23143,
+   "types": 6277,
+   "ttr": 0.271226720822711,
+   "hapax_share": 0.6238649036163773,
+   "doubleton_share": 0.150071690297913,
+   "tripleton_share": 0.07105305082045563,
+   "mean_len": 5.706563539731237
+  },
+  "latin_recipes": {
+   "tokens": 5864,
+   "types": 1493,
+   "ttr": 0.2546043656207367,
+   "hapax_share": 0.5907568653717348,
+   "doubleton_share": 0.15874079035498995,
+   "tripleton_share": 0.05760214333556597,
+   "mean_len": 5.722032742155525
+  },
+  "latin_law": {
+   "tokens": 23143,
+   "types": 4318,
+   "ttr": 0.18657909519077043,
+   "hapax_share": 0.5094951366373321,
+   "doubleton_share": 0.1729967577582214,
+   "tripleton_share": 0.08314034275127374,
+   "mean_len": 5.536317677051376
+  },
+  "latin_agri": {
+   "tokens": 23143,
+   "types": 8330,
+   "ttr": 0.3599360497774705,
+   "hapax_share": 0.6758703481392557,
+   "doubleton_share": 0.14765906362545017,
+   "tripleton_share": 0.06302521008403361,
+   "mean_len": 5.871710668452664
+  },
+  "latin_arch": {
+   "tokens": 23143,
+   "types": 6960,
+   "ttr": 0.30073888432787454,
+   "hapax_share": 0.6521551724137931,
+   "doubleton_share": 0.14597701149425288,
+   "tripleton_share": 0.06278735632183909,
+   "mean_len": 6.10659810741909
+  },
+  "latin_nat": {
+   "tokens": 23143,
+   "types": 9657,
+   "ttr": 0.4172752020049259,
+   "hapax_share": 0.7407062234648442,
+   "doubleton_share": 0.12084498291394843,
+   "tripleton_share": 0.04608056332194263,
+   "mean_len": 6.012790044505898
+  }
+ },
+ "check": {
+  "worst_abs": {
+   "rep3": {
+    "corpus": "voynich",
+    "diff": 0
+   },
+   "rep3_token_share": {
+    "corpus": "voynich",
+    "diff": 0.0
+   },
+   "distinct3_per_token": {
+    "corpus": "voynich",
+    "diff": 0.0
+   },
+   "hapax_share": {
+    "corpus": "voynich",
+    "diff": 0.0
+   },
+   "types": {
+    "corpus": "voynich",
+    "diff": 0
+   }
+  }
+ }
+}

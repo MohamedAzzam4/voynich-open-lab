@@ -1,0 +1,875 @@
+{
+ "windows": {
+  "voynich": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 110,
+     "rep3_line9": 72
+    },
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 110,
+     "rep3_line9": 72
+    },
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 110,
+     "rep3_line9": 72
+    }
+   ],
+   "spread": 0,
+   "spread9": 0
+  },
+  "latin_caesar": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 242,
+     "rep3_line9": 157
+    },
+    {
+     "offset": 234,
+     "tokens": 23143,
+     "rep3": 240,
+     "rep3_line9": 168
+    },
+    {
+     "offset": 469,
+     "tokens": 23137,
+     "rep3": 236,
+     "rep3_line9": 154
+    }
+   ],
+   "spread": 6,
+   "spread9": 14
+  },
+  "latin_conf": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 373,
+     "rep3_line9": 345
+    },
+    {
+     "offset": 56223,
+     "tokens": 23143,
+     "rep3": 428,
+     "rep3_line9": 472
+    },
+    {
+     "offset": 112447,
+     "tokens": 23142,
+     "rep3": 154,
+     "rep3_line9": 358
+    }
+   ],
+   "spread": 274,
+   "spread9": 127
+  },
+  "italian": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 311,
+     "rep3_line9": 282
+    },
+    {
+     "offset": 108079,
+     "tokens": 23143,
+     "rep3": 467,
+     "rep3_line9": 410
+    },
+    {
+     "offset": 216159,
+     "tokens": 23133,
+     "rep3": 487,
+     "rep3_line9": 435
+    }
+   ],
+   "spread": 176,
+   "spread9": 153
+  },
+  "german_effi": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 470,
+     "rep3_line9": 400
+    },
+    {
+     "offset": 36228,
+     "tokens": 23143,
+     "rep3": 425,
+     "rep3_line9": 377
+    },
+    {
+     "offset": 72456,
+     "tokens": 23143,
+     "rep3": 480,
+     "rep3_line9": 411
+    }
+   ],
+   "spread": 55,
+   "spread9": 34
+  },
+  "german_prozess": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 483,
+     "rep3_line9": 460
+    },
+    {
+     "offset": 25364,
+     "tokens": 23143,
+     "rep3": 418,
+     "rep3_line9": 408
+    },
+    {
+     "offset": 50728,
+     "tokens": 23138,
+     "rep3": 455,
+     "rep3_line9": 458
+    }
+   ],
+   "spread": 65,
+   "spread9": 52
+  },
+  "spanish": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 852,
+     "rep3_line9": 783
+    },
+    {
+     "offset": 180245,
+     "tokens": 23143,
+     "rep3": 693,
+     "rep3_line9": 600
+    },
+    {
+     "offset": 360490,
+     "tokens": 23139,
+     "rep3": 825,
+     "rep3_line9": 686
+    }
+   ],
+   "spread": 159,
+   "spread9": 183
+  },
+  "english_pp": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 743,
+     "rep3_line9": 716
+    },
+    {
+     "offset": 52708,
+     "tokens": 23143,
+     "rep3": 828,
+     "rep3_line9": 767
+    },
+    {
+     "offset": 105416,
+     "tokens": 23140,
+     "rep3": 854,
+     "rep3_line9": 785
+    }
+   ],
+   "spread": 111,
+   "spread9": 69
+  },
+  "arabic": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 1598,
+     "rep3_line9": 1134
+    },
+    {
+     "offset": 27552,
+     "tokens": 23143,
+     "rep3": 1239,
+     "rep3_line9": 887
+    },
+    {
+     "offset": 55105,
+     "tokens": 23092,
+     "rep3": 1150,
+     "rep3_line9": 879
+    }
+   ],
+   "spread": 448,
+   "spread9": 255
+  },
+  "hebrew": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 792,
+     "rep3_line9": 583
+    },
+    {
+     "offset": 3447,
+     "tokens": 23143,
+     "rep3": 823,
+     "rep3_line9": 596
+    },
+    {
+     "offset": 6895,
+     "tokens": 23131,
+     "rep3": 811,
+     "rep3_line9": 600
+    }
+   ],
+   "spread": 31,
+   "spread9": 17
+  },
+  "english_recipes": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 1249,
+     "rep3_line9": 1322
+    },
+    {
+     "offset": 77142,
+     "tokens": 23143,
+     "rep3": 1790,
+     "rep3_line9": 1837
+    },
+    {
+     "offset": 154284,
+     "tokens": 23141,
+     "rep3": 985,
+     "rep3_line9": 1038
+    }
+   ],
+   "spread": 805,
+   "spread9": 799
+  },
+  "english_recipes2": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 854,
+     "rep3_line9": 834
+    },
+    {
+     "offset": 242183,
+     "tokens": 23143,
+     "rep3": 1221,
+     "rep3_line9": 1223
+    },
+    {
+     "offset": 484366,
+     "tokens": 23141,
+     "rep3": 1305,
+     "rep3_line9": 1210
+    }
+   ],
+   "spread": 451,
+   "spread9": 389
+  },
+  "english_herbal": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 1242,
+     "rep3_line9": 1190
+    },
+    {
+     "offset": 115111,
+     "tokens": 23143,
+     "rep3": 1323,
+     "rep3_line9": 1246
+    },
+    {
+     "offset": 230222,
+     "tokens": 23133,
+     "rep3": 1283,
+     "rep3_line9": 1100
+    }
+   ],
+   "spread": 81,
+   "spread9": 146
+  },
+  "english_law": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 874,
+     "rep3_line9": 802
+    },
+    {
+     "offset": 73673,
+     "tokens": 23143,
+     "rep3": 958,
+     "rep3_line9": 943
+    },
+    {
+     "offset": 147347,
+     "tokens": 23138,
+     "rep3": 964,
+     "rep3_line9": 950
+    }
+   ],
+   "spread": 90,
+   "spread9": 148
+  },
+  "english_tech": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 1690,
+     "rep3_line9": 1608
+    },
+    {
+     "offset": 60908,
+     "tokens": 23143,
+     "rep3": 1536,
+     "rep3_line9": 1410
+    },
+    {
+     "offset": 121816,
+     "tokens": 23133,
+     "rep3": 1499,
+     "rep3_line9": 1350
+    }
+   ],
+   "spread": 191,
+   "spread9": 258
+  },
+  "english_index": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 708,
+     "rep3_line9": 632
+    },
+    {
+     "offset": 379850,
+     "tokens": 23143,
+     "rep3": 623,
+     "rep3_line9": 575
+    },
+    {
+     "offset": 759700,
+     "tokens": 23135,
+     "rep3": 797,
+     "rep3_line9": 749
+    }
+   ],
+   "spread": 174,
+   "spread9": 174
+  },
+  "english_med": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 1052,
+     "rep3_line9": 925
+    },
+    {
+     "offset": 108346,
+     "tokens": 23143,
+     "rep3": 1513,
+     "rep3_line9": 1413
+    },
+    {
+     "offset": 216693,
+     "tokens": 23138,
+     "rep3": 1150,
+     "rep3_line9": 1004
+    }
+   ],
+   "spread": 461,
+   "spread9": 488
+  },
+  "italian_recipes": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 854,
+     "rep3_line9": 778
+    },
+    {
+     "offset": 68760,
+     "tokens": 23143,
+     "rep3": 1242,
+     "rep3_line9": 1172
+    },
+    {
+     "offset": 137520,
+     "tokens": 23140,
+     "rep3": 1567,
+     "rep3_line9": 1666
+    }
+   ],
+   "spread": 713,
+   "spread9": 888
+  },
+  "german_recipes": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 1012,
+     "rep3_line9": 1241
+    },
+    {
+     "offset": 4621,
+     "tokens": 23143,
+     "rep3": 947,
+     "rep3_line9": 1174
+    },
+    {
+     "offset": 9243,
+     "tokens": 23142,
+     "rep3": 901,
+     "rep3_line9": 1085
+    }
+   ],
+   "spread": 111,
+   "spread9": 156
+  },
+  "german_pharm": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 322,
+     "rep3_line9": 386
+    },
+    {
+     "offset": 170948,
+     "tokens": 23143,
+     "rep3": 288,
+     "rep3_line9": 346
+    },
+    {
+     "offset": 341896,
+     "tokens": 23138,
+     "rep3": 208,
+     "rep3_line9": 342
+    }
+   ],
+   "spread": 114,
+   "spread9": 44
+  },
+  "latin_recipes": {
+   "short": true,
+   "total": 5864
+  },
+  "latin_law": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 1062,
+     "rep3_line9": 755
+    },
+    {
+     "offset": 9678,
+     "tokens": 23143,
+     "rep3": 940,
+     "rep3_line9": 665
+    },
+    {
+     "offset": 19357,
+     "tokens": 23139,
+     "rep3": 890,
+     "rep3_line9": 649
+    }
+   ],
+   "spread": 172,
+   "spread9": 106
+  },
+  "latin_agri": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 103,
+     "rep3_line9": 69
+    },
+    {
+     "offset": 43340,
+     "tokens": 23143,
+     "rep3": 129,
+     "rep3_line9": 87
+    },
+    {
+     "offset": 86681,
+     "tokens": 23133,
+     "rep3": 313,
+     "rep3_line9": 243
+    }
+   ],
+   "spread": 210,
+   "spread9": 174
+  },
+  "latin_arch": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 312,
+     "rep3_line9": 229
+    },
+    {
+     "offset": 17963,
+     "tokens": 23143,
+     "rep3": 269,
+     "rep3_line9": 211
+    },
+    {
+     "offset": 35927,
+     "tokens": 23142,
+     "rep3": 235,
+     "rep3_line9": 184
+    }
+   ],
+   "spread": 77,
+   "spread9": 45
+  },
+  "latin_nat": {
+   "short": false,
+   "rows": [
+    {
+     "offset": 0,
+     "tokens": 23143,
+     "rep3": 123,
+     "rep3_line9": 74
+    },
+    {
+     "offset": 10238,
+     "tokens": 23143,
+     "rep3": 107,
+     "rep3_line9": 77
+    },
+    {
+     "offset": 20477,
+     "tokens": 23118,
+     "rep3": 132,
+     "rep3_line9": 97
+    }
+   ],
+   "spread": 25,
+   "spread9": 23
+  }
+ },
+ "size_matched": {
+  "tokens": 5864,
+  "pages": 21,
+  "features": {
+   "voynich": {
+    "tokens": 5864,
+    "types": 1732,
+    "hapax_share": 0.6939953810623557,
+    "rep3": 15,
+    "rep3_token_share": 0.006547359231776516,
+    "distinct3_per_token": 0.7788199181446112,
+    "rep3_line9": 10
+   },
+   "latin_caesar": {
+    "tokens": 5864,
+    "types": 2432,
+    "hapax_share": 0.6875,
+    "rep3": 38,
+    "rep3_token_share": 0.015267175572519083,
+    "distinct3_per_token": 0.8864256480218281,
+    "rep3_line9": 21
+   },
+   "latin_conf": {
+    "tokens": 5864,
+    "types": 1677,
+    "hapax_share": 0.6410256410256411,
+    "rep3": 93,
+    "rep3_token_share": 0.06015037593984962,
+    "distinct3_per_token": 0.6340381991814461,
+    "rep3_line9": 103
+   },
+   "italian": {
+    "tokens": 5864,
+    "types": 1681,
+    "hapax_share": 0.6406900654372397,
+    "rep3": 80,
+    "rep3_token_share": 0.04686390532544379,
+    "distinct3_per_token": 0.70037517053206,
+    "rep3_line9": 67
+   },
+   "german_effi": {
+    "tokens": 5864,
+    "types": 1801,
+    "hapax_share": 0.6829539144919489,
+    "rep3": 40,
+    "rep3_token_share": 0.01972902305681008,
+    "distinct3_per_token": 0.7100954979536153,
+    "rep3_line9": 33
+   },
+   "german_prozess": {
+    "tokens": 5864,
+    "types": 1700,
+    "hapax_share": 0.6494117647058824,
+    "rep3": 37,
+    "rep3_token_share": 0.018501170960187354,
+    "distinct3_per_token": 0.7210095497953616,
+    "rep3_line9": 33
+   },
+   "spanish": {
+    "tokens": 5864,
+    "types": 1714,
+    "hapax_share": 0.6738623103850642,
+    "rep3": 107,
+    "rep3_token_share": 0.05281310627290364,
+    "distinct3_per_token": 0.7675648021828103,
+    "rep3_line9": 100
+   },
+   "english_pp": {
+    "tokens": 5864,
+    "types": 1389,
+    "hapax_share": 0.5773938084953204,
+    "rep3": 107,
+    "rep3_token_share": 0.05417142857142857,
+    "distinct3_per_token": 0.7239085948158254,
+    "rep3_line9": 98
+   },
+   "arabic": {
+    "tokens": 5864,
+    "types": 2591,
+    "hapax_share": 0.7174835970667696,
+    "rep3": 145,
+    "rep3_token_share": 0.06695331695331695,
+    "distinct3_per_token": 0.8018417462482946,
+    "rep3_line9": 96
+   },
+   "hebrew": {
+    "tokens": 5864,
+    "types": 2206,
+    "hapax_share": 0.6618313689936537,
+    "rep3": 158,
+    "rep3_token_share": 0.07165668662674651,
+    "distinct3_per_token": 0.8200886766712142,
+    "rep3_line9": 106
+   },
+   "english_recipes": {
+    "tokens": 5864,
+    "types": 907,
+    "hapax_share": 0.46416758544652703,
+    "rep3": 460,
+    "rep3_token_share": 0.3687515699572972,
+    "distinct3_per_token": 0.5069918144611187,
+    "rep3_line9": 457
+   },
+   "english_recipes2": {
+    "tokens": 5864,
+    "types": 1462,
+    "hapax_share": 0.6025991792065664,
+    "rep3": 193,
+    "rep3_token_share": 0.1138269829858615,
+    "distinct3_per_token": 0.6635402455661664,
+    "rep3_line9": 184
+   },
+   "english_herbal": {
+    "tokens": 5864,
+    "types": 1323,
+    "hapax_share": 0.544973544973545,
+    "rep3": 202,
+    "rep3_token_share": 0.11310878470641784,
+    "distinct3_per_token": 0.6990109140518418,
+    "rep3_line9": 180
+   },
+   "english_law": {
+    "tokens": 5864,
+    "types": 1449,
+    "hapax_share": 0.5873015873015873,
+    "rep3": 166,
+    "rep3_token_share": 0.09151682803135085,
+    "distinct3_per_token": 0.70037517053206,
+    "rep3_line9": 147
+   },
+   "english_tech": {
+    "tokens": 5864,
+    "types": 1158,
+    "hapax_share": 0.5060449050086355,
+    "rep3": 257,
+    "rep3_token_share": 0.1392131431041937,
+    "distinct3_per_token": 0.7228854024556617,
+    "rep3_line9": 217
+   },
+   "english_index": {
+    "tokens": 5864,
+    "types": 2027,
+    "hapax_share": 0.7099161322150962,
+    "rep3": 90,
+    "rep3_token_share": 0.051643192488262914,
+    "distinct3_per_token": 0.7042974079126876,
+    "rep3_line9": 73
+   },
+   "english_med": {
+    "tokens": 5864,
+    "types": 1324,
+    "hapax_share": 0.5521148036253777,
+    "rep3": 215,
+    "rep3_token_share": 0.12037871956717763,
+    "distinct3_per_token": 0.7020804911323328,
+    "rep3_line9": 210
+   },
+   "italian_recipes": {
+    "tokens": 5864,
+    "types": 1461,
+    "hapax_share": 0.5605749486652978,
+    "rep3": 266,
+    "rep3_token_share": 0.1631385181776346,
+    "distinct3_per_token": 0.6655866302864939,
+    "rep3_line9": 237
+   },
+   "german_recipes": {
+    "tokens": 5864,
+    "types": 1056,
+    "hapax_share": 0.5056818181818182,
+    "rep3": 210,
+    "rep3_token_share": 0.18074373018160853,
+    "distinct3_per_token": 0.5204638472032742,
+    "rep3_line9": 307
+   },
+   "german_pharm": {
+    "tokens": 5864,
+    "types": 2062,
+    "hapax_share": 0.6401551891367604,
+    "rep3": 54,
+    "rep3_token_share": 0.03477523324851569,
+    "distinct3_per_token": 0.5914051841746248,
+    "rep3_line9": 47
+   },
+   "latin_recipes": {
+    "tokens": 5864,
+    "types": 1493,
+    "hapax_share": 0.5907568653717348,
+    "rep3": 391,
+    "rep3_token_share": 0.22550251256281406,
+    "distinct3_per_token": 0.6974761255115962,
+    "rep3_line9": 316
+   },
+   "latin_law": {
+    "tokens": 5864,
+    "types": 1563,
+    "hapax_share": 0.5540626999360204,
+    "rep3": 197,
+    "rep3_token_share": 0.0907476819885579,
+    "distinct3_per_token": 0.8195770804911323,
+    "rep3_line9": 144
+   },
+   "latin_agri": {
+    "tokens": 5864,
+    "types": 3011,
+    "hapax_share": 0.7578877449352375,
+    "rep3": 18,
+    "rep3_token_share": 0.00722233066562561,
+    "distinct3_per_token": 0.8703956343792633,
+    "rep3_line9": 10
+   },
+   "latin_arch": {
+    "tokens": 5864,
+    "types": 2412,
+    "hapax_share": 0.7023217247097844,
+    "rep3": 34,
+    "rep3_token_share": 0.01407624633431085,
+    "distinct3_per_token": 0.8657912687585266,
+    "rep3_line9": 37
+   },
+   "latin_nat": {
+    "tokens": 5864,
+    "types": 3275,
+    "hapax_share": 0.7957251908396946,
+    "rep3": 19,
+    "rep3_token_share": 0.007962711206059429,
+    "distinct3_per_token": 0.8743178717598908,
+    "rep3_line9": 12
+   }
+  }
+ },
+ "transcription": {
+  "tokens": {
+   "zl": 23143,
+   "it": 22822
+  },
+  "natural": {
+   "zl": {
+    "rep3": 110,
+    "rep3_token_share": 0.013169446883230905,
+    "distinct3_per_token": 0.7818346800328393,
+    "trigram_positions": 18224
+   },
+   "it": {
+    "rep3": 93,
+    "rep3_token_share": 0.011281134815145762,
+    "distinct3_per_token": 0.7798177197441065,
+    "trigram_positions": 17906
+   },
+   "gap": -17
+  },
+  "line9": {
+   "zl": {
+    "rep3": 72,
+    "rep3_token_share": 0.008500472248458247,
+    "distinct3_per_token": 0.774229788705008,
+    "trigram_positions": 17999
+   },
+   "it": {
+    "rep3": 61,
+    "rep3_token_share": 0.007380281690140845,
+    "distinct3_per_token": 0.7746910875471037,
+    "trigram_positions": 17750
+   },
+   "gap": -11
+  }
+ }
+}

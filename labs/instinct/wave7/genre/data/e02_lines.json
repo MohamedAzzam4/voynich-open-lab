@@ -1,0 +1,752 @@
+{
+ "voynich": {
+  "natural": {
+   "rep3": 110,
+   "rep3_token_share": 0.013169446883230905,
+   "distinct3_per_token": 0.7818346800328393,
+   "trigram_positions": 18224,
+   "mean_line": 9.381029590595865
+  },
+  "7": {
+   "rep3": 55,
+   "rep3_token_share": 0.007380520266182698,
+   "distinct3_per_token": 0.711359806420948,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 72,
+   "rep3_token_share": 0.008500472248458247,
+   "distinct3_per_token": 0.774229788705008,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 102,
+   "rep3_token_share": 0.010611225812647045,
+   "distinct3_per_token": 0.8947846000950611,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "latin_caesar": {
+  "natural": {
+   "rep3": 242,
+   "rep3_token_share": 0.026424920435914746,
+   "distinct3_per_token": 0.8828587477855075,
+   "trigram_positions": 20738,
+   "mean_line": 19.14226633581472
+  },
+  "7": {
+   "rep3": 135,
+   "rep3_token_share": 0.01808832425892317,
+   "distinct3_per_token": 0.7071684742686773,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 157,
+   "rep3_token_share": 0.019723317962109008,
+   "distinct3_per_token": 0.7691742643563929,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 200,
+   "rep3_token_share": 0.021750612186104575,
+   "distinct3_per_token": 0.8889945123795532,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "latin_conf": {
+  "natural": {
+   "rep3": 428,
+   "rep3_token_share": 0.0783625730994152,
+   "distinct3_per_token": 0.6313788186492676,
+   "trigram_positions": 15390,
+   "mean_line": 5.3896134140661385
+  },
+  "7": {
+   "rep3": 418,
+   "rep3_token_share": 0.06787658802177858,
+   "distinct3_per_token": 0.6838352849673768,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 472,
+   "rep3_token_share": 0.07078171009500528,
+   "distinct3_per_token": 0.7430756600267899,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 585,
+   "rep3_token_share": 0.07576703317808614,
+   "distinct3_per_token": 0.8570194011148079,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "italian": {
+  "natural": {
+   "rep3": 467,
+   "rep3_token_share": 0.06694535320489518,
+   "distinct3_per_token": 0.6856500885797001,
+   "trigram_positions": 16506,
+   "mean_line": 6.635034403669724
+  },
+  "7": {
+   "rep3": 368,
+   "rep3_token_share": 0.050756200846944946,
+   "distinct3_per_token": 0.6939031240547898,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 410,
+   "rep3_token_share": 0.053225179176620924,
+   "distinct3_per_token": 0.7540509009203646,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 531,
+   "rep3_token_share": 0.05905795361789984,
+   "distinct3_per_token": 0.8697230264010716,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "german_effi": {
+  "natural": {
+   "rep3": 425,
+   "rep3_token_share": 0.06047871368536452,
+   "distinct3_per_token": 0.6849155252128073,
+   "trigram_positions": 16419,
+   "mean_line": 6.550523634305123
+  },
+  "7": {
+   "rep3": 331,
+   "rep3_token_share": 0.04627949183303085,
+   "distinct3_per_token": 0.695501879618027,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 377,
+   "rep3_token_share": 0.04794710817267626,
+   "distinct3_per_token": 0.7567298967290326,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 475,
+   "rep3_token_share": 0.05324818744898449,
+   "distinct3_per_token": 0.8725316510391912,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "german_prozess": {
+  "natural": {
+   "rep3": 418,
+   "rep3_token_share": 0.06200745311259087,
+   "distinct3_per_token": 0.6815019660372467,
+   "trigram_positions": 16369,
+   "mean_line": 6.4717561521252795
+  },
+  "7": {
+   "rep3": 375,
+   "rep3_token_share": 0.05426497277676951,
+   "distinct3_per_token": 0.6916994339541114,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 408,
+   "rep3_token_share": 0.055669759431079505,
+   "distinct3_per_token": 0.7520632588687725,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 510,
+   "rep3_token_share": 0.05958611417871033,
+   "distinct3_per_token": 0.8683403188869204,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "spanish": {
+  "natural": {
+   "rep3": 693,
+   "rep3_token_share": 0.10459282130451564,
+   "distinct3_per_token": 0.731668323035043,
+   "trigram_positions": 18137,
+   "mean_line": 8.9562693498452
+  },
+  "7": {
+   "rep3": 552,
+   "rep3_token_share": 0.08590441621294616,
+   "distinct3_per_token": 0.6767489089573521,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 600,
+   "rep3_token_share": 0.08822712372909607,
+   "distinct3_per_token": 0.7350386726007864,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 733,
+   "rep3_token_share": 0.09564507610313536,
+   "distinct3_per_token": 0.8455256449034265,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "english_pp": {
+  "natural": {
+   "rep3": 828,
+   "rep3_token_share": 0.11676909569798069,
+   "distinct3_per_token": 0.6878105690705613,
+   "trigram_positions": 17085,
+   "mean_line": 7.238974038160776
+  },
+  "7": {
+   "rep3": 668,
+   "rep3_token_share": 0.09509981851179673,
+   "distinct3_per_token": 0.6751933630039321,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 767,
+   "rep3_token_share": 0.10172787377076505,
+   "distinct3_per_token": 0.7317547422546774,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 954,
+   "rep3_token_share": 0.11076967398089019,
+   "distinct3_per_token": 0.8414639415806076,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "arabic": {
+  "natural": {
+   "rep3": 1239,
+   "rep3_token_share": 0.16528329123060267,
+   "distinct3_per_token": 0.753143499114203,
+   "trigram_positions": 19397,
+   "mean_line": 12.356113187399894
+  },
+  "7": {
+   "rep3": 773,
+   "rep3_token_share": 0.11742286751361161,
+   "distinct3_per_token": 0.6637860260121851,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 887,
+   "rep3_token_share": 0.1258958831046169,
+   "distinct3_per_token": 0.7181437151622521,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 1090,
+   "rep3_token_share": 0.13592932251404427,
+   "distinct3_per_token": 0.8246986129715249,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "hebrew": {
+  "natural": {
+   "rep3": 823,
+   "rep3_token_share": 0.12403802625622454,
+   "distinct3_per_token": 0.7880568638465195,
+   "trigram_positions": 19881,
+   "mean_line": 14.189454322501533
+  },
+  "7": {
+   "rep3": 525,
+   "rep3_token_share": 0.09630973986690865,
+   "distinct3_per_token": 0.6681501966037247,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 596,
+   "rep3_token_share": 0.0995610867270404,
+   "distinct3_per_token": 0.726051073758804,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 757,
+   "rep3_token_share": 0.10865703173764825,
+   "distinct3_per_token": 0.8348528712785723,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "english_recipes": {
+  "natural": {
+   "rep3": 1790,
+   "rep3_token_share": 0.4308807492462634,
+   "distinct3_per_token": 0.4607008598712354,
+   "trigram_positions": 15589,
+   "mean_line": 5.841241797072186
+  },
+  "7": {
+   "rep3": 1670,
+   "rep3_token_share": 0.35196612220205686,
+   "distinct3_per_token": 0.5350213887568596,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 1837,
+   "rep3_token_share": 0.36190899494416356,
+   "distinct3_per_token": 0.5756384219850494,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 2207,
+   "rep3_token_share": 0.3850770634272819,
+   "distinct3_per_token": 0.6487490817957914,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "english_recipes2": {
+  "natural": {
+   "rep3": 1221,
+   "rep3_token_share": 0.21164874551971327,
+   "distinct3_per_token": 0.6229961543447262,
+   "trigram_positions": 16740,
+   "mean_line": 6.710060887213685
+  },
+  "7": {
+   "rep3": 1098,
+   "rep3_token_share": 0.18608590441621295,
+   "distinct3_per_token": 0.6287862420602341,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 1223,
+   "rep3_token_share": 0.18978832157342074,
+   "distinct3_per_token": 0.6829710927710323,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 1456,
+   "rep3_token_share": 0.20281365535122678,
+   "distinct3_per_token": 0.7803223436892365,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "english_herbal": {
+  "natural": {
+   "rep3": 1323,
+   "rep3_token_share": 0.21526944396822675,
+   "distinct3_per_token": 0.6505206757982975,
+   "trigram_positions": 17499,
+   "mean_line": 7.789633120161562
+  },
+  "7": {
+   "rep3": 1106,
+   "rep3_token_share": 0.18457350272232306,
+   "distinct3_per_token": 0.6302121591842026,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 1246,
+   "rep3_token_share": 0.19112172898494362,
+   "distinct3_per_token": 0.682927883161215,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 1507,
+   "rep3_token_share": 0.20497431219090603,
+   "distinct3_per_token": 0.7805816013481398,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "english_law": {
+  "natural": {
+   "rep3": 958,
+   "rep3_token_share": 0.16269959043153084,
+   "distinct3_per_token": 0.6509095622866525,
+   "trigram_positions": 16847,
+   "mean_line": 6.631232091690545
+  },
+  "7": {
+   "rep3": 832,
+   "rep3_token_share": 0.13726557773744708,
+   "distinct3_per_token": 0.652162640971352,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 943,
+   "rep3_token_share": 0.14484138007667094,
+   "distinct3_per_token": 0.7058289763643434,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 1132,
+   "rep3_token_share": 0.1538387669851635,
+   "distinct3_per_token": 0.8103962321220239,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "english_tech": {
+  "natural": {
+   "rep3": 1536,
+   "rep3_token_share": 0.2547340688292442,
+   "distinct3_per_token": 0.6530700427775137,
+   "trigram_positions": 18219,
+   "mean_line": 8.687312312312311
+  },
+  "7": {
+   "rep3": 1253,
+   "rep3_token_share": 0.217664851784634,
+   "distinct3_per_token": 0.6129283152573132,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 1410,
+   "rep3_token_share": 0.22929051613978554,
+   "distinct3_per_token": 0.6603292572268072,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 1693,
+   "rep3_token_share": 0.2428578287799491,
+   "distinct3_per_token": 0.7545262066283541,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "english_index": {
+  "natural": {
+   "rep3": 623,
+   "rep3_token_share": 0.09526634238937003,
+   "distinct3_per_token": 0.6859525558484207,
+   "trigram_positions": 16858,
+   "mean_line": 6.9124850657108725
+  },
+  "7": {
+   "rep3": 493,
+   "rep3_token_share": 0.07616454930429523,
+   "distinct3_per_token": 0.6811562891587088,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 575,
+   "rep3_token_share": 0.08278237679871103,
+   "distinct3_per_token": 0.7381929741174437,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 701,
+   "rep3_token_share": 0.08849090123397513,
+   "distinct3_per_token": 0.8505811692520416,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "english_med": {
+  "natural": {
+   "rep3": 1513,
+   "rep3_token_share": 0.26000115121165024,
+   "distinct3_per_token": 0.6208788834636824,
+   "trigram_positions": 17373,
+   "mean_line": 7.62034902864669
+  },
+  "7": {
+   "rep3": 1253,
+   "rep3_token_share": 0.2148820326678766,
+   "distinct3_per_token": 0.6149159573089055,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 1413,
+   "rep3_token_share": 0.22540141118951054,
+   "distinct3_per_token": 0.6634835587434645,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 1670,
+   "rep3_token_share": 0.23522350794641572,
+   "distinct3_per_token": 0.7604027135634965,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "italian_recipes": {
+  "natural": {
+   "rep3": 1242,
+   "rep3_token_share": 0.2240380157626333,
+   "distinct3_per_token": 0.6322430108456121,
+   "trigram_positions": 17256,
+   "mean_line": 7.62034902864669
+  },
+  "7": {
+   "rep3": 1014,
+   "rep3_token_share": 0.18257713248638838,
+   "distinct3_per_token": 0.6276627922049864,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 1172,
+   "rep3_token_share": 0.19339963331296184,
+   "distinct3_per_token": 0.6779587780322344,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 1384,
+   "rep3_token_share": 0.2051663705766553,
+   "distinct3_per_token": 0.7750939809013525,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "german_recipes": {
+  "natural": {
+   "rep3": 947,
+   "rep3_token_share": 0.19916012666942035,
+   "distinct3_per_token": 0.5435768915006698,
+   "trigram_positions": 14526,
+   "mean_line": 4.681027508090615
+  },
+  "7": {
+   "rep3": 1052,
+   "rep3_token_share": 0.191167574107683,
+   "distinct3_per_token": 0.6231689927839952,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 1174,
+   "rep3_token_share": 0.1978443246847047,
+   "distinct3_per_token": 0.6745884284664909,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 1429,
+   "rep3_token_share": 0.21006385941326164,
+   "distinct3_per_token": 0.7726310331417707,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "german_pharm": {
+  "natural": {
+   "rep3": 288,
+   "rep3_token_share": 0.04946816261110302,
+   "distinct3_per_token": 0.5762001469126734,
+   "trigram_positions": 13726,
+   "mean_line": 4.16990990990991
+  },
+  "7": {
+   "rep3": 304,
+   "rep3_token_share": 0.042407743496672715,
+   "distinct3_per_token": 0.6971006351812643,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 346,
+   "rep3_token_share": 0.04511361742319018,
+   "distinct3_per_token": 0.757594088925377,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 448,
+   "rep3_token_share": 0.05075142843424401,
+   "distinct3_per_token": 0.8736118912846217,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "latin_recipes": {
+  "natural": {
+   "rep3": 391,
+   "rep3_token_share": 0.22550251256281406,
+   "distinct3_per_token": 0.6974761255115962,
+   "trigram_positions": 4776,
+   "mean_line": 10.700729927007298
+  },
+  "7": {
+   "rep3": 275,
+   "rep3_token_share": 0.17693409742120345,
+   "distinct3_per_token": 0.6347203274215553,
+   "trigram_positions": 4188,
+   "mean_line": 6.997613365155131
+  },
+  "9": {
+   "rep3": 316,
+   "rep3_token_share": 0.19035087719298247,
+   "distinct3_per_token": 0.6834924965893588,
+   "trigram_positions": 4560,
+   "mean_line": 8.993865030674847
+  },
+  "20": {
+   "rep3": 392,
+   "rep3_token_share": 0.20773313115996966,
+   "distinct3_per_token": 0.7796725784447476,
+   "trigram_positions": 5276,
+   "mean_line": 19.94557823129252
+  }
+ },
+ "latin_law": {
+  "natural": {
+   "rep3": 940,
+   "rep3_token_share": 0.11507158266326731,
+   "distinct3_per_token": 0.8205072808192542,
+   "trigram_positions": 20396,
+   "mean_line": 14.592055485498108
+  },
+  "7": {
+   "rep3": 614,
+   "rep3_token_share": 0.10689655172413794,
+   "distinct3_per_token": 0.6644341701594435,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 665,
+   "rep3_token_share": 0.10778376576476471,
+   "distinct3_per_token": 0.7226375145832433,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 851,
+   "rep3_token_share": 0.11725164449992798,
+   "distinct3_per_token": 0.8311800544441084,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "latin_agri": {
+  "natural": {
+   "rep3": 129,
+   "rep3_token_share": 0.014259633887600534,
+   "distinct3_per_token": 0.8688156245949099,
+   "trigram_positions": 20267,
+   "mean_line": 15.743537414965987
+  },
+  "7": {
+   "rep3": 85,
+   "rep3_token_share": 0.011070780399274047,
+   "distinct3_per_token": 0.7100203085166141,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 87,
+   "rep3_token_share": 0.010611700650036113,
+   "distinct3_per_token": 0.7732359676792119,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 109,
+   "rep3_token_share": 0.011571517741393384,
+   "distinct3_per_token": 0.8942228751674373,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "latin_arch": {
+  "natural": {
+   "rep3": 269,
+   "rep3_token_share": 0.03245496501414322,
+   "distinct3_per_token": 0.8540811476472367,
+   "trigram_positions": 20151,
+   "mean_line": 13.247281053234115
+  },
+  "7": {
+   "rep3": 169,
+   "rep3_token_share": 0.037689050211736234,
+   "distinct3_per_token": 0.6946376874216826,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 211,
+   "rep3_token_share": 0.04250236124229124,
+   "distinct3_per_token": 0.7537916432614613,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 256,
+   "rep3_token_share": 0.043549238968646466,
+   "distinct3_per_token": 0.8717970876722984,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ },
+ "latin_nat": {
+  "natural": {
+   "rep3": 107,
+   "rep3_token_share": 0.012022665681202267,
+   "distinct3_per_token": 0.8710193146955884,
+   "trigram_positions": 20295,
+   "mean_line": 16.116295264623954
+  },
+  "7": {
+   "rep3": 59,
+   "rep3_token_share": 0.008166969147005444,
+   "distinct3_per_token": 0.710970919932593,
+   "trigram_positions": 16530,
+   "mean_line": 6.998185666767463
+  },
+  "9": {
+   "rep3": 77,
+   "rep3_token_share": 0.009389410522806823,
+   "distinct3_per_token": 0.7737544829970185,
+   "trigram_positions": 17999,
+   "mean_line": 8.99805598755832
+  },
+  "20": {
+   "rep3": 90,
+   "rep3_token_share": 0.00974696307677534,
+   "distinct3_per_token": 0.8950438577539644,
+   "trigram_positions": 20827,
+   "mean_line": 19.9853195164076
+  }
+ }
+}
