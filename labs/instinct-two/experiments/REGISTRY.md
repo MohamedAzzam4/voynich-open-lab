@@ -27,8 +27,13 @@ question, one owner. A lane claims its id here before it runs the experiment.
 | EXP-56 | generator-nulls | The family boundary: across four scored rounds and nine tuning rounds, can any setting move line fill toward -0.197 without pushing mean word length out of band? | done, boundary recorded (best scored A15 0.763, best tuning 0.714) | generator-nulls/REPORT.md section 13 |
 | EXP-57 | structure-codebook | E1, the line-unit test to the formal brief: does the sandhi gap scale with the written line? | done, WORD_PAIR_stable (short/long ratio 1.10 against a 0.6 threshold, p = 0.69); supersedes the lane's interim version of 30 Dec 08:49 | structure-codebook/results/EXP-57.json |
 | EXP-58 | structure-codebook | E2, the codebook-consistency test to the formal brief: do distant pages share types at the closed-codebook rate? | done, PER_PAGE_TABLE: below 0.90 of the closed prediction in every bin, slope -0.052 per bin; supersedes the interim version of 30 Dec 08:49 | structure-codebook/results/EXP-58.json |
-| EXP-59 | generator-nulls | E3, the content-residue test: does the real text carry topic structure that a generator matched on boundary MI, sandhi, line fill and H2 cannot? | claimed, brief at briefs/E3-content-residue.md | generator-nulls/results/EXP-59.json |
-| EXP-60 | any | Reserved. Claim it here before use. | open | - |
+| EXP-59 | generator-nulls | E3, the content-residue test: does the real text carry topic structure a matched generator cannot? | done, NO VERDICT (five-way match unreachable, line fill fails); trend +0.026 bits | generator-nulls/results/EXP-59.json |
+| EXP-60 | generator-nulls | E4, the sharper null: can a permutation null keep within-page repeats and destroy only page association? | done, INCONCLUSIVE (the null is invalid: swap makes vocabularies disjoint, overshoots to 0.41 against 0.248) | generator-nulls/results/EXP-60.json |
+
+| EXP-61 | generator-nulls | E5, section cross-test: does a classifier trained on the synthetic corpus transfer to real pages? | done, no content reading (0.512 inside the null band); the within-corpus asymmetry 0.878 against 0.512 is the lead | generator-nulls/results/EXP-61.json |
+| EXP-62 | generator-nulls | E6, cross-quire section classification: train on real pages from some quires, test on held-out quires, generator as control | done, CONTENT READING SUPPORTED (0.817 against control 0.561, gap +0.256 [0.134, 0.378]) | generator-nulls/results/EXP-62.json |
+| EXP-63 | generator-nulls | E7, hand-stratified control: does the section gap survive within one hand? | done, CONTENT NOT SCRIBES (Hand 2: 0.905 against 0.714, gap +0.190 [0.071, 0.333]); no committed driver, run through the e6.py pipeline | generator-nulls/results/EXP-63.json |
+| EXP-64 | generator-nulls | E8, register control: do the generator's per-page channels carry section information? | done, CONTROL VALID (0.268, below the null mean 0.352); no committed driver, run through the e6.py pipeline | generator-nulls/results/EXP-64.json |
 
 Rules:
 

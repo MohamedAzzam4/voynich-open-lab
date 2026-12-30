@@ -179,6 +179,10 @@ content.
 - The label results rest on 40 jar loci, 194 root labels and 299 nymph labels.
 - Every visual claim rests on Yale's 2026 IIIF rendering, not the 2014 multispectral set, and
   the two differ in colour. The star result suffers most from that.
+- The hand-stratified result (E7) and the channel control (E8) were run through the E6 pipeline
+  without a committed driver of their own, so those two result files name their code but not a
+  command that reproduces them. The other twenty-three experiments re-run from the repository
+  root.
 - Section, scribe and dialect overlap heavily across the manuscript as a whole. The
   hand-stratified result is what keeps this from being a scribal artefact, and it should be
   repeated on Hand 1 when there are enough pages.
