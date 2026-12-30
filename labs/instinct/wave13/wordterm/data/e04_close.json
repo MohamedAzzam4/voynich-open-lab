@@ -1,0 +1,293 @@
+{
+ "models": {
+  "S2_char": {
+   "coverage": 0.5115000000000001,
+   "doubleton": 0.0985,
+   "hapax": 0.737,
+   "lf_m": 0.1775,
+   "mi_in": 0.012,
+   "quire_share": 0.10699999999999998,
+   "rep3": 14,
+   "rows": [
+    {
+     "coverage": 0.5,
+     "doubleton": 0.106,
+     "growth": [
+      0.0,
+      0.0003,
+      0.0006,
+      0.0014,
+      0.0017
+     ],
+     "hapax": 0.727,
+     "kink": -0.503,
+     "lf_m": 0.174,
+     "li_gallows": 0.249,
+     "mi_cross": 0.035,
+     "mi_in": 0.011,
+     "quire_share": 0.143,
+     "rep3": 14,
+     "sandhi": -0.003,
+     "seed": 1,
+     "stock_hit": 0,
+     "stock_occ": 0.0,
+     "tok_sd": 2.74,
+     "types": 5749
+    },
+    {
+     "coverage": 0.523,
+     "doubleton": 0.091,
+     "growth": [
+      0.0003,
+      0.0003,
+      0.0008,
+      0.0011,
+      0.0014
+     ],
+     "hapax": 0.747,
+     "kink": -0.622,
+     "lf_m": 0.181,
+     "li_gallows": 0.24,
+     "mi_cross": 0.052,
+     "mi_in": 0.013,
+     "quire_share": 0.071,
+     "rep3": 14,
+     "sandhi": -0.01,
+     "seed": 2,
+     "stock_hit": 0,
+     "stock_occ": 0.03,
+     "tok_sd": 2.74,
+     "types": 5803
+    }
+   ],
+   "sandhi": -0.006500000000000001,
+   "stock_hit": 0,
+   "tok_sd": 2.74,
+   "types": 5776
+  },
+  "S4_char": {
+   "coverage": 0.488,
+   "doubleton": 0.101,
+   "hapax": 0.739,
+   "lf_m": 0.17149999999999999,
+   "mi_in": 0.195,
+   "quire_share": 0.4095,
+   "rep3": 46,
+   "rows": [
+    {
+     "coverage": 0.484,
+     "doubleton": 0.105,
+     "growth": [
+      0.0003,
+      0.0011,
+      0.0036,
+      0.0036,
+      0.0069
+     ],
+     "hapax": 0.735,
+     "kink": -0.49,
+     "lf_m": 0.167,
+     "li_gallows": 0.241,
+     "mi_cross": 0.061,
+     "mi_in": 0.198,
+     "quire_share": 0.429,
+     "rep3": 53,
+     "sandhi": 0.354,
+     "seed": 1,
+     "stock_hit": 0,
+     "stock_occ": 0.04,
+     "tok_sd": 2.75,
+     "types": 5628
+    },
+    {
+     "coverage": 0.492,
+     "doubleton": 0.097,
+     "growth": [
+      0.0008,
+      0.0014,
+      0.0014,
+      0.0047,
+      0.003
+     ],
+     "hapax": 0.743,
+     "kink": -0.579,
+     "lf_m": 0.176,
+     "li_gallows": 0.263,
+     "mi_cross": 0.047,
+     "mi_in": 0.192,
+     "quire_share": 0.39,
+     "rep3": 39,
+     "sandhi": 0.354,
+     "seed": 2,
+     "stock_hit": 2,
+     "stock_occ": 0.09,
+     "tok_sd": 2.78,
+     "types": 5663
+    }
+   ],
+   "sandhi": 0.354,
+   "stock_hit": 1,
+   "tok_sd": 2.7649999999999997,
+   "types": 5645.5
+  },
+  "S4_char_M1": {
+   "coverage": 0.489,
+   "doubleton": 0.1055,
+   "hapax": 0.73,
+   "lf_m": 0.172,
+   "mi_in": 0.1865,
+   "quire_share": 0.3605,
+   "rep3": 150,
+   "rows": [
+    {
+     "coverage": 0.499,
+     "doubleton": 0.106,
+     "growth": [
+      0.0022,
+      0.0063,
+      0.011,
+      0.0113,
+      0.0154
+     ],
+     "hapax": 0.729,
+     "kink": -0.499,
+     "lf_m": 0.174,
+     "li_gallows": 0.25,
+     "mi_cross": 0.055,
+     "mi_in": 0.183,
+     "quire_share": 0.357,
+     "rep3": 159,
+     "sandhi": 0.333,
+     "seed": 1,
+     "stock_hit": 2,
+     "stock_occ": 0.05,
+     "tok_sd": 2.71,
+     "types": 5597
+    },
+    {
+     "coverage": 0.479,
+     "doubleton": 0.105,
+     "growth": [
+      0.0025,
+      0.0077,
+      0.0088,
+      0.0107,
+      0.0118
+     ],
+     "hapax": 0.731,
+     "kink": -0.487,
+     "lf_m": 0.17,
+     "li_gallows": 0.247,
+     "mi_cross": 0.048,
+     "mi_in": 0.19,
+     "quire_share": 0.364,
+     "rep3": 141,
+     "sandhi": 0.345,
+     "seed": 2,
+     "stock_hit": 0,
+     "stock_occ": 0.08,
+     "tok_sd": 2.71,
+     "types": 5543
+    }
+   ],
+   "sandhi": 0.33899999999999997,
+   "stock_hit": 1,
+   "tok_sd": 2.71,
+   "types": 5570
+  },
+  "S4_char_M2": {
+   "coverage": 0.493,
+   "doubleton": 0.101,
+   "hapax": 0.736,
+   "lf_m": 0.175,
+   "mi_in": 0.191,
+   "quire_share": 0.35550000000000004,
+   "rep3": 154.5,
+   "rows": [
+    {
+     "coverage": 0.497,
+     "doubleton": 0.1,
+     "growth": [
+      0.0019,
+      0.0091,
+      0.011,
+      0.0113,
+      0.0102
+     ],
+     "hapax": 0.739,
+     "kink": -0.505,
+     "lf_m": 0.172,
+     "li_gallows": 0.234,
+     "mi_cross": 0.061,
+     "mi_in": 0.19,
+     "quire_share": 0.38,
+     "rep3": 148,
+     "sandhi": 0.345,
+     "seed": 1,
+     "stock_hit": 0,
+     "stock_occ": 0.05,
+     "tok_sd": 2.72,
+     "types": 5647
+    },
+    {
+     "coverage": 0.489,
+     "doubleton": 0.102,
+     "growth": [
+      0.0017,
+      0.0085,
+      0.008,
+      0.0099,
+      0.0176
+     ],
+     "hapax": 0.733,
+     "kink": -0.555,
+     "lf_m": 0.178,
+     "li_gallows": 0.245,
+     "mi_cross": 0.048,
+     "mi_in": 0.192,
+     "quire_share": 0.331,
+     "rep3": 161,
+     "sandhi": 0.339,
+     "seed": 2,
+     "stock_hit": 1,
+     "stock_occ": 0.07,
+     "tok_sd": 2.72,
+     "types": 5565
+    }
+   ],
+   "sandhi": 0.34199999999999997,
+   "stock_hit": 0.5,
+   "tok_sd": 2.72,
+   "types": 5606
+  }
+ },
+ "sweep": {
+  "M1": [
+   {
+    "mi_in": 0.183,
+    "p_ret": 0.05,
+    "rep3": 159,
+    "sandhi": 0.333
+   },
+   {
+    "mi_in": 0.186,
+    "p_ret": 0.1,
+    "rep3": 281,
+    "sandhi": 0.343
+   },
+   {
+    "mi_in": 0.184,
+    "p_ret": 0.2,
+    "rep3": 452,
+    "sandhi": 0.334
+   },
+   {
+    "mi_in": 0.19,
+    "p_ret": 0.35,
+    "rep3": 791,
+    "sandhi": 0.344
+   }
+  ],
+  "best_p_ret": 0.05
+ }
+}

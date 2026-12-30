@@ -1,0 +1,1015 @@
+{
+ "anatomy": {
+  "distinct": 18094,
+  "excess": 130,
+  "mean_component_rank": 20.37272727272727,
+  "median_component_rank": 9.0,
+  "occurrences": 240,
+  "rep": 110,
+  "slots": 18224,
+  "tokens": 23158,
+  "top10_share": 0.5484848484848485,
+  "top70_share": 0.9575757575757575,
+  "types": 4823,
+  "words_in_stock": 70
+ },
+ "chain": {
+  "expected_rep_types": 6.329330033003996,
+  "median_ratio": 9.663533249466177,
+  "sum_expected": 35.49545865650039,
+  "sum_obs": 240,
+  "types_above_2x": 109
+ },
+ "per_type": [
+  {
+   "chain_exp": 0.94,
+   "obs": 5,
+   "t": [
+    "ol",
+    "shedy",
+    "qokedy"
+   ]
+  },
+  {
+   "chain_exp": 1.605,
+   "obs": 5,
+   "t": [
+    "ol",
+    "s",
+    "aiin"
+   ]
+  },
+  {
+   "chain_exp": 0.743,
+   "obs": 4,
+   "t": [
+    "s",
+    "aiin",
+    "chey"
+   ]
+  },
+  {
+   "chain_exp": 0.933,
+   "obs": 4,
+   "t": [
+    "or",
+    "or",
+    "aiin"
+   ]
+  },
+  {
+   "chain_exp": 0.608,
+   "obs": 4,
+   "t": [
+    "chey",
+    "qol",
+    "chedy"
+   ]
+  },
+  {
+   "chain_exp": 0.685,
+   "obs": 3,
+   "t": [
+    "chedy",
+    "qokeey",
+    "qokeey"
+   ]
+  },
+  {
+   "chain_exp": 0.905,
+   "obs": 3,
+   "t": [
+    "shedy",
+    "qokedy",
+    "qokeedy"
+   ]
+  },
+  {
+   "chain_exp": 1.873,
+   "obs": 3,
+   "t": [
+    "l",
+    "s",
+    "aiin"
+   ]
+  },
+  {
+   "chain_exp": 0.647,
+   "obs": 3,
+   "t": [
+    "qokedy",
+    "qokedy",
+    "qokedy"
+   ]
+  },
+  {
+   "chain_exp": 0.633,
+   "obs": 3,
+   "t": [
+    "shey",
+    "qokain",
+    "chedy"
+   ]
+  },
+  {
+   "chain_exp": 0.457,
+   "obs": 3,
+   "t": [
+    "ol",
+    "chedy",
+    "qol"
+   ]
+  },
+  {
+   "chain_exp": 0.747,
+   "obs": 3,
+   "t": [
+    "or",
+    "aiin",
+    "ol"
+   ]
+  },
+  {
+   "chain_exp": 0.158,
+   "obs": 3,
+   "t": [
+    "sheedy",
+    "qokedy",
+    "chedy"
+   ]
+  },
+  {
+   "chain_exp": 0.208,
+   "obs": 2,
+   "t": [
+    "o",
+    "l",
+    "r"
+   ]
+  },
+  {
+   "chain_exp": 0.03,
+   "obs": 2,
+   "t": [
+    "sar",
+    "shedy",
+    "qol"
+   ]
+  },
+  {
+   "chain_exp": 0.208,
+   "obs": 2,
+   "t": [
+    "qokeey",
+    "qokeedy",
+    "qokeey"
+   ]
+  },
+  {
+   "chain_exp": 0.147,
+   "obs": 2,
+   "t": [
+    "chey",
+    "qokeey",
+    "okeey"
+   ]
+  },
+  {
+   "chain_exp": 0.046,
+   "obs": 2,
+   "t": [
+    "qokal",
+    "otal",
+    "otam"
+   ]
+  },
+  {
+   "chain_exp": 0.462,
+   "obs": 2,
+   "t": [
+    "qokedy",
+    "qokeedy",
+    "qokedy"
+   ]
+  },
+  {
+   "chain_exp": 0.189,
+   "obs": 2,
+   "t": [
+    "shedy",
+    "qokain",
+    "shey"
+   ]
+  },
+  {
+   "chain_exp": 0.185,
+   "obs": 2,
+   "t": [
+    "qokar",
+    "shedy",
+    "shedy"
+   ]
+  },
+  {
+   "chain_exp": 0.062,
+   "obs": 2,
+   "t": [
+    "qokedy",
+    "lchedy",
+    "qokedy"
+   ]
+  },
+  {
+   "chain_exp": 0.532,
+   "obs": 2,
+   "t": [
+    "or",
+    "aiiin",
+    "qokaiin"
+   ]
+  },
+  {
+   "chain_exp": 0.496,
+   "obs": 2,
+   "t": [
+    "shedy",
+    "qokaiin",
+    "chedy"
+   ]
+  },
+  {
+   "chain_exp": 0.394,
+   "obs": 2,
+   "t": [
+    "qokain",
+    "olshey",
+    "qokain"
+   ]
+  },
+  {
+   "chain_exp": 0.306,
+   "obs": 2,
+   "t": [
+    "r",
+    "aiin",
+    "ol"
+   ]
+  },
+  {
+   "chain_exp": 0.09,
+   "obs": 2,
+   "t": [
+    "dal",
+    "dar",
+    "ol"
+   ]
+  },
+  {
+   "chain_exp": 0.462,
+   "obs": 2,
+   "t": [
+    "shedy",
+    "qokeedy",
+    "qokedy"
+   ]
+  },
+  {
+   "chain_exp": 0.612,
+   "obs": 2,
+   "t": [
+    "l",
+    "keey",
+    "qokain"
+   ]
+  },
+  {
+   "chain_exp": 0.568,
+   "obs": 2,
+   "t": [
+    "al",
+    "ar",
+    "aiin"
+   ]
+  },
+  {
+   "chain_exp": 0.08,
+   "obs": 2,
+   "t": [
+    "okaiin",
+    "chedy",
+    "qokeedy"
+   ]
+  },
+  {
+   "chain_exp": 0.144,
+   "obs": 2,
+   "t": [
+    "qokaiin",
+    "chedy",
+    "qokeedy"
+   ]
+  },
+  {
+   "chain_exp": 0.13,
+   "obs": 2,
+   "t": [
+    "ol",
+    "ol",
+    "sheey"
+   ]
+  },
+  {
+   "chain_exp": 0.092,
+   "obs": 2,
+   "t": [
+    "aiin",
+    "okeedy",
+    "qokain"
+   ]
+  },
+  {
+   "chain_exp": 0.633,
+   "obs": 2,
+   "t": [
+    "ol",
+    "chedy",
+    "qokain"
+   ]
+  },
+  {
+   "chain_exp": 0.144,
+   "obs": 2,
+   "t": [
+    "qokeey",
+    "qokeey",
+    "lchedy"
+   ]
+  },
+  {
+   "chain_exp": 0.223,
+   "obs": 2,
+   "t": [
+    "chedy",
+    "ol",
+    "shedy"
+   ]
+  },
+  {
+   "chain_exp": 0.35,
+   "obs": 2,
+   "t": [
+    "ol",
+    "cheedy",
+    "qokeedy"
+   ]
+  },
+  {
+   "chain_exp": 0.112,
+   "obs": 2,
+   "t": [
+    "qokar",
+    "qokain",
+    "chedy"
+   ]
+  },
+  {
+   "chain_exp": 0.093,
+   "obs": 2,
+   "t": [
+    "shedy",
+    "qol",
+    "otain"
+   ]
+  },
+  {
+   "chain_exp": 0.764,
+   "obs": 2,
+   "t": [
+    "o",
+    "l",
+    "chedy"
+   ]
+  },
+  {
+   "chain_exp": 0.226,
+   "obs": 2,
+   "t": [
+    "qokar",
+    "shedy",
+    "qokain"
+   ]
+  },
+  {
+   "chain_exp": 0.233,
+   "obs": 2,
+   "t": [
+    "qokedy",
+    "lkedy",
+    "chdy"
+   ]
+  },
+  {
+   "chain_exp": 0.477,
+   "obs": 2,
+   "t": [
+    "ar",
+    "al",
+    "ar"
+   ]
+  },
+  {
+   "chain_exp": 0.654,
+   "obs": 2,
+   "t": [
+    "or",
+    "aiin",
+    "okaiin"
+   ]
+  },
+  {
+   "chain_exp": 0.267,
+   "obs": 2,
+   "t": [
+    "aiin",
+    "or",
+    "aiin"
+   ]
+  },
+  {
+   "chain_exp": 0.246,
+   "obs": 2,
+   "t": [
+    "shey",
+    "qokar",
+    "shedy"
+   ]
+  },
+  {
+   "chain_exp": 0.157,
+   "obs": 2,
+   "t": [
+    "shedy",
+    "qokain",
+    "dar"
+   ]
+  },
+  {
+   "chain_exp": 0.102,
+   "obs": 2,
+   "t": [
+    "chey",
+    "ol",
+    "aiin"
+   ]
+  },
+  {
+   "chain_exp": 0.693,
+   "obs": 2,
+   "t": [
+    "qokedy",
+    "qokeedy",
+    "qokeedy"
+   ]
+  },
+  {
+   "chain_exp": 0.175,
+   "obs": 2,
+   "t": [
+    "l",
+    "sheedy",
+    "qokeedy"
+   ]
+  },
+  {
+   "chain_exp": 0.332,
+   "obs": 2,
+   "t": [
+    "dar",
+    "ar",
+    "al"
+   ]
+  },
+  {
+   "chain_exp": 0.052,
+   "obs": 2,
+   "t": [
+    "r",
+    "ol",
+    "dain"
+   ]
+  },
+  {
+   "chain_exp": 0.077,
+   "obs": 2,
+   "t": [
+    "shedy",
+    "qokeedy",
+    "dal"
+   ]
+  },
+  {
+   "chain_exp": 0.103,
+   "obs": 2,
+   "t": [
+    "dar",
+    "shedy",
+    "qokain"
+   ]
+  },
+  {
+   "chain_exp": 0.567,
+   "obs": 2,
+   "t": [
+    "chedy",
+    "qokain",
+    "chckhy"
+   ]
+  },
+  {
+   "chain_exp": 0.362,
+   "obs": 2,
+   "t": [
+    "shedy",
+    "qokedy",
+    "qokain"
+   ]
+  },
+  {
+   "chain_exp": 0.259,
+   "obs": 2,
+   "t": [
+    "otedy",
+    "qokedy",
+    "qokedy"
+   ]
+  },
+  {
+   "chain_exp": 0.112,
+   "obs": 2,
+   "t": [
+    "otedy",
+    "shedy",
+    "qokeedy"
+   ]
+  },
+  {
+   "chain_exp": 0.315,
+   "obs": 2,
+   "t": [
+    "okeey",
+    "lr",
+    "ain"
+   ]
+  },
+  {
+   "chain_exp": 0.031,
+   "obs": 2,
+   "t": [
+    "cheedy",
+    "qokeedy",
+    "otedy"
+   ]
+  },
+  {
+   "chain_exp": 0.533,
+   "obs": 2,
+   "t": [
+    "saiin",
+    "or",
+    "aiin"
+   ]
+  },
+  {
+   "chain_exp": 0.083,
+   "obs": 2,
+   "t": [
+    "lkar",
+    "ar",
+    "al"
+   ]
+  },
+  {
+   "chain_exp": 0.166,
+   "obs": 2,
+   "t": [
+    "qokal",
+    "chcthy",
+    "qokain"
+   ]
+  },
+  {
+   "chain_exp": 0.092,
+   "obs": 2,
+   "t": [
+    "chey",
+    "qokain",
+    "o"
+   ]
+  },
+  {
+   "chain_exp": 0.152,
+   "obs": 2,
+   "t": [
+    "qotchdy",
+    "qotar",
+    "shedy"
+   ]
+  },
+  {
+   "chain_exp": 0.095,
+   "obs": 2,
+   "t": [
+    "qoky",
+    "shedy",
+    "qokaiin"
+   ]
+  },
+  {
+   "chain_exp": 0.07,
+   "obs": 2,
+   "t": [
+    "ol",
+    "aiin",
+    "chedy"
+   ]
+  },
+  {
+   "chain_exp": 0.543,
+   "obs": 2,
+   "t": [
+    "shedy",
+    "qokedy",
+    "shedy"
+   ]
+  },
+  {
+   "chain_exp": 0.235,
+   "obs": 2,
+   "t": [
+    "ol",
+    "cheey",
+    "daiin"
+   ]
+  },
+  {
+   "chain_exp": 0.13,
+   "obs": 2,
+   "t": [
+    "chedy",
+    "qokaiin",
+    "otaiin"
+   ]
+  },
+  {
+   "chain_exp": 0.071,
+   "obs": 2,
+   "t": [
+    "chedy",
+    "chol",
+    "chedy"
+   ]
+  },
+  {
+   "chain_exp": 0.083,
+   "obs": 2,
+   "t": [
+    "cheey",
+    "daiin",
+    "shey"
+   ]
+  },
+  {
+   "chain_exp": 0.074,
+   "obs": 2,
+   "t": [
+    "chedy",
+    "okain",
+    "chey"
+   ]
+  },
+  {
+   "chain_exp": 0.509,
+   "obs": 2,
+   "t": [
+    "qokal",
+    "shedy",
+    "qokedy"
+   ]
+  },
+  {
+   "chain_exp": 0.051,
+   "obs": 2,
+   "t": [
+    "aiin",
+    "oteey",
+    "qokaiin"
+   ]
+  },
+  {
+   "chain_exp": 0.2,
+   "obs": 2,
+   "t": [
+    "ol",
+    "or",
+    "ain"
+   ]
+  },
+  {
+   "chain_exp": 0.255,
+   "obs": 2,
+   "t": [
+    "ar",
+    "aiin",
+    "okeey"
+   ]
+  },
+  {
+   "chain_exp": 0.803,
+   "obs": 2,
+   "t": [
+    "chckhy",
+    "s",
+    "aiin"
+   ]
+  },
+  {
+   "chain_exp": 0.531,
+   "obs": 2,
+   "t": [
+    "qokain",
+    "ol",
+    "chedy"
+   ]
+  },
+  {
+   "chain_exp": 0.316,
+   "obs": 2,
+   "t": [
+    "l",
+    "chedy",
+    "qokain"
+   ]
+  },
+  {
+   "chain_exp": 0.841,
+   "obs": 2,
+   "t": [
+    "or",
+    "aiin",
+    "otar"
+   ]
+  },
+  {
+   "chain_exp": 0.323,
+   "obs": 2,
+   "t": [
+    "qokeedy",
+    "qokeedy",
+    "chedy"
+   ]
+  },
+  {
+   "chain_exp": 0.357,
+   "obs": 2,
+   "t": [
+    "ar",
+    "aiin",
+    "okaiin"
+   ]
+  },
+  {
+   "chain_exp": 0.112,
+   "obs": 2,
+   "t": [
+    "qol",
+    "shedy",
+    "ol"
+   ]
+  },
+  {
+   "chain_exp": 0.187,
+   "obs": 2,
+   "t": [
+    "or",
+    "aiin",
+    "chody"
+   ]
+  },
+  {
+   "chain_exp": 0.128,
+   "obs": 2,
+   "t": [
+    "daiin",
+    "chey",
+    "lchedy"
+   ]
+  },
+  {
+   "chain_exp": 0.163,
+   "obs": 2,
+   "t": [
+    "shedy",
+    "qotain",
+    "oteedy"
+   ]
+  },
+  {
+   "chain_exp": 0.311,
+   "obs": 2,
+   "t": [
+    "qol",
+    "chedy",
+    "qol"
+   ]
+  },
+  {
+   "chain_exp": 0.025,
+   "obs": 2,
+   "t": [
+    "okal",
+    "dal",
+    "olchedy"
+   ]
+  },
+  {
+   "chain_exp": 0.149,
+   "obs": 2,
+   "t": [
+    "s",
+    "aiin",
+    "shee"
+   ]
+  },
+  {
+   "chain_exp": 0.129,
+   "obs": 2,
+   "t": [
+    "sheckhy",
+    "qokedy",
+    "qokedy"
+   ]
+  },
+  {
+   "chain_exp": 0.067,
+   "obs": 2,
+   "t": [
+    "cheey",
+    "chey",
+    "qokeey"
+   ]
+  },
+  {
+   "chain_exp": 0.206,
+   "obs": 2,
+   "t": [
+    "chedy",
+    "qokain",
+    "checthy"
+   ]
+  },
+  {
+   "chain_exp": 0.185,
+   "obs": 2,
+   "t": [
+    "chey",
+    "qokeedy",
+    "qokedy"
+   ]
+  },
+  {
+   "chain_exp": 0.071,
+   "obs": 2,
+   "t": [
+    "qol",
+    "cheey",
+    "chey"
+   ]
+  },
+  {
+   "chain_exp": 0.102,
+   "obs": 2,
+   "t": [
+    "ar",
+    "aiin",
+    "ar"
+   ]
+  },
+  {
+   "chain_exp": 0.467,
+   "obs": 2,
+   "t": [
+    "or",
+    "aiin",
+    "otaiin"
+   ]
+  },
+  {
+   "chain_exp": 0.168,
+   "obs": 2,
+   "t": [
+    "qokeedy",
+    "qokar",
+    "ol"
+   ]
+  },
+  {
+   "chain_exp": 0.087,
+   "obs": 2,
+   "t": [
+    "oteedy",
+    "okedy",
+    "chedy"
+   ]
+  },
+  {
+   "chain_exp": 0.056,
+   "obs": 2,
+   "t": [
+    "y",
+    "shedy",
+    "otedy"
+   ]
+  },
+  {
+   "chain_exp": 0.041,
+   "obs": 2,
+   "t": [
+    "dain",
+    "dy",
+    "daiin"
+   ]
+  },
+  {
+   "chain_exp": 0.582,
+   "obs": 2,
+   "t": [
+    "ol",
+    "shedy",
+    "qokeey"
+   ]
+  },
+  {
+   "chain_exp": 0.165,
+   "obs": 2,
+   "t": [
+    "y",
+    "cheey",
+    "qokeey"
+   ]
+  },
+  {
+   "chain_exp": 0.455,
+   "obs": 2,
+   "t": [
+    "qol",
+    "chedy",
+    "qokeey"
+   ]
+  },
+  {
+   "chain_exp": 0.073,
+   "obs": 2,
+   "t": [
+    "sheey",
+    "or",
+    "ar"
+   ]
+  },
+  {
+   "chain_exp": 0.058,
+   "obs": 2,
+   "t": [
+    "qoteedy",
+    "qokaiin",
+    "shedy"
+   ]
+  },
+  {
+   "chain_exp": 0.231,
+   "obs": 2,
+   "t": [
+    "shedy",
+    "qokeedy",
+    "qotedy"
+   ]
+  },
+  {
+   "chain_exp": 0.463,
+   "obs": 2,
+   "t": [
+    "shedy",
+    "qol",
+    "shedy"
+   ]
+  },
+  {
+   "chain_exp": 0.173,
+   "obs": 2,
+   "t": [
+    "okedy",
+    "okedy",
+    "qokedy"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,656 @@
+{
+ "IT2a": {
+  "class_model": {
+   "expected": 3.26,
+   "observed": 202
+  },
+  "locality": {
+   "bigram": {
+    "page": 0.11953173136167591,
+    "page_null": 0.04777880468268638,
+    "page_ratio": 2.5017731639693084,
+    "pairs": 3246,
+    "quire": 0.6198398028342575,
+    "quire_null": 0.49679913739987674,
+    "quire_ratio": 1.2476668258289358
+   },
+   "trigram": {
+    "page": 0.10091743119266056,
+    "page_null": 0.021376146788990826,
+    "page_ratio": 4.721030042918455,
+    "pairs": 109,
+    "quire": 0.6880733944954128,
+    "quire_null": 0.3503669724770642,
+    "quire_ratio": 1.9638648860958365
+   },
+   "word": {
+    "page": 0.4607265859348961,
+    "page_null": 0.3878785690478836,
+    "page_ratio": 1.1878113994950297,
+    "pairs": 18002,
+    "quire": 0.8500166648150206,
+    "quire_null": 0.8240089990001112,
+    "quire_ratio": 1.031562356535509
+   }
+  },
+  "pair_agreement": {
+   "diff_page": 0.014104539528268342,
+   "diff_page_n": 8437,
+   "exchangeable": 0.014679313459801264,
+   "same_page": 0.026252983293556086,
+   "same_page_n": 419
+  },
+  "stock": {
+   "modal": 79,
+   "n": 93,
+   "pair_count_ge5": 60,
+   "share_ge_half": 36,
+   "share_mean": 0.39911604332357353,
+   "share_median": 0.2857142857142857
+  },
+  "top": [
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 2,
+    "share": 1.0,
+    "type": [
+     "sal",
+     "chedy",
+     "qokedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 9,
+    "share": 0.2222222222222222,
+    "type": [
+     "qokeey",
+     "qokeedy",
+     "qokeey"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 7,
+    "share": 0.2857142857142857,
+    "type": [
+     "chey",
+     "qokeey",
+     "okeey"
+    ]
+   },
+   {
+    "count": 3,
+    "modal": true,
+    "pair_count": 19,
+    "share": 0.15789473684210525,
+    "type": [
+     "chedy",
+     "qokeey",
+     "qokeey"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 3,
+    "share": 0.6666666666666666,
+    "type": [
+     "qokal",
+     "otal",
+     "otam"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 12,
+    "share": 0.16666666666666666,
+    "type": [
+     "qokedy",
+     "qokeedy",
+     "qokedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 11,
+    "share": 0.18181818181818182,
+    "type": [
+     "shedy",
+     "qokain",
+     "shey"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 11,
+    "share": 0.18181818181818182,
+    "type": [
+     "qokar",
+     "shedy",
+     "shedy"
+    ]
+   },
+   {
+    "count": 3,
+    "modal": true,
+    "pair_count": 20,
+    "share": 0.15,
+    "type": [
+     "shedy",
+     "qokedy",
+     "qokeedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 2,
+    "share": 1.0,
+    "type": [
+     "ol",
+     "qokar",
+     "shedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 3,
+    "share": 0.6666666666666666,
+    "type": [
+     "qokedy",
+     "lchedy",
+     "qokedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 17,
+    "share": 0.11764705882352941,
+    "type": [
+     "shedy",
+     "qokaiin",
+     "chedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 2,
+    "share": 1.0,
+    "type": [
+     "qokain",
+     "olshey",
+     "qokain"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": false,
+    "pair_count": 15,
+    "share": 0.13333333333333333,
+    "type": [
+     "shedy",
+     "qokeedy",
+     "qokedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 7,
+    "share": 0.2857142857142857,
+    "type": [
+     "shedy",
+     "qokar",
+     "shedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 10,
+    "share": 0.2,
+    "type": [
+     "qokaiin",
+     "chedy",
+     "qokeedy"
+    ]
+   },
+   {
+    "count": 5,
+    "modal": true,
+    "pair_count": 20,
+    "share": 0.25,
+    "type": [
+     "ol",
+     "shedy",
+     "qokedy"
+    ]
+   },
+   {
+    "count": 3,
+    "modal": true,
+    "pair_count": 21,
+    "share": 0.14285714285714285,
+    "type": [
+     "ol",
+     "chedy",
+     "qokain"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 6,
+    "share": 0.3333333333333333,
+    "type": [
+     "ol",
+     "cheedy",
+     "qokeedy"
+    ]
+   },
+   {
+    "count": 3,
+    "modal": true,
+    "pair_count": 14,
+    "share": 0.21428571428571427,
+    "type": [
+     "qokedy",
+     "qokedy",
+     "qokedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 3,
+    "share": 0.6666666666666666,
+    "type": [
+     "qokar",
+     "qokain",
+     "chedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 8,
+    "share": 0.25,
+    "type": [
+     "shedy",
+     "qol",
+     "otain"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": false,
+    "pair_count": 11,
+    "share": 0.18181818181818182,
+    "type": [
+     "qokar",
+     "shedy",
+     "qokain"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 12,
+    "share": 0.16666666666666666,
+    "type": [
+     "qokal",
+     "chedy",
+     "qokaiin"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 4,
+    "share": 0.5,
+    "type": [
+     "qokedy",
+     "lkedy",
+     "chdy"
+    ]
+   }
+  ]
+ },
+ "ZL3b": {
+  "class_model": {
+   "expected": 3.72,
+   "observed": 240
+  },
+  "locality": {
+   "bigram": {
+    "page": 0.12280701754385964,
+    "page_null": 0.049712395743457004,
+    "page_ratio": 2.4703500144634076,
+    "pairs": 3477,
+    "quire": 0.6223756111590452,
+    "quire_null": 0.5022519413287316,
+    "quire_ratio": 1.2391701453906192
+   },
+   "trigram": {
+    "page": 0.1,
+    "page_null": 0.020846153846153848,
+    "page_ratio": 4.797047970479705,
+    "pairs": 130,
+    "quire": 0.6538461538461539,
+    "quire_null": 0.36046153846153844,
+    "quire_ratio": 1.8139137857447718
+   },
+   "word": {
+    "page": 0.46844978165938866,
+    "page_null": 0.3980513100436681,
+    "page_ratio": 1.17685778149555,
+    "pairs": 18320,
+    "quire": 0.8538755458515284,
+    "quire_null": 0.8297232532751092,
+    "quire_ratio": 1.0291088534412944
+   }
+  },
+  "pair_agreement": {
+   "diff_page": 0.015444832328361366,
+   "diff_page_n": 9453,
+   "exchangeable": 0.01603145795523291,
+   "same_page": 0.02795698924731183,
+   "same_page_n": 465
+  },
+  "stock": {
+   "modal": 90,
+   "n": 110,
+   "pair_count_ge5": 76,
+   "share_ge_half": 39,
+   "share_mean": 0.38166888424429507,
+   "share_median": 0.2857142857142857
+  },
+  "top": [
+   {
+    "count": 2,
+    "modal": false,
+    "pair_count": 12,
+    "share": 0.16666666666666666,
+    "type": [
+     "o",
+     "l",
+     "r"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 2,
+    "share": 1.0,
+    "type": [
+     "sar",
+     "shedy",
+     "qol"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 9,
+    "share": 0.2222222222222222,
+    "type": [
+     "qokeey",
+     "qokeedy",
+     "qokeey"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 7,
+    "share": 0.2857142857142857,
+    "type": [
+     "chey",
+     "qokeey",
+     "okeey"
+    ]
+   },
+   {
+    "count": 3,
+    "modal": true,
+    "pair_count": 19,
+    "share": 0.15789473684210525,
+    "type": [
+     "chedy",
+     "qokeey",
+     "qokeey"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 3,
+    "share": 0.6666666666666666,
+    "type": [
+     "qokal",
+     "otal",
+     "otam"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 15,
+    "share": 0.13333333333333333,
+    "type": [
+     "qokedy",
+     "qokeedy",
+     "qokedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": false,
+    "pair_count": 11,
+    "share": 0.18181818181818182,
+    "type": [
+     "shedy",
+     "qokain",
+     "shey"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 11,
+    "share": 0.18181818181818182,
+    "type": [
+     "qokar",
+     "shedy",
+     "shedy"
+    ]
+   },
+   {
+    "count": 3,
+    "modal": true,
+    "pair_count": 20,
+    "share": 0.15,
+    "type": [
+     "shedy",
+     "qokedy",
+     "qokeedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 3,
+    "share": 0.6666666666666666,
+    "type": [
+     "qokedy",
+     "lchedy",
+     "qokedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 9,
+    "share": 0.2222222222222222,
+    "type": [
+     "or",
+     "aiiin",
+     "qokaiin"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 16,
+    "share": 0.125,
+    "type": [
+     "shedy",
+     "qokaiin",
+     "chedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 2,
+    "share": 1.0,
+    "type": [
+     "qokain",
+     "olshey",
+     "qokain"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 18,
+    "share": 0.1111111111111111,
+    "type": [
+     "r",
+     "aiin",
+     "ol"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 3,
+    "share": 0.6666666666666666,
+    "type": [
+     "dal",
+     "dar",
+     "ol"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": false,
+    "pair_count": 15,
+    "share": 0.13333333333333333,
+    "type": [
+     "shedy",
+     "qokeedy",
+     "qokedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 7,
+    "share": 0.2857142857142857,
+    "type": [
+     "l",
+     "keey",
+     "qokain"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 8,
+    "share": 0.25,
+    "type": [
+     "al",
+     "ar",
+     "aiin"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 5,
+    "share": 0.4,
+    "type": [
+     "okaiin",
+     "chedy",
+     "qokeedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 9,
+    "share": 0.2222222222222222,
+    "type": [
+     "qokaiin",
+     "chedy",
+     "qokeedy"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 7,
+    "share": 0.2857142857142857,
+    "type": [
+     "ol",
+     "ol",
+     "sheey"
+    ]
+   },
+   {
+    "count": 2,
+    "modal": true,
+    "pair_count": 4,
+    "share": 0.5,
+    "type": [
+     "aiin",
+     "okeedy",
+     "qokain"
+    ]
+   },
+   {
+    "count": 5,
+    "modal": true,
+    "pair_count": 22,
+    "share": 0.22727272727272727,
+    "type": [
+     "ol",
+     "shedy",
+     "qokedy"
+    ]
+   },
+   {
+    "count": 3,
+    "modal": true,
+    "pair_count": 6,
+    "share": 0.5,
+    "type": [
+     "l",
+     "s",
+     "aiin"
+    ]
+   }
+  ]
+ }
+}
