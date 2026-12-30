@@ -1,0 +1,12 @@
+quantity,value
+arms,72
+slope_doubleton_per_type,-3.266e-05
+intercept,0.1659
+r2,0.0408
+resid_sd,0.00822
+predicted_doubleton_at_types_ceiling,0.1146
+doubleton_ceiling,0.116
+gap_band_widths,-0.098
+types_where_line_meets_ceiling,1528.7
+arms_below_types_ceiling,18
+arms_below_both,8

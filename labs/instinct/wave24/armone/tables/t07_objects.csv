@@ -1,0 +1,34 @@
+tag,tokens,passed,failed_measurements
+ZL:B,6259,15,
+ZL:S,10889,14,types
+ZL:H,3476,15,
+ZL:T,2081,14,types
+IT:B,6230,14,hapax
+real:latin_caesar,6259,4,breadth novel len_pos_ratio li_gallows m_law mi_in doubleton mean_len top100 types page_ttr100
+real:latin_conf,6259,6,breadth beta novel len_pos_ratio m_law mi_in doubleton hapax types
+real:italian,6259,5,breadth novel len_pos_ratio li_gallows m_law mi_in doubleton hapax mean_len types
+real:german_effi,6259,7,breadth novel len_pos_ratio li_gallows m_law mi_in doubleton types
+real:german_prozess,6259,5,breadth novel len_pos_ratio li_gallows m_law mi_in doubleton hapax mean_len types
+real:spanish,6259,5,breadth novel len_pos_ratio mi_in doubleton mean_len top10 types page_ttr100
+real:english_pp,6259,6,breadth novel len_pos_ratio m_law mi_cross mi_in doubleton hapax mean_len
+real:arabic,6259,4,breadth novel len_pos_ratio li_gallows mi_in doubleton mean_len top100 types page_ttr100
+real:hebrew,6259,4,breadth novel len_pos_ratio li_gallows mi_cross mi_in doubleton mean_len top100 types
+real:english_recipes,6259,4,breadth beta novel len_pos_ratio m_law mi_cross doubleton hapax mean_len types page_ttr100
+real:english_recipes2,6259,6,breadth novel len_pos_ratio m_law mi_in doubleton hapax mean_len top10
+real:english_herbal,6259,5,breadth novel len_pos_ratio m_law mi_in doubleton hapax mean_len top10 page_ttr100
+real:english_law,6259,4,breadth novel len_pos_ratio m_law mi_cross mi_in doubleton hapax mean_len top10 page_ttr100
+real:english_tech,6259,3,breadth novel len_pos_ratio m_law mi_cross mi_in doubleton hapax mean_len top10 types page_ttr100
+real:english_index,6259,4,breadth novel len_pos_ratio m_law mi_cross mi_in doubleton mean_len top10 types page_ttr100
+real:english_med,6259,6,breadth novel len_pos_ratio m_law mi_in doubleton hapax mean_len top10
+real:italian_recipes,6259,8,breadth novel len_pos_ratio mi_in doubleton hapax
+real:german_recipes,6259,4,breadth novel len_pos_ratio li_gallows m_law mi_in doubleton hapax mean_len types page_ttr100
+real:german_pharm,6259,5,breadth beta novel len_pos_ratio m_law mi_in doubleton hapax mean_len types
+real:latin_recipes,5864,6,breadth beta novel len_pos_ratio m_law mi_in doubleton hapax mean_len
+real:latin_law,6259,5,breadth novel li_gallows m_law mi_cross mi_in doubleton hapax mean_len types
+real:latin_agri,6259,3,breadth novel len_pos_ratio li_gallows m_law mi_in doubleton hapax mean_len top100 types page_ttr100
+real:latin_arch,6259,6,breadth novel li_gallows m_law mi_in doubleton mean_len top100 types
+real:latin_nat,6259,2,breadth beta novel len_pos_ratio m_law mi_cross mi_in hapax mean_len top10 top100 types page_ttr100
+real:english_catalogue,6259,9,breadth novel m_law doubleton hapax mean_len
+real:english_prayer,6259,3,breadth novel m_law mi_cross mi_in doubleton hapax mean_len top10 top100 types page_ttr100
+real:english_imitation,6259,7,breadth novel len_pos_ratio m_law mi_in doubleton hapax mean_len
+real:latin_plin_ep,6259,2,breadth novel len_pos_ratio li_gallows m_law mi_in doubleton hapax mean_len top10 top100 types page_ttr100
