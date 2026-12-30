@@ -568,52 +568,43 @@ def gen_clause(tokens, marks, cap, window):
     """Break at the last clause mark (comma) inside the last `window` words
     before the character capacity overflows; if there is none, break at the
     last word that fits.  This is the procedure of a writer who can see the
-    source's punctuation."""
-    out, cur, used, pos = [], [], 0, 0
-    i = 0
-    n = len(tokens)
+    source's punctuation.  Tokens are neither added nor lost."""
+    out, i, n = [], 0, len(tokens)
     while i < n:
-        cur.append(tokens[i])
-        used += len(tokens[i]) + (1 if len(cur) > 1 else 0)
-        last = (i == n - 1)
-        over = used > cap
-        if last or over or i == n - 1:
-            if last:
-                out.append(cur)
+        used, j = 0, i
+        while j < n:
+            add = len(tokens[j]) + (1 if j > i else 0)
+            if j > i and used + add > cap:
                 break
-            # look back for a comma within the window
-            cut = None
-            for j in range(len(cur) - 1, max(-1, len(cur) - 1 - window), -1):
-                if marks[i - (len(cur) - 1 - j)] == 'comma':
-                    cut = j
-                    break
-            if cut is not None and cut >= 1:
-                out.append(cur[:cut + 1])
-                rest = cur[cut + 1:]
-                cur = rest
-                used = sum(len(w) for w in cur) + max(0, len(cur) - 1)
-            else:
-                out.append(cur[:-1] if len(cur) > 1 else cur)
-                rest = cur[-1:] if len(cur) > 1 else []
-                cur = rest
-                used = sum(len(w) for w in cur) + max(0, len(cur) - 1)
-        i += 1
-    if cur:
-        out.append(cur)
-    return [L for L in out if L]
+            used += add
+            j += 1
+        if j >= n:
+            out.append(tokens[i:])
+            break
+        cut = None
+        for k in range(j - 1, max(i, j - 1 - window) - 1, -1):
+            if k > i and marks[k - 1] == 'comma':
+                cut = k
+                break
+        if cut is None:
+            cut = j
+        out.append(tokens[i:cut])
+        i = cut
+    return [L2 for L2 in out if L2]
 
 
 def gen_form_threshold(tokens, kmin, rule):
     """Break at the first position at or after kmin where the form rule fires;
     otherwise keep going.  A pure form procedure with no space budget."""
     out, cur = [], []
+    n = len(tokens)
     for i, w in enumerate(tokens):
         cur.append(w)
-        if i == len(tokens) - 1:
+        if i == n - 1:
             out.append(cur)
+            cur = []
             break
-        nxt = tokens[i + 1]
-        if len(cur) >= kmin and rule(w, nxt):
+        if len(cur) >= kmin and rule(w, tokens[i + 1]):
             out.append(cur)
             cur = []
     if cur:
@@ -630,6 +621,7 @@ def gen_hazard(tokens, hz, rng):
         cur.append(w)
         if i == n - 1:
             out.append(cur)
+            cur = []
             break
         p = hz(len(cur), w, tokens[i + 1])
         if rng.random() < p:
@@ -651,6 +643,7 @@ def gen_deadline(tokens, score, kmin, kmax, theta):
         cur.append(w)
         if i == n - 1:
             out.append(cur)
+            cur = []
             break
         k = len(cur)
         if k < kmin:

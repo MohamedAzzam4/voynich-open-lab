@@ -13,7 +13,8 @@ Bottom line in eight sentences.
 1. **It is not filling and it is not a count.** The character width of a line has
    a coefficient of variation of 0.277 on a mean of 47.7, against 0.10 for a
    typesetter filling to a margin; the last word's length regresses on the space
-   already used at **-0.029**, where a filler gives -1; and the width correlates
+   already used at **-0.029**, where a measured filler gives -0.42; and the width
+   correlates
    -0.31 with the line's mean word length and +0.17 with its glyph width, where a
    character budget gives -1 and 0 and a word budget gives 0 and +1. The observed
    pair is neither.
@@ -44,8 +45,8 @@ Bottom line in eight sentences.
    line-scoped.** The last word's final glyph and the next line's first glyph
    carry 0.076 bits across a break against 0.261 inside a line, the collapse wave
    4 measured. Breaks generated from position and form alone, on the same token
-   stream, carry 0.231 to 0.270 across the break: form selection explains none of
-   the collapse. Breaks generated with the pair count added carry 0.211. The
+   stream, carry 0.246 to 0.286 across the break: form selection explains none of
+   the collapse. Breaks generated with the pair count added carry 0.227. The
    writer did not break inside collocations, the `-y` to `qo-` pair is the
    strongest collocation in the text, and so it almost never spans a break. The
    avoidance is not specific to the sandhi class: non-`qo-` pairs show the same
@@ -64,7 +65,7 @@ Bottom line in eight sentences.
    fails the width spread and the class, as every boundary-level model does. No
    memoryless hazard, even one that knows the position, both words' forms and the
    collocation strength, reproduces the class (0.29 coverage against 0.518) or the
-   cross-break association (0.21 against 0.071).
+   cross-break association (0.22 against 0.071).
 8. **So the writer chose the break with the whole line in view, at a place the
    text itself marks.** Not at a comma: no line in either transcription ends at
    one, and the transcription censors a separator at a line end, so a comma-based
@@ -131,11 +132,12 @@ unreliable for this: only 10 lines carry `=` and 10 carry `*`, while 475 carry
 Four readings of that table.
 
 **Not a typesetter filling to a margin.** A filled line puts its characters within
-a few units of the capacity: the cv would be about 0.10 and the last word's length
-would regress on the space already used at about -1. The observed cv is 0.277 and
-the slope is -0.029, which is wave 9's 2.7 per cent compensation seen from the
-other side. The generator in section 5 makes the size of the gap concrete: a
-greedy fill to a 48-character capacity gives cv 0.103 and slope -1.
+a few units of the capacity, and its last word is whatever fits in the residual, so
+its length tracks the space left. Measured on the generator rather than asserted: a
+greedy fill to a 48-character capacity gives a character cv of 0.103 and a
+regression of the last word's length on the space already used of **-0.42**. The
+corpus gives 0.277 and **-0.029**, an order of magnitude flatter, which is wave 9's
+2.7 per cent compensation seen from the other side.
 
 **Not a fixed count.** Breaking every ninth word gives a token sd of 0.83 against
 the observed 2.68, and a character cv of 0.174.
@@ -284,20 +286,21 @@ strongest collocation in the text (`or aiin` 44 occurrences, 0 breaks; `ol shedy
 a dependency that does not cross the line.
 
 Quantitatively: breaks generated on the same token stream from the position and
-form hazard carry **0.235** bits across the break, against 0.261 inside a line;
+form hazard carry **0.249** bits across the break, against 0.261 inside a line;
 the observed corpus carries **0.071**. Form selection explains none of the
-collapse. Adding the pair count to the generator brings it to **0.211**; the
+collapse. Adding the pair count to the generator brings it to **0.227**; the
 remainder is the part of the collocation structure a bigram count does not carry.
 The same holds for the sandhi itself: the `-y` to `qo-` lift is 1.72 within a line
-and 1.09 across a break, and the generators give 1.52 to 1.64.
+and 1.09 across a break, and the generators give 1.47 to 1.66.
 
 | | pairs | MI raw | permutation null | MI adjusted | z | `-y`→`qo-` lift |
 |---|---|---|---|---|---|---|
 | inside a line | 20,676 | **0.2609** | 0.0113 | 0.2496 | 310 | 1.72 |
 | across a break | 2,385 | **0.0760** | 0.0533 | 0.0227 | 4.7 | 1.09 |
-| generated, position only | 2,574 lines | 0.2695 | - | 0.2132 | - | 1.64 |
-| generated, form only | 2,560 lines | 0.2312 | - | 0.1711 | - | 1.51 |
-| generated, position + form | 2,555 lines | 0.2351 | - | 0.1774 | - | 1.52 |
+| generated, position only | 2,492 lines | 0.2862 | - | 0.2279 | - | 1.66 |
+| generated, form only | 2,478 lines | 0.2459 | - | 0.1842 | - | 1.53 |
+| generated, position + form | 2,473 lines | 0.2485 | - | 0.1890 | - | 1.54 |
+| generated, position + form + pair count | 2,461 lines | 0.2274 | - | 0.1678 | - | 1.47 |
 
 The raw values reproduce wave 4's 0.246 and 0.074 within a thousandth of a bit,
 which is the second check on the instrument.
@@ -315,31 +318,33 @@ own mean width (48 characters, 9 words). "REAL" is the corpus.
 | **REAL** | **2,467** | **9.38** | **2.68** | **0.277** | **0.181** | **0.803** | **0.241** | **803** | **0.518** | **1.66** | **0.071** | **1.07** |
 | fill to 48 characters | 3,088 | 7.49 | 1.23 | 0.103 | 0.027 | 0.150 | 0.106 | 644 | 0.229 | 0.89 | 0.276 | 1.66 |
 | every 9 words | 2,608 | 8.87 | 0.83 | 0.174 | 0.026 | 0.122 | 0.103 | 508 | 0.208 | 1.07 | 0.301 | 1.68 |
-| fill to 48, break at the last comma | 3,163 | 7.46 | 1.27 | 0.119 | 0.025 | 0.145 | 0.114 | 638 | 0.232 | 1.07 | 0.325 | 1.66 |
-| break at the first `-m` after 4 words | 672 | 41.48 | 44.4 | 1.068 | 0.783 | 0.931 | 0.207 | 238 | 0.863 | 2.03 | 0.155 | 0.50 |
+| fill to 48, break at the last comma | 3,306 | 7.00 | 1.46 | 0.189 | 0.018 | 0.105 | 0.123 | 651 | 0.218 | 1.33 | 0.382 | 1.82 |
+| break at the first `-m` after 4 words | 590 | 39.23 | 41.1 | 1.048 | 0.876 | 0.938 | 0.224 | 236 | 0.919 | 2.28 | 0.285 | 0.00 |
 | weakest joint in a 7-12 window | 3,121 | 7.42 | 0.93 | 0.182 | 0.028 | 0.152 | 0.112 | 645 | 0.225 | 0.97 | 0.197 | 1.43 |
 | first `-m` in a 5-12 window, else 9 words | 2,572 | 9.00 | 1.26 | 0.202 | **0.175** | **0.827** | 0.111 | 579 | 0.335 | 1.15 | 0.292 | 1.76 |
-| hazard, position only | 2,566 | 9.21 | 2.84 | 0.340 | 0.027 | 0.128 | 0.110 | 471 | 0.213 | 0.97 | 0.253 | 1.53 |
-| hazard, form only | 2,567 | 9.35 | 8.65 | 0.928 | **0.178** | **0.823** | **0.246** | 574 | 0.353 | 1.29 | 0.219 | 1.46 |
-| hazard, position + form | 2,560 | 9.24 | 3.22 | 0.364 | 0.124 | 0.560 | 0.223 | 539 | 0.291 | 1.13 | 0.229 | 1.49 |
-| hazard, position + form + late interaction | 2,576 | 9.18 | 3.20 | 0.362 | 0.124 | 0.569 | 0.226 | 544 | 0.295 | 1.13 | 0.227 | 1.49 |
-| hazard, position + form + pair count | 2,547 | 9.29 | 3.27 | 0.365 | 0.124 | 0.557 | 0.224 | 543 | 0.294 | 1.11 | 0.211 | 1.44 |
+| hazard, position only | 2,484 | 9.32 | 2.76 | 0.328 | 0.024 | 0.115 | 0.111 | 471 | 0.207 | 0.97 | 0.271 | 1.57 |
+| hazard, form only | 2,485 | 9.31 | 8.66 | 0.934 | **0.180** | **0.825** | **0.250** | 573 | 0.347 | 1.31 | 0.230 | 1.48 |
+| hazard, position + form | 2,478 | 9.34 | 3.17 | 0.354 | 0.124 | 0.559 | 0.227 | 538 | 0.285 | 1.13 | 0.243 | 1.51 |
+| hazard, position + form + late interaction | 2,494 | 9.28 | 3.14 | 0.352 | 0.125 | 0.568 | 0.230 | 542 | 0.288 | 1.14 | 0.241 | 1.52 |
+| hazard, position + form + pair count | 2,465 | 9.39 | 3.21 | 0.356 | 0.125 | 0.556 | 0.228 | 543 | 0.288 | 1.12 | 0.223 | 1.45 |
 
 Read the table by column, not by row.
 
 **The width distribution picks the position hazard.** The two hazard models that
-carry the position reproduce the token sd (2.84 and 3.22 against 2.68) and the
-character cv (0.34 and 0.36 against 0.277); the fill and the count do not (1.23
+carry the position reproduce the token sd (2.76 and 3.17 against 2.68) and the
+character cv (0.33 and 0.35 against 0.277); the fill and the count do not (1.23
 and 0.83, 0.10 and 0.17), and neither do the two window procedures (0.93 and 1.26).
 
 **The form column picks the form.** Only the generators that carry the form get
-`-m` at the line end (0.175 to 0.178 against 0.181); everything else sits at 0.03,
-which is the corpus rate for a word chosen at random. The `-am` rate separates
-them the same way (0.82 against 0.80, and 0.12 to 0.15 for the rest).
+`-m` at the line end (0.175 to 0.180 against 0.181); everything else sits at 0.02
+to 0.03, which is the corpus rate for a word chosen at random. The `-am` rate
+separates them the same way: 0.83 against 0.80 for the three that carry the rule,
+0.10 to 0.15 for everything else. The pure `-m` rule overshoots it to 0.94, which
+is what a rule applied without a budget does.
 
 **The class and the cross-break association pick neither.** No procedure comes
-near the class (the best is 0.353 coverage against 0.518) and none comes near the
-cross-break MI (the best is 0.155, the observed is 0.071). The class needs the
+near the class (the best is 0.288 coverage against 0.518) and none comes near the
+cross-break MI (the best is 0.223, the observed is 0.071). The class needs the
 `-m` rule and the frequent core together, and no memoryless boundary model
 produces the frequent core; the association needs the collocation rule, and the
 pair-count generator only recovers part of it.
@@ -455,7 +460,7 @@ because it is the same text.
 1. **Wave 4's line-scoped sandhi has a mechanism.** The collapse across the break
    (0.246 to 0.074) is not evidence of a rule that knows about lines. The writer
    did not break inside collocations, the sandhi pair is the strongest collocation
-   in the text, and form selection alone does not produce the collapse (0.235
+   in the text, and form selection alone does not produce the collapse (0.249
    generated against 0.076 observed). The branch's open item 3, "the sandhi rule
    is a description, not a mechanism", now has a candidate mechanism, and it is a
    statement about where the break went, not about the phonology.
@@ -470,7 +475,7 @@ because it is the same text.
    explain a rule that fires at the scribe's line and not at the text's sentence.
 4. **No memoryless model reproduces the corpus, and that is a finding.** The best
    boundary model gets the width distribution and the line-initial gallows rate
-   and misses the class (0.29 against 0.518 coverage) and the cross-break MI (0.21
+   and misses the class (0.29 against 0.518 coverage) and the cross-break MI (0.22
    against 0.071). The gap is the whole-line information in section 4.
 5. **The class statistic is not reachable from break placement alone.** 803 types
    at 0.518 coverage needs the frequent core, and the core needs the `-m` rule

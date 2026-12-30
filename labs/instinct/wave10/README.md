@@ -16,20 +16,20 @@ takes it to 0.186. Characters-so-far predict no better than words-so-far (0.2427
 against 0.2426), so the budget is counted in words, though the two are 0.95
 correlated and the test is weak. Filling and fixed-count procedures are excluded by
 the width distribution: a typesetter fill gives a character cv of 0.103 and a
-last-word-on-space slope of -1 against the corpus's 0.277 and -0.029.
+last-word-on-space slope of -0.42 against the corpus's 0.277 and -0.029.
 
 **The line is organised around its `-m` word.** 481 lines contain exactly one `-m`
 word and 446 of them end at it, 93 per cent. The last word differs from its own
 line's earlier words on `-m` (0.182 against 0.014) and on length, and the first
 word differs from its own line's later words on gallows (0.243 against 0.050) and
 on `ch-` (0.026 against 0.182). No memoryless boundary model reproduces that: the
-best gets 0.29 class coverage against 0.518 and 0.21 cross-break MI against 0.071.
+best gets 0.29 class coverage against 0.518 and 0.22 cross-break MI against 0.071.
 
 **The sandhi's line-scoping has a mechanism.** The break avoids collocations — the
 rate falls 0.124, 0.052, 0.037, 0.015, 0.000 across pair-count bands, and the
 gradient survives holding both words' frequencies fixed. The `-y` to `qo-` pair is
 the strongest collocation in the text, so it almost never spans a break. Form
-selection alone does not produce the collapse (generated breaks carry 0.235 bits
+selection alone does not produce the collapse (generated breaks carry 0.249 bits
 against the observed 0.071); the collocation rule does most of it. Wave 4's open
 item, that the sandhi is a description with no mechanism, now has a candidate, and
 it is a statement about where the break went.
