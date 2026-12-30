@@ -214,7 +214,7 @@ The verifier's limits: jar inscriptions use uncommon endings as a class-level pa
 
 **What remains unresolved.** The four non-EVA shapes are not resolved spectrally, because **f57v is not in the 2014 multispectral set** (§10). The single lead that could settle them is a 700 nm band file named `f57v-ring2-0700.png` in Stolfi's Note 075 tree, whose directory returns HTTP 403 on every route tried; there is no Wayback copy.
 
-*Sources: `wave3/reports/02-key-tests-and-transcription-robustness.md` (coverage and the first key test); lane record of 30 Dec, 07:35 and 11:00 CET (the five-pass count, columnwise alignment, Stolfi grid); figures `wave4/f57_4x17-complete_annotated.png`, `wave4/row5.png`.*
+*Sources: `wave3/reports/02-key-tests-and-transcription-robustness.md` (coverage and the first key test); `wave4/REPORT_KEY_SEQUENCES_AND_INK.md` §1, which records the five-pass count, the columnwise alignment, the Stolfi grid and the full null battery; figures `wave4/f57_4x17-complete_annotated.png`, `wave4/row5.png`.*
 
 ---
 
@@ -230,7 +230,7 @@ The verifier's limits: jar inscriptions use uncommon endings as a class-level pa
 
 **This supersedes an earlier verdict.** Wave 3 recorded the 24-row key as **untestable**, because no machine-readable mapping of all 24 rows existed and only three middle-column pairs were legible (Reeds: a→d, c→r, y→g). The three-anchor partial decode (−1.855 log10 per quadgram over 22 quadgrams, 0.02% of positions, 69th percentile of a three-glyph null) was reported as *not a test* and should not be rerun. The 2024 transcription removes the "no mapping exists" obstacle; it does not make the column a key, for the reasons above.
 
-*Sources: lane record of 30 Dec, 07:38 and 10:56 CET; `wave3/reports/02-key-tests-and-transcription-robustness.md`; figure `wave4/f1r_transcription_table.png`.*
+*Sources: `wave4/REPORT_KEY_SEQUENCES_AND_INK.md` §2 (sources, anchors, shared-order and abbreviation tests, the 2024 transcription); `wave3/reports/02-key-tests-and-transcription-robustness.md`; figure `wave4/f1r_transcription_table.png`.*
 
 ---
 
@@ -250,7 +250,7 @@ The verifier's limits: jar inscriptions use uncommon endings as a class-level pa
 
 **What would settle the retracing question.** The raw single bands for 070v1 and 071r (two pages, about twenty files), compared band by band on the same patch with a parchment reference — Stolfi's method in Note 080. The composites cannot carry that measurement: their per-band normalisation is tuned for legibility and the colour mapping is arbitrary, so any two-ink claim built on them is unfalsifiable.
 
-*Sources: lane records of 30 Dec, 10:56, 11:02 and 11:04 CET; figure `wave4/ink_classes_70v1.png`; `reports/08-visual-astronomy.md` (image provenance).*
+*Sources: `wave4/REPORT_KEY_SEQUENCES_AND_INK.md` §3; figure `wave4/ink_classes_70v1.png`; `reports/08-visual-astronomy.md` (image provenance).*
 
 ---
 
