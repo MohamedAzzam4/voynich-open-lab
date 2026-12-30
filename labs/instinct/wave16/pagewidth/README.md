@@ -142,12 +142,15 @@ Two nulls, the same series, both transcriptions (`data/e02_nulls.json`,
 | hapax share | 0.594 | −0.012 | 5.5 | 0.522 | 1.2 | 0.12 |
 | `-m` line-final share | 0.365 | −0.014 | 3.5 | 0.202 | 1.6 | 0.06 |
 
-IT2a reproduces every row to the second decimal except characters per word,
-whose section null is 0.205 rather than 0.134: that ratio's section means differ
-between the two transcriptions (its between-section share is 0.258 on IT2a
-against 0.183 on ZL, `data/e01_instrument.json`), and a null built on five blocks
-is sensitive to that. The cpw row is the one place where the two transcriptions
-disagree about the size of the null, and it is flagged again in §4.
+IT2a reproduces the width rows to the second decimal (0.259 and 0.293, section
+nulls 0.225 and 0.257) and the word-length rows closely (characters per word
+0.374 against 0.369, glyphs per word 0.460 against 0.422). Two rows move: the
+paragraph-final share, 0.388 against 0.568, and the `-m` line-final share, 0.323
+against 0.365, both transcription-level counts that no claim here rests on; and
+the characters-per-word section null is 0.205 rather than 0.134, because that
+ratio's section means differ between the two transcriptions (its between-section
+share is 0.258 on IT2a against 0.183 on ZL, `data/e01_instrument.json`) and a
+null built on five blocks is sensitive to that. It is flagged again in §4.
 
 Read the last column: eight of the ten series are at or below z 1.7 against
 their mixture null, and the two that are not are the two word-length measures.
