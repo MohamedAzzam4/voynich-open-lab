@@ -1,0 +1,72 @@
+{
+  "exp_id": "EXP-66",
+  "lane": "generator-nulls",
+  "claim": "Right-margin truncation breaks the line-fill/word-length coupling and pulls the generator below AUC 0.65 on both protocols.",
+  "pre_registered": "docstring of exp66.py, committed before the first scored run",
+  "scope": {
+    "corpus": "data/ZL3b-n.txt",
+    "pages": "Currier B prose >= 40 words",
+    "n_pages": 87
+  },
+  "metrics": {
+    "A15_mean": 0.7988743559254854,
+    "B15_mean": 0.8256837098692034,
+    "mean": {
+      "types": 4850.6,
+      "BMI_within": 0.23052,
+      "linefill_corr": -0.10435999999999998,
+      "len_mean": 5.008000000000001,
+      "H2_char_boundary": 2.0494600000000003
+    },
+    "gates": {
+      "A15": false,
+      "B15": false,
+      "types": true,
+      "BMI": false,
+      "linefill": false,
+      "len_mean": true
+    },
+    "gates_passed": 2,
+    "real": {
+      "types": 4911,
+      "BMI_within": 0.2468,
+      "linefill_corr": -0.1965,
+      "len_mean": 5.079,
+      "H2_char_boundary": 2.0082
+    }
+  },
+  "nulls": {
+    "note": "same protocols as EXP-44 to EXP-55; page-oracle control unchanged at 1.000"
+  },
+  "verdict": "PLATEAU STANDS",
+  "seeds": {
+    "reported": [
+      51,
+      52,
+      53,
+      54,
+      55
+    ]
+  },
+  "params": {
+    "zipf": 0.92,
+    "lift_exp": 1.1,
+    "fit_exp": 10,
+    "fit_bonus": 2,
+    "last_window": 10,
+    "close_window": 6,
+    "m_final_boost": 1,
+    "grad": 0.15,
+    "p_rare": 0.2,
+    "p_pair": 0,
+    "qo_line_start": 0.75,
+    "fit_page_h2": 1,
+    "letter_sd": 0.22,
+    "boundary_sampler": 0,
+    "close_draw": 0,
+    "margin_wrap": 1,
+    "wrap_min": 2
+  },
+  "code_sha": "6925ee0a267d2a77411f391c2eb8da86b0781805f45f0cdbbfea746ab6c161a0",
+  "notes": "Margin truncation per Kummervold arXiv 2612.17262: the scribe stops mid-word at the written edge."
+}
