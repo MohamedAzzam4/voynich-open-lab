@@ -515,6 +515,11 @@ section and its content, the wave that forced the change, and what the document 
 Sentences are identified, not quoted verbatim, so nothing here can drift out of sync with the
 source text.
 
+Amended at base `87787e8411f0f6a6accd161b25759a600f34c97b`, which pushed this section, to add the
+three changes the first pass left out: the Appendix A row, the count of null kinds in §0.4 and its
+lessons, and a thirteenth method rule. Those are §8.1's last three rows, §8.2's last two, and notes
+8 and 10.
+
 Nothing here is a decipherment.
 
 ---
@@ -536,7 +541,10 @@ Nothing here is a decipherment.
 | §5 gains a sixth table, §5.6, with seven rows and a closing sentence that nothing in waves 4 to 14 is withdrawn; the section preamble names six tables. Two rows of §5.5 gain pointers to it. | wave 23 lane A, §6, §8 |
 | §6: twenty-five disagreements become twenty-seven, and 6.26 and 6.27 are new. 6.24 gains one sentence saying wave 23's fourteen and wave 22's thirteen are not in conflict. | wave 23 |
 | §8: eight items become nine. Item 1 is replaced by the arm that holds all fifteen, a new item 2 is the overrule of the closure's weight, items 2 to 8 renumber to 3 to 9, and item 6 gains the boundary table's answer. | wave 23 |
-| §0, §7, the appendices and the other rows of §5.1 to §5.5 are untouched. | none |
+| Appendix A gains one row, the wave 23 lane, naming `wave23/` and `boundaryfit/data/e0*.json` with `boundaryfit/tables/t0*.csv`. | wave 23 lane A, §2-§8 |
+| §0.4's count of null kinds goes from five to six, with the sixth being a permutation or resampling at the object's own size, and the composition list gains the trigram's middle word. The lessons paragraph goes from two to three. | waves 19, 22, 23 |
+| §7 gains a thirteenth rule, that a number which moves with the fit's form or an estimator's setting is quoted with both. | waves 22, 23 |
+| The other rows of §5.1 to §5.5 are untouched. | none |
 
 ---
 
@@ -567,6 +575,9 @@ Nothing here is a decipherment.
 | §8 item 1 | "**Fit a boundary term at B's size** ... whether a table fitted where the protocol is scored, rather than at 23,143 tokens, closes it" | wave 23 lane A, §7, §8 | Replaced by "**Hold all fifteen at once, or say which of the two measurements the record keeps**", with the type count 1,633 against 1,571, the cap at 1,520 to 1,577 opening the doubleton at 0.1048 to 0.1309, and no arm in either wave holding both. |
 | §8 | no item for the closure's weight | wave 23 lane A, §4, §9 | New item 2, "**Overrule the weight the in-line closure sits at**", and the remaining items renumber 3 to 9. |
 | §8 item 5 | "**Run the breadth estimator's sample-size sweep**" | wave 23 lane A, §6 | Extended: wave 23 answers it for the boundary table and not for the breadth estimator, where four times the data is worse. |
+| §0.4 | "The branch now uses five kinds [of null]" | waves 19, 22, 23 | Six kinds. The sixth is a permutation or resampling at the object's own size, which corrects an estimate rather than testing a text: the 1.003 ± 0.033 and 0.999 ± 0.019 that B's head and tail tilt is read against at 6,259 tokens, and the 0.0250 subtracted from B's own in-line MI at 5,514 pairs. The composition list gains the trigram's middle word, in use since wave 19. The paragraph says the count was five until wave 23 and that the construction making it six was in use before the list said so. Source: `wave19/phrasestock §9`; `wave22/headroom §4`; `wave23/boundaryfit §2`. |
+| §0.4 | "Two lessons were paid for" | wave 23 lane A, §10 | Three. The third is that a threshold set against a corrected estimate inherits that estimate's own error: the in-line floor of 0.2716 is 93 per cent of B's corrected 0.2911 and the 0.0195 between them is four fifths of the plug-in bias the correction removes. |
+| §7 | the rule list ended at twelve | waves 22 lane B, 23 lane A | Rule 13 added: quote the form and the setting with the number, since the residual is 0.031 under the quadratic, 0.037 with the length tail in, 0.090 under the line and 0.12 to 0.20 under a form fitted on the real corpora alone, and the closure is 0.279 at a smoothing weight of 0.95 and 0.2524 at the weight the criterion picks. |
 
 ---
 
@@ -614,11 +625,20 @@ Nothing here is a decipherment.
    900 words, six falsified rows, the seven-row ledger, two disagreements, a §4 and §8 rework and
    the pointers in §1.3, §1.18, §1.19, §3.1, §3.2 and §5.5. Nothing was cut, because the length
    question is with the user; the options in the earlier notes stand if it is reopened.
-8. **What was not touched, and why.** The wave's blocks were the title and opening, §1 to §6 and
-   §8. §0 and §7 are unchanged, and Appendix A has no wave 23 row: the lane's files are named in
-   §1.21 and §5.6 instead, so nothing is unreachable, but the appendix's table is one lane short of
-   the record. §0.4 is also still one null short, carried from the wave 19, 20, 21 and 22 notes.
+8. **The appendix, §0 and §7, corrected in the second pass.** The wave's blocks were the title and
+   opening, §1 to §6 and §8, so the first pass left §0, §7 and the appendices alone and said so.
+   The second pass added the wave 23 row to Appendix A and corrected two counts in §0.4, the kinds
+   of null (five to six) and the lessons (two to three), and added §7's rule 13. Appendix A is still
+   short of wave 18, which has no row either, and of wave 24, whose lane report did not exist at
+   this base: no `labs/instinct/wave24/` directory is on any branch at `87787e84`, so the row is
+   left for the wave 24 fold rather than written against a folder name nothing supports.
 9. **One check the lane did not run and the document does not claim.** Wave 14 verified its
    corpus-level statements on IT2a and found the fraction closed the same, 81 against 80 per cent.
    Wave 23 generates on ZL only and does not repeat that check at B's size, so no sentence here says
    the B-size closure holds on the second transcription.
+
+10. **The wave 24 row is not in Appendix A, and the reason is that wave 24 has no lane report yet.**
+    No `labs/instinct/wave24/` path exists on `Instinct` or on any other branch at this base, so a
+    row naming its folder and files would be an invented path. The row to add when lane A's report
+    lands, in the appendix's format: the one arm for all fifteen, `wave24/`, with that lane's
+    `data/e0*.json` and `tables/t0*.csv`.

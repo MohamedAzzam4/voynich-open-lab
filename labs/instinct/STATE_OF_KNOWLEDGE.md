@@ -67,20 +67,30 @@ the same in every convention: **unigram entropy is language-like, second-order e
 about one bit below natural language**, and that gap is the branch's central anomaly.
 
 **0.4 A statistic is only as good as its null, and the nulls differ.** The branch now uses
-five kinds: the within-line shuffle (order destroyed, frequencies and line lengths kept),
+six kinds: the within-line shuffle (order destroyed, frequencies and line lengths kept),
 split halves of the real corpus, the second transcription IT2a as a real-corpus pair, 24 (now
-28) size-matched real corpora in two registers, and, since wave 15, **nested composition
+28) size-matched real corpora in two registers, **nested composition
 nulls** that permute inside the grouping the statistic mixes over: section, then page, then
-line, then the line's two ends (`wave17/distributional §3`). A tolerance calibrated on one of
-these is not transferable to another.
+line, then the line's two ends, and, since wave 19, the middle word of a trigram
+(`wave17/distributional §3`; `wave19/phrasestock §9`), and a **permutation or
+resampling at the object's own size**, which corrects an estimate rather than testing a text:
+the 1.003 ± 0.033 and 0.999 ± 0.019 that B's head and tail tilt is read against at 6,259
+tokens, and the 0.0250 subtracted from B's own in-line MI at 5,514 pairs (`wave22/headroom §4`;
+`wave23/boundaryfit §2`). A tolerance calibrated on one of
+these is not transferable to another. The count was five until wave 23, and the construction
+that makes it six was in use before the list said so.
 
-Two lessons were paid for. The per-page test's floor was wrong because its null assumed the
+Three lessons were paid for. The per-page test's floor was wrong because its null assumed the
 manuscript's pages were exchangeable when 70 of 81 adjacent pairs sit inside one section
 (§5, wave 16). And a plug-in divergence restricted to attested pairs reads positive on a
 sample from its own null, so the expectation has to be computed exactly rather than estimated
 from five shuffles, and the null subtracted, before any corpus is compared with any other
-(wave 17). A statistic that is not compared as an **excess over its own null** is not a
-comparison.
+(wave 17). The third is that a threshold set against a corrected estimate inherits that estimate's
+own error: the in-line floor of 0.2716 is 93 per cent of B's corrected 0.2911, and the 0.0195
+between them is four fifths of the plug-in bias the correction removes, so a closure of that
+measurement is a claim about two estimates and not about a known constant
+(`wave23/boundaryfit §10`). A statistic that is not compared as an **excess over its own null**
+is not a comparison.
 
 ---
 
@@ -1735,6 +1745,12 @@ not a better-estimated one.**
 12. **Fit the instrument where the question is.** A model fitted on a five-section corpus and
     applied section by section measures the distance between the section and the mixture
     (§6.14).
+13. **Quote the form and the setting with the number.** The manuscript's residual is 0.031 under
+    the quadratic, 0.037 with the length tail in, 0.090 under the line and 0.12 to 0.20 under a
+    form fitted on the real corpora alone (§6.25); the in-line closure is 0.279 at a smoothing
+    weight of 0.95 and 0.2524 at the weight the branch's own criterion picks (§6.26). A number
+    that moves with the fit's form or with an estimator's setting is not a measurement until
+    both are named beside it.
 
 ---
 
@@ -1818,6 +1834,7 @@ Each item is bounded and has a number attached. Nothing here requires a decipher
 | the transcription merge, the quire word-length item, the length-position ratio | `wave20/` | `transcription/data/e0*.json`, `transcription/tables/e0*.csv`, `wordlength/data/e0*.json` |
 | the headroom, type discovery, the eight candidates | `wave21/` | `saturation/data/e0*.json`, `saturation/tables/t0*.csv` |
 | the cap on the fifteen, the headroom residual, the tilt | `wave22/` | `combination/data/e0*.json`, `combination/tables/t0*.csv`, `headroom/data/e0*.json`, `headroom/tables/t0*.csv` |
+| the boundary term at B's own size, the smoothing family, the cap with the table | `wave23/` | `boundaryfit/data/e0*.json`, `boundaryfit/tables/t0*.csv` |
 
 ## Appendix B. The statistics named in this document
 
