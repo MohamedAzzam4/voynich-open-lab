@@ -1,0 +1,141 @@
+candidate,family,feature,real,candidate,gap,gap_pct,real_pair_band,tolerance,gap_over_band,groups_same_sign,of_groups,group_auc,separated
+"IT2a, second transcription (real vs real)",inventory,types,4823,4820,-3,-0.062,103.591143,310.77343,-0.03,9,16,0.482,
+"IT2a, second transcription (real vs real)",inventory,hapax_share,0.681733,0.671784,-0.009949,-1.459,0.004955,0.029847,-2.01,10,16,0.473,
+"IT2a, second transcription (real vs real)",inventory,hapax_token_share,0.142073,0.141881,-0.000193,-0.136,0.005551,0.016652,-0.03,13,16,0.457,
+"IT2a, second transcription (real vs real)",inventory,growth,1.216063,1.209677,-0.006386,-0.525,0.057755,0.173265,-0.11,9,16,0.48,
+"IT2a, second transcription (real vs real)",inventory,zipf_slope,-1.066932,-1.052137,0.014796,-1.387,0.026593,0.07978,0.56,13,16,0.441,
+"IT2a, second transcription (real vs real)",concentration,top10_share,14.686946,14.643765,-0.043182,-0.294,0.656615,1.969846,-0.07,8,16,0.496,
+"IT2a, second transcription (real vs real)",concentration,top100_share,48.865748,47.699588,-1.16616,-2.386,1.232678,3.698035,-0.95,13,16,0.535,
+"IT2a, second transcription (real vs real)",concentration,count_dispersion,4.391489,4.337799,-0.053691,-1.223,0.060418,0.181254,-0.89,9,16,0.52,
+"IT2a, second transcription (real vs real)",repetition,rep3,110,93,-17,-15.455,4.596194,51.0,-3.7,4,16,0.525,
+"IT2a, second transcription (real vs real)",repetition,rep3_token_share,0.013169,0.011281,-0.001888,-14.339,0.00117,0.005665,-1.61,4,16,0.51,
+"IT2a, second transcription (real vs real)",repetition,distinct3_per_token,0.781835,0.779818,-0.002017,-0.258,0.004027,0.012081,-0.5,15,16,0.564,
+"IT2a, second transcription (real vs real)",breadth,type_page_breadth,3.019075,3.014108,-0.004967,-0.165,0.035645,0.106935,-0.14,11,16,0.527,
+"IT2a, second transcription (real vs real)",breadth,single_page_type_share,0.686295,0.677386,-0.008909,-1.298,0.004499,0.026727,-1.98,10,16,0.469,
+"IT2a, second transcription (real vs real)",descriptive,rep4,1,2,1,100.0,0.0,3.0,,0,16,0.5,
+"IT2a, second transcription (real vs real)",structure,H1,3.8602,3.859458,-0.000743,-0.019,0.007853,0.02356,-0.09,9,16,0.52,
+"IT2a, second transcription (real vs real)",structure,H2,1.930956,1.947029,0.016073,0.832,0.01483,0.048219,1.08,16,16,0.426,
+"IT2a, second transcription (real vs real)",structure,IoC,0.076713,0.076729,1.6e-05,0.021,0.000735,0.002204,0.02,11,16,0.488,
+"IT2a, second transcription (real vs real)",structure,MPD_corpus,0.819614,0.826971,0.007357,0.898,0.006666,0.02207,1.1,13,16,0.418,
+"IT2a, second transcription (real vs real)",structure,boundary_MI,0.260865,0.244794,-0.016071,-6.161,0.0107,0.048212,-1.5,15,16,0.691,
+"IT2a, second transcription (real vs real)",structure,lag1_repeat_pct,0.91894,0.923561,0.004621,0.503,0.069084,0.207251,0.07,10,16,0.492,
+"R11 SYNTH11, tuned arc best",inventory,types,4823,4451,-372,-7.713,103.591143,310.77343,-3.59,10,16,0.572,yes
+"R11 SYNTH11, tuned arc best",inventory,hapax_share,0.681733,0.718266,0.036532,5.359,0.004955,0.029847,7.37,11,16,0.75,yes
+"R11 SYNTH11, tuned arc best",inventory,hapax_token_share,0.142073,0.141473,-0.000601,-0.423,0.005551,0.016652,-0.11,10,16,0.641,
+"R11 SYNTH11, tuned arc best",inventory,growth,1.216063,0.746557,-0.469506,-38.609,0.057755,0.173265,-8.13,9,16,0.355,yes
+"R11 SYNTH11, tuned arc best",inventory,zipf_slope,-1.066932,-1.066634,0.000298,-0.028,0.026593,0.07978,0.01,9,16,0.586,
+"R11 SYNTH11, tuned arc best",concentration,top10_share,14.686946,15.837685,1.150738,7.835,0.656615,1.969846,1.75,8,16,0.504,
+"R11 SYNTH11, tuned arc best",concentration,top100_share,48.865748,49.287548,0.4218,0.863,1.232678,3.698035,0.34,9,16,0.477,
+"R11 SYNTH11, tuned arc best",concentration,count_dispersion,4.391489,4.398728,0.007239,0.165,0.060418,0.181254,0.12,8,16,0.543,
+"R11 SYNTH11, tuned arc best",repetition,rep3,110,82,-28,-25.455,4.596194,51.0,-6.09,12,16,0.809,
+"R11 SYNTH11, tuned arc best",repetition,rep3_token_share,0.013169,0.009953,-0.003216,-24.423,0.00117,0.005665,-2.75,13,16,0.789,
+"R11 SYNTH11, tuned arc best",repetition,distinct3_per_token,0.781835,0.778343,-0.003491,-0.447,0.004027,0.012081,-0.87,10,16,0.617,
+"R11 SYNTH11, tuned arc best",breadth,type_page_breadth,3.019075,3.175916,0.15684,5.195,0.035645,0.106935,4.4,9,16,0.449,yes
+"R11 SYNTH11, tuned arc best",breadth,single_page_type_share,0.686295,0.719614,0.033319,4.855,0.004499,0.026727,7.41,10,16,0.688,yes
+"R11 SYNTH11, tuned arc best",descriptive,rep4,1,2,1,100.0,0.0,3.0,,0,16,0.5,
+"R11 SYNTH11, tuned arc best",structure,H1,3.8602,3.858291,-0.00191,-0.049,0.007853,0.02356,-0.24,11,16,0.41,
+"R11 SYNTH11, tuned arc best",structure,H2,1.930956,1.946304,0.015348,0.795,0.01483,0.048219,1.03,10,16,0.422,
+"R11 SYNTH11, tuned arc best",structure,IoC,0.076713,0.076706,-6e-06,-0.008,0.000735,0.002204,-0.01,11,16,0.629,
+"R11 SYNTH11, tuned arc best",structure,MPD_corpus,0.819614,0.815996,-0.003618,-0.441,0.006666,0.02207,-0.54,12,16,0.762,
+"R11 SYNTH11, tuned arc best",structure,boundary_MI,0.260865,0.243295,-0.01757,-6.735,0.0107,0.048212,-1.64,10,16,0.637,
+"R11 SYNTH11, tuned arc best",structure,lag1_repeat_pct,0.91894,0.899111,-0.019829,-2.158,0.069084,0.207251,-0.29,7,16,0.504,
+"R13 SYNTH13, tuned last round",inventory,types,4823,4365,-458,-9.496,103.591143,310.77343,-4.42,10,16,0.562,yes
+"R13 SYNTH13, tuned last round",inventory,hapax_share,0.681733,0.706071,0.024338,3.57,0.004955,0.029847,4.91,11,16,0.762,
+"R13 SYNTH13, tuned last round",inventory,hapax_token_share,0.142073,0.136029,-0.006045,-4.255,0.005551,0.016652,-1.09,10,16,0.668,
+"R13 SYNTH13, tuned last round",inventory,growth,1.216063,0.811922,-0.404141,-33.234,0.057755,0.173265,-7.0,7,16,0.49,yes
+"R13 SYNTH13, tuned last round",inventory,zipf_slope,-1.066932,-1.03235,0.034582,-3.241,0.026593,0.07978,1.3,8,16,0.527,
+"R13 SYNTH13, tuned last round",concentration,top10_share,14.686946,15.730238,1.043292,7.104,0.656615,1.969846,1.59,8,16,0.516,
+"R13 SYNTH13, tuned last round",concentration,top100_share,48.865748,48.607494,-0.258253,-0.528,1.232678,3.698035,-0.21,9,16,0.523,
+"R13 SYNTH13, tuned last round",concentration,count_dispersion,4.391489,4.275521,-0.115968,-2.641,0.060418,0.181254,-1.92,11,16,0.609,
+"R13 SYNTH13, tuned last round",repetition,rep3,110,93,-17,-15.455,4.596194,51.0,-3.7,10,16,0.678,
+"R13 SYNTH13, tuned last round",repetition,rep3_token_share,0.013169,0.011045,-0.002125,-16.134,0.00117,0.005665,-1.82,11,16,0.699,
+"R13 SYNTH13, tuned last round",repetition,distinct3_per_token,0.781835,0.7787,-0.003135,-0.401,0.004027,0.012081,-0.78,9,16,0.598,
+"R13 SYNTH13, tuned last round",breadth,type_page_breadth,3.019075,3.265521,0.246446,8.163,0.035645,0.106935,6.91,10,16,0.434,yes
+"R13 SYNTH13, tuned last round",breadth,single_page_type_share,0.686295,0.708133,0.021838,3.182,0.004499,0.026727,4.85,11,16,0.707,
+"R13 SYNTH13, tuned last round",descriptive,rep4,1,0,-1,-100.0,0.0,3.0,,0,16,0.5,
+"R13 SYNTH13, tuned last round",structure,H1,3.8602,3.860174,-2.7e-05,-0.001,0.007853,0.02356,-0.0,11,16,0.426,
+"R13 SYNTH13, tuned last round",structure,H2,1.930956,1.954761,0.023805,1.233,0.01483,0.048219,1.61,13,16,0.359,
+"R13 SYNTH13, tuned last round",structure,IoC,0.076713,0.076767,5.5e-05,0.071,0.000735,0.002204,0.07,9,16,0.566,
+"R13 SYNTH13, tuned last round",structure,MPD_corpus,0.819614,0.812371,-0.007243,-0.884,0.006666,0.02207,-1.09,11,16,0.727,
+"R13 SYNTH13, tuned last round",structure,boundary_MI,0.260865,0.234831,-0.026034,-9.98,0.0107,0.048212,-2.43,10,16,0.719,
+"R13 SYNTH13, tuned last round",structure,lag1_repeat_pct,0.91894,0.782566,-0.136374,-14.84,0.069084,0.207251,-1.97,11,16,0.59,
+"wave4 G1 in sample, seed 1",inventory,types,4823,4818,-5,-0.104,103.591143,310.77343,-0.05,8,16,0.492,
+"wave4 G1 in sample, seed 1",inventory,hapax_share,0.681733,0.769199,0.087465,12.83,0.004955,0.029847,17.65,13,16,0.816,yes
+"wave4 G1 in sample, seed 1",inventory,hapax_token_share,0.142073,0.160135,0.018062,12.713,0.005551,0.016652,3.25,11,16,0.586,yes
+"wave4 G1 in sample, seed 1",inventory,growth,1.216063,0.744368,-0.471695,-38.789,0.057755,0.173265,-8.17,10,16,0.297,yes
+"wave4 G1 in sample, seed 1",inventory,zipf_slope,-1.066932,-1.124236,-0.057304,5.371,0.026593,0.07978,-2.15,8,16,0.504,
+"wave4 G1 in sample, seed 1",concentration,top10_share,14.686946,13.122759,-1.564188,-10.65,0.656615,1.969846,-2.38,12,16,0.734,
+"wave4 G1 in sample, seed 1",concentration,top100_share,48.865748,46.549713,-2.316035,-4.74,1.232678,3.698035,-1.88,11,16,0.625,
+"wave4 G1 in sample, seed 1",concentration,count_dispersion,4.391489,4.078634,-0.312855,-7.124,0.060418,0.181254,-5.18,14,16,0.82,yes
+"wave4 G1 in sample, seed 1",repetition,rep3,110,24,-86,-78.182,4.596194,51.0,-18.71,13,16,0.891,yes
+"wave4 G1 in sample, seed 1",repetition,rep3_token_share,0.013169,0.002663,-0.010507,-79.781,0.00117,0.005665,-8.98,13,16,0.896,yes
+"wave4 G1 in sample, seed 1",repetition,distinct3_per_token,0.781835,0.777903,-0.003932,-0.503,0.004027,0.012081,-0.98,10,16,0.631,
+"wave4 G1 in sample, seed 1",breadth,type_page_breadth,3.019075,3.082399,0.063324,2.097,0.035645,0.106935,1.78,11,16,0.426,
+"wave4 G1 in sample, seed 1",breadth,single_page_type_share,0.686295,0.791407,0.105112,15.316,0.004499,0.026727,23.36,12,16,0.629,yes
+"wave4 G1 in sample, seed 1",descriptive,rep4,1,1,0,0.0,0.0,3.0,,0,16,0.5,
+"wave4 G1 in sample, seed 1",structure,H1,3.8602,3.860127,-7.4e-05,-0.002,0.007853,0.02356,-0.01,11,16,0.344,
+"wave4 G1 in sample, seed 1",structure,H2,1.930956,1.956156,0.0252,1.305,0.01483,0.048219,1.7,12,16,0.328,
+"wave4 G1 in sample, seed 1",structure,IoC,0.076713,0.076946,0.000233,0.304,0.000735,0.002204,0.32,12,16,0.637,
+"wave4 G1 in sample, seed 1",structure,MPD_corpus,0.819614,0.819427,-0.000187,-0.023,0.006666,0.02207,-0.03,12,16,0.68,
+"wave4 G1 in sample, seed 1",structure,boundary_MI,0.260865,0.244684,-0.016181,-6.203,0.0107,0.048212,-1.51,10,16,0.672,
+"wave4 G1 in sample, seed 1",structure,lag1_repeat_pct,0.91894,0.947614,0.028674,3.12,0.069084,0.207251,0.42,8,16,0.465,
+"wave4 G0 in sample, seed 1",inventory,types,4823,3424,-1399,-29.007,103.591143,310.77343,-13.51,12,16,0.564,yes
+"wave4 G0 in sample, seed 1",inventory,hapax_share,0.681733,0.359521,-0.322212,-47.264,0.004955,0.029847,-65.02,16,16,0.918,yes
+"wave4 G0 in sample, seed 1",inventory,hapax_token_share,0.142073,0.053191,-0.088882,-62.561,0.005551,0.016652,-16.01,13,16,0.703,yes
+"wave4 G0 in sample, seed 1",inventory,growth,1.216063,0.840622,-0.375441,-30.873,0.057755,0.173265,-6.5,11,16,0.406,yes
+"wave4 G0 in sample, seed 1",inventory,zipf_slope,-1.066932,-0.9634,0.103532,-9.704,0.026593,0.07978,3.89,11,16,0.559,yes
+"wave4 G0 in sample, seed 1",concentration,top10_share,14.686946,14.185715,-0.501231,-3.413,0.656615,1.969846,-0.76,11,16,0.646,
+"wave4 G0 in sample, seed 1",concentration,top100_share,48.865748,47.61699,-1.248758,-2.555,1.232678,3.698035,-1.01,11,16,0.6,
+"wave4 G0 in sample, seed 1",concentration,count_dispersion,4.391489,3.528349,-0.863141,-19.655,0.060418,0.181254,-14.29,15,16,0.762,yes
+"wave4 G0 in sample, seed 1",repetition,rep3,110,26,-84,-76.364,4.596194,51.0,-18.28,13,16,0.826,yes
+"wave4 G0 in sample, seed 1",repetition,rep3_token_share,0.013169,0.00306,-0.01011,-76.767,0.00117,0.005665,-8.64,13,16,0.844,yes
+"wave4 G0 in sample, seed 1",repetition,distinct3_per_token,0.781835,0.775483,-0.006352,-0.812,0.004027,0.012081,-1.58,9,16,0.691,
+"wave4 G0 in sample, seed 1",breadth,type_page_breadth,3.019075,4.267231,1.248156,41.342,0.035645,0.106935,35.02,14,16,0.41,yes
+"wave4 G0 in sample, seed 1",breadth,single_page_type_share,0.686295,0.381717,-0.304578,-44.38,0.004499,0.026727,-67.69,14,16,0.75,yes
+"wave4 G0 in sample, seed 1",descriptive,rep4,1,0,-1,-100.0,0.0,3.0,,0,16,0.5,
+"wave4 G0 in sample, seed 1",structure,H1,3.8602,3.839305,-0.020895,-0.541,0.007853,0.02356,-2.66,10,16,0.523,
+"wave4 G0 in sample, seed 1",structure,H2,1.930956,1.946529,0.015573,0.806,0.01483,0.048219,1.05,12,16,0.41,
+"wave4 G0 in sample, seed 1",structure,IoC,0.076713,0.078258,0.001545,2.014,0.000735,0.002204,2.1,10,16,0.48,
+"wave4 G0 in sample, seed 1",structure,MPD_corpus,0.819614,0.799942,-0.019673,-2.4,0.006666,0.02207,-2.95,13,16,0.781,
+"wave4 G0 in sample, seed 1",structure,boundary_MI,0.260865,0.242733,-0.018132,-6.951,0.0107,0.048212,-1.69,13,16,0.781,
+"wave4 G0 in sample, seed 1",structure,lag1_repeat_pct,0.91894,1.00214,0.083201,9.054,0.069084,0.207251,1.2,9,16,0.383,
+wave4 G1 quire-held-out,inventory,types,4823,3951,-872,-18.08,103.591143,310.77343,-8.42,8,16,0.432,yes
+wave4 G1 quire-held-out,inventory,hapax_share,0.681733,0.476588,-0.205145,-30.092,0.004955,0.029847,-41.4,11,16,0.738,yes
+wave4 G1 quire-held-out,inventory,hapax_token_share,0.142073,0.081364,-0.06071,-42.731,0.005551,0.016652,-10.94,10,16,0.543,yes
+wave4 G1 quire-held-out,inventory,growth,1.216063,0.98736,-0.228704,-18.807,0.057755,0.173265,-3.96,9,16,0.555,yes
+wave4 G1 quire-held-out,inventory,zipf_slope,-1.066932,-1.047905,0.019027,-1.783,0.026593,0.07978,0.72,8,16,0.465,
+wave4 G1 quire-held-out,concentration,top10_share,14.686946,13.26535,-1.421596,-9.679,0.656615,1.969846,-2.17,10,16,0.719,
+wave4 G1 quire-held-out,concentration,top100_share,48.865748,45.823791,-3.041957,-6.225,1.232678,3.698035,-2.47,10,16,0.684,
+wave4 G1 quire-held-out,concentration,count_dispersion,4.391489,3.691782,-0.699707,-15.933,0.060418,0.181254,-11.58,10,16,0.801,yes
+wave4 G1 quire-held-out,repetition,rep3,110,27,-83,-75.455,4.596194,51.0,-18.06,12,16,0.875,yes
+wave4 G1 quire-held-out,repetition,rep3_token_share,0.013169,0.003049,-0.01012,-76.846,0.00117,0.005665,-8.65,12,16,0.883,yes
+wave4 G1 quire-held-out,repetition,distinct3_per_token,0.781835,0.778162,-0.003673,-0.47,0.004027,0.012081,-0.91,10,16,0.6,
+wave4 G1 quire-held-out,breadth,type_page_breadth,3.019075,3.8041,0.785025,26.002,0.035645,0.106935,22.02,5,16,0.51,yes
+wave4 G1 quire-held-out,breadth,single_page_type_share,0.686295,0.491521,-0.194774,-28.38,0.004499,0.026727,-43.29,10,16,0.516,yes
+wave4 G1 quire-held-out,descriptive,rep4,1,0,-1,-100.0,0.0,3.0,,0,16,0.5,
+wave4 G1 quire-held-out,structure,H1,3.8602,3.872041,0.011841,0.307,0.007853,0.02356,1.51,13,16,0.254,
+wave4 G1 quire-held-out,structure,H2,1.930956,1.991298,0.060342,3.125,0.01483,0.048219,4.07,11,16,0.23,yes
+wave4 G1 quire-held-out,structure,IoC,0.076713,0.075812,-0.000901,-1.174,0.000735,0.002204,-1.23,12,16,0.773,
+wave4 G1 quire-held-out,structure,MPD_corpus,0.819614,0.812706,-0.006909,-0.843,0.006666,0.02207,-1.04,10,16,0.605,
+wave4 G1 quire-held-out,structure,boundary_MI,0.260865,0.246532,-0.014333,-5.494,0.0107,0.048212,-1.34,11,16,0.645,
+wave4 G1 quire-held-out,structure,lag1_repeat_pct,0.91894,0.966629,0.04769,5.19,0.069084,0.207251,0.69,8,16,0.441,
+wave4 G0 quire-held-out,inventory,types,4823,3217,-1606,-33.299,103.591143,310.77343,-15.5,11,16,0.5,yes
+wave4 G0 quire-held-out,inventory,hapax_share,0.681733,0.346596,-0.335137,-49.16,0.004955,0.029847,-67.63,13,16,0.871,yes
+wave4 G0 quire-held-out,inventory,hapax_token_share,0.142073,0.048179,-0.093894,-66.089,0.005551,0.016652,-16.92,11,16,0.648,yes
+wave4 G0 quire-held-out,inventory,growth,1.216063,0.803292,-0.412771,-33.943,0.057755,0.173265,-7.15,10,16,0.496,yes
+wave4 G0 quire-held-out,inventory,zipf_slope,-1.066932,-0.959974,0.106958,-10.025,0.026593,0.07978,4.02,5,16,0.535,yes
+wave4 G0 quire-held-out,concentration,top10_share,14.686946,13.559176,-1.127771,-7.679,0.656615,1.969846,-1.72,9,16,0.727,
+wave4 G0 quire-held-out,concentration,top100_share,48.865748,47.232424,-1.633323,-3.342,1.232678,3.698035,-1.33,9,16,0.621,
+wave4 G0 quire-held-out,concentration,count_dispersion,4.391489,3.34945,-1.042039,-23.729,0.060418,0.181254,-17.25,10,16,0.77,yes
+wave4 G0 quire-held-out,repetition,rep3,110,31,-79,-71.818,4.596194,51.0,-17.19,12,16,0.857,yes
+wave4 G0 quire-held-out,repetition,rep3_token_share,0.013169,0.00348,-0.00969,-73.576,0.00117,0.005665,-8.28,12,16,0.844,yes
+wave4 G0 quire-held-out,repetition,distinct3_per_token,0.781835,0.780884,-0.000951,-0.122,0.004027,0.012081,-0.24,9,16,0.586,
+wave4 G0 quire-held-out,breadth,type_page_breadth,3.019075,4.592167,1.573091,52.105,0.035645,0.106935,44.13,12,16,0.453,yes
+wave4 G0 quire-held-out,breadth,single_page_type_share,0.686295,0.361828,-0.324467,-47.278,0.004499,0.026727,-72.11,12,16,0.695,yes
+wave4 G0 quire-held-out,descriptive,rep4,1,0,-1,-100.0,0.0,3.0,,0,16,0.5,
+wave4 G0 quire-held-out,structure,H1,3.8602,3.868923,0.008723,0.226,0.007853,0.02356,1.11,10,16,0.363,
+wave4 G0 quire-held-out,structure,H2,1.930956,1.987334,0.056378,2.92,0.01483,0.048219,3.8,11,16,0.285,yes
+wave4 G0 quire-held-out,structure,IoC,0.076713,0.075746,-0.000967,-1.26,0.000735,0.002204,-1.32,10,16,0.668,
+wave4 G0 quire-held-out,structure,MPD_corpus,0.819614,0.806963,-0.012651,-1.544,0.006666,0.02207,-1.9,11,16,0.75,
+wave4 G0 quire-held-out,structure,boundary_MI,0.260865,0.24586,-0.015005,-5.752,0.0107,0.048212,-1.4,12,16,0.781,
+wave4 G0 quire-held-out,structure,lag1_repeat_pct,0.91894,0.877831,-0.041109,-4.473,0.069084,0.207251,-0.6,7,16,0.496,

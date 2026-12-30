@@ -1,0 +1,13 @@
+round,types_gap_pct,types_gap_over_band,features_separated,verdict,families_separated
+R2,-5.16,-2.4,2,rejected,"concentration,inventory"
+R3,-0.17,-0.1,2,rejected,"concentration,inventory"
+R4,-8.44,-3.9,3,rejected,"concentration,inventory"
+R5,-20.94,-9.7,2,rejected,inventory
+R6,-9.31,-4.3,1,rejected,inventory
+R7,-8.81,-4.1,1,rejected,inventory
+R8,-8.15,-3.8,3,rejected,"concentration,inventory"
+R9,-8.77,-4.1,1,rejected,inventory
+R10,-8.09,-3.8,2,rejected,inventory
+R11,-7.01,-3.3,2,rejected,inventory
+R12,-7.28,-3.4,1,rejected,inventory
+R13,-8.81,-4.1,1,rejected,inventory

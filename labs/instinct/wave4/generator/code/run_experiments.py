@@ -17,7 +17,7 @@ sys.path.insert(0, HERE)
 import wave4 as W
 import vmetrics as VM
 
-ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..', '..'))
+ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..', '..', '..'))
 ZL = os.path.join(ROOT, 'data', 'ZL3b-n.txt')
 IT = os.path.join(ROOT, 'data', 'IT2a-n.txt')
 LAT = [os.path.join(HERE, 'gall%d.html' % i) for i in range(1, 9)]

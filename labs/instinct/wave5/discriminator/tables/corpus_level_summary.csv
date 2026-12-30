@@ -1,0 +1,8 @@
+candidate,per_page_auc,per_page_auc_sd,features_separated,of,types_gap_pct,types_gap_over_band,verdict,families_separated
+"IT2a, second transcription (real vs real)",0.7369,0.0076,0,13,-0.06,-0.0,not rejected,
+"R11 SYNTH11, tuned arc best",0.5974,0.0278,5,13,-7.71,-3.6,rejected,"breadth,inventory"
+"R13 SYNTH13, tuned last round",0.6794,0.0231,3,13,-9.5,-4.4,rejected,"breadth,inventory"
+"wave4 G1 in sample, seed 1",0.6752,0.0204,7,13,-0.1,-0.0,rejected,"breadth,concentration,inventory,repetition"
+"wave4 G0 in sample, seed 1",0.7687,0.0293,10,13,-29.01,-13.5,rejected,"breadth,concentration,inventory,repetition"
+wave4 G1 quire-held-out,0.5473,0.0303,9,13,-18.08,-8.4,rejected,"breadth,concentration,inventory,repetition"
+wave4 G0 quire-held-out,0.5689,0.0318,10,13,-33.3,-15.5,rejected,"breadth,concentration,inventory,repetition"
