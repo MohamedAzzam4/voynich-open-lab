@@ -1,0 +1,6428 @@
+{
+ "arabic": {
+  "bands": {
+   "1": {
+    "cdiv": 1.808216,
+    "first": 0.062188,
+    "generality": null,
+    "last": 0.124603,
+    "n_types": 4406,
+    "nbr_entropy": 0.808216,
+    "pos_entropy_norm": 0.0,
+    "tokens": 4406
+   },
+   "11-20": {
+    "cdiv": 1.250723,
+    "first": 0.073077,
+    "generality": 0.076062,
+    "last": 0.111193,
+    "n_types": 153,
+    "nbr_entropy": 3.783835,
+    "pos_entropy_norm": 0.809734,
+    "tokens": 2269
+   },
+   "2": {
+    "cdiv": 1.523223,
+    "first": 0.057346,
+    "generality": null,
+    "last": 0.13981,
+    "n_types": 1055,
+    "nbr_entropy": 1.499147,
+    "pos_entropy_norm": 0.650237,
+    "tokens": 2110
+   },
+   "21-50": {
+    "cdiv": 1.239036,
+    "first": 0.10929,
+    "generality": 0.088754,
+    "last": 0.038727,
+    "n_types": 95,
+    "nbr_entropy": 4.76472,
+    "pos_entropy_norm": 0.780585,
+    "tokens": 2960
+   },
+   "3-5": {
+    "cdiv": 1.417481,
+    "first": 0.0548,
+    "generality": 0.057313,
+    "last": 0.146565,
+    "n_types": 757,
+    "nbr_entropy": 2.161822,
+    "pos_entropy_norm": 0.781874,
+    "tokens": 2741
+   },
+   "51+": {
+    "cdiv": 1.152169,
+    "first": 0.120036,
+    "generality": 0.102682,
+    "last": 0.003333,
+    "n_types": 50,
+    "nbr_entropy": 6.346139,
+    "pos_entropy_norm": 0.800144,
+    "tokens": 6751
+   },
+   "6-10": {
+    "cdiv": 1.332662,
+    "first": 0.04909,
+    "generality": 0.064407,
+    "last": 0.138557,
+    "n_types": 262,
+    "nbr_entropy": 2.983494,
+    "pos_entropy_norm": 0.820455,
+    "tokens": 1906
+   }
+  },
+  "classes": {},
+  "mid50": {
+   "cdiv": 1.205382,
+   "first": 0.02825,
+   "generality": 0.075263,
+   "last": 0.121067,
+   "n_types": 50,
+   "nbr_entropy": 3.646325,
+   "pos_entropy_norm": 0.825057,
+   "tokens": 723
+  },
+  "n_types": 6778,
+  "swap_mid50": {
+   "base": -1.090219,
+   "loss": 4.721034,
+   "loss_sd": 3.521756,
+   "n_slots": 723,
+   "share_positive": 0.859649,
+   "z": 26.777144
+  },
+  "swap_top50": {
+   "base": -2.542268,
+   "loss": 5.508772,
+   "loss_sd": 4.145247,
+   "n_slots": 6751,
+   "share_positive": 0.8825,
+   "z": 26.578739
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 1.152169,
+   "first": 0.120036,
+   "generality": 0.102682,
+   "last": 0.003333,
+   "n_types": 50,
+   "nbr_entropy": 6.346139,
+   "pos_entropy_norm": 0.800144,
+   "tokens": 6751
+  }
+ },
+ "english_herbal": {
+  "bands": {
+   "1": {
+    "cdiv": 1.694288,
+    "first": 0.116653,
+    "generality": null,
+    "last": 0.1786,
+    "n_types": 1243,
+    "nbr_entropy": 0.703942,
+    "pos_entropy_norm": 0.0,
+    "tokens": 1243
+   },
+   "11-20": {
+    "cdiv": 1.062146,
+    "first": 0.099981,
+    "generality": 0.085276,
+    "last": 0.161535,
+    "n_types": 151,
+    "nbr_entropy": 3.499199,
+    "pos_entropy_norm": 0.908299,
+    "tokens": 2163
+   },
+   "2": {
+    "cdiv": 1.508734,
+    "first": 0.120087,
+    "generality": null,
+    "last": 0.200873,
+    "n_types": 458,
+    "nbr_entropy": 1.502947,
+    "pos_entropy_norm": 0.860262,
+    "tokens": 916
+   },
+   "21-50": {
+    "cdiv": 0.911535,
+    "first": 0.140622,
+    "generality": 0.096751,
+    "last": 0.161655,
+    "n_types": 117,
+    "nbr_entropy": 4.151877,
+    "pos_entropy_norm": 0.874024,
+    "tokens": 3702
+   },
+   "3-5": {
+    "cdiv": 1.346472,
+    "first": 0.132492,
+    "generality": 0.06985,
+    "last": 0.172395,
+    "n_types": 515,
+    "nbr_entropy": 2.129576,
+    "pos_entropy_norm": 0.942406,
+    "tokens": 1894
+   },
+   "51+": {
+    "cdiv": 0.856067,
+    "first": 0.136555,
+    "generality": 0.114441,
+    "last": 0.110929,
+    "n_types": 60,
+    "nbr_entropy": 5.847211,
+    "pos_entropy_norm": 0.920362,
+    "tokens": 11474
+   },
+   "6-10": {
+    "cdiv": 1.216008,
+    "first": 0.104019,
+    "generality": 0.075521,
+    "last": 0.170652,
+    "n_types": 235,
+    "nbr_entropy": 2.908905,
+    "pos_entropy_norm": 0.930693,
+    "tokens": 1751
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 0.879313,
+    "examples": [
+     "and",
+     "a",
+     "are",
+     "as",
+     "all",
+     "also",
+     "an",
+     "at"
+    ],
+    "first": 0.115432,
+    "generality": 0.106272,
+    "last": 0.107542,
+    "n_types": 14,
+    "nbr_entropy": 5.595333,
+    "pos_entropy_norm": 0.919077,
+    "swap": {
+     "base": -2.417877,
+     "loss": 4.931457,
+     "loss_sd": 5.104967,
+     "n_slots": 2608,
+     "share_positive": 0.6975,
+     "z": 19.32023
+    },
+    "tokens": 2608
+   },
+   "d_start": {
+    "cdiv": 0.809434,
+    "examples": [
+     "do",
+     "decoction",
+     "distilled",
+     "drank",
+     "dry",
+     "divers",
+     "doth",
+     "descript"
+    ],
+    "first": 0.190268,
+    "generality": 0.096604,
+    "last": 0.229296,
+    "n_types": 8,
+    "nbr_entropy": 3.681623,
+    "pos_entropy_norm": 0.809569,
+    "swap": {
+     "base": -1.262537,
+     "loss": 5.652841,
+     "loss_sd": 4.643791,
+     "n_slots": 254,
+     "share_positive": 0.8175,
+     "z": 24.345799
+    },
+    "tokens": 254
+   },
+   "gallows_start": {
+    "cdiv": 0.895872,
+    "examples": [
+     "the",
+     "to",
+     "that",
+     "for",
+     "them",
+     "they",
+     "this",
+     "flowers"
+    ],
+    "first": 0.170663,
+    "generality": 0.103668,
+    "last": 0.150032,
+    "n_types": 37,
+    "nbr_entropy": 4.852622,
+    "pos_entropy_norm": 0.906378,
+    "swap": {
+     "base": -1.410375,
+     "loss": 6.397768,
+     "loss_sd": 5.683895,
+     "n_slots": 4197,
+     "share_positive": 0.7525,
+     "z": 22.511914
+    },
+    "tokens": 4197
+   },
+   "o_start": {
+    "cdiv": 1.016841,
+    "examples": [
+     "of",
+     "or",
+     "other",
+     "one",
+     "on",
+     "only",
+     "out",
+     "oil"
+    ],
+    "first": 0.099816,
+    "generality": 0.106645,
+    "last": 0.104319,
+    "n_types": 9,
+    "nbr_entropy": 5.509058,
+    "pos_entropy_norm": 0.914511,
+    "swap": {
+     "base": -2.640286,
+     "loss": 3.558461,
+     "loss_sd": 4.266587,
+     "n_slots": 1417,
+     "share_positive": 0.57,
+     "z": 16.680597
+    },
+    "tokens": 1417
+   },
+   "y_final": {
+    "cdiv": 0.929395,
+    "examples": [
+     "they",
+     "by",
+     "many",
+     "any",
+     "may",
+     "very",
+     "way",
+     "body"
+    ],
+    "first": 0.081392,
+    "generality": 0.104511,
+    "last": 0.095225,
+    "n_types": 13,
+    "nbr_entropy": 4.845747,
+    "pos_entropy_norm": 0.91326,
+    "swap": {
+     "base": -0.8988,
+     "loss": 6.32574,
+     "loss_sd": 4.619553,
+     "n_slots": 759,
+     "share_positive": 0.8575,
+     "z": 27.386802
+    },
+    "tokens": 759
+   }
+  },
+  "mid50": {
+   "cdiv": 1.075881,
+   "first": 0.114506,
+   "generality": 0.08799,
+   "last": 0.172125,
+   "n_types": 50,
+   "nbr_entropy": 3.688318,
+   "pos_entropy_norm": 0.909245,
+   "tokens": 792
+  },
+  "n_types": 2779,
+  "swap_mid50": {
+   "base": -1.235759,
+   "loss": 4.239,
+   "loss_sd": 2.934806,
+   "n_slots": 792,
+   "share_positive": 0.9075,
+   "z": 28.88777
+  },
+  "swap_top50": {
+   "base": -1.880091,
+   "loss": 7.6895,
+   "loss_sd": 5.242257,
+   "n_slots": 10940,
+   "share_positive": 0.9,
+   "z": 29.336603
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 0.832702,
+   "first": 0.134208,
+   "generality": 0.115957,
+   "last": 0.099059,
+   "n_types": 50,
+   "nbr_entropy": 6.001624,
+   "pos_entropy_norm": 0.92506,
+   "tokens": 10940
+  }
+ },
+ "english_index": {
+  "bands": {
+   "1": {
+    "cdiv": 1.628958,
+    "first": 0.198279,
+    "generality": null,
+    "last": 0.16723,
+    "n_types": 3253,
+    "nbr_entropy": 0.648632,
+    "pos_entropy_norm": 0.0,
+    "tokens": 3253
+   },
+   "11-20": {
+    "cdiv": 1.097098,
+    "first": 0.15914,
+    "generality": 0.079519,
+    "last": 0.200206,
+    "n_types": 120,
+    "nbr_entropy": 3.640669,
+    "pos_entropy_norm": 0.913415,
+    "tokens": 1766
+   },
+   "2": {
+    "cdiv": 1.54988,
+    "first": 0.155048,
+    "generality": null,
+    "last": 0.162861,
+    "n_types": 832,
+    "nbr_entropy": 1.557023,
+    "pos_entropy_norm": 0.867788,
+    "tokens": 1664
+   },
+   "21-50": {
+    "cdiv": 0.988267,
+    "first": 0.180228,
+    "generality": 0.089786,
+    "last": 0.217261,
+    "n_types": 68,
+    "nbr_entropy": 4.275341,
+    "pos_entropy_norm": 0.879193,
+    "tokens": 2066
+   },
+   "3-5": {
+    "cdiv": 1.426618,
+    "first": 0.160419,
+    "generality": 0.066524,
+    "last": 0.161379,
+    "n_types": 747,
+    "nbr_entropy": 2.209201,
+    "pos_entropy_norm": 0.94769,
+    "tokens": 2683
+   },
+   "51+": {
+    "cdiv": 1.01477,
+    "first": 0.136756,
+    "generality": 0.106557,
+    "last": 0.126586,
+    "n_types": 40,
+    "nbr_entropy": 6.323662,
+    "pos_entropy_norm": 0.922304,
+    "tokens": 9976
+   },
+   "6-10": {
+    "cdiv": 1.278173,
+    "first": 0.141056,
+    "generality": 0.070635,
+    "last": 0.144948,
+    "n_types": 237,
+    "nbr_entropy": 2.981648,
+    "pos_entropy_norm": 0.937622,
+    "tokens": 1735
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.090962,
+    "examples": [
+     "and",
+     "a",
+     "as",
+     "at",
+     "an",
+     "are",
+     "after",
+     "all"
+    ],
+    "first": 0.126324,
+    "generality": 0.102371,
+    "last": 0.081369,
+    "n_types": 11,
+    "nbr_entropy": 6.051859,
+    "pos_entropy_norm": 0.935567,
+    "swap": {
+     "base": -3.611555,
+     "loss": 3.004065,
+     "loss_sd": 3.872886,
+     "n_slots": 2297,
+     "share_positive": 0.605,
+     "z": 15.513316
+    },
+    "tokens": 2297
+   },
+   "gallows_start": {
+    "cdiv": 0.929417,
+    "examples": [
+     "the",
+     "to",
+     "from",
+     "for",
+     "that",
+     "they",
+     "pope",
+     "king"
+    ],
+    "first": 0.175722,
+    "generality": 0.095522,
+    "last": 0.134688,
+    "n_types": 22,
+    "nbr_entropy": 4.966709,
+    "pos_entropy_norm": 0.888372,
+    "swap": {
+     "base": -2.260112,
+     "loss": 4.892045,
+     "loss_sd": 5.54631,
+     "n_slots": 3346,
+     "share_positive": 0.6175,
+     "z": 17.640716
+    },
+    "tokens": 3346
+   },
+   "m_final": {
+    "cdiv": 1.020548,
+    "examples": [
+     "from",
+     "him",
+     "m",
+     "them",
+     "whom"
+    ],
+    "first": 0.073185,
+    "generality": 0.092904,
+    "last": 0.292294,
+    "n_types": 5,
+    "nbr_entropy": 5.353959,
+    "pos_entropy_norm": 0.908468,
+    "swap": {
+     "base": -3.425298,
+     "loss": 3.031736,
+     "loss_sd": 4.09256,
+     "n_slots": 362,
+     "share_positive": 0.561404,
+     "z": 14.797313
+    },
+    "tokens": 362
+   },
+   "o_start": {
+    "cdiv": 1.166037,
+    "examples": [
+     "of",
+     "on",
+     "or",
+     "one",
+     "other",
+     "only",
+     "over",
+     "out"
+    ],
+    "first": 0.068554,
+    "generality": 0.097817,
+    "last": 0.114019,
+    "n_types": 8,
+    "nbr_entropy": 5.544984,
+    "pos_entropy_norm": 0.929061,
+    "swap": {
+     "base": -4.013292,
+     "loss": 2.240181,
+     "loss_sd": 4.475388,
+     "n_slots": 1755,
+     "share_positive": 0.3525,
+     "z": 10.011116
+    },
+    "tokens": 1755
+   },
+   "y_final": {
+    "cdiv": 1.175744,
+    "examples": [
+     "by",
+     "they",
+     "only",
+     "many",
+     "very",
+     "history",
+     "henry"
+    ],
+    "first": 0.117914,
+    "generality": 0.092881,
+    "last": 0.11059,
+    "n_types": 7,
+    "nbr_entropy": 5.027911,
+    "pos_entropy_norm": 0.923311,
+    "swap": {
+     "base": -3.24989,
+     "loss": 3.183014,
+     "loss_sd": 3.996332,
+     "n_slots": 432,
+     "share_positive": 0.548872,
+     "z": 15.909755
+    },
+    "tokens": 432
+   }
+  },
+  "mid50": {
+   "cdiv": 1.173273,
+   "first": 0.167576,
+   "generality": 0.076176,
+   "last": 0.167364,
+   "n_types": 50,
+   "nbr_entropy": 3.370083,
+   "pos_entropy_norm": 0.92048,
+   "tokens": 539
+  },
+  "n_types": 5297,
+  "swap_mid50": {
+   "base": -2.369709,
+   "loss": 3.085947,
+   "loss_sd": 2.532088,
+   "n_slots": 539,
+   "share_positive": 0.8275,
+   "z": 24.37472
+  },
+  "swap_top50": {
+   "base": -3.069438,
+   "loss": 4.783765,
+   "loss_sd": 4.834575,
+   "n_slots": 10443,
+   "share_positive": 0.7725,
+   "z": 19.789807
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 1.025271,
+   "first": 0.146144,
+   "generality": 0.104399,
+   "last": 0.129338,
+   "n_types": 50,
+   "nbr_entropy": 6.091975,
+   "pos_entropy_norm": 0.914413,
+   "tokens": 10443
+  }
+ },
+ "english_law": {
+  "bands": {
+   "1": {
+    "cdiv": 1.660946,
+    "first": 0.159646,
+    "generality": null,
+    "last": 0.170047,
+    "n_types": 1923,
+    "nbr_entropy": 0.693708,
+    "pos_entropy_norm": 0.0,
+    "tokens": 1923
+   },
+   "11-20": {
+    "cdiv": 1.03433,
+    "first": 0.171637,
+    "generality": 0.087634,
+    "last": 0.223727,
+    "n_types": 141,
+    "nbr_entropy": 3.451023,
+    "pos_entropy_norm": 0.88885,
+    "tokens": 2059
+   },
+   "2": {
+    "cdiv": 1.514019,
+    "first": 0.158879,
+    "generality": null,
+    "last": 0.1581,
+    "n_types": 642,
+    "nbr_entropy": 1.516061,
+    "pos_entropy_norm": 0.859813,
+    "tokens": 1284
+   },
+   "21-50": {
+    "cdiv": 0.972154,
+    "first": 0.158862,
+    "generality": 0.098008,
+    "last": 0.200518,
+    "n_types": 77,
+    "nbr_entropy": 4.269867,
+    "pos_entropy_norm": 0.88578,
+    "tokens": 2462
+   },
+   "3-5": {
+    "cdiv": 1.352706,
+    "first": 0.160148,
+    "generality": 0.072259,
+    "last": 0.195541,
+    "n_types": 542,
+    "nbr_entropy": 2.125101,
+    "pos_entropy_norm": 0.926786,
+    "tokens": 1999
+   },
+   "51+": {
+    "cdiv": 0.897534,
+    "first": 0.157258,
+    "generality": 0.115626,
+    "last": 0.129713,
+    "n_types": 59,
+    "nbr_entropy": 5.913034,
+    "pos_entropy_norm": 0.901735,
+    "tokens": 11520
+   },
+   "6-10": {
+    "cdiv": 1.213923,
+    "first": 0.151582,
+    "generality": 0.080143,
+    "last": 0.182962,
+    "n_types": 247,
+    "nbr_entropy": 2.940614,
+    "pos_entropy_norm": 0.928432,
+    "tokens": 1896
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.044587,
+    "examples": [
+     "and",
+     "a",
+     "as",
+     "are",
+     "any",
+     "all",
+     "an",
+     "at"
+    ],
+    "first": 0.120306,
+    "generality": 0.115008,
+    "last": 0.104501,
+    "n_types": 12,
+    "nbr_entropy": 6.028731,
+    "pos_entropy_norm": 0.932463,
+    "swap": {
+     "base": -2.86336,
+     "loss": 3.652426,
+     "loss_sd": 3.942101,
+     "n_slots": 1974,
+     "share_positive": 0.6875,
+     "z": 18.530353
+    },
+    "tokens": 1974
+   },
+   "gallows_start": {
+    "cdiv": 0.881064,
+    "examples": [
+     "the",
+     "to",
+     "king",
+     "that",
+     "for",
+     "this",
+     "footnote",
+     "from"
+    ],
+    "first": 0.175649,
+    "generality": 0.109553,
+    "last": 0.139045,
+    "n_types": 29,
+    "nbr_entropy": 5.102716,
+    "pos_entropy_norm": 0.881114,
+    "swap": {
+     "base": -1.682615,
+     "loss": 7.761843,
+     "loss_sd": 7.007911,
+     "n_slots": 4583,
+     "share_positive": 0.76,
+     "z": 22.151659
+    },
+    "tokens": 4583
+   },
+   "m_final": {
+    "cdiv": 0.863699,
+    "examples": [
+     "from",
+     "them",
+     "him",
+     "kingdom",
+     "realm"
+    ],
+    "first": 0.109354,
+    "generality": 0.109341,
+    "last": 0.268883,
+    "n_types": 5,
+    "nbr_entropy": 4.56514,
+    "pos_entropy_norm": 0.897951,
+    "swap": {
+     "base": -2.853975,
+     "loss": 4.165474,
+     "loss_sd": 4.086354,
+     "n_slots": 266,
+     "share_positive": 0.6875,
+     "z": 20.38724
+    },
+    "tokens": 266
+   },
+   "o_start": {
+    "cdiv": 1.03125,
+    "examples": [
+     "of",
+     "or",
+     "other",
+     "on",
+     "only",
+     "our",
+     "one",
+     "out"
+    ],
+    "first": 0.088033,
+    "generality": 0.108916,
+    "last": 0.119603,
+    "n_types": 9,
+    "nbr_entropy": 5.614843,
+    "pos_entropy_norm": 0.937966,
+    "swap": {
+     "base": -3.324477,
+     "loss": 2.810413,
+     "loss_sd": 4.324209,
+     "n_slots": 1763,
+     "share_positive": 0.4425,
+     "z": 12.998506
+    },
+    "tokens": 1763
+   },
+   "y_final": {
+    "cdiv": 1.00172,
+    "examples": [
+     "by",
+     "any",
+     "may",
+     "only",
+     "they",
+     "authority",
+     "every",
+     "very"
+    ],
+    "first": 0.10967,
+    "generality": 0.104786,
+    "last": 0.090515,
+    "n_types": 11,
+    "nbr_entropy": 4.95416,
+    "pos_entropy_norm": 0.927805,
+    "swap": {
+     "base": -2.406965,
+     "loss": 5.180432,
+     "loss_sd": 4.795663,
+     "n_slots": 746,
+     "share_positive": 0.7325,
+     "z": 21.604654
+    },
+    "tokens": 746
+   }
+  },
+  "mid50": {
+   "cdiv": 1.038377,
+   "first": 0.209802,
+   "generality": 0.086621,
+   "last": 0.214626,
+   "n_types": 50,
+   "nbr_entropy": 3.259861,
+   "pos_entropy_norm": 0.876461,
+   "tokens": 644
+  },
+  "n_types": 3631,
+  "swap_mid50": {
+   "base": -1.930455,
+   "loss": 3.739707,
+   "loss_sd": 2.950065,
+   "n_slots": 644,
+   "share_positive": 0.839599,
+   "z": 25.321678
+  },
+  "swap_top50": {
+   "base": -2.238421,
+   "loss": 7.049929,
+   "loss_sd": 5.796054,
+   "n_slots": 11036,
+   "share_positive": 0.855,
+   "z": 24.326648
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 0.870393,
+   "first": 0.159054,
+   "generality": 0.116469,
+   "last": 0.124983,
+   "n_types": 50,
+   "nbr_entropy": 6.023786,
+   "pos_entropy_norm": 0.893417,
+   "tokens": 11036
+  }
+ },
+ "english_med": {
+  "bands": {
+   "1": {
+    "cdiv": 1.677787,
+    "first": 0.155411,
+    "generality": null,
+    "last": 0.163548,
+    "n_types": 1229,
+    "nbr_entropy": 0.701383,
+    "pos_entropy_norm": 0.0,
+    "tokens": 1229
+   },
+   "11-20": {
+    "cdiv": 0.962151,
+    "first": 0.145327,
+    "generality": 0.082832,
+    "last": 0.152188,
+    "n_types": 151,
+    "nbr_entropy": 3.282665,
+    "pos_entropy_norm": 0.916655,
+    "tokens": 2140
+   },
+   "2": {
+    "cdiv": 1.445455,
+    "first": 0.136364,
+    "generality": null,
+    "last": 0.190909,
+    "n_types": 440,
+    "nbr_entropy": 1.434457,
+    "pos_entropy_norm": 0.838636,
+    "tokens": 880
+   },
+   "21-50": {
+    "cdiv": 0.880703,
+    "first": 0.128323,
+    "generality": 0.094975,
+    "last": 0.165026,
+    "n_types": 108,
+    "nbr_entropy": 4.088631,
+    "pos_entropy_norm": 0.891645,
+    "tokens": 3309
+   },
+   "3-5": {
+    "cdiv": 1.333524,
+    "first": 0.118857,
+    "generality": 0.067803,
+    "last": 0.158254,
+    "n_types": 525,
+    "nbr_entropy": 2.133886,
+    "pos_entropy_norm": 0.944859,
+    "tokens": 1962
+   },
+   "51+": {
+    "cdiv": 0.777236,
+    "first": 0.140199,
+    "generality": 0.111465,
+    "last": 0.110779,
+    "n_types": 60,
+    "nbr_entropy": 5.584247,
+    "pos_entropy_norm": 0.912047,
+    "tokens": 11524
+   },
+   "6-10": {
+    "cdiv": 1.107913,
+    "first": 0.14126,
+    "generality": 0.073041,
+    "last": 0.165272,
+    "n_types": 272,
+    "nbr_entropy": 2.763794,
+    "pos_entropy_norm": 0.932995,
+    "tokens": 2099
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 0.871551,
+    "examples": [
+     "and",
+     "a",
+     "as",
+     "are",
+     "an",
+     "any",
+     "at",
+     "all"
+    ],
+    "first": 0.118397,
+    "generality": 0.101908,
+    "last": 0.137441,
+    "n_types": 15,
+    "nbr_entropy": 5.390563,
+    "pos_entropy_norm": 0.923721,
+    "swap": {
+     "base": -1.960723,
+     "loss": 5.232803,
+     "loss_sd": 4.7074,
+     "n_slots": 2358,
+     "share_positive": 0.74,
+     "z": 22.232244
+    },
+    "tokens": 2358
+   },
+   "d_start": {
+    "cdiv": 0.743707,
+    "examples": [
+     "disease",
+     "day",
+     "diet",
+     "drink",
+     "diseases",
+     "digestion",
+     "dose",
+     "do"
+    ],
+    "first": 0.084338,
+    "generality": 0.097645,
+    "last": 0.236819,
+    "n_types": 9,
+    "nbr_entropy": 3.90265,
+    "pos_entropy_norm": 0.899838,
+    "swap": {
+     "base": -0.695564,
+     "loss": 5.253797,
+     "loss_sd": 4.070335,
+     "n_slots": 314,
+     "share_positive": 0.809524,
+     "z": 25.782769
+    },
+    "tokens": 314
+   },
+   "gallows_start": {
+    "cdiv": 0.781128,
+    "examples": [
+     "the",
+     "to",
+     "this",
+     "patient",
+     "from",
+     "for",
+     "that",
+     "they"
+    ],
+    "first": 0.137436,
+    "generality": 0.099247,
+    "last": 0.114486,
+    "n_types": 41,
+    "nbr_entropy": 4.334909,
+    "pos_entropy_norm": 0.890125,
+    "swap": {
+     "base": -0.769739,
+     "loss": 7.800824,
+     "loss_sd": 6.816204,
+     "n_slots": 4141,
+     "share_positive": 0.7575,
+     "z": 22.889056
+    },
+    "tokens": 4141
+   },
+   "m_final": {
+    "cdiv": 0.928581,
+    "examples": [
+     "from",
+     "warm",
+     "them",
+     "seldom",
+     "rheumatism"
+    ],
+    "first": 0.06789,
+    "generality": 0.103832,
+    "last": 0.194118,
+    "n_types": 5,
+    "nbr_entropy": 4.713177,
+    "pos_entropy_norm": 0.900629,
+    "swap": {
+     "base": -1.266298,
+     "loss": 5.182865,
+     "loss_sd": 4.685979,
+     "n_slots": 268,
+     "share_positive": 0.714286,
+     "z": 22.093071
+    },
+    "tokens": 268
+   },
+   "o_start": {
+    "cdiv": 0.915805,
+    "examples": [
+     "of",
+     "or",
+     "ought",
+     "often",
+     "other",
+     "on",
+     "one",
+     "open"
+    ],
+    "first": 0.067052,
+    "generality": 0.103958,
+    "last": 0.144431,
+    "n_types": 11,
+    "nbr_entropy": 5.360281,
+    "pos_entropy_norm": 0.914293,
+    "swap": {
+     "base": -2.442304,
+     "loss": 4.67838,
+     "loss_sd": 5.159772,
+     "n_slots": 1978,
+     "share_positive": 0.645,
+     "z": 18.134056
+    },
+    "tokens": 1978
+   },
+   "y_final": {
+    "cdiv": 0.917773,
+    "examples": [
+     "may",
+     "by",
+     "they",
+     "very",
+     "any",
+     "body",
+     "generally",
+     "especially"
+    ],
+    "first": 0.119906,
+    "generality": 0.102267,
+    "last": 0.127842,
+    "n_types": 18,
+    "nbr_entropy": 4.695363,
+    "pos_entropy_norm": 0.909823,
+    "swap": {
+     "base": -0.926327,
+     "loss": 7.298898,
+     "loss_sd": 5.25555,
+     "n_slots": 1069,
+     "share_positive": 0.8625,
+     "z": 27.775964
+    },
+    "tokens": 1069
+   }
+  },
+  "mid50": {
+   "cdiv": 0.975005,
+   "first": 0.150548,
+   "generality": 0.085188,
+   "last": 0.181334,
+   "n_types": 50,
+   "nbr_entropy": 3.430854,
+   "pos_entropy_norm": 0.914125,
+   "tokens": 742
+  },
+  "n_types": 2785,
+  "swap_mid50": {
+   "base": -1.138093,
+   "loss": 4.841932,
+   "loss_sd": 3.001519,
+   "n_slots": 742,
+   "share_positive": 0.929825,
+   "z": 32.222859
+  },
+  "swap_top50": {
+   "base": -1.429451,
+   "loss": 8.549825,
+   "loss_sd": 5.786901,
+   "n_slots": 10991,
+   "share_positive": 0.905,
+   "z": 29.548888
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 0.752422,
+   "first": 0.141763,
+   "generality": 0.112882,
+   "last": 0.113106,
+   "n_types": 50,
+   "nbr_entropy": 5.718511,
+   "pos_entropy_norm": 0.912353,
+   "tokens": 10991
+  }
+ },
+ "english_pp": {
+  "bands": {
+   "1": {
+    "cdiv": 1.671224,
+    "first": 0.130554,
+    "generality": null,
+    "last": 0.185919,
+    "n_types": 1463,
+    "nbr_entropy": 0.684211,
+    "pos_entropy_norm": 0.0,
+    "tokens": 1463
+   },
+   "11-20": {
+    "cdiv": 1.173766,
+    "first": 0.123618,
+    "generality": 0.099565,
+    "last": 0.144181,
+    "n_types": 152,
+    "nbr_entropy": 3.705325,
+    "pos_entropy_norm": 0.914928,
+    "tokens": 2173
+   },
+   "2": {
+    "cdiv": 1.570035,
+    "first": 0.109043,
+    "generality": null,
+    "last": 0.167553,
+    "n_types": 564,
+    "nbr_entropy": 1.578796,
+    "pos_entropy_norm": 0.861702,
+    "tokens": 1128
+   },
+   "21-50": {
+    "cdiv": 1.066207,
+    "first": 0.152565,
+    "generality": 0.108182,
+    "last": 0.156756,
+    "n_types": 75,
+    "nbr_entropy": 4.562406,
+    "pos_entropy_norm": 0.901234,
+    "tokens": 2415
+   },
+   "3-5": {
+    "cdiv": 1.457362,
+    "first": 0.115508,
+    "generality": 0.084475,
+    "last": 0.203954,
+    "n_types": 489,
+    "nbr_entropy": 2.326372,
+    "pos_entropy_norm": 0.95672,
+    "tokens": 1842
+   },
+   "51+": {
+    "cdiv": 0.901126,
+    "first": 0.15887,
+    "generality": 0.12627,
+    "last": 0.1227,
+    "n_types": 70,
+    "nbr_entropy": 6.092082,
+    "pos_entropy_norm": 0.904718,
+    "tokens": 12296
+   },
+   "6-10": {
+    "cdiv": 1.242312,
+    "first": 0.118204,
+    "generality": 0.090172,
+    "last": 0.191709,
+    "n_types": 246,
+    "nbr_entropy": 2.96025,
+    "pos_entropy_norm": 0.929363,
+    "tokens": 1826
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.0892,
+    "examples": [
+     "and",
+     "a",
+     "as",
+     "at",
+     "all",
+     "an",
+     "any",
+     "am"
+    ],
+    "first": 0.125996,
+    "generality": 0.116674,
+    "last": 0.090014,
+    "n_types": 13,
+    "nbr_entropy": 5.824159,
+    "pos_entropy_norm": 0.922338,
+    "swap": {
+     "base": -2.364851,
+     "loss": 4.305467,
+     "loss_sd": 4.452548,
+     "n_slots": 1865,
+     "share_positive": 0.6825,
+     "z": 19.339341
+    },
+    "tokens": 1865
+   },
+   "d_start": {
+    "cdiv": 0.828741,
+    "examples": [
+     "darcy",
+     "did",
+     "do",
+     "day",
+     "done"
+    ],
+    "first": 0.203284,
+    "generality": 0.116895,
+    "last": 0.221081,
+    "n_types": 5,
+    "nbr_entropy": 4.439437,
+    "pos_entropy_norm": 0.855855,
+    "swap": {
+     "base": -1.648286,
+     "loss": 4.225588,
+     "loss_sd": 3.939169,
+     "n_slots": 238,
+     "share_positive": 0.71608,
+     "z": 21.400509
+    },
+    "tokens": 238
+   },
+   "gallows_start": {
+    "cdiv": 1.019132,
+    "examples": [
+     "the",
+     "to",
+     "that",
+     "for",
+     "they",
+     "there",
+     "them",
+     "from"
+    ],
+    "first": 0.110039,
+    "generality": 0.115859,
+    "last": 0.128626,
+    "n_types": 26,
+    "nbr_entropy": 5.263677,
+    "pos_entropy_norm": 0.931284,
+    "swap": {
+     "base": -2.114458,
+     "loss": 5.465597,
+     "loss_sd": 4.622811,
+     "n_slots": 3072,
+     "share_positive": 0.8025,
+     "z": 23.646206
+    },
+    "tokens": 3072
+   },
+   "m_final": {
+    "cdiv": 0.857748,
+    "examples": [
+     "him",
+     "them",
+     "from",
+     "am",
+     "wickham",
+     "fitzwilliam",
+     "room"
+    ],
+    "first": 0.152685,
+    "generality": 0.112577,
+    "last": 0.212473,
+    "n_types": 7,
+    "nbr_entropy": 4.771497,
+    "pos_entropy_norm": 0.884903,
+    "swap": {
+     "base": -1.963526,
+     "loss": 4.83216,
+     "loss_sd": 4.3444,
+     "n_slots": 433,
+     "share_positive": 0.756892,
+     "z": 22.217638
+    },
+    "tokens": 433
+   },
+   "o_start": {
+    "cdiv": 1.150051,
+    "examples": [
+     "of",
+     "on",
+     "or",
+     "one",
+     "other",
+     "only",
+     "out",
+     "own"
+    ],
+    "first": 0.110958,
+    "generality": 0.115827,
+    "last": 0.116623,
+    "n_types": 9,
+    "nbr_entropy": 5.711428,
+    "pos_entropy_norm": 0.933991,
+    "swap": {
+     "base": -3.064566,
+     "loss": 2.843625,
+     "loss_sd": 4.015288,
+     "n_slots": 1184,
+     "share_positive": 0.5,
+     "z": 14.163993
+    },
+    "tokens": 1184
+   },
+   "y_final": {
+    "cdiv": 1.03313,
+    "examples": [
+     "my",
+     "by",
+     "they",
+     "darcy",
+     "very",
+     "lady",
+     "any",
+     "every"
+    ],
+    "first": 0.178053,
+    "generality": 0.114517,
+    "last": 0.147343,
+    "n_types": 16,
+    "nbr_entropy": 5.140321,
+    "pos_entropy_norm": 0.886767,
+    "swap": {
+     "base": -1.299851,
+     "loss": 4.807652,
+     "loss_sd": 3.797067,
+     "n_slots": 904,
+     "share_positive": 0.8275,
+     "z": 25.322975
+    },
+    "tokens": 904
+   }
+  },
+  "mid50": {
+   "cdiv": 1.157465,
+   "first": 0.158875,
+   "generality": 0.10014,
+   "last": 0.160996,
+   "n_types": 50,
+   "nbr_entropy": 3.628947,
+   "pos_entropy_norm": 0.895491,
+   "tokens": 666
+  },
+  "n_types": 3059,
+  "swap_mid50": {
+   "base": -1.80816,
+   "loss": 3.29135,
+   "loss_sd": 2.582418,
+   "n_slots": 666,
+   "share_positive": 0.849624,
+   "z": 25.458569
+  },
+  "swap_top50": {
+   "base": -2.158139,
+   "loss": 6.165156,
+   "loss_sd": 4.388707,
+   "n_slots": 11103,
+   "share_positive": 0.8975,
+   "z": 28.095544
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 0.873978,
+   "first": 0.14978,
+   "generality": 0.129856,
+   "last": 0.124534,
+   "n_types": 50,
+   "nbr_entropy": 6.447095,
+   "pos_entropy_norm": 0.920886,
+   "tokens": 11103
+  }
+ },
+ "english_recipes": {
+  "bands": {
+   "1": {
+    "cdiv": 1.583463,
+    "first": 0.196568,
+    "generality": null,
+    "last": 0.219969,
+    "n_types": 641,
+    "nbr_entropy": 0.606864,
+    "pos_entropy_norm": 0.0,
+    "tokens": 641
+   },
+   "11-20": {
+    "cdiv": 0.801407,
+    "first": 0.187065,
+    "generality": 0.087319,
+    "last": 0.219553,
+    "n_types": 149,
+    "nbr_entropy": 2.978285,
+    "pos_entropy_norm": 0.876444,
+    "tokens": 2184
+   },
+   "2": {
+    "cdiv": 1.374558,
+    "first": 0.220848,
+    "generality": null,
+    "last": 0.201413,
+    "n_types": 283,
+    "nbr_entropy": 1.35899,
+    "pos_entropy_norm": 0.816254,
+    "tokens": 566
+   },
+   "21-50": {
+    "cdiv": 0.714473,
+    "first": 0.194991,
+    "generality": 0.098859,
+    "last": 0.185031,
+    "n_types": 116,
+    "nbr_entropy": 3.691686,
+    "pos_entropy_norm": 0.866291,
+    "tokens": 3693
+   },
+   "3-5": {
+    "cdiv": 1.201118,
+    "first": 0.176677,
+    "generality": 0.07055,
+    "last": 0.193184,
+    "n_types": 313,
+    "nbr_entropy": 1.961501,
+    "pos_entropy_norm": 0.91285,
+    "tokens": 1178
+   },
+   "51+": {
+    "cdiv": 0.478644,
+    "first": 0.202764,
+    "generality": 0.108513,
+    "last": 0.1831,
+    "n_types": 94,
+    "nbr_entropy": 4.398052,
+    "pos_entropy_norm": 0.859645,
+    "tokens": 13291
+   },
+   "6-10": {
+    "cdiv": 1.042581,
+    "first": 0.189774,
+    "generality": 0.076835,
+    "last": 0.190077,
+    "n_types": 208,
+    "nbr_entropy": 2.675119,
+    "pos_entropy_norm": 0.913009,
+    "tokens": 1590
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 0.689797,
+    "examples": [
+     "and",
+     "a",
+     "add",
+     "are",
+     "as",
+     "arrange",
+     "an",
+     "at"
+    ],
+    "first": 0.205673,
+    "generality": 0.109751,
+    "last": 0.127121,
+    "n_types": 10,
+    "nbr_entropy": 5.092447,
+    "pos_entropy_norm": 0.885095,
+    "swap": {
+     "base": -0.804246,
+     "loss": 6.822686,
+     "loss_sd": 6.543711,
+     "n_slots": 2469,
+     "share_positive": 0.67,
+     "z": 20.852649
+    },
+    "tokens": 2469
+   },
+   "d_start": {
+    "cdiv": 0.39404,
+    "examples": [
+     "drain",
+     "dressing",
+     "deep",
+     "dish",
+     "dry",
+     "dip"
+    ],
+    "first": 0.187686,
+    "generality": 0.095008,
+    "last": 0.197956,
+    "n_types": 6,
+    "nbr_entropy": 3.269996,
+    "pos_entropy_norm": 0.895856,
+    "swap": {
+     "base": 1.321433,
+     "loss": 8.395433,
+     "loss_sd": 7.000635,
+     "n_slots": 446,
+     "share_positive": 0.7375,
+     "z": 23.984774
+    },
+    "tokens": 446
+   },
+   "gallows_start": {
+    "cdiv": 0.624062,
+    "examples": [
+     "to",
+     "the",
+     "teaspoon",
+     "tablespoons",
+     "potatoes",
+     "pepper",
+     "from",
+     "two"
+    ],
+    "first": 0.222089,
+    "generality": 0.101326,
+    "last": 0.167274,
+    "n_types": 53,
+    "nbr_entropy": 4.017018,
+    "pos_entropy_norm": 0.861292,
+    "swap": {
+     "base": 0.560119,
+     "loss": 8.525945,
+     "loss_sd": 4.955119,
+     "n_slots": 3499,
+     "share_positive": 0.9425,
+     "z": 34.412677
+    },
+    "tokens": 3499
+   },
+   "o_start": {
+    "cdiv": 0.688512,
+    "examples": [
+     "one",
+     "of",
+     "on",
+     "or",
+     "over",
+     "onion",
+     "oil",
+     "oven"
+    ],
+    "first": 0.09558,
+    "generality": 0.103709,
+    "last": 0.188016,
+    "n_types": 12,
+    "nbr_entropy": 4.747924,
+    "pos_entropy_norm": 0.910436,
+    "swap": {
+     "base": 0.169742,
+     "loss": 9.000239,
+     "loss_sd": 7.006379,
+     "n_slots": 1615,
+     "share_positive": 0.77,
+     "z": 25.691558
+    },
+    "tokens": 1615
+   },
+   "y_final": {
+    "cdiv": 0.631733,
+    "examples": [
+     "finely",
+     "celery",
+     "parsley",
+     "may",
+     "they",
+     "fry",
+     "by",
+     "dry"
+    ],
+    "first": 0.145759,
+    "generality": 0.100293,
+    "last": 0.13011,
+    "n_types": 14,
+    "nbr_entropy": 3.7812,
+    "pos_entropy_norm": 0.919222,
+    "swap": {
+     "base": 1.096912,
+     "loss": 8.24301,
+     "loss_sd": 5.552837,
+     "n_slots": 652,
+     "share_positive": 0.8675,
+     "z": 29.689365
+    },
+    "tokens": 652
+   }
+  },
+  "mid50": {
+   "cdiv": 0.783978,
+   "first": 0.163854,
+   "generality": 0.093015,
+   "last": 0.218498,
+   "n_types": 50,
+   "nbr_entropy": 3.263778,
+   "pos_entropy_norm": 0.885562,
+   "tokens": 936
+  },
+  "n_types": 1804,
+  "swap_mid50": {
+   "base": 0.816606,
+   "loss": 6.405463,
+   "loss_sd": 3.735801,
+   "n_slots": 936,
+   "share_positive": 0.93,
+   "z": 34.292316
+  },
+  "swap_top50": {
+   "base": 0.267536,
+   "loss": 11.099462,
+   "loss_sd": 5.976719,
+   "n_slots": 10364,
+   "share_positive": 0.95,
+   "z": 37.142325
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 0.499427,
+   "first": 0.169415,
+   "generality": 0.112197,
+   "last": 0.159993,
+   "n_types": 50,
+   "nbr_entropy": 5.01902,
+   "pos_entropy_norm": 0.885065,
+   "tokens": 10364
+  }
+ },
+ "english_recipes2": {
+  "bands": {
+   "1": {
+    "cdiv": 1.67861,
+    "first": 0.150923,
+    "generality": null,
+    "last": 0.163952,
+    "n_types": 1842,
+    "nbr_entropy": 0.69164,
+    "pos_entropy_norm": 0.0,
+    "tokens": 1842
+   },
+   "11-20": {
+    "cdiv": 0.988444,
+    "first": 0.14421,
+    "generality": 0.081638,
+    "last": 0.171805,
+    "n_types": 154,
+    "nbr_entropy": 3.373216,
+    "pos_entropy_norm": 0.9099,
+    "tokens": 2248
+   },
+   "2": {
+    "cdiv": 1.514286,
+    "first": 0.141905,
+    "generality": null,
+    "last": 0.161905,
+    "n_types": 525,
+    "nbr_entropy": 1.51279,
+    "pos_entropy_norm": 0.870476,
+    "tokens": 1050
+   },
+   "21-50": {
+    "cdiv": 0.849467,
+    "first": 0.162229,
+    "generality": 0.09003,
+    "last": 0.178528,
+    "n_types": 96,
+    "nbr_entropy": 3.957566,
+    "pos_entropy_norm": 0.882068,
+    "tokens": 2969
+   },
+   "3-5": {
+    "cdiv": 1.341895,
+    "first": 0.14847,
+    "generality": 0.068623,
+    "last": 0.16582,
+    "n_types": 512,
+    "nbr_entropy": 2.144275,
+    "pos_entropy_norm": 0.946226,
+    "tokens": 1901
+   },
+   "51+": {
+    "cdiv": 0.787678,
+    "first": 0.211692,
+    "generality": 0.10629,
+    "last": 0.182759,
+    "n_types": 59,
+    "nbr_entropy": 5.475173,
+    "pos_entropy_norm": 0.86341,
+    "tokens": 11108
+   },
+   "6-10": {
+    "cdiv": 1.108246,
+    "first": 0.141333,
+    "generality": 0.07193,
+    "last": 0.200669,
+    "n_types": 265,
+    "nbr_entropy": 2.740253,
+    "pos_entropy_norm": 0.916015,
+    "tokens": 2025
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 0.8362,
+    "examples": [
+     "and",
+     "a",
+     "as",
+     "are",
+     "an",
+     "about",
+     "at",
+     "all"
+    ],
+    "first": 0.236248,
+    "generality": 0.098583,
+    "last": 0.107979,
+    "n_types": 15,
+    "nbr_entropy": 4.93598,
+    "pos_entropy_norm": 0.854794,
+    "swap": {
+     "base": -2.41603,
+     "loss": 4.88098,
+     "loss_sd": 4.931445,
+     "n_slots": 2347,
+     "share_positive": 0.6875,
+     "z": 19.795332
+    },
+    "tokens": 2347
+   },
+   "d_start": {
+    "cdiv": 0.743791,
+    "examples": [
+     "dish",
+     "d",
+     "deer",
+     "done",
+     "down",
+     "do"
+    ],
+    "first": 0.217729,
+    "generality": 0.086192,
+    "last": 0.349673,
+    "n_types": 6,
+    "nbr_entropy": 3.796382,
+    "pos_entropy_norm": 0.882482,
+    "swap": {
+     "base": -1.468083,
+     "loss": 4.271621,
+     "loss_sd": 3.681047,
+     "n_slots": 196,
+     "share_positive": 0.761307,
+     "z": 23.150633
+    },
+    "tokens": 196
+   },
+   "gallows_start": {
+    "cdiv": 0.772264,
+    "examples": [
+     "the",
+     "to",
+     "them",
+     "from",
+     "for",
+     "they",
+     "that",
+     "this"
+    ],
+    "first": 0.187472,
+    "generality": 0.095304,
+    "last": 0.201179,
+    "n_types": 38,
+    "nbr_entropy": 4.389651,
+    "pos_entropy_norm": 0.891914,
+    "swap": {
+     "base": -1.624257,
+     "loss": 6.085589,
+     "loss_sd": 5.628382,
+     "n_slots": 4400,
+     "share_positive": 0.745,
+     "z": 21.624649
+    },
+    "tokens": 4400
+   },
+   "o_start": {
+    "cdiv": 1.012437,
+    "examples": [
+     "of",
+     "or",
+     "on",
+     "over",
+     "other",
+     "one",
+     "only",
+     "off"
+    ],
+    "first": 0.092258,
+    "generality": 0.100233,
+    "last": 0.106875,
+    "n_types": 9,
+    "nbr_entropy": 5.508855,
+    "pos_entropy_norm": 0.932409,
+    "swap": {
+     "base": -2.985152,
+     "loss": 2.719296,
+     "loss_sd": 3.98201,
+     "n_slots": 1536,
+     "share_positive": 0.4625,
+     "z": 13.657905
+    },
+    "tokens": 1536
+   },
+   "y_final": {
+    "cdiv": 0.852154,
+    "examples": [
+     "they",
+     "by",
+     "may",
+     "very",
+     "gravy",
+     "only",
+     "many",
+     "february"
+    ],
+    "first": 0.094018,
+    "generality": 0.103109,
+    "last": 0.196901,
+    "n_types": 8,
+    "nbr_entropy": 4.676016,
+    "pos_entropy_norm": 0.931152,
+    "swap": {
+     "base": -1.514621,
+     "loss": 7.172352,
+     "loss_sd": 5.075826,
+     "n_slots": 559,
+     "share_positive": 0.8225,
+     "z": 28.260824
+    },
+    "tokens": 559
+   }
+  },
+  "mid50": {
+   "cdiv": 1.020209,
+   "first": 0.134778,
+   "generality": 0.082686,
+   "last": 0.165004,
+   "n_types": 50,
+   "nbr_entropy": 3.410152,
+   "pos_entropy_norm": 0.92901,
+   "tokens": 722
+  },
+  "n_types": 3453,
+  "swap_mid50": {
+   "base": -1.590063,
+   "loss": 4.445241,
+   "loss_sd": 3.005953,
+   "n_slots": 722,
+   "share_positive": 0.895,
+   "z": 29.576256
+  },
+  "swap_top50": {
+   "base": -2.119445,
+   "loss": 7.023427,
+   "loss_sd": 5.414086,
+   "n_slots": 10638,
+   "share_positive": 0.8775,
+   "z": 25.945014
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 0.78069,
+   "first": 0.208191,
+   "generality": 0.107842,
+   "last": 0.182929,
+   "n_types": 50,
+   "nbr_entropy": 5.666643,
+   "pos_entropy_norm": 0.873182,
+   "tokens": 10638
+  }
+ },
+ "english_tech": {
+  "bands": {
+   "1": {
+    "cdiv": 1.747368,
+    "first": 0.111005,
+    "generality": null,
+    "last": 0.138756,
+    "n_types": 1045,
+    "nbr_entropy": 0.760766,
+    "pos_entropy_norm": 0.0,
+    "tokens": 1045
+   },
+   "11-20": {
+    "cdiv": 1.012111,
+    "first": 0.123295,
+    "generality": 0.089418,
+    "last": 0.129522,
+    "n_types": 166,
+    "nbr_entropy": 3.389785,
+    "pos_entropy_norm": 0.885866,
+    "tokens": 2384
+   },
+   "2": {
+    "cdiv": 1.561842,
+    "first": 0.118421,
+    "generality": null,
+    "last": 0.132895,
+    "n_types": 380,
+    "nbr_entropy": 1.566818,
+    "pos_entropy_norm": 0.855263,
+    "tokens": 760
+   },
+   "21-50": {
+    "cdiv": 0.90476,
+    "first": 0.100455,
+    "generality": 0.097148,
+    "last": 0.106336,
+    "n_types": 94,
+    "nbr_entropy": 4.063529,
+    "pos_entropy_norm": 0.884575,
+    "tokens": 2927
+   },
+   "3-5": {
+    "cdiv": 1.353588,
+    "first": 0.111227,
+    "generality": 0.073946,
+    "last": 0.14267,
+    "n_types": 432,
+    "nbr_entropy": 2.162318,
+    "pos_entropy_norm": 0.938437,
+    "tokens": 1624
+   },
+   "51+": {
+    "cdiv": 0.791991,
+    "first": 0.127913,
+    "generality": 0.114083,
+    "last": 0.115798,
+    "n_types": 61,
+    "nbr_entropy": 5.488456,
+    "pos_entropy_norm": 0.887243,
+    "tokens": 12661
+   },
+   "6-10": {
+    "cdiv": 1.151057,
+    "first": 0.11939,
+    "generality": 0.078741,
+    "last": 0.129762,
+    "n_types": 235,
+    "nbr_entropy": 2.772258,
+    "pos_entropy_norm": 0.92148,
+    "tokens": 1742
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 0.88035,
+    "examples": [
+     "a",
+     "and",
+     "as",
+     "are",
+     "at",
+     "an",
+     "any",
+     "air"
+    ],
+    "first": 0.097711,
+    "generality": 0.109996,
+    "last": 0.087292,
+    "n_types": 14,
+    "nbr_entropy": 5.225056,
+    "pos_entropy_norm": 0.915642,
+    "swap": {
+     "base": -1.859258,
+     "loss": 6.414151,
+     "loss_sd": 5.342343,
+     "n_slots": 2126,
+     "share_positive": 0.805,
+     "z": 24.012503
+    },
+    "tokens": 2126
+   },
+   "gallows_start": {
+    "cdiv": 0.837472,
+    "examples": [
+     "the",
+     "to",
+     "that",
+     "from",
+     "for",
+     "pump",
+     "this",
+     "there"
+    ],
+    "first": 0.102106,
+    "generality": 0.10402,
+    "last": 0.11299,
+    "n_types": 36,
+    "nbr_entropy": 4.520825,
+    "pos_entropy_norm": 0.896576,
+    "swap": {
+     "base": -0.904766,
+     "loss": 7.492524,
+     "loss_sd": 6.832122,
+     "n_slots": 4878,
+     "share_positive": 0.7225,
+     "z": 21.933228
+    },
+    "tokens": 4878
+   },
+   "m_final": {
+    "cdiv": 0.751825,
+    "examples": [
+     "steam",
+     "from",
+     "them",
+     "bottom",
+     "vacuum"
+    ],
+    "first": 0.099442,
+    "generality": 0.101253,
+    "last": 0.125061,
+    "n_types": 5,
+    "nbr_entropy": 4.434634,
+    "pos_entropy_norm": 0.913895,
+    "swap": {
+     "base": -1.315757,
+     "loss": 5.867974,
+     "loss_sd": 5.776787,
+     "n_slots": 408,
+     "share_positive": 0.654135,
+     "z": 20.290291
+    },
+    "tokens": 408
+   },
+   "o_start": {
+    "cdiv": 0.964457,
+    "examples": [
+     "of",
+     "or",
+     "on",
+     "one",
+     "off",
+     "out",
+     "other",
+     "over"
+    ],
+    "first": 0.066111,
+    "generality": 0.109666,
+    "last": 0.097454,
+    "n_types": 8,
+    "nbr_entropy": 5.490096,
+    "pos_entropy_norm": 0.896793,
+    "swap": {
+     "base": -2.664355,
+     "loss": 3.378419,
+     "loss_sd": 5.169954,
+     "n_slots": 1655,
+     "share_positive": 0.455,
+     "z": 13.069437
+    },
+    "tokens": 1655
+   },
+   "y_final": {
+    "cdiv": 1.005321,
+    "examples": [
+     "by",
+     "may",
+     "any",
+     "very",
+     "they",
+     "generally",
+     "away",
+     "whereby"
+    ],
+    "first": 0.093856,
+    "generality": 0.106632,
+    "last": 0.054164,
+    "n_types": 10,
+    "nbr_entropy": 4.822171,
+    "pos_entropy_norm": 0.890261,
+    "swap": {
+     "base": -1.184213,
+     "loss": 6.869084,
+     "loss_sd": 5.344773,
+     "n_slots": 596,
+     "share_positive": 0.8,
+     "z": 25.703932
+    },
+    "tokens": 596
+   }
+  },
+  "mid50": {
+   "cdiv": 1.021442,
+   "first": 0.116647,
+   "generality": 0.08852,
+   "last": 0.125311,
+   "n_types": 50,
+   "nbr_entropy": 3.431323,
+   "pos_entropy_norm": 0.865081,
+   "tokens": 728
+  },
+  "n_types": 2413,
+  "swap_mid50": {
+   "base": -0.973012,
+   "loss": 4.60498,
+   "loss_sd": 3.231025,
+   "n_slots": 728,
+   "share_positive": 0.892231,
+   "z": 28.469109
+  },
+  "swap_top50": {
+   "base": -1.517083,
+   "loss": 9.017884,
+   "loss_sd": 6.276108,
+   "n_slots": 12066,
+   "share_positive": 0.885,
+   "z": 28.737186
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 0.769455,
+   "first": 0.134873,
+   "generality": 0.115939,
+   "last": 0.118053,
+   "n_types": 50,
+   "nbr_entropy": 5.616458,
+   "pos_entropy_norm": 0.882988,
+   "tokens": 12066
+  }
+ },
+ "german_effi": {
+  "bands": {
+   "1": {
+    "cdiv": 1.641072,
+    "first": 0.144151,
+    "generality": null,
+    "last": 0.209344,
+    "n_types": 2761,
+    "nbr_entropy": 0.66063,
+    "pos_entropy_norm": 0.0,
+    "tokens": 2761
+   },
+   "11-20": {
+    "cdiv": 1.289591,
+    "first": 0.150223,
+    "generality": 0.103321,
+    "last": 0.176332,
+    "n_types": 121,
+    "nbr_entropy": 3.972624,
+    "pos_entropy_norm": 0.91927,
+    "tokens": 1768
+   },
+   "2": {
+    "cdiv": 1.532895,
+    "first": 0.138158,
+    "generality": null,
+    "last": 0.222862,
+    "n_types": 608,
+    "nbr_entropy": 1.541209,
+    "pos_entropy_norm": 0.860197,
+    "tokens": 1216
+   },
+   "21-50": {
+    "cdiv": 1.208319,
+    "first": 0.127356,
+    "generality": 0.113164,
+    "last": 0.170984,
+    "n_types": 80,
+    "nbr_entropy": 4.798305,
+    "pos_entropy_norm": 0.906636,
+    "tokens": 2420
+   },
+   "3-5": {
+    "cdiv": 1.457107,
+    "first": 0.144041,
+    "generality": 0.082258,
+    "last": 0.200435,
+    "n_types": 537,
+    "nbr_entropy": 2.290334,
+    "pos_entropy_norm": 0.952976,
+    "tokens": 1963
+   },
+   "51+": {
+    "cdiv": 1.015114,
+    "first": 0.149282,
+    "generality": 0.131876,
+    "last": 0.127768,
+    "n_types": 74,
+    "nbr_entropy": 6.373066,
+    "pos_entropy_norm": 0.936246,
+    "tokens": 11361
+   },
+   "6-10": {
+    "cdiv": 1.396314,
+    "first": 0.133844,
+    "generality": 0.091671,
+    "last": 0.186794,
+    "n_types": 219,
+    "nbr_entropy": 3.227795,
+    "pos_entropy_norm": 0.935484,
+    "tokens": 1654
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.045111,
+    "examples": [
+     "aber",
+     "auch",
+     "als",
+     "auf",
+     "an",
+     "alles",
+     "aus",
+     "am"
+    ],
+    "first": 0.268035,
+    "generality": 0.120088,
+    "last": 0.09784,
+    "n_types": 13,
+    "nbr_entropy": 5.528755,
+    "pos_entropy_norm": 0.841126,
+    "swap": {
+     "base": -3.311293,
+     "loss": 3.626207,
+     "loss_sd": 3.483443,
+     "n_slots": 1098,
+     "share_positive": 0.75,
+     "z": 20.819668
+    },
+    "tokens": 1098
+   },
+   "d_start": {
+    "cdiv": 1.094614,
+    "examples": [
+     "die",
+     "das",
+     "der",
+     "den",
+     "da\u00df",
+     "du",
+     "dem",
+     "doch"
+    ],
+    "first": 0.141348,
+    "generality": 0.123641,
+    "last": 0.12574,
+    "n_types": 19,
+    "nbr_entropy": 5.969456,
+    "pos_entropy_norm": 0.932677,
+    "swap": {
+     "base": -2.661964,
+     "loss": 3.992742,
+     "loss_sd": 3.864928,
+     "n_slots": 2581,
+     "share_positive": 0.765,
+     "z": 20.661401
+    },
+    "tokens": 2581
+   },
+   "gallows_start": {
+    "cdiv": 1.172066,
+    "examples": [
+     "frau",
+     "f\u00fcr",
+     "kann",
+     "kam",
+     "kruse",
+     "fort",
+     "k\u00f6nnen",
+     "keine"
+    ],
+    "first": 0.11153,
+    "generality": 0.116754,
+    "last": 0.213138,
+    "n_types": 9,
+    "nbr_entropy": 5.138923,
+    "pos_entropy_norm": 0.910369,
+    "swap": {
+     "base": -3.064524,
+     "loss": 3.404267,
+     "loss_sd": 2.947279,
+     "n_slots": 390,
+     "share_positive": 0.815,
+     "z": 23.101079
+    },
+    "tokens": 390
+   },
+   "in_final": {
+    "cdiv": 0.973758,
+    "examples": [
+     "in",
+     "ein",
+     "sein",
+     "hin",
+     "bin",
+     "nein"
+    ],
+    "first": 0.22877,
+    "generality": 0.116958,
+    "last": 0.192972,
+    "n_types": 6,
+    "nbr_entropy": 5.55906,
+    "pos_entropy_norm": 0.840506,
+    "swap": {
+     "base": -2.604815,
+     "loss": 2.502046,
+     "loss_sd": 3.178486,
+     "n_slots": 631,
+     "share_positive": 0.586466,
+     "z": 15.723945
+    },
+    "tokens": 631
+   },
+   "m_final": {
+    "cdiv": 1.223466,
+    "examples": [
+     "dem",
+     "um",
+     "einem",
+     "im",
+     "ihm",
+     "am",
+     "kam",
+     "ihrem"
+    ],
+    "first": 0.090019,
+    "generality": 0.116138,
+    "last": 0.100628,
+    "n_types": 10,
+    "nbr_entropy": 5.477233,
+    "pos_entropy_norm": 0.931683,
+    "swap": {
+     "base": -1.762803,
+     "loss": 3.003826,
+     "loss_sd": 3.212952,
+     "n_slots": 573,
+     "share_positive": 0.7125,
+     "z": 18.698234
+    },
+    "tokens": 573
+   }
+  },
+  "mid50": {
+   "cdiv": 1.296557,
+   "first": 0.143982,
+   "generality": 0.101264,
+   "last": 0.178293,
+   "n_types": 50,
+   "nbr_entropy": 3.861117,
+   "pos_entropy_norm": 0.931107,
+   "tokens": 666
+  },
+  "n_types": 4400,
+  "swap_mid50": {
+   "base": -1.870615,
+   "loss": 2.16877,
+   "loss_sd": 2.186079,
+   "n_slots": 666,
+   "share_positive": 0.73183,
+   "z": 19.816829
+  },
+  "swap_top50": {
+   "base": -3.160279,
+   "loss": 4.42129,
+   "loss_sd": 3.647971,
+   "n_slots": 9830,
+   "share_positive": 0.8675,
+   "z": 24.239718
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 0.945418,
+   "first": 0.170569,
+   "generality": 0.135661,
+   "last": 0.114285,
+   "n_types": 50,
+   "nbr_entropy": 6.648838,
+   "pos_entropy_norm": 0.932222,
+   "tokens": 9830
+  }
+ },
+ "german_pharm": {
+  "bands": {
+   "1": {
+    "cdiv": 1.505618,
+    "first": 0.22906,
+    "generality": null,
+    "last": 0.259448,
+    "n_types": 3916,
+    "nbr_entropy": 0.568693,
+    "pos_entropy_norm": 0.0,
+    "tokens": 3916
+   },
+   "11-20": {
+    "cdiv": 1.188766,
+    "first": 0.248898,
+    "generality": 0.075311,
+    "last": 0.259545,
+    "n_types": 143,
+    "nbr_entropy": 3.776284,
+    "pos_entropy_norm": 0.865702,
+    "tokens": 2078
+   },
+   "2": {
+    "cdiv": 1.389597,
+    "first": 0.254777,
+    "generality": null,
+    "last": 0.25,
+    "n_types": 942,
+    "nbr_entropy": 1.373045,
+    "pos_entropy_norm": 0.813163,
+    "tokens": 1884
+   },
+   "21-50": {
+    "cdiv": 1.069341,
+    "first": 0.281825,
+    "generality": 0.084846,
+    "last": 0.307633,
+    "n_types": 67,
+    "nbr_entropy": 4.583559,
+    "pos_entropy_norm": 0.851113,
+    "tokens": 2011
+   },
+   "3-5": {
+    "cdiv": 1.31115,
+    "first": 0.231622,
+    "generality": 0.059789,
+    "last": 0.266436,
+    "n_types": 867,
+    "nbr_entropy": 2.083613,
+    "pos_entropy_norm": 0.909184,
+    "tokens": 3184
+   },
+   "51+": {
+    "cdiv": 1.059119,
+    "first": 0.229169,
+    "generality": 0.103924,
+    "last": 0.239558,
+    "n_types": 51,
+    "nbr_entropy": 6.454392,
+    "pos_entropy_norm": 0.905606,
+    "tokens": 7909
+   },
+   "6-10": {
+    "cdiv": 1.173291,
+    "first": 0.276493,
+    "generality": 0.062708,
+    "last": 0.267624,
+    "n_types": 291,
+    "nbr_entropy": 2.833226,
+    "pos_entropy_norm": 0.872212,
+    "tokens": 2161
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.131328,
+    "examples": [
+     "auch",
+     "a",
+     "aus",
+     "an",
+     "als",
+     "auf",
+     "aber",
+     "arten"
+    ],
+    "first": 0.214136,
+    "generality": 0.09524,
+    "last": 0.178918,
+    "n_types": 12,
+    "nbr_entropy": 5.764874,
+    "pos_entropy_norm": 0.901511,
+    "swap": {
+     "base": -3.380273,
+     "loss": 2.333133,
+     "loss_sd": 2.729774,
+     "n_slots": 959,
+     "share_positive": 0.6925,
+     "z": 17.093965
+    },
+    "tokens": 959
+   },
+   "d_start": {
+    "cdiv": 1.046303,
+    "examples": [
+     "die",
+     "der",
+     "den",
+     "das",
+     "des",
+     "d",
+     "dem",
+     "da\u00df"
+    ],
+    "first": 0.276027,
+    "generality": 0.101621,
+    "last": 0.167671,
+    "n_types": 14,
+    "nbr_entropy": 6.259557,
+    "pos_entropy_norm": 0.883978,
+    "swap": {
+     "base": -2.563321,
+     "loss": 2.742358,
+     "loss_sd": 3.421823,
+     "n_slots": 2587,
+     "share_positive": 0.6475,
+     "z": 16.028639
+    },
+    "tokens": 2587
+   },
+   "gallows_start": {
+    "cdiv": 0.961562,
+    "examples": [
+     "traganth",
+     "pharm",
+     "fig",
+     "knollen",
+     "t",
+     "f\u00fcr",
+     "pflanze",
+     "fand"
+    ],
+    "first": 0.289494,
+    "generality": 0.091611,
+    "last": 0.445188,
+    "n_types": 10,
+    "nbr_entropy": 5.152218,
+    "pos_entropy_norm": 0.842315,
+    "swap": {
+     "base": -2.420692,
+     "loss": 2.033124,
+     "loss_sd": 2.308789,
+     "n_slots": 576,
+     "share_positive": 0.6775,
+     "z": 17.612037
+    },
+    "tokens": 576
+   },
+   "m_final": {
+    "cdiv": 1.176805,
+    "examples": [
+     "im",
+     "dem",
+     "pharm",
+     "schleim",
+     "zum",
+     "am",
+     "einem",
+     "beim"
+    ],
+    "first": 0.208212,
+    "generality": 0.085317,
+    "last": 0.224714,
+    "n_types": 11,
+    "nbr_entropy": 5.158013,
+    "pos_entropy_norm": 0.888805,
+    "swap": {
+     "base": -1.652,
+     "loss": 2.649588,
+     "loss_sd": 3.103384,
+     "n_slots": 601,
+     "share_positive": 0.6625,
+     "z": 17.075476
+    },
+    "tokens": 601
+   },
+   "o_start": {
+    "cdiv": 1.03782,
+    "examples": [
+     "oder",
+     "o",
+     "oft",
+     "orchis",
+     "of",
+     "oben"
+    ],
+    "first": 0.29301,
+    "generality": 0.078824,
+    "last": 0.270077,
+    "n_types": 6,
+    "nbr_entropy": 5.097177,
+    "pos_entropy_norm": 0.862504,
+    "swap": {
+     "base": -2.069031,
+     "loss": 1.895855,
+     "loss_sd": 2.764365,
+     "n_slots": 336,
+     "share_positive": 0.56,
+     "z": 13.716385
+    },
+    "tokens": 336
+   }
+  },
+  "mid50": {
+   "cdiv": 1.198357,
+   "first": 0.240897,
+   "generality": 0.071964,
+   "last": 0.297844,
+   "n_types": 50,
+   "nbr_entropy": 3.581338,
+   "pos_entropy_norm": 0.860618,
+   "tokens": 600
+  },
+  "n_types": 6277,
+  "swap_mid50": {
+   "base": -2.043335,
+   "loss": 1.722235,
+   "loss_sd": 1.975329,
+   "n_slots": 600,
+   "share_positive": 0.6775,
+   "z": 17.437453
+  },
+  "swap_top50": {
+   "base": -3.080187,
+   "loss": 2.975766,
+   "loss_sd": 3.175152,
+   "n_slots": 7856,
+   "share_positive": 0.7775,
+   "z": 18.744085
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 1.052754,
+   "first": 0.229979,
+   "generality": 0.104111,
+   "last": 0.241707,
+   "n_types": 50,
+   "nbr_entropy": 6.463214,
+   "pos_entropy_norm": 0.904611,
+   "tokens": 7856
+  }
+ },
+ "german_prozess": {
+  "bands": {
+   "1": {
+    "cdiv": 1.643243,
+    "first": 0.164241,
+    "generality": null,
+    "last": 0.188773,
+    "n_types": 2405,
+    "nbr_entropy": 0.665281,
+    "pos_entropy_norm": 0.0,
+    "tokens": 2405
+   },
+   "11-20": {
+    "cdiv": 1.349185,
+    "first": 0.133411,
+    "generality": 0.10292,
+    "last": 0.152512,
+    "n_types": 127,
+    "nbr_entropy": 4.031147,
+    "pos_entropy_norm": 0.933616,
+    "tokens": 1807
+   },
+   "2": {
+    "cdiv": 1.558632,
+    "first": 0.162052,
+    "generality": null,
+    "last": 0.188111,
+    "n_types": 614,
+    "nbr_entropy": 1.570424,
+    "pos_entropy_norm": 0.874593,
+    "tokens": 1228
+   },
+   "21-50": {
+    "cdiv": 1.193342,
+    "first": 0.171428,
+    "generality": 0.115263,
+    "last": 0.141501,
+    "n_types": 99,
+    "nbr_entropy": 4.831859,
+    "pos_entropy_norm": 0.9161,
+    "tokens": 3226
+   },
+   "3-5": {
+    "cdiv": 1.505364,
+    "first": 0.150447,
+    "generality": 0.085403,
+    "last": 0.16788,
+    "n_types": 522,
+    "nbr_entropy": 2.35557,
+    "pos_entropy_norm": 0.945467,
+    "tokens": 1924
+   },
+   "51+": {
+    "cdiv": 0.981506,
+    "first": 0.145539,
+    "generality": 0.131525,
+    "last": 0.138412,
+    "n_types": 67,
+    "nbr_entropy": 6.329959,
+    "pos_entropy_norm": 0.9484,
+    "tokens": 10891
+   },
+   "6-10": {
+    "cdiv": 1.393488,
+    "first": 0.161695,
+    "generality": 0.092624,
+    "last": 0.170582,
+    "n_types": 219,
+    "nbr_entropy": 3.218393,
+    "pos_entropy_norm": 0.932236,
+    "tokens": 1662
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.193896,
+    "examples": [
+     "aber",
+     "auf",
+     "auch",
+     "als",
+     "an",
+     "aus",
+     "alles",
+     "advokaten"
+    ],
+    "first": 0.163405,
+    "generality": 0.123622,
+    "last": 0.125422,
+    "n_types": 14,
+    "nbr_entropy": 5.715128,
+    "pos_entropy_norm": 0.939599,
+    "swap": {
+     "base": -3.425047,
+     "loss": 3.036253,
+     "loss_sd": 3.268241,
+     "n_slots": 1147,
+     "share_positive": 0.71,
+     "z": 18.580352
+    },
+    "tokens": 1147
+   },
+   "d_start": {
+    "cdiv": 0.984027,
+    "examples": [
+     "der",
+     "die",
+     "den",
+     "das",
+     "dem",
+     "da\u00df",
+     "des",
+     "doch"
+    ],
+    "first": 0.163499,
+    "generality": 0.124343,
+    "last": 0.112715,
+    "n_types": 18,
+    "nbr_entropy": 5.843928,
+    "pos_entropy_norm": 0.946952,
+    "swap": {
+     "base": -2.169216,
+     "loss": 4.432779,
+     "loss_sd": 4.260383,
+     "n_slots": 2687,
+     "share_positive": 0.78,
+     "z": 20.809297
+    },
+    "tokens": 2687
+   },
+   "gallows_start": {
+    "cdiv": 1.05056,
+    "examples": [
+     "k",
+     "f\u00fcr",
+     "t\u00fcr",
+     "proze\u00df",
+     "fragte",
+     "kann",
+     "k\u00f6nnen",
+     "fast"
+    ],
+    "first": 0.174129,
+    "generality": 0.118393,
+    "last": 0.198902,
+    "n_types": 16,
+    "nbr_entropy": 4.803688,
+    "pos_entropy_norm": 0.923529,
+    "swap": {
+     "base": -2.299051,
+     "loss": 3.853121,
+     "loss_sd": 3.461346,
+     "n_slots": 920,
+     "share_positive": 0.7725,
+     "z": 22.263714
+    },
+    "tokens": 920
+   },
+   "in_final": {
+    "cdiv": 0.95715,
+    "examples": [
+     "in",
+     "ein",
+     "sein",
+     "bin",
+     "nein"
+    ],
+    "first": 0.256518,
+    "generality": 0.116385,
+    "last": 0.196307,
+    "n_types": 5,
+    "nbr_entropy": 5.421313,
+    "pos_entropy_norm": 0.901599,
+    "swap": {
+     "base": -2.882409,
+     "loss": 3.292489,
+     "loss_sd": 3.789281,
+     "n_slots": 528,
+     "share_positive": 0.6175,
+     "z": 17.377907
+    },
+    "tokens": 528
+   },
+   "m_final": {
+    "cdiv": 1.218484,
+    "examples": [
+     "dem",
+     "ihm",
+     "um",
+     "im",
+     "einem",
+     "zum",
+     "vom",
+     "seinem"
+    ],
+    "first": 0.098952,
+    "generality": 0.120521,
+    "last": 0.104397,
+    "n_types": 9,
+    "nbr_entropy": 5.697853,
+    "pos_entropy_norm": 0.94875,
+    "swap": {
+     "base": -1.857656,
+     "loss": 3.190108,
+     "loss_sd": 2.838127,
+     "n_slots": 603,
+     "share_positive": 0.7575,
+     "z": 22.480377
+    },
+    "tokens": 603
+   }
+  },
+  "mid50": {
+   "cdiv": 1.343629,
+   "first": 0.122465,
+   "generality": 0.102354,
+   "last": 0.138881,
+   "n_types": 50,
+   "nbr_entropy": 4.018433,
+   "pos_entropy_norm": 0.933034,
+   "tokens": 705
+  },
+  "n_types": 4053,
+  "swap_mid50": {
+   "base": -1.989968,
+   "loss": 2.554314,
+   "loss_sd": 2.262463,
+   "n_slots": 705,
+   "share_positive": 0.79198,
+   "z": 22.551704
+  },
+  "swap_top50": {
+   "base": -3.0066,
+   "loss": 5.225016,
+   "loss_sd": 4.025512,
+   "n_slots": 9809,
+   "share_positive": 0.9,
+   "z": 25.959511
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 0.952288,
+   "first": 0.148865,
+   "generality": 0.13406,
+   "last": 0.130134,
+   "n_types": 50,
+   "nbr_entropy": 6.580411,
+   "pos_entropy_norm": 0.952885,
+   "tokens": 9809
+  }
+ },
+ "german_recipes": {
+  "bands": {
+   "1": {
+    "cdiv": 1.580278,
+    "first": 0.199115,
+    "generality": null,
+    "last": 0.218078,
+    "n_types": 1582,
+    "nbr_entropy": 0.627686,
+    "pos_entropy_norm": 0.0,
+    "tokens": 1582
+   },
+   "11-20": {
+    "cdiv": 1.069805,
+    "first": 0.161056,
+    "generality": 0.092713,
+    "last": 0.255648,
+    "n_types": 149,
+    "nbr_entropy": 3.544926,
+    "pos_entropy_norm": 0.905917,
+    "tokens": 2190
+   },
+   "2": {
+    "cdiv": 1.444568,
+    "first": 0.194013,
+    "generality": null,
+    "last": 0.236142,
+    "n_types": 451,
+    "nbr_entropy": 1.440733,
+    "pos_entropy_norm": 0.829268,
+    "tokens": 902
+   },
+   "21-50": {
+    "cdiv": 0.93535,
+    "first": 0.174355,
+    "generality": 0.104685,
+    "last": 0.220347,
+    "n_types": 97,
+    "nbr_entropy": 4.221405,
+    "pos_entropy_norm": 0.875326,
+    "tokens": 3051
+   },
+   "3-5": {
+    "cdiv": 1.306752,
+    "first": 0.209488,
+    "generality": 0.07248,
+    "last": 0.25796,
+    "n_types": 469,
+    "nbr_entropy": 2.065038,
+    "pos_entropy_norm": 0.930315,
+    "tokens": 1681
+   },
+   "51+": {
+    "cdiv": 0.682414,
+    "first": 0.224886,
+    "generality": 0.117396,
+    "last": 0.235582,
+    "n_types": 72,
+    "nbr_entropy": 5.041685,
+    "pos_entropy_norm": 0.822673,
+    "tokens": 11958
+   },
+   "6-10": {
+    "cdiv": 1.174744,
+    "first": 0.185993,
+    "generality": 0.078879,
+    "last": 0.218106,
+    "n_types": 236,
+    "nbr_entropy": 2.86929,
+    "pos_entropy_norm": 0.896578,
+    "tokens": 1779
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.001827,
+    "examples": [
+     "auf",
+     "auch",
+     "ab",
+     "an",
+     "aus",
+     "aber",
+     "aepfel",
+     "abgeschmeckt"
+    ],
+    "first": 0.177323,
+    "generality": 0.107335,
+    "last": 0.234962,
+    "n_types": 13,
+    "nbr_entropy": 4.800164,
+    "pos_entropy_norm": 0.909769,
+    "swap": {
+     "base": -2.209261,
+     "loss": 3.780349,
+     "loss_sd": 3.735416,
+     "n_slots": 609,
+     "share_positive": 0.77,
+     "z": 20.240582
+    },
+    "tokens": 609
+   },
+   "d_start": {
+    "cdiv": 0.972118,
+    "examples": [
+     "die",
+     "das",
+     "der",
+     "den",
+     "dem",
+     "dann",
+     "durch",
+     "dazu"
+    ],
+    "first": 0.193503,
+    "generality": 0.121109,
+    "last": 0.115048,
+    "n_types": 13,
+    "nbr_entropy": 5.817139,
+    "pos_entropy_norm": 0.914467,
+    "swap": {
+     "base": -0.76986,
+     "loss": 5.357828,
+     "loss_sd": 4.816247,
+     "n_slots": 2197,
+     "share_positive": 0.755,
+     "z": 22.248978
+    },
+    "tokens": 2197
+   },
+   "gallows_start": {
+    "cdiv": 0.682239,
+    "examples": [
+     "fett",
+     "pfeffer",
+     "kann",
+     "kartoffeln",
+     "prise",
+     "fuer",
+     "kg",
+     "pfd"
+    ],
+    "first": 0.205516,
+    "generality": 0.103463,
+    "last": 0.253918,
+    "n_types": 28,
+    "nbr_entropy": 3.667933,
+    "pos_entropy_norm": 0.811197,
+    "swap": {
+     "base": -0.078947,
+     "loss": 8.561446,
+     "loss_sd": 5.171895,
+     "n_slots": 1450,
+     "share_positive": 0.9175,
+     "z": 33.107579
+    },
+    "tokens": 1450
+   },
+   "m_final": {
+    "cdiv": 0.858645,
+    "examples": [
+     "dem",
+     "einem",
+     "zum",
+     "langsam",
+     "im",
+     "nachdem",
+     "kaltem",
+     "um"
+    ],
+    "first": 0.130134,
+    "generality": 0.108462,
+    "last": 0.112574,
+    "n_types": 9,
+    "nbr_entropy": 4.585242,
+    "pos_entropy_norm": 0.929988,
+    "swap": {
+     "base": 0.280597,
+     "loss": 6.059342,
+     "loss_sd": 4.908871,
+     "n_slots": 580,
+     "share_positive": 0.78,
+     "z": 24.687316
+    },
+    "tokens": 580
+   }
+  },
+  "mid50": {
+   "cdiv": 1.036793,
+   "first": 0.146588,
+   "generality": 0.094165,
+   "last": 0.272097,
+   "n_types": 50,
+   "nbr_entropy": 3.601216,
+   "pos_entropy_norm": 0.903353,
+   "tokens": 788
+  },
+  "n_types": 3056,
+  "swap_mid50": {
+   "base": -0.968112,
+   "loss": 3.78245,
+   "loss_sd": 3.057929,
+   "n_slots": 788,
+   "share_positive": 0.8375,
+   "z": 24.738632
+  },
+  "swap_top50": {
+   "base": -1.198064,
+   "loss": 7.627563,
+   "loss_sd": 5.178973,
+   "n_slots": 10656,
+   "share_positive": 0.91,
+   "z": 29.455887
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 0.602572,
+   "first": 0.243969,
+   "generality": 0.118094,
+   "last": 0.247263,
+   "n_types": 50,
+   "nbr_entropy": 5.100088,
+   "pos_entropy_norm": 0.794378,
+   "tokens": 10656
+  }
+ },
+ "hebrew": {
+  "bands": {
+   "1": {
+    "cdiv": 1.751157,
+    "first": 0.054996,
+    "generality": null,
+    "last": 0.177784,
+    "n_types": 3673,
+    "nbr_entropy": 0.751157,
+    "pos_entropy_norm": 0.0,
+    "tokens": 3673
+   },
+   "11-20": {
+    "cdiv": 1.432938,
+    "first": 0.090461,
+    "generality": 0.073686,
+    "last": 0.046026,
+    "n_types": 158,
+    "nbr_entropy": 4.105713,
+    "pos_entropy_norm": 0.799735,
+    "tokens": 2271
+   },
+   "2": {
+    "cdiv": 1.632022,
+    "first": 0.061236,
+    "generality": null,
+    "last": 0.133146,
+    "n_types": 890,
+    "nbr_entropy": 1.622173,
+    "pos_entropy_norm": 0.655056,
+    "tokens": 1780
+   },
+   "21-50": {
+    "cdiv": 1.290197,
+    "first": 0.099226,
+    "generality": 0.084261,
+    "last": 0.028077,
+    "n_types": 95,
+    "nbr_entropy": 4.900286,
+    "pos_entropy_norm": 0.780935,
+    "tokens": 3009
+   },
+   "3-5": {
+    "cdiv": 1.558387,
+    "first": 0.061935,
+    "generality": 0.054346,
+    "last": 0.094731,
+    "n_types": 775,
+    "nbr_entropy": 2.35166,
+    "pos_entropy_norm": 0.786509,
+    "tokens": 2821
+   },
+   "51+": {
+    "cdiv": 1.162347,
+    "first": 0.062186,
+    "generality": 0.100356,
+    "last": 0.019789,
+    "n_types": 55,
+    "nbr_entropy": 6.191384,
+    "pos_entropy_norm": 0.779571,
+    "tokens": 7432
+   },
+   "6-10": {
+    "cdiv": 1.471149,
+    "first": 0.050803,
+    "generality": 0.061422,
+    "last": 0.095752,
+    "n_types": 288,
+    "nbr_entropy": 3.239932,
+    "pos_entropy_norm": 0.807286,
+    "tokens": 2157
+   }
+  },
+  "classes": {},
+  "mid50": {
+   "cdiv": 1.399041,
+   "first": 0.064212,
+   "generality": 0.072418,
+   "last": 0.06,
+   "n_types": 50,
+   "nbr_entropy": 4.042345,
+   "pos_entropy_norm": 0.795021,
+   "tokens": 707
+  },
+  "n_types": 5934,
+  "swap_mid50": {
+   "base": -1.662485,
+   "loss": 3.438395,
+   "loss_sd": 2.968908,
+   "n_slots": 707,
+   "share_positive": 0.81,
+   "z": 23.162691
+  },
+  "swap_top50": {
+   "base": -2.657575,
+   "loss": 7.468122,
+   "loss_sd": 6.081082,
+   "n_slots": 7167,
+   "share_positive": 0.9125,
+   "z": 24.561819
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 1.188439,
+   "first": 0.04969,
+   "generality": 0.101567,
+   "last": 0.002153,
+   "n_types": 50,
+   "nbr_entropy": 6.36549,
+   "pos_entropy_norm": 0.785965,
+   "tokens": 7167
+  }
+ },
+ "it2a": {
+  "bands": {
+   "1": {
+    "cdiv": 1.631254,
+    "first": 0.190859,
+    "generality": null,
+    "last": 0.173873,
+    "n_types": 3238,
+    "nbr_entropy": 0.633725,
+    "pos_entropy_norm": 0.0,
+    "tokens": 3238
+   },
+   "11-20": {
+    "cdiv": 1.647989,
+    "first": 0.082161,
+    "generality": 0.1042,
+    "last": 0.146784,
+    "n_types": 120,
+    "nbr_entropy": 4.500665,
+    "pos_entropy_norm": 0.890216,
+    "tokens": 1754
+   },
+   "2": {
+    "cdiv": 1.676732,
+    "first": 0.170515,
+    "generality": null,
+    "last": 0.137655,
+    "n_types": 563,
+    "nbr_entropy": 1.697308,
+    "pos_entropy_norm": 0.73357,
+    "tokens": 1126
+   },
+   "21-50": {
+    "cdiv": 1.538098,
+    "first": 0.114351,
+    "generality": 0.11964,
+    "last": 0.095659,
+    "n_types": 115,
+    "nbr_entropy": 5.444667,
+    "pos_entropy_norm": 0.880829,
+    "tokens": 3646
+   },
+   "3-5": {
+    "cdiv": 1.707064,
+    "first": 0.131139,
+    "generality": 0.077205,
+    "last": 0.132442,
+    "n_types": 486,
+    "nbr_entropy": 2.57481,
+    "pos_entropy_norm": 0.875508,
+    "tokens": 1781
+   },
+   "51+": {
+    "cdiv": 1.238501,
+    "first": 0.064434,
+    "generality": 0.141253,
+    "last": 0.084292,
+    "n_types": 70,
+    "nbr_entropy": 6.724232,
+    "pos_entropy_norm": 0.923919,
+    "tokens": 9576
+   },
+   "6-10": {
+    "cdiv": 1.634703,
+    "first": 0.159922,
+    "generality": 0.088988,
+    "last": 0.129055,
+    "n_types": 228,
+    "nbr_entropy": 3.534197,
+    "pos_entropy_norm": 0.883164,
+    "tokens": 1701
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.234661,
+    "examples": [
+     "aiin",
+     "ar",
+     "al",
+     "ain",
+     "am",
+     "air",
+     "aiiin"
+    ],
+    "first": 0.001756,
+    "generality": 0.137267,
+    "last": 0.176948,
+    "n_types": 7,
+    "nbr_entropy": 6.563712,
+    "pos_entropy_norm": 0.844049,
+    "swap": {
+     "base": -4.111765,
+     "loss": 1.873301,
+     "loss_sd": 2.617208,
+     "n_slots": 992,
+     "share_positive": 0.63,
+     "z": 14.315267
+    },
+    "tokens": 992
+   },
+   "al_final": {
+    "cdiv": 1.387699,
+    "examples": [
+     "al",
+     "qokal",
+     "dal",
+     "otal",
+     "okal",
+     "qotal",
+     "sal",
+     "chal"
+    ],
+    "first": 0.049808,
+    "generality": 0.131758,
+    "last": 0.088899,
+    "n_types": 11,
+    "nbr_entropy": 6.013567,
+    "pos_entropy_norm": 0.922212,
+    "swap": {
+     "base": -4.626067,
+     "loss": 2.027339,
+     "loss_sd": 2.489307,
+     "n_slots": 855,
+     "share_positive": 0.67,
+     "z": 16.288379
+    },
+    "tokens": 855
+   },
+   "ar_final": {
+    "cdiv": 1.400701,
+    "examples": [
+     "ar",
+     "dar",
+     "qokar",
+     "otar",
+     "okar",
+     "qotar",
+     "sar",
+     "kar"
+    ],
+    "first": 0.088611,
+    "generality": 0.129103,
+    "last": 0.046649,
+    "n_types": 15,
+    "nbr_entropy": 6.017267,
+    "pos_entropy_norm": 0.886156,
+    "swap": {
+     "base": -4.648213,
+     "loss": 1.625244,
+     "loss_sd": 2.771612,
+     "n_slots": 1137,
+     "share_positive": 0.62,
+     "z": 11.727789
+    },
+    "tokens": 1137
+   },
+   "ch_start": {
+    "cdiv": 1.508306,
+    "examples": [
+     "chedy",
+     "chey",
+     "chdy",
+     "cheey",
+     "chckhy",
+     "chol",
+     "cheol",
+     "chcthy"
+    ],
+    "first": 0.017601,
+    "generality": 0.128406,
+    "last": 0.056018,
+    "n_types": 29,
+    "nbr_entropy": 5.928029,
+    "pos_entropy_norm": 0.933531,
+    "swap": {
+     "base": -4.739276,
+     "loss": 1.710505,
+     "loss_sd": 2.703099,
+     "n_slots": 2043,
+     "share_positive": 0.665,
+     "z": 12.655881
+    },
+    "tokens": 2043
+   },
+   "d_start": {
+    "cdiv": 1.207245,
+    "examples": [
+     "daiin",
+     "dar",
+     "dal",
+     "dain",
+     "dy",
+     "dol",
+     "dair",
+     "dam"
+    ],
+    "first": 0.286628,
+    "generality": 0.134677,
+    "last": 0.152791,
+    "n_types": 11,
+    "nbr_entropy": 6.174131,
+    "pos_entropy_norm": 0.799121,
+    "swap": {
+     "base": -4.367946,
+     "loss": 1.188873,
+     "loss_sd": 2.108662,
+     "n_slots": 1067,
+     "share_positive": 0.575,
+     "z": 11.276086
+    },
+    "tokens": 1067
+   },
+   "dy_final": {
+    "cdiv": 1.440711,
+    "examples": [
+     "chedy",
+     "shedy",
+     "qokeedy",
+     "qokedy",
+     "otedy",
+     "chdy",
+     "lchedy",
+     "okedy"
+    ],
+    "first": 0.097845,
+    "generality": 0.125075,
+    "last": 0.087938,
+    "n_types": 51,
+    "nbr_entropy": 5.910749,
+    "pos_entropy_norm": 0.908792,
+    "swap": {
+     "base": -4.450393,
+     "loss": 2.073257,
+     "loss_sd": 2.757681,
+     "n_slots": 3763,
+     "share_positive": 0.69,
+     "z": 15.036234
+    },
+    "tokens": 3763
+   },
+   "gallows_start": {
+    "cdiv": 1.458822,
+    "examples": [
+     "keedy",
+     "kaiin",
+     "kar",
+     "kain",
+     "kedy",
+     "tedy",
+     "tar",
+     "pchedy"
+    ],
+    "first": 0.235211,
+    "generality": 0.121796,
+    "last": 0.032373,
+    "n_types": 15,
+    "nbr_entropy": 5.452241,
+    "pos_entropy_norm": 0.840598,
+    "swap": {
+     "base": -3.946522,
+     "loss": 0.982581,
+     "loss_sd": 1.600678,
+     "n_slots": 516,
+     "share_positive": 0.555,
+     "z": 12.277057
+    },
+    "tokens": 516
+   },
+   "in_final": {
+    "cdiv": 1.389922,
+    "examples": [
+     "aiin",
+     "daiin",
+     "qokain",
+     "qokaiin",
+     "okaiin",
+     "okain",
+     "dain",
+     "otaiin"
+    ],
+    "first": 0.113089,
+    "generality": 0.130383,
+    "last": 0.076411,
+    "n_types": 32,
+    "nbr_entropy": 6.125307,
+    "pos_entropy_norm": 0.922293,
+    "swap": {
+     "base": -4.359361,
+     "loss": 2.103905,
+     "loss_sd": 2.799537,
+     "n_slots": 2773,
+     "share_positive": 0.71,
+     "z": 15.030375
+    },
+    "tokens": 2773
+   },
+   "o_start": {
+    "cdiv": 1.475012,
+    "examples": [
+     "ol",
+     "or",
+     "okaiin",
+     "otedy",
+     "okain",
+     "okeey",
+     "otar",
+     "okedy"
+    ],
+    "first": 0.044142,
+    "generality": 0.128075,
+    "last": 0.121958,
+    "n_types": 47,
+    "nbr_entropy": 5.96831,
+    "pos_entropy_norm": 0.918236,
+    "swap": {
+     "base": -4.600366,
+     "loss": 1.954544,
+     "loss_sd": 2.626084,
+     "n_slots": 3187,
+     "share_positive": 0.7075,
+     "z": 14.885619
+    },
+    "tokens": 3187
+   },
+   "ol_final": {
+    "cdiv": 1.364537,
+    "examples": [
+     "ol",
+     "qol",
+     "chol",
+     "cheol",
+     "sheol",
+     "shol",
+     "qokol",
+     "dol"
+    ],
+    "first": 0.194142,
+    "generality": 0.130544,
+    "last": 0.055138,
+    "n_types": 16,
+    "nbr_entropy": 5.858889,
+    "pos_entropy_norm": 0.871696,
+    "swap": {
+     "base": -4.598244,
+     "loss": 1.430396,
+     "loss_sd": 2.577713,
+     "n_slots": 1213,
+     "share_positive": 0.5575,
+     "z": 11.098177
+    },
+    "tokens": 1213
+   },
+   "or_final": {
+    "cdiv": 1.493282,
+    "examples": [
+     "or",
+     "lor",
+     "cheor",
+     "chor",
+     "sor",
+     "olor",
+     "shor",
+     "sheor"
+    ],
+    "first": 0.166353,
+    "generality": 0.122043,
+    "last": 0.06197,
+    "n_types": 11,
+    "nbr_entropy": 5.451492,
+    "pos_entropy_norm": 0.856064,
+    "swap": {
+     "base": -4.363432,
+     "loss": 0.821524,
+     "loss_sd": 2.530954,
+     "n_slots": 519,
+     "share_positive": 0.42,
+     "z": 6.49181
+    },
+    "tokens": 519
+   },
+   "qo_start": {
+    "cdiv": 1.411357,
+    "examples": [
+     "qokeedy",
+     "qokain",
+     "qokedy",
+     "qokeey",
+     "qokaiin",
+     "qokal",
+     "qol",
+     "qokar"
+    ],
+    "first": 0.06373,
+    "generality": 0.12862,
+    "last": 0.076692,
+    "n_types": 33,
+    "nbr_entropy": 6.05441,
+    "pos_entropy_norm": 0.936199,
+    "swap": {
+     "base": -4.448194,
+     "loss": 1.973886,
+     "loss_sd": 2.629659,
+     "n_slots": 2930,
+     "share_positive": 0.715,
+     "z": 15.012482
+    },
+    "tokens": 2930
+   },
+   "y_final": {
+    "cdiv": 1.474989,
+    "examples": [
+     "chedy",
+     "shedy",
+     "qokeedy",
+     "qokedy",
+     "qokeey",
+     "chey",
+     "shey",
+     "otedy"
+    ],
+    "first": 0.075328,
+    "generality": 0.126284,
+    "last": 0.088215,
+    "n_types": 93,
+    "nbr_entropy": 5.932615,
+    "pos_entropy_norm": 0.912616,
+    "swap": {
+     "base": -4.46497,
+     "loss": 1.895295,
+     "loss_sd": 2.609073,
+     "n_slots": 6375,
+     "share_positive": 0.72,
+     "z": 14.52849
+    },
+    "tokens": 6375
+   }
+  },
+  "mid50": {
+   "cdiv": 1.675393,
+   "first": 0.070511,
+   "generality": 0.106001,
+   "last": 0.125299,
+   "n_types": 50,
+   "nbr_entropy": 4.700766,
+   "pos_entropy_norm": 0.890274,
+   "tokens": 810
+  },
+  "n_types": 4820,
+  "swap_mid50": {
+   "base": -3.291011,
+   "loss": 0.53853,
+   "loss_sd": 1.002115,
+   "n_slots": 810,
+   "share_positive": 0.45,
+   "z": 10.747868
+  },
+  "swap_top50": {
+   "base": -4.706334,
+   "loss": 2.863047,
+   "loss_sd": 2.959844,
+   "n_slots": 8421,
+   "share_positive": 0.7825,
+   "z": 19.345933
+  },
+  "tokens": 22822,
+  "top50": {
+   "cdiv": 1.17162,
+   "first": 0.060758,
+   "generality": 0.144819,
+   "last": 0.070134,
+   "n_types": 50,
+   "nbr_entropy": 6.970192,
+   "pos_entropy_norm": 0.938927,
+   "tokens": 8421
+  }
+ },
+ "italian": {
+  "bands": {
+   "1": {
+    "cdiv": 1.625227,
+    "first": 0.135224,
+    "generality": null,
+    "last": 0.228644,
+    "n_types": 2751,
+    "nbr_entropy": 0.649218,
+    "pos_entropy_norm": 0.0,
+    "tokens": 2751
+   },
+   "11-20": {
+    "cdiv": 1.224159,
+    "first": 0.13651,
+    "generality": 0.090455,
+    "last": 0.199935,
+    "n_types": 142,
+    "nbr_entropy": 3.88752,
+    "pos_entropy_norm": 0.924622,
+    "tokens": 2066
+   },
+   "2": {
+    "cdiv": 1.539531,
+    "first": 0.124451,
+    "generality": null,
+    "last": 0.2306,
+    "n_types": 683,
+    "nbr_entropy": 1.547532,
+    "pos_entropy_norm": 0.881406,
+    "tokens": 1366
+   },
+   "21-50": {
+    "cdiv": 1.125612,
+    "first": 0.140613,
+    "generality": 0.102715,
+    "last": 0.142769,
+    "n_types": 105,
+    "nbr_entropy": 4.687504,
+    "pos_entropy_norm": 0.921872,
+    "tokens": 3286
+   },
+   "3-5": {
+    "cdiv": 1.419728,
+    "first": 0.138417,
+    "generality": 0.071506,
+    "last": 0.208146,
+    "n_types": 577,
+    "nbr_entropy": 2.251168,
+    "pos_entropy_norm": 0.945741,
+    "tokens": 2142
+   },
+   "51+": {
+    "cdiv": 1.046197,
+    "first": 0.156978,
+    "generality": 0.120047,
+    "last": 0.104526,
+    "n_types": 54,
+    "nbr_entropy": 6.472422,
+    "pos_entropy_norm": 0.935826,
+    "tokens": 9540
+   },
+   "6-10": {
+    "cdiv": 1.327004,
+    "first": 0.153803,
+    "generality": 0.078301,
+    "last": 0.189401,
+    "n_types": 264,
+    "nbr_entropy": 3.128693,
+    "pos_entropy_norm": 0.939993,
+    "tokens": 1992
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.189551,
+    "examples": [
+     "a",
+     "al",
+     "aveva",
+     "anche",
+     "alla",
+     "altro",
+     "all",
+     "altri"
+    ],
+    "first": 0.088975,
+    "generality": 0.108741,
+    "last": 0.127412,
+    "n_types": 13,
+    "nbr_entropy": 5.525391,
+    "pos_entropy_norm": 0.938603,
+    "swap": {
+     "base": -2.67055,
+     "loss": 3.074884,
+     "loss_sd": 3.392722,
+     "n_slots": 1065,
+     "share_positive": 0.67,
+     "z": 18.126355
+    },
+    "tokens": 1065
+   },
+   "d_start": {
+    "cdiv": 1.261484,
+    "examples": [
+     "di",
+     "da",
+     "d",
+     "del",
+     "della",
+     "de",
+     "disse",
+     "dove"
+    ],
+    "first": 0.130591,
+    "generality": 0.107822,
+    "last": 0.094953,
+    "n_types": 17,
+    "nbr_entropy": 5.750837,
+    "pos_entropy_norm": 0.950238,
+    "swap": {
+     "base": -2.762626,
+     "loss": 2.935855,
+     "loss_sd": 3.474853,
+     "n_slots": 1651,
+     "share_positive": 0.645,
+     "z": 16.897722
+    },
+    "tokens": 1651
+   },
+   "gallows_start": {
+    "cdiv": 1.105544,
+    "examples": [
+     "per",
+     "pi\u00f9",
+     "poi",
+     "tutto",
+     "padre",
+     "perch\u00e8",
+     "fatto",
+     "tra"
+    ],
+    "first": 0.149431,
+    "generality": 0.10714,
+    "last": 0.117789,
+    "n_types": 28,
+    "nbr_entropy": 4.932025,
+    "pos_entropy_norm": 0.916708,
+    "swap": {
+     "base": -2.857907,
+     "loss": 3.833563,
+     "loss_sd": 3.642094,
+     "n_slots": 1398,
+     "share_positive": 0.82,
+     "z": 21.051423
+    },
+    "tokens": 1398
+   }
+  },
+  "mid50": {
+   "cdiv": 1.206606,
+   "first": 0.135656,
+   "generality": 0.090435,
+   "last": 0.207425,
+   "n_types": 50,
+   "nbr_entropy": 3.842402,
+   "pos_entropy_norm": 0.916573,
+   "tokens": 708
+  },
+  "n_types": 4576,
+  "swap_mid50": {
+   "base": -2.20339,
+   "loss": 2.897702,
+   "loss_sd": 2.536086,
+   "n_slots": 708,
+   "share_positive": 0.8075,
+   "z": 22.851768
+  },
+  "swap_top50": {
+   "base": -2.613013,
+   "loss": 4.710393,
+   "loss_sd": 3.851254,
+   "n_slots": 9327,
+   "share_positive": 0.8875,
+   "z": 24.461607
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 1.053727,
+   "first": 0.158578,
+   "generality": 0.120603,
+   "last": 0.098096,
+   "n_types": 50,
+   "nbr_entropy": 6.57372,
+   "pos_entropy_norm": 0.936501,
+   "tokens": 9327
+  }
+ },
+ "italian_recipes": {
+  "bands": {
+   "1": {
+    "cdiv": 1.685195,
+    "first": 0.137143,
+    "generality": null,
+    "last": 0.175065,
+    "n_types": 1925,
+    "nbr_entropy": 0.698701,
+    "pos_entropy_norm": 0.0,
+    "tokens": 1925
+   },
+   "11-20": {
+    "cdiv": 1.034605,
+    "first": 0.148582,
+    "generality": 0.083396,
+    "last": 0.146014,
+    "n_types": 155,
+    "nbr_entropy": 3.43857,
+    "pos_entropy_norm": 0.91028,
+    "tokens": 2243
+   },
+   "2": {
+    "cdiv": 1.525093,
+    "first": 0.145911,
+    "generality": null,
+    "last": 0.159851,
+    "n_types": 538,
+    "nbr_entropy": 1.524904,
+    "pos_entropy_norm": 0.856877,
+    "tokens": 1076
+   },
+   "21-50": {
+    "cdiv": 0.867101,
+    "first": 0.150001,
+    "generality": 0.091442,
+    "last": 0.134917,
+    "n_types": 118,
+    "nbr_entropy": 3.961239,
+    "pos_entropy_norm": 0.902836,
+    "tokens": 3577
+   },
+   "3-5": {
+    "cdiv": 1.337896,
+    "first": 0.147641,
+    "generality": 0.065997,
+    "last": 0.161297,
+    "n_types": 537,
+    "nbr_entropy": 2.139229,
+    "pos_entropy_norm": 0.941767,
+    "tokens": 2006
+   },
+   "51+": {
+    "cdiv": 0.830381,
+    "first": 0.133282,
+    "generality": 0.108068,
+    "last": 0.127096,
+    "n_types": 59,
+    "nbr_entropy": 5.795964,
+    "pos_entropy_norm": 0.933609,
+    "tokens": 10273
+   },
+   "6-10": {
+    "cdiv": 1.168019,
+    "first": 0.151408,
+    "generality": 0.07246,
+    "last": 0.164155,
+    "n_types": 270,
+    "nbr_entropy": 2.839225,
+    "pos_entropy_norm": 0.931733,
+    "tokens": 2043
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 0.995265,
+    "examples": [
+     "a",
+     "al",
+     "acqua",
+     "anche",
+     "alla",
+     "altro",
+     "aglio",
+     "aggiungete"
+    ],
+    "first": 0.104445,
+    "generality": 0.096317,
+    "last": 0.113916,
+    "n_types": 14,
+    "nbr_entropy": 4.922823,
+    "pos_entropy_norm": 0.927331,
+    "swap": {
+     "base": -1.136299,
+     "loss": 6.341258,
+     "loss_sd": 5.47957,
+     "n_slots": 1033,
+     "share_positive": 0.7625,
+     "z": 23.145093
+    },
+    "tokens": 1033
+   },
+   "d_start": {
+    "cdiv": 1.119862,
+    "examples": [
+     "di",
+     "del",
+     "d",
+     "due",
+     "da",
+     "della",
+     "dopo",
+     "dei"
+    ],
+    "first": 0.116327,
+    "generality": 0.10098,
+    "last": 0.075525,
+    "n_types": 14,
+    "nbr_entropy": 5.6487,
+    "pos_entropy_norm": 0.94223,
+    "swap": {
+     "base": -1.828782,
+     "loss": 4.273341,
+     "loss_sd": 4.845665,
+     "n_slots": 1810,
+     "share_positive": 0.6275,
+     "z": 17.637787
+    },
+    "tokens": 1810
+   },
+   "gallows_start": {
+    "cdiv": 0.789637,
+    "examples": [
+     "per",
+     "pi\u00f9",
+     "pepe",
+     "fuoco",
+     "poi",
+     "poco",
+     "pesce",
+     "parmigiano"
+    ],
+    "first": 0.165213,
+    "generality": 0.093958,
+    "last": 0.136568,
+    "n_types": 44,
+    "nbr_entropy": 4.021157,
+    "pos_entropy_norm": 0.893319,
+    "swap": {
+     "base": -1.002841,
+     "loss": 7.00201,
+     "loss_sd": 4.891962,
+     "n_slots": 2177,
+     "share_positive": 0.87,
+     "z": 28.62659
+    },
+    "tokens": 2177
+   },
+   "o_start": {
+    "cdiv": 1.023822,
+    "examples": [
+     "o",
+     "olio",
+     "ora",
+     "onde",
+     "odore",
+     "oppure"
+    ],
+    "first": 0.156038,
+    "generality": 0.096987,
+    "last": 0.10656,
+    "n_types": 6,
+    "nbr_entropy": 4.833185,
+    "pos_entropy_norm": 0.915412,
+    "swap": {
+     "base": -2.585276,
+     "loss": 4.135405,
+     "loss_sd": 4.577387,
+     "n_slots": 380,
+     "share_positive": 0.606516,
+     "z": 18.046246
+    },
+    "tokens": 380
+   }
+  },
+  "mid50": {
+   "cdiv": 0.930514,
+   "first": 0.139222,
+   "generality": 0.084301,
+   "last": 0.173605,
+   "n_types": 50,
+   "nbr_entropy": 3.378131,
+   "pos_entropy_norm": 0.90819,
+   "tokens": 801
+  },
+  "n_types": 3602,
+  "swap_mid50": {
+   "base": -0.521824,
+   "loss": 5.48961,
+   "loss_sd": 3.362019,
+   "n_slots": 801,
+   "share_positive": 0.9125,
+   "z": 32.656633
+  },
+  "swap_top50": {
+   "base": -1.7554,
+   "loss": 7.348903,
+   "loss_sd": 5.075317,
+   "n_slots": 9769,
+   "share_positive": 0.92,
+   "z": 28.959386
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 0.827174,
+   "first": 0.128635,
+   "generality": 0.108726,
+   "last": 0.122198,
+   "n_types": 50,
+   "nbr_entropy": 5.966358,
+   "pos_entropy_norm": 0.936542,
+   "tokens": 9769
+  }
+ },
+ "latin_agri": {
+  "bands": {
+   "1": {
+    "cdiv": 1.856483,
+    "first": 0.027531,
+    "generality": null,
+    "last": 0.109591,
+    "n_types": 5630,
+    "nbr_entropy": 0.860568,
+    "pos_entropy_norm": 0.0,
+    "tokens": 5630
+   },
+   "11-20": {
+    "cdiv": 1.628604,
+    "first": 0.085155,
+    "generality": 0.072072,
+    "last": 0.023685,
+    "n_types": 139,
+    "nbr_entropy": 4.372867,
+    "pos_entropy_norm": 0.806907,
+    "tokens": 2002
+   },
+   "2": {
+    "cdiv": 1.793902,
+    "first": 0.027642,
+    "generality": null,
+    "last": 0.106098,
+    "n_types": 1230,
+    "nbr_entropy": 1.80616,
+    "pos_entropy_norm": 0.61626,
+    "tokens": 2460
+   },
+   "21-50": {
+    "cdiv": 1.511287,
+    "first": 0.082249,
+    "generality": 0.081398,
+    "last": 0.033724,
+    "n_types": 59,
+    "nbr_entropy": 5.244932,
+    "pos_entropy_norm": 0.738613,
+    "tokens": 1784
+   },
+   "3-5": {
+    "cdiv": 1.737037,
+    "first": 0.057605,
+    "generality": 0.057263,
+    "last": 0.081014,
+    "n_types": 927,
+    "nbr_entropy": 2.558399,
+    "pos_entropy_norm": 0.774238,
+    "tokens": 3350
+   },
+   "51+": {
+    "cdiv": 1.369491,
+    "first": 0.134783,
+    "generality": 0.103371,
+    "last": 0.010387,
+    "n_types": 36,
+    "nbr_entropy": 7.060336,
+    "pos_entropy_norm": 0.707299,
+    "tokens": 5579
+   },
+   "6-10": {
+    "cdiv": 1.676458,
+    "first": 0.050733,
+    "generality": 0.063322,
+    "last": 0.064869,
+    "n_types": 309,
+    "nbr_entropy": 3.536623,
+    "pos_entropy_norm": 0.810014,
+    "tokens": 2338
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.532053,
+    "examples": [
+     "ad",
+     "aut",
+     "atque",
+     "autem",
+     "ac",
+     "a",
+     "ab",
+     "aqua"
+    ],
+    "first": 0.044054,
+    "generality": 0.094496,
+    "last": 0.010946,
+    "n_types": 10,
+    "nbr_entropy": 6.416522,
+    "pos_entropy_norm": 0.654456,
+    "swap": {
+     "base": -3.122556,
+     "loss": 2.318701,
+     "loss_sd": 2.62108,
+     "n_slots": 757,
+     "share_positive": 0.679198,
+     "z": 17.670584
+    },
+    "tokens": 757
+   },
+   "d_start": {
+    "cdiv": 1.498262,
+    "examples": [
+     "deinde",
+     "de",
+     "debet",
+     "dum",
+     "die"
+    ],
+    "first": 0.138798,
+    "generality": 0.087143,
+    "last": 0.021182,
+    "n_types": 5,
+    "nbr_entropy": 5.938935,
+    "pos_entropy_norm": 0.732183,
+    "swap": {
+     "base": -3.020996,
+     "loss": 1.522106,
+     "loss_sd": 1.946258,
+     "n_slots": 250,
+     "share_positive": 0.605,
+     "z": 15.641365
+    },
+    "tokens": 250
+   },
+   "gallows_start": {
+    "cdiv": 1.513303,
+    "examples": [
+     "per",
+     "tamen",
+     "tum",
+     "post",
+     "fere",
+     "pecus",
+     "plerumque",
+     "potest"
+    ],
+    "first": 0.088577,
+    "generality": 0.083921,
+    "last": 0.048112,
+    "n_types": 19,
+    "nbr_entropy": 5.360446,
+    "pos_entropy_norm": 0.734982,
+    "swap": {
+     "base": -3.002408,
+     "loss": 2.240145,
+     "loss_sd": 2.456995,
+     "n_slots": 679,
+     "share_positive": 0.7125,
+     "z": 18.234831
+    },
+    "tokens": 679
+   },
+   "m_final": {
+    "cdiv": 1.430542,
+    "examples": [
+     "cum",
+     "quam",
+     "etiam",
+     "nam",
+     "autem",
+     "tum",
+     "quoniam",
+     "iam"
+    ],
+    "first": 0.156009,
+    "generality": 0.090531,
+    "last": 0.0,
+    "n_types": 14,
+    "nbr_entropy": 6.027603,
+    "pos_entropy_norm": 0.679422,
+    "swap": {
+     "base": -3.591675,
+     "loss": 2.67837,
+     "loss_sd": 2.937457,
+     "n_slots": 1180,
+     "share_positive": 0.6975,
+     "z": 18.235981
+    },
+    "tokens": 1180
+   }
+  },
+  "mid50": {
+   "cdiv": 1.670364,
+   "first": 0.07097,
+   "generality": 0.069277,
+   "last": 0.039303,
+   "n_types": 50,
+   "nbr_entropy": 4.070974,
+   "pos_entropy_norm": 0.81583,
+   "tokens": 547
+  },
+  "n_types": 8330,
+  "swap_mid50": {
+   "base": -2.159793,
+   "loss": 1.226515,
+   "loss_sd": 1.656848,
+   "n_slots": 547,
+   "share_positive": 0.5875,
+   "z": 14.805398
+  },
+  "swap_top50": {
+   "base": -3.678954,
+   "loss": 2.789602,
+   "loss_sd": 2.937213,
+   "n_slots": 6172,
+   "share_positive": 0.7925,
+   "z": 18.994894
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 1.409675,
+   "first": 0.127706,
+   "generality": 0.098998,
+   "last": 0.009372,
+   "n_types": 50,
+   "nbr_entropy": 6.699396,
+   "pos_entropy_norm": 0.723085,
+   "tokens": 6172
+  }
+ },
+ "latin_arch": {
+  "bands": {
+   "1": {
+    "cdiv": 1.881472,
+    "first": 0.026438,
+    "generality": null,
+    "last": 0.08438,
+    "n_types": 4539,
+    "nbr_entropy": 0.881472,
+    "pos_entropy_norm": 0.0,
+    "tokens": 4539
+   },
+   "11-20": {
+    "cdiv": 1.515314,
+    "first": 0.067697,
+    "generality": 0.075892,
+    "last": 0.039032,
+    "n_types": 133,
+    "nbr_entropy": 4.226464,
+    "pos_entropy_norm": 0.734166,
+    "tokens": 1948
+   },
+   "2": {
+    "cdiv": 1.801673,
+    "first": 0.037894,
+    "generality": null,
+    "last": 0.077264,
+    "n_types": 1016,
+    "nbr_entropy": 1.813231,
+    "pos_entropy_norm": 0.566929,
+    "tokens": 2032
+   },
+   "21-50": {
+    "cdiv": 1.420134,
+    "first": 0.106174,
+    "generality": 0.08619,
+    "last": 0.052951,
+    "n_types": 74,
+    "nbr_entropy": 5.005116,
+    "pos_entropy_norm": 0.692048,
+    "tokens": 2272
+   },
+   "3-5": {
+    "cdiv": 1.704856,
+    "first": 0.039297,
+    "generality": 0.060165,
+    "last": 0.084868,
+    "n_types": 858,
+    "nbr_entropy": 2.540927,
+    "pos_entropy_norm": 0.702447,
+    "tokens": 3149
+   },
+   "51+": {
+    "cdiv": 1.299135,
+    "first": 0.108276,
+    "generality": 0.103194,
+    "last": 0.029293,
+    "n_types": 43,
+    "nbr_entropy": 6.858634,
+    "pos_entropy_norm": 0.665779,
+    "tokens": 7009
+   },
+   "6-10": {
+    "cdiv": 1.626932,
+    "first": 0.04757,
+    "generality": 0.066068,
+    "last": 0.073542,
+    "n_types": 297,
+    "nbr_entropy": 3.44899,
+    "pos_entropy_norm": 0.743474,
+    "tokens": 2194
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.408421,
+    "examples": [
+     "ad",
+     "autem",
+     "ab",
+     "aut",
+     "a",
+     "altitudo",
+     "altitudinem"
+    ],
+    "first": 0.047874,
+    "generality": 0.095995,
+    "last": 0.018231,
+    "n_types": 7,
+    "nbr_entropy": 6.641394,
+    "pos_entropy_norm": 0.639231,
+    "swap": {
+     "base": -3.4512,
+     "loss": 2.684196,
+     "loss_sd": 3.103374,
+     "n_slots": 960,
+     "share_positive": 0.6525,
+     "z": 17.298566
+    },
+    "tokens": 960
+   },
+   "gallows_start": {
+    "cdiv": 1.367636,
+    "examples": [
+     "per",
+     "parte",
+     "fuerit",
+     "propter",
+     "partes",
+     "fuerint",
+     "fieri",
+     "tunc"
+    ],
+    "first": 0.095785,
+    "generality": 0.085622,
+    "last": 0.08095,
+    "n_types": 17,
+    "nbr_entropy": 5.086361,
+    "pos_entropy_norm": 0.714655,
+    "swap": {
+     "base": -2.752564,
+     "loss": 2.64267,
+     "loss_sd": 2.590478,
+     "n_slots": 658,
+     "share_positive": 0.769424,
+     "z": 20.37743
+    },
+    "tokens": 658
+   },
+   "m_final": {
+    "cdiv": 1.372155,
+    "examples": [
+     "autem",
+     "cum",
+     "enim",
+     "quam",
+     "item",
+     "etiam",
+     "quemadmodum",
+     "eorum"
+    ],
+    "first": 0.084895,
+    "generality": 0.095122,
+    "last": 0.02482,
+    "n_types": 15,
+    "nbr_entropy": 5.648079,
+    "pos_entropy_norm": 0.659099,
+    "swap": {
+     "base": -3.821911,
+     "loss": 3.126288,
+     "loss_sd": 3.381799,
+     "n_slots": 1120,
+     "share_positive": 0.72,
+     "z": 18.488907
+    },
+    "tokens": 1120
+   }
+  },
+  "mid50": {
+   "cdiv": 1.592249,
+   "first": 0.086515,
+   "generality": 0.073229,
+   "last": 0.03873,
+   "n_types": 50,
+   "nbr_entropy": 4.066808,
+   "pos_entropy_norm": 0.76017,
+   "tokens": 590
+  },
+  "n_types": 6960,
+  "swap_mid50": {
+   "base": -2.222783,
+   "loss": 1.716919,
+   "loss_sd": 2.136595,
+   "n_slots": 590,
+   "share_positive": 0.595,
+   "z": 16.071538
+  },
+  "swap_top50": {
+   "base": -3.375223,
+   "loss": 3.275742,
+   "loss_sd": 3.491487,
+   "n_slots": 7346,
+   "share_positive": 0.7725,
+   "z": 18.764168
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 1.319565,
+   "first": 0.095291,
+   "generality": 0.101928,
+   "last": 0.025192,
+   "n_types": 50,
+   "nbr_entropy": 6.694968,
+   "pos_entropy_norm": 0.67648,
+   "tokens": 7346
+  }
+ },
+ "latin_caesar": {
+  "bands": {
+   "1": {
+    "cdiv": 1.860228,
+    "first": 0.026693,
+    "generality": null,
+    "last": 0.107741,
+    "n_types": 4121,
+    "nbr_entropy": 0.860956,
+    "pos_entropy_norm": 0.0,
+    "tokens": 4121
+   },
+   "11-20": {
+    "cdiv": 1.590523,
+    "first": 0.066264,
+    "generality": 0.076405,
+    "last": 0.049666,
+    "n_types": 173,
+    "nbr_entropy": 4.327958,
+    "pos_entropy_norm": 0.713401,
+    "tokens": 2472
+   },
+   "2": {
+    "cdiv": 1.810613,
+    "first": 0.028724,
+    "generality": null,
+    "last": 0.084713,
+    "n_types": 1027,
+    "nbr_entropy": 1.820856,
+    "pos_entropy_norm": 0.533593,
+    "tokens": 2054
+   },
+   "21-50": {
+    "cdiv": 1.460757,
+    "first": 0.09492,
+    "generality": 0.089441,
+    "last": 0.021261,
+    "n_types": 103,
+    "nbr_entropy": 5.18068,
+    "pos_entropy_norm": 0.648397,
+    "tokens": 3193
+   },
+   "3-5": {
+    "cdiv": 1.7379,
+    "first": 0.039284,
+    "generality": 0.057199,
+    "last": 0.072312,
+    "n_types": 927,
+    "nbr_entropy": 2.574509,
+    "pos_entropy_norm": 0.703652,
+    "tokens": 3387
+   },
+   "51+": {
+    "cdiv": 1.428513,
+    "first": 0.072947,
+    "generality": 0.107615,
+    "last": 0.012753,
+    "n_types": 43,
+    "nbr_entropy": 6.885132,
+    "pos_entropy_norm": 0.66348,
+    "tokens": 5531
+   },
+   "6-10": {
+    "cdiv": 1.651127,
+    "first": 0.045655,
+    "generality": 0.063111,
+    "last": 0.05213,
+    "n_types": 319,
+    "nbr_entropy": 3.485333,
+    "pos_entropy_norm": 0.76051,
+    "tokens": 2385
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.507261,
+    "examples": [
+     "ad",
+     "atque",
+     "ab",
+     "a",
+     "aut",
+     "ac",
+     "ante",
+     "at"
+    ],
+    "first": 0.122375,
+    "generality": 0.099838,
+    "last": 0.002041,
+    "n_types": 10,
+    "nbr_entropy": 6.507779,
+    "pos_entropy_norm": 0.611598,
+    "swap": {
+     "base": -3.495689,
+     "loss": 2.496205,
+     "loss_sd": 2.875734,
+     "n_slots": 1087,
+     "share_positive": 0.69,
+     "z": 17.360474
+    },
+    "tokens": 1087
+   },
+   "gallows_start": {
+    "cdiv": 1.518921,
+    "examples": [
+     "per",
+     "parte",
+     "pro",
+     "fines",
+     "tamen",
+     "possent",
+     "proelio",
+     "partem"
+    ],
+    "first": 0.030219,
+    "generality": 0.090093,
+    "last": 0.042118,
+    "n_types": 24,
+    "nbr_entropy": 5.213395,
+    "pos_entropy_norm": 0.589798,
+    "swap": {
+     "base": -2.323797,
+     "loss": 2.516442,
+     "loss_sd": 2.516356,
+     "n_slots": 742,
+     "share_positive": 0.77193,
+     "z": 19.975665
+    },
+    "tokens": 742
+   },
+   "m_final": {
+    "cdiv": 1.464777,
+    "examples": [
+     "cum",
+     "quam",
+     "hostium",
+     "eorum",
+     "locum",
+     "quorum",
+     "exercitum",
+     "bellum"
+    ],
+    "first": 0.072358,
+    "generality": 0.088649,
+    "last": 0.006908,
+    "n_types": 29,
+    "nbr_entropy": 5.264299,
+    "pos_entropy_norm": 0.659361,
+    "swap": {
+     "base": -2.952542,
+     "loss": 2.815619,
+     "loss_sd": 3.22443,
+     "n_slots": 1202,
+     "share_positive": 0.7225,
+     "z": 17.464286
+    },
+    "tokens": 1202
+   },
+   "o_start": {
+    "cdiv": 1.420688,
+    "examples": [
+     "omnes",
+     "omnibus",
+     "omni",
+     "oppidum",
+     "omnium",
+     "omnia",
+     "oppido"
+    ],
+    "first": 0.023691,
+    "generality": 0.09029,
+    "last": 0.0,
+    "n_types": 7,
+    "nbr_entropy": 5.241945,
+    "pos_entropy_norm": 0.694822,
+    "swap": {
+     "base": -2.574299,
+     "loss": 2.857098,
+     "loss_sd": 2.877334,
+     "n_slots": 274,
+     "share_positive": 0.676692,
+     "z": 19.834502
+    },
+    "tokens": 274
+   }
+  },
+  "mid50": {
+   "cdiv": 1.635953,
+   "first": 0.074515,
+   "generality": 0.075898,
+   "last": 0.043253,
+   "n_types": 50,
+   "nbr_entropy": 4.413022,
+   "pos_entropy_norm": 0.742948,
+   "tokens": 703
+  },
+  "n_types": 6713,
+  "swap_mid50": {
+   "base": -2.338416,
+   "loss": 1.455578,
+   "loss_sd": 1.877655,
+   "n_slots": 703,
+   "share_positive": 0.63,
+   "z": 15.504203
+  },
+  "swap_top50": {
+   "base": -3.747449,
+   "loss": 3.101984,
+   "loss_sd": 3.028538,
+   "n_slots": 5861,
+   "share_positive": 0.7875,
+   "z": 20.485027
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 1.402599,
+   "first": 0.089238,
+   "generality": 0.105947,
+   "last": 0.012272,
+   "n_types": 50,
+   "nbr_entropy": 6.68956,
+   "pos_entropy_norm": 0.666574,
+   "tokens": 5861
+  }
+ },
+ "latin_conf": {
+  "bands": {
+   "1": {
+    "cdiv": 1.603913,
+    "first": 0.176354,
+    "generality": null,
+    "last": 0.206691,
+    "n_types": 3527,
+    "nbr_entropy": 0.630848,
+    "pos_entropy_norm": 0.0,
+    "tokens": 3527
+   },
+   "11-20": {
+    "cdiv": 1.289248,
+    "first": 0.184089,
+    "generality": 0.08331,
+    "last": 0.182457,
+    "n_types": 142,
+    "nbr_entropy": 3.905054,
+    "pos_entropy_norm": 0.891793,
+    "tokens": 2048
+   },
+   "2": {
+    "cdiv": 1.457375,
+    "first": 0.205007,
+    "generality": null,
+    "last": 0.234777,
+    "n_types": 739,
+    "nbr_entropy": 1.454619,
+    "pos_entropy_norm": 0.828146,
+    "tokens": 1478
+   },
+   "21-50": {
+    "cdiv": 1.164251,
+    "first": 0.175118,
+    "generality": 0.094529,
+    "last": 0.17863,
+    "n_types": 99,
+    "nbr_entropy": 4.763917,
+    "pos_entropy_norm": 0.895527,
+    "tokens": 3035
+   },
+   "3-5": {
+    "cdiv": 1.398339,
+    "first": 0.196187,
+    "generality": 0.064461,
+    "last": 0.214924,
+    "n_types": 612,
+    "nbr_entropy": 2.211117,
+    "pos_entropy_norm": 0.914916,
+    "tokens": 2252
+   },
+   "51+": {
+    "cdiv": 1.050606,
+    "first": 0.189858,
+    "generality": 0.112566,
+    "last": 0.17225,
+    "n_types": 65,
+    "nbr_entropy": 6.166632,
+    "pos_entropy_norm": 0.891169,
+    "tokens": 8888
+   },
+   "6-10": {
+    "cdiv": 1.360832,
+    "first": 0.178994,
+    "generality": 0.071238,
+    "last": 0.188366,
+    "n_types": 259,
+    "nbr_entropy": 3.165044,
+    "pos_entropy_norm": 0.932907,
+    "tokens": 1915
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.262457,
+    "examples": [
+     "ad",
+     "autem",
+     "atque",
+     "a",
+     "aut",
+     "aliud",
+     "ab",
+     "aliquid"
+    ],
+    "first": 0.179567,
+    "generality": 0.103324,
+    "last": 0.107678,
+    "n_types": 12,
+    "nbr_entropy": 5.806619,
+    "pos_entropy_norm": 0.876078,
+    "swap": {
+     "base": -2.837645,
+     "loss": 2.583981,
+     "loss_sd": 2.786508,
+     "n_slots": 759,
+     "share_positive": 0.7275,
+     "z": 18.546376
+    },
+    "tokens": 759
+   },
+   "d_start": {
+    "cdiv": 1.160873,
+    "examples": [
+     "de",
+     "deus",
+     "domine",
+     "deo",
+     "dei",
+     "deum",
+     "dicimus",
+     "dies"
+    ],
+    "first": 0.100705,
+    "generality": 0.094735,
+    "last": 0.208483,
+    "n_types": 9,
+    "nbr_entropy": 5.236741,
+    "pos_entropy_norm": 0.907362,
+    "swap": {
+     "base": -2.447513,
+     "loss": 4.201433,
+     "loss_sd": 4.010771,
+     "n_slots": 495,
+     "share_positive": 0.7675,
+     "z": 20.950749
+    },
+    "tokens": 495
+   },
+   "gallows_start": {
+    "cdiv": 1.009585,
+    "examples": [
+     "te",
+     "tu",
+     "per",
+     "terram",
+     "tibi",
+     "ps",
+     "tempus",
+     "tamen"
+    ],
+    "first": 0.156946,
+    "generality": 0.098504,
+    "last": 0.229059,
+    "n_types": 36,
+    "nbr_entropy": 4.695751,
+    "pos_entropy_norm": 0.911525,
+    "swap": {
+     "base": -2.418967,
+     "loss": 3.913808,
+     "loss_sd": 3.305967,
+     "n_slots": 1657,
+     "share_positive": 0.8675,
+     "z": 23.677233
+    },
+    "tokens": 1657
+   },
+   "m_final": {
+    "cdiv": 1.128641,
+    "examples": [
+     "cum",
+     "enim",
+     "quam",
+     "coelum",
+     "autem",
+     "terram",
+     "jam",
+     "etiam"
+    ],
+    "first": 0.164511,
+    "generality": 0.100612,
+    "last": 0.165685,
+    "n_types": 28,
+    "nbr_entropy": 5.15571,
+    "pos_entropy_norm": 0.876569,
+    "swap": {
+     "base": -2.994197,
+     "loss": 3.383735,
+     "loss_sd": 3.544647,
+     "n_slots": 1516,
+     "share_positive": 0.775,
+     "z": 19.092083
+    },
+    "tokens": 1516
+   }
+  },
+  "mid50": {
+   "cdiv": 1.333587,
+   "first": 0.177472,
+   "generality": 0.085965,
+   "last": 0.136357,
+   "n_types": 50,
+   "nbr_entropy": 4.106024,
+   "pos_entropy_norm": 0.915257,
+   "tokens": 736
+  },
+  "n_types": 5443,
+  "swap_mid50": {
+   "base": -2.427832,
+   "loss": 1.892573,
+   "loss_sd": 2.146106,
+   "n_slots": 736,
+   "share_positive": 0.694236,
+   "z": 17.615207
+  },
+  "swap_top50": {
+   "base": -3.221254,
+   "loss": 3.896194,
+   "loss_sd": 3.783984,
+   "n_slots": 8068,
+   "share_positive": 0.835,
+   "z": 20.593079
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 1.035257,
+   "first": 0.184002,
+   "generality": 0.114248,
+   "last": 0.172819,
+   "n_types": 50,
+   "nbr_entropy": 6.373095,
+   "pos_entropy_norm": 0.888032,
+   "tokens": 8068
+  }
+ },
+ "latin_law": {
+  "bands": {
+   "1": {
+    "cdiv": 1.873636,
+    "first": 0.022727,
+    "generality": null,
+    "last": 0.094545,
+    "n_types": 2200,
+    "nbr_entropy": 0.874545,
+    "pos_entropy_norm": 0.0,
+    "tokens": 2200
+   },
+   "11-20": {
+    "cdiv": 1.379949,
+    "first": 0.051718,
+    "generality": 0.080858,
+    "last": 0.047547,
+    "n_types": 178,
+    "nbr_entropy": 3.988202,
+    "pos_entropy_norm": 0.689231,
+    "tokens": 2591
+   },
+   "2": {
+    "cdiv": 1.688755,
+    "first": 0.024766,
+    "generality": null,
+    "last": 0.095047,
+    "n_types": 747,
+    "nbr_entropy": 1.692473,
+    "pos_entropy_norm": 0.51004,
+    "tokens": 1494
+   },
+   "21-50": {
+    "cdiv": 1.266011,
+    "first": 0.052649,
+    "generality": 0.093204,
+    "last": 0.046993,
+    "n_types": 102,
+    "nbr_entropy": 4.803282,
+    "pos_entropy_norm": 0.670235,
+    "tokens": 3136
+   },
+   "3-5": {
+    "cdiv": 1.573975,
+    "first": 0.033616,
+    "generality": 0.062304,
+    "last": 0.074422,
+    "n_types": 707,
+    "nbr_entropy": 2.395913,
+    "pos_entropy_norm": 0.65176,
+    "tokens": 2622
+   },
+   "51+": {
+    "cdiv": 1.135359,
+    "first": 0.093786,
+    "generality": 0.109212,
+    "last": 0.044243,
+    "n_types": 65,
+    "nbr_entropy": 6.292787,
+    "pos_entropy_norm": 0.621685,
+    "tokens": 8678
+   },
+   "6-10": {
+    "cdiv": 1.50103,
+    "first": 0.026567,
+    "generality": 0.069671,
+    "last": 0.05722,
+    "n_types": 319,
+    "nbr_entropy": 3.281373,
+    "pos_entropy_norm": 0.724368,
+    "tokens": 2422
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.240459,
+    "examples": [
+     "aut",
+     "autem",
+     "ad",
+     "a",
+     "ab",
+     "an",
+     "actio",
+     "ac"
+    ],
+    "first": 0.149809,
+    "generality": 0.095997,
+    "last": 0.014286,
+    "n_types": 14,
+    "nbr_entropy": 5.386629,
+    "pos_entropy_norm": 0.649388,
+    "swap": {
+     "base": -2.672307,
+     "loss": 3.277254,
+     "loss_sd": 3.111211,
+     "n_slots": 877,
+     "share_positive": 0.7725,
+     "z": 21.067385
+    },
+    "tokens": 877
+   },
+   "d_start": {
+    "cdiv": 1.189079,
+    "examples": [
+     "de",
+     "dari",
+     "diximus",
+     "dominus",
+     "damnationem"
+    ],
+    "first": 0.015094,
+    "generality": 0.096259,
+    "last": 0.036713,
+    "n_types": 5,
+    "nbr_entropy": 4.888052,
+    "pos_entropy_norm": 0.718252,
+    "swap": {
+     "base": -1.706416,
+     "loss": 3.775765,
+     "loss_sd": 3.906697,
+     "n_slots": 219,
+     "share_positive": 0.615,
+     "z": 19.329706
+    },
+    "tokens": 219
+   },
+   "gallows_start": {
+    "cdiv": 1.258,
+    "examples": [
+     "per",
+     "potest",
+     "tamen",
+     "fuerit",
+     "potestate",
+     "post",
+     "pro",
+     "testamentum"
+    ],
+    "first": 0.022335,
+    "generality": 0.094792,
+    "last": 0.072947,
+    "n_types": 32,
+    "nbr_entropy": 5.069949,
+    "pos_entropy_norm": 0.640497,
+    "swap": {
+     "base": -1.888847,
+     "loss": 5.116533,
+     "loss_sd": 3.6987,
+     "n_slots": 1321,
+     "share_positive": 0.88,
+     "z": 27.666657
+    },
+    "tokens": 1321
+   },
+   "m_final": {
+    "cdiv": 1.181213,
+    "examples": [
+     "autem",
+     "etiam",
+     "cum",
+     "nam",
+     "rem",
+     "quam",
+     "quidem",
+     "hereditatem"
+    ],
+    "first": 0.0906,
+    "generality": 0.102736,
+    "last": 0.016462,
+    "n_types": 27,
+    "nbr_entropy": 5.320048,
+    "pos_entropy_norm": 0.642715,
+    "swap": {
+     "base": -2.427722,
+     "loss": 4.226812,
+     "loss_sd": 3.708337,
+     "n_slots": 1562,
+     "share_positive": 0.82,
+     "z": 22.796271
+    },
+    "tokens": 1562
+   }
+  },
+  "mid50": {
+   "cdiv": 1.396617,
+   "first": 0.066924,
+   "generality": 0.081675,
+   "last": 0.032749,
+   "n_types": 50,
+   "nbr_entropy": 4.191906,
+   "pos_entropy_norm": 0.698916,
+   "tokens": 796
+  },
+  "n_types": 4318,
+  "swap_mid50": {
+   "base": -1.124078,
+   "loss": 3.359758,
+   "loss_sd": 2.693817,
+   "n_slots": 796,
+   "share_positive": 0.795,
+   "z": 24.944214
+  },
+  "swap_top50": {
+   "base": -2.750961,
+   "loss": 5.060011,
+   "loss_sd": 3.739993,
+   "n_slots": 7821,
+   "share_positive": 0.9,
+   "z": 27.058936
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 1.121708,
+   "first": 0.096906,
+   "generality": 0.110926,
+   "last": 0.053919,
+   "n_types": 50,
+   "nbr_entropy": 6.530644,
+   "pos_entropy_norm": 0.618459,
+   "tokens": 7821
+  }
+ },
+ "latin_nat": {
+  "bands": {
+   "1": {
+    "cdiv": 1.876136,
+    "first": 0.030896,
+    "generality": null,
+    "last": 0.088075,
+    "n_types": 7153,
+    "nbr_entropy": 0.876415,
+    "pos_entropy_norm": 0.0,
+    "tokens": 7153
+   },
+   "11-20": {
+    "cdiv": 1.604207,
+    "first": 0.104612,
+    "generality": 0.070041,
+    "last": 0.047412,
+    "n_types": 129,
+    "nbr_entropy": 4.350657,
+    "pos_entropy_norm": 0.769414,
+    "tokens": 1853
+   },
+   "2": {
+    "cdiv": 1.797772,
+    "first": 0.053128,
+    "generality": null,
+    "last": 0.083976,
+    "n_types": 1167,
+    "nbr_entropy": 1.8127,
+    "pos_entropy_norm": 0.61611,
+    "tokens": 2334
+   },
+   "21-50": {
+    "cdiv": 1.582825,
+    "first": 0.100656,
+    "generality": 0.084565,
+    "last": 0.051806,
+    "n_types": 88,
+    "nbr_entropy": 5.382367,
+    "pos_entropy_norm": 0.748651,
+    "tokens": 2704
+   },
+   "3-5": {
+    "cdiv": 1.777204,
+    "first": 0.052009,
+    "generality": 0.050974,
+    "last": 0.062423,
+    "n_types": 813,
+    "nbr_entropy": 2.616536,
+    "pos_entropy_norm": 0.782782,
+    "tokens": 2956
+   },
+   "51+": {
+    "cdiv": 1.538637,
+    "first": 0.078284,
+    "generality": 0.101363,
+    "last": 0.033311,
+    "n_types": 30,
+    "nbr_entropy": 6.99228,
+    "pos_entropy_norm": 0.722207,
+    "tokens": 4078
+   },
+   "6-10": {
+    "cdiv": 1.715376,
+    "first": 0.056773,
+    "generality": 0.058423,
+    "last": 0.057896,
+    "n_types": 277,
+    "nbr_entropy": 3.569749,
+    "pos_entropy_norm": 0.796406,
+    "tokens": 2065
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.607315,
+    "examples": [
+     "a",
+     "ab",
+     "ad",
+     "ac",
+     "autem",
+     "aut",
+     "ante",
+     "amnis"
+    ],
+    "first": 0.083798,
+    "generality": 0.08937,
+    "last": 0.045309,
+    "n_types": 17,
+    "nbr_entropy": 6.074467,
+    "pos_entropy_norm": 0.742261,
+    "swap": {
+     "base": -3.161965,
+     "loss": 2.030217,
+     "loss_sd": 2.655711,
+     "n_slots": 1235,
+     "share_positive": 0.6475,
+     "z": 15.289445
+    },
+    "tokens": 1235
+   },
+   "d_start": {
+    "cdiv": 1.303411,
+    "examples": [
+     "dein",
+     "d",
+     "dicta",
+     "de",
+     "dictum"
+    ],
+    "first": 0.189673,
+    "generality": 0.084862,
+    "last": 0.124762,
+    "n_types": 5,
+    "nbr_entropy": 4.937555,
+    "pos_entropy_norm": 0.771332,
+    "swap": {
+     "base": -2.459225,
+     "loss": 1.947313,
+     "loss_sd": 2.463912,
+     "n_slots": 142,
+     "share_positive": 0.666667,
+     "z": 15.786906
+    },
+    "tokens": 142
+   },
+   "gallows_start": {
+    "cdiv": 1.667115,
+    "examples": [
+     "p",
+     "per",
+     "promunturium",
+     "flumen",
+     "terrae",
+     "passuum",
+     "portus",
+     "parte"
+    ],
+    "first": 0.028972,
+    "generality": 0.08384,
+    "last": 0.076523,
+    "n_types": 14,
+    "nbr_entropy": 5.694857,
+    "pos_entropy_norm": 0.732878,
+    "swap": {
+     "base": -2.875284,
+     "loss": 1.23549,
+     "loss_sd": 1.588668,
+     "n_slots": 515,
+     "share_positive": 0.6525,
+     "z": 15.55379
+    },
+    "tokens": 515
+   },
+   "m_final": {
+    "cdiv": 1.594516,
+    "examples": [
+     "cum",
+     "oppidum",
+     "quam",
+     "autem",
+     "promunturium",
+     "passuum",
+     "quondam",
+     "eadem"
+    ],
+    "first": 0.045971,
+    "generality": 0.084575,
+    "last": 0.059133,
+    "n_types": 20,
+    "nbr_entropy": 5.540536,
+    "pos_entropy_norm": 0.706738,
+    "swap": {
+     "base": -3.304428,
+     "loss": 1.853962,
+     "loss_sd": 2.373333,
+     "n_slots": 781,
+     "share_positive": 0.695,
+     "z": 15.623279
+    },
+    "tokens": 781
+   },
+   "o_start": {
+    "cdiv": 1.535002,
+    "examples": [
+     "oppidum",
+     "oppida",
+     "ora",
+     "oppido",
+     "omnia"
+    ],
+    "first": 0.108966,
+    "generality": 0.090312,
+    "last": 0.004,
+    "n_types": 5,
+    "nbr_entropy": 5.900665,
+    "pos_entropy_norm": 0.756184,
+    "swap": {
+     "base": -2.765751,
+     "loss": 1.712534,
+     "loss_sd": 2.769712,
+     "n_slots": 289,
+     "share_positive": 0.515,
+     "z": 12.366151
+    },
+    "tokens": 289
+   }
+  },
+  "mid50": {
+   "cdiv": 1.612594,
+   "first": 0.125233,
+   "generality": 0.06835,
+   "last": 0.04817,
+   "n_types": 50,
+   "nbr_entropy": 4.125125,
+   "pos_entropy_norm": 0.778098,
+   "tokens": 583
+  },
+  "n_types": 9657,
+  "swap_mid50": {
+   "base": -2.560017,
+   "loss": 1.045922,
+   "loss_sd": 1.51332,
+   "n_slots": 583,
+   "share_positive": 0.545,
+   "z": 13.822871
+  },
+  "swap_top50": {
+   "base": -3.467554,
+   "loss": 2.488872,
+   "loss_sd": 2.97396,
+   "n_slots": 4952,
+   "share_positive": 0.7125,
+   "z": 16.737767
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 1.547496,
+   "first": 0.095287,
+   "generality": 0.09779,
+   "last": 0.02763,
+   "n_types": 50,
+   "nbr_entropy": 6.535723,
+   "pos_entropy_norm": 0.732759,
+   "tokens": 4952
+  }
+ },
+ "latin_recipes": {
+  "bands": {
+   "1": {
+    "cdiv": 1.809524,
+    "first": 0.05102,
+    "generality": null,
+    "last": 0.124717,
+    "n_types": 882,
+    "nbr_entropy": 0.811791,
+    "pos_entropy_norm": 0.0,
+    "tokens": 882
+   },
+   "11-20": {
+    "cdiv": 1.0532,
+    "first": 0.107752,
+    "generality": 0.117165,
+    "last": 0.053501,
+    "n_types": 54,
+    "nbr_entropy": 3.459217,
+    "pos_entropy_norm": 0.822959,
+    "tokens": 767
+   },
+   "2": {
+    "cdiv": 1.582278,
+    "first": 0.080169,
+    "generality": null,
+    "last": 0.078059,
+    "n_types": 237,
+    "nbr_entropy": 1.566379,
+    "pos_entropy_norm": 0.649789,
+    "tokens": 474
+   },
+   "21-50": {
+    "cdiv": 0.971654,
+    "first": 0.071636,
+    "generality": 0.13674,
+    "last": 0.103435,
+    "n_types": 32,
+    "nbr_entropy": 4.127355,
+    "pos_entropy_norm": 0.776514,
+    "tokens": 948
+   },
+   "3-5": {
+    "cdiv": 1.405254,
+    "first": 0.100725,
+    "generality": 0.092677,
+    "last": 0.128442,
+    "n_types": 184,
+    "nbr_entropy": 2.208045,
+    "pos_entropy_norm": 0.841605,
+    "tokens": 692
+   },
+   "6-10": {
+    "cdiv": 1.261775,
+    "first": 0.101052,
+    "generality": 0.103925,
+    "last": 0.100354,
+    "n_types": 92,
+    "nbr_entropy": 2.951539,
+    "pos_entropy_norm": 0.84102,
+    "tokens": 681
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 0.855247,
+    "examples": [
+     "adicies",
+     "ad",
+     "asparges",
+     "accipies",
+     "acetum"
+    ],
+    "first": 0.275514,
+    "generality": 0.136885,
+    "last": 0.095435,
+    "n_types": 5,
+    "nbr_entropy": 4.034576,
+    "pos_entropy_norm": 0.731698,
+    "swap": {
+     "base": -0.803517,
+     "loss": 4.993481,
+     "loss_sd": 4.525294,
+     "n_slots": 162,
+     "share_positive": 0.701266,
+     "z": 21.930836
+    },
+    "tokens": 162
+   },
+   "gallows_start": {
+    "cdiv": 0.753366,
+    "examples": [
+     "piper",
+     "teres",
+     "facies",
+     "ferveat",
+     "ferbuerit",
+     "temperabis",
+     "fuerit",
+     "patinam"
+    ],
+    "first": 0.094019,
+    "generality": 0.140381,
+    "last": 0.202177,
+    "n_types": 9,
+    "nbr_entropy": 3.850771,
+    "pos_entropy_norm": 0.731584,
+    "swap": {
+     "base": -0.203742,
+     "loss": 8.064708,
+     "loss_sd": 5.414345,
+     "n_slots": 423,
+     "share_positive": 0.819549,
+     "z": 29.752892
+    },
+    "tokens": 423
+   },
+   "m_final": {
+    "cdiv": 0.802553,
+    "examples": [
+     "cum",
+     "oleum",
+     "ligusticum",
+     "vinum",
+     "caccabum",
+     "cuminum",
+     "coriandrum",
+     "modicum"
+    ],
+    "first": 0.06479,
+    "generality": 0.140838,
+    "last": 0.078036,
+    "n_types": 12,
+    "nbr_entropy": 3.927401,
+    "pos_entropy_norm": 0.791888,
+    "swap": {
+     "base": -0.10947,
+     "loss": 7.62566,
+     "loss_sd": 5.057092,
+     "n_slots": 484,
+     "share_positive": 0.8575,
+     "z": 30.15828
+    },
+    "tokens": 484
+   }
+  },
+  "mid50": {
+   "cdiv": 1.369,
+   "first": 0.099,
+   "generality": 0.092687,
+   "last": 0.092,
+   "n_types": 50,
+   "nbr_entropy": 2.472275,
+   "pos_entropy_norm": 0.862835,
+   "tokens": 232
+  },
+  "n_types": 1493,
+  "swap_mid50": {
+   "base": -0.111682,
+   "loss": 3.149623,
+   "loss_sd": 2.481834,
+   "n_slots": 232,
+   "share_positive": 0.815,
+   "z": 25.381414
+  },
+  "swap_top50": {
+   "base": -1.010279,
+   "loss": 7.358436,
+   "loss_sd": 5.131047,
+   "n_slots": 2483,
+   "share_positive": 0.8925,
+   "z": 28.682006
+  },
+  "tokens": 5864,
+  "top50": {
+   "cdiv": 0.898754,
+   "first": 0.08776,
+   "generality": 0.138792,
+   "last": 0.112272,
+   "n_types": 50,
+   "nbr_entropy": 4.245665,
+   "pos_entropy_norm": 0.79273,
+   "tokens": 2483
+  }
+ },
+ "spanish": {
+  "bands": {
+   "1": {
+    "cdiv": 1.683596,
+    "first": 0.144475,
+    "generality": null,
+    "last": 0.159574,
+    "n_types": 2914,
+    "nbr_entropy": 0.696637,
+    "pos_entropy_norm": 0.0,
+    "tokens": 2914
+   },
+   "11-20": {
+    "cdiv": 1.190125,
+    "first": 0.111141,
+    "generality": 0.089381,
+    "last": 0.127345,
+    "n_types": 120,
+    "nbr_entropy": 3.772185,
+    "pos_entropy_norm": 0.905318,
+    "tokens": 1770
+   },
+   "2": {
+    "cdiv": 1.562599,
+    "first": 0.140254,
+    "generality": null,
+    "last": 0.153724,
+    "n_types": 631,
+    "nbr_entropy": 1.57035,
+    "pos_entropy_norm": 0.849445,
+    "tokens": 1262
+   },
+   "21-50": {
+    "cdiv": 1.077765,
+    "first": 0.09796,
+    "generality": 0.100818,
+    "last": 0.107593,
+    "n_types": 73,
+    "nbr_entropy": 4.508557,
+    "pos_entropy_norm": 0.889661,
+    "tokens": 2228
+   },
+   "3-5": {
+    "cdiv": 1.462241,
+    "first": 0.137241,
+    "generality": 0.073406,
+    "last": 0.144719,
+    "n_types": 546,
+    "nbr_entropy": 2.284524,
+    "pos_entropy_norm": 0.940722,
+    "tokens": 1998
+   },
+   "51+": {
+    "cdiv": 0.995884,
+    "first": 0.109775,
+    "generality": 0.11815,
+    "last": 0.084304,
+    "n_types": 52,
+    "nbr_entropy": 6.221395,
+    "pos_entropy_norm": 0.904729,
+    "tokens": 11209
+   },
+   "6-10": {
+    "cdiv": 1.300908,
+    "first": 0.128594,
+    "generality": 0.07994,
+    "last": 0.145455,
+    "n_types": 232,
+    "nbr_entropy": 3.067494,
+    "pos_entropy_norm": 0.92171,
+    "tokens": 1762
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.179778,
+    "examples": [
+     "a",
+     "al",
+     "as\u00ed",
+     "aunque",
+     "alguna",
+     "all\u00ed",
+     "aqu\u00ed",
+     "autor"
+    ],
+    "first": 0.119799,
+    "generality": 0.104778,
+    "last": 0.094049,
+    "n_types": 10,
+    "nbr_entropy": 5.216112,
+    "pos_entropy_norm": 0.875097,
+    "swap": {
+     "base": -2.761865,
+     "loss": 2.691381,
+     "loss_sd": 3.793726,
+     "n_slots": 921,
+     "share_positive": 0.52,
+     "z": 14.188588
+    },
+    "tokens": 921
+   },
+   "d_start": {
+    "cdiv": 1.013617,
+    "examples": [
+     "de",
+     "del",
+     "don",
+     "dijo",
+     "decir",
+     "dios",
+     "dicho",
+     "donde"
+    ],
+    "first": 0.087116,
+    "generality": 0.110833,
+    "last": 0.0887,
+    "n_types": 10,
+    "nbr_entropy": 5.337686,
+    "pos_entropy_norm": 0.931829,
+    "swap": {
+     "base": -3.136477,
+     "loss": 4.342278,
+     "loss_sd": 6.195161,
+     "n_slots": 1853,
+     "share_positive": 0.51,
+     "z": 14.01829
+    },
+    "tokens": 1853
+   },
+   "gallows_start": {
+    "cdiv": 1.067791,
+    "examples": [
+     "por",
+     "para",
+     "pero",
+     "tan",
+     "todo",
+     "porque",
+     "todos",
+     "pues"
+    ],
+    "first": 0.146309,
+    "generality": 0.1078,
+    "last": 0.081713,
+    "n_types": 17,
+    "nbr_entropy": 5.05453,
+    "pos_entropy_norm": 0.893218,
+    "swap": {
+     "base": -3.093275,
+     "loss": 3.76361,
+     "loss_sd": 3.683338,
+     "n_slots": 909,
+     "share_positive": 0.7775,
+     "z": 20.435867
+    },
+    "tokens": 909
+   },
+   "o_start": {
+    "cdiv": 1.355048,
+    "examples": [
+     "o",
+     "otra",
+     "os",
+     "otro",
+     "otras"
+    ],
+    "first": 0.100346,
+    "generality": 0.103093,
+    "last": 0.092561,
+    "n_types": 5,
+    "nbr_entropy": 5.31152,
+    "pos_entropy_norm": 0.891298,
+    "swap": {
+     "base": -2.7413,
+     "loss": 1.905866,
+     "loss_sd": 2.347419,
+     "n_slots": 196,
+     "share_positive": 0.585427,
+     "z": 16.197323
+    },
+    "tokens": 196
+   }
+  },
+  "mid50": {
+   "cdiv": 1.193816,
+   "first": 0.111515,
+   "generality": 0.08662,
+   "last": 0.132758,
+   "n_types": 50,
+   "nbr_entropy": 3.454883,
+   "pos_entropy_norm": 0.915074,
+   "tokens": 576
+  },
+  "n_types": 4568,
+  "swap_mid50": {
+   "base": -2.492189,
+   "loss": 3.29858,
+   "loss_sd": 2.613817,
+   "n_slots": 576,
+   "share_positive": 0.825,
+   "z": 25.239567
+  },
+  "swap_top50": {
+   "base": -2.725416,
+   "loss": 5.741684,
+   "loss_sd": 4.836717,
+   "n_slots": 11107,
+   "share_positive": 0.85,
+   "z": 23.742071
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 0.989837,
+   "first": 0.10397,
+   "generality": 0.118294,
+   "last": 0.083754,
+   "n_types": 50,
+   "nbr_entropy": 6.24856,
+   "pos_entropy_norm": 0.905586,
+   "tokens": 11107
+  }
+ },
+ "voynich": {
+  "bands": {
+   "1": {
+    "cdiv": 1.619221,
+    "first": 0.191302,
+    "generality": null,
+    "last": 0.185219,
+    "n_types": 3288,
+    "nbr_entropy": 0.62135,
+    "pos_entropy_norm": 0.0,
+    "tokens": 3288
+   },
+   "11-20": {
+    "cdiv": 1.63434,
+    "first": 0.105481,
+    "generality": 0.105461,
+    "last": 0.122409,
+    "n_types": 119,
+    "nbr_entropy": 4.483691,
+    "pos_entropy_norm": 0.892357,
+    "tokens": 1740
+   },
+   "2": {
+    "cdiv": 1.673004,
+    "first": 0.177757,
+    "generality": null,
+    "last": 0.13308,
+    "n_types": 526,
+    "nbr_entropy": 1.694039,
+    "pos_entropy_norm": 0.750951,
+    "tokens": 1052
+   },
+   "21-50": {
+    "cdiv": 1.537855,
+    "first": 0.105875,
+    "generality": 0.120145,
+    "last": 0.102091,
+    "n_types": 110,
+    "nbr_entropy": 5.440918,
+    "pos_entropy_norm": 0.88434,
+    "tokens": 3475
+   },
+   "3-5": {
+    "cdiv": 1.713741,
+    "first": 0.120408,
+    "generality": 0.07818,
+    "last": 0.133333,
+    "n_types": 490,
+    "nbr_entropy": 2.584492,
+    "pos_entropy_norm": 0.888782,
+    "tokens": 1801
+   },
+   "51+": {
+    "cdiv": 1.223293,
+    "first": 0.069863,
+    "generality": 0.141938,
+    "last": 0.079619,
+    "n_types": 74,
+    "nbr_entropy": 6.707549,
+    "pos_entropy_norm": 0.917864,
+    "tokens": 10164
+   },
+   "6-10": {
+    "cdiv": 1.661289,
+    "first": 0.141584,
+    "generality": 0.090529,
+    "last": 0.128599,
+    "n_types": 216,
+    "nbr_entropy": 3.568423,
+    "pos_entropy_norm": 0.873838,
+    "tokens": 1623
+   }
+  },
+  "classes": {
+   "a_start": {
+    "cdiv": 1.263972,
+    "examples": [
+     "aiin",
+     "ar",
+     "al",
+     "ain",
+     "am",
+     "air",
+     "aiiin",
+     "aiir"
+    ],
+    "first": 0.001747,
+    "generality": 0.134675,
+    "last": 0.149465,
+    "n_types": 8,
+    "nbr_entropy": 6.393852,
+    "pos_entropy_norm": 0.840035,
+    "swap": {
+     "base": -4.041685,
+     "loss": 1.771288,
+     "loss_sd": 2.82068,
+     "n_slots": 1085,
+     "share_positive": 0.6025,
+     "z": 12.559296
+    },
+    "tokens": 1085
+   },
+   "al_final": {
+    "cdiv": 1.393787,
+    "examples": [
+     "al",
+     "qokal",
+     "dal",
+     "otal",
+     "okal",
+     "qotal",
+     "chal",
+     "sal"
+    ],
+    "first": 0.05089,
+    "generality": 0.133682,
+    "last": 0.085171,
+    "n_types": 11,
+    "nbr_entropy": 6.033957,
+    "pos_entropy_norm": 0.919585,
+    "swap": {
+     "base": -4.703717,
+     "loss": 1.907691,
+     "loss_sd": 2.505907,
+     "n_slots": 856,
+     "share_positive": 0.68,
+     "z": 15.225554
+    },
+    "tokens": 856
+   },
+   "ar_final": {
+    "cdiv": 1.342869,
+    "examples": [
+     "ar",
+     "dar",
+     "qokar",
+     "otar",
+     "okar",
+     "qotar",
+     "sar",
+     "kar"
+    ],
+    "first": 0.099309,
+    "generality": 0.1334,
+    "last": 0.0489,
+    "n_types": 14,
+    "nbr_entropy": 6.09982,
+    "pos_entropy_norm": 0.8814,
+    "swap": {
+     "base": -4.647996,
+     "loss": 1.718592,
+     "loss_sd": 2.640285,
+     "n_slots": 1170,
+     "share_positive": 0.635,
+     "z": 13.01823
+    },
+    "tokens": 1170
+   },
+   "ch_start": {
+    "cdiv": 1.50651,
+    "examples": [
+     "chedy",
+     "chey",
+     "cheey",
+     "chdy",
+     "chckhy",
+     "chol",
+     "cheol",
+     "chcthy"
+    ],
+    "first": 0.016958,
+    "generality": 0.128951,
+    "last": 0.056729,
+    "n_types": 30,
+    "nbr_entropy": 5.9352,
+    "pos_entropy_norm": 0.941152,
+    "swap": {
+     "base": -4.679313,
+     "loss": 1.493125,
+     "loss_sd": 2.590102,
+     "n_slots": 2110,
+     "share_positive": 0.605,
+     "z": 11.529469
+    },
+    "tokens": 2110
+   },
+   "d_start": {
+    "cdiv": 1.191073,
+    "examples": [
+     "daiin",
+     "dar",
+     "dal",
+     "dy",
+     "dain",
+     "dair",
+     "dol",
+     "dam"
+    ],
+    "first": 0.296006,
+    "generality": 0.136437,
+    "last": 0.155977,
+    "n_types": 11,
+    "nbr_entropy": 6.102377,
+    "pos_entropy_norm": 0.80789,
+    "swap": {
+     "base": -4.318007,
+     "loss": 1.322152,
+     "loss_sd": 2.101346,
+     "n_slots": 1048,
+     "share_positive": 0.605,
+     "z": 12.583855
+    },
+    "tokens": 1048
+   },
+   "dy_final": {
+    "cdiv": 1.423445,
+    "examples": [
+     "chedy",
+     "shedy",
+     "qokeedy",
+     "qokedy",
+     "otedy",
+     "chdy",
+     "lchedy",
+     "dy"
+    ],
+    "first": 0.095642,
+    "generality": 0.125616,
+    "last": 0.100753,
+    "n_types": 50,
+    "nbr_entropy": 5.907163,
+    "pos_entropy_norm": 0.904833,
+    "swap": {
+     "base": -4.437384,
+     "loss": 1.7931,
+     "loss_sd": 2.704106,
+     "n_slots": 3753,
+     "share_positive": 0.705,
+     "z": 13.262053
+    },
+    "tokens": 3753
+   },
+   "gallows_start": {
+    "cdiv": 1.447632,
+    "examples": [
+     "keedy",
+     "kaiin",
+     "kar",
+     "kedy",
+     "kain",
+     "tedy",
+     "pchedy",
+     "tar"
+    ],
+    "first": 0.184183,
+    "generality": 0.122771,
+    "last": 0.032811,
+    "n_types": 14,
+    "nbr_entropy": 5.525732,
+    "pos_entropy_norm": 0.855368,
+    "swap": {
+     "base": -3.871102,
+     "loss": 1.088784,
+     "loss_sd": 1.754935,
+     "n_slots": 525,
+     "share_positive": 0.5825,
+     "z": 12.408258
+    },
+    "tokens": 525
+   },
+   "in_final": {
+    "cdiv": 1.376975,
+    "examples": [
+     "aiin",
+     "daiin",
+     "qokain",
+     "qokaiin",
+     "okaiin",
+     "okain",
+     "dain",
+     "otaiin"
+    ],
+    "first": 0.111942,
+    "generality": 0.131,
+    "last": 0.070604,
+    "n_types": 31,
+    "nbr_entropy": 6.13557,
+    "pos_entropy_norm": 0.909684,
+    "swap": {
+     "base": -4.301406,
+     "loss": 2.156082,
+     "loss_sd": 2.866834,
+     "n_slots": 2764,
+     "share_positive": 0.71,
+     "z": 15.041555
+    },
+    "tokens": 2764
+   },
+   "m_final": {
+    "cdiv": 1.080823,
+    "examples": [
+     "am",
+     "otam",
+     "dam",
+     "okam",
+     "qokam"
+    ],
+    "first": 0.0,
+    "generality": 0.126902,
+    "last": 0.756634,
+    "n_types": 5,
+    "nbr_entropy": 5.077416,
+    "pos_entropy_norm": 0.540975,
+    "swap": {
+     "base": -2.676101,
+     "loss": 0.714477,
+     "loss_sd": 1.282317,
+     "n_slots": 175,
+     "share_positive": 0.444724,
+     "z": 11.115633
+    },
+    "tokens": 175
+   },
+   "o_start": {
+    "cdiv": 1.445535,
+    "examples": [
+     "ol",
+     "or",
+     "okaiin",
+     "otedy",
+     "okain",
+     "okeey",
+     "otar",
+     "okedy"
+    ],
+    "first": 0.038213,
+    "generality": 0.128899,
+    "last": 0.143867,
+    "n_types": 47,
+    "nbr_entropy": 5.950375,
+    "pos_entropy_norm": 0.906494,
+    "swap": {
+     "base": -4.535006,
+     "loss": 2.061355,
+     "loss_sd": 2.527657,
+     "n_slots": 3255,
+     "share_positive": 0.6875,
+     "z": 16.310403
+    },
+    "tokens": 3255
+   },
+   "ol_final": {
+    "cdiv": 1.371558,
+    "examples": [
+     "ol",
+     "qol",
+     "chol",
+     "cheol",
+     "sheol",
+     "shol",
+     "qokol",
+     "sol"
+    ],
+    "first": 0.153759,
+    "generality": 0.131847,
+    "last": 0.059917,
+    "n_types": 14,
+    "nbr_entropy": 5.937363,
+    "pos_entropy_norm": 0.892773,
+    "swap": {
+     "base": -4.549945,
+     "loss": 1.335707,
+     "loss_sd": 2.697143,
+     "n_slots": 1140,
+     "share_positive": 0.535,
+     "z": 9.904607
+    },
+    "tokens": 1140
+   },
+   "or_final": {
+    "cdiv": 1.432312,
+    "examples": [
+     "or",
+     "lor",
+     "cheor",
+     "sor",
+     "chor",
+     "shor",
+     "olor",
+     "sheor"
+    ],
+    "first": 0.189127,
+    "generality": 0.125459,
+    "last": 0.076835,
+    "n_types": 9,
+    "nbr_entropy": 5.419061,
+    "pos_entropy_norm": 0.865217,
+    "swap": {
+     "base": -4.229976,
+     "loss": 0.865935,
+     "loss_sd": 2.588531,
+     "n_slots": 474,
+     "share_positive": 0.44,
+     "z": 6.69055
+    },
+    "tokens": 474
+   },
+   "qo_start": {
+    "cdiv": 1.39657,
+    "examples": [
+     "qokeedy",
+     "qokain",
+     "qokedy",
+     "qokeey",
+     "qokaiin",
+     "qokal",
+     "qokar",
+     "qol"
+    ],
+    "first": 0.063775,
+    "generality": 0.130182,
+    "last": 0.079058,
+    "n_types": 32,
+    "nbr_entropy": 6.08719,
+    "pos_entropy_norm": 0.9303,
+    "swap": {
+     "base": -4.459295,
+     "loss": 2.352356,
+     "loss_sd": 2.493075,
+     "n_slots": 2910,
+     "share_positive": 0.7525,
+     "z": 18.871119
+    },
+    "tokens": 2910
+   },
+   "y_final": {
+    "cdiv": 1.461766,
+    "examples": [
+     "chedy",
+     "shedy",
+     "qokeedy",
+     "qokedy",
+     "qokeey",
+     "chey",
+     "shey",
+     "y"
+    ],
+    "first": 0.073846,
+    "generality": 0.126769,
+    "last": 0.095018,
+    "n_types": 92,
+    "nbr_entropy": 5.941504,
+    "pos_entropy_norm": 0.91433,
+    "swap": {
+     "base": -4.443893,
+     "loss": 1.943825,
+     "loss_sd": 2.743435,
+     "n_slots": 6477,
+     "share_positive": 0.705,
+     "z": 14.170737
+    },
+    "tokens": 6477
+   }
+  },
+  "mid50": {
+   "cdiv": 1.657237,
+   "first": 0.08709,
+   "generality": 0.106213,
+   "last": 0.111831,
+   "n_types": 50,
+   "nbr_entropy": 4.660949,
+   "pos_entropy_norm": 0.890261,
+   "tokens": 804
+  },
+  "n_types": 4823,
+  "swap_mid50": {
+   "base": -3.281251,
+   "loss": 0.512197,
+   "loss_sd": 1.00703,
+   "n_slots": 804,
+   "share_positive": 0.3875,
+   "z": 10.172432
+  },
+  "swap_top50": {
+   "base": -4.6333,
+   "loss": 3.176774,
+   "loss_sd": 3.187993,
+   "n_slots": 8675,
+   "share_positive": 0.8025,
+   "z": 19.929619
+  },
+  "tokens": 23143,
+  "top50": {
+   "cdiv": 1.159039,
+   "first": 0.057223,
+   "generality": 0.14644,
+   "last": 0.068861,
+   "n_types": 50,
+   "nbr_entropy": 6.986558,
+   "pos_entropy_norm": 0.939708,
+   "tokens": 8675
+  }
+ }
+}

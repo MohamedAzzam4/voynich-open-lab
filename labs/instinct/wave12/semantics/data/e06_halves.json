@@ -1,0 +1,1590 @@
+{
+ "arabic": {
+  "real": {
+   "rel": {
+    "base": 0.256701,
+    "gap": 0.064562,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.321263,
+    "share_positive": 0.915254,
+    "targets": 59,
+    "z": 9.279132
+   },
+   "unrel": {
+    "base": 0.29375,
+    "gap": 0.048147,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.341897,
+    "share_positive": 0.783333,
+    "targets": 60,
+    "z": 6.258448
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.293429,
+    "gap": 0.029562,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.322991,
+    "share_positive": 0.724638,
+    "targets": 69,
+    "z": 5.450651
+   },
+   "unrel": {
+    "base": 0.329392,
+    "gap": 0.002188,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.33158,
+    "share_positive": 0.463768,
+    "targets": 69,
+    "z": 0.522044
+   }
+  }
+ },
+ "english_herbal": {
+  "iid": {
+   "rel": {
+    "base": 0.305451,
+    "gap": 0.015617,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.321068,
+    "share_positive": 0.695652,
+    "targets": 69,
+    "z": 2.944517
+   },
+   "unrel": {
+    "base": 0.333214,
+    "gap": -0.006515,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.326699,
+    "share_positive": 0.371429,
+    "targets": 70,
+    "z": -1.484254
+   }
+  },
+  "markov1": {
+   "rel": {
+    "base": 0.265486,
+    "gap": 0.062662,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.328148,
+    "share_positive": 0.879518,
+    "targets": 83,
+    "z": 9.321857
+   },
+   "unrel": {
+    "base": 0.289829,
+    "gap": 0.081596,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.371426,
+    "share_positive": 0.904762,
+    "targets": 84,
+    "z": 10.755096
+   }
+  },
+  "real": {
+   "rel": {
+    "base": 0.270052,
+    "gap": 0.072283,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.342335,
+    "share_positive": 0.835616,
+    "targets": 73,
+    "z": 9.702496
+   },
+   "unrel": {
+    "base": 0.303764,
+    "gap": 0.070131,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.373895,
+    "share_positive": 0.905405,
+    "targets": 74,
+    "z": 11.449196
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.292391,
+    "gap": 0.024891,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.317283,
+    "share_positive": 0.6625,
+    "targets": 80,
+    "z": 4.763897
+   },
+   "unrel": {
+    "base": 0.332496,
+    "gap": -5.8e-05,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.332438,
+    "share_positive": 0.481481,
+    "targets": 81,
+    "z": -0.015738
+   }
+  },
+  "within": {
+   "rel": {
+    "base": 0.279382,
+    "gap": 0.061733,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.341116,
+    "share_positive": 0.835616,
+    "targets": 73,
+    "z": 9.304832
+   },
+   "unrel": {
+    "base": 0.310266,
+    "gap": 0.060172,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.370437,
+    "share_positive": 0.824324,
+    "targets": 74,
+    "z": 8.556602
+   }
+  }
+ },
+ "english_index": {
+  "real": {
+   "rel": {
+    "base": 0.259077,
+    "gap": 0.050534,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.309611,
+    "share_positive": 0.909091,
+    "targets": 44,
+    "z": 9.004403
+   },
+   "unrel": {
+    "base": 0.291697,
+    "gap": 0.045913,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.33761,
+    "share_positive": 0.795455,
+    "targets": 44,
+    "z": 4.565496
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.255357,
+    "gap": 0.030594,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.285951,
+    "share_positive": 0.803922,
+    "targets": 51,
+    "z": 6.250893
+   },
+   "unrel": {
+    "base": 0.311936,
+    "gap": -0.002623,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.309312,
+    "share_positive": 0.431373,
+    "targets": 51,
+    "z": -0.494023
+   }
+  }
+ },
+ "english_law": {
+  "real": {
+   "rel": {
+    "base": 0.254535,
+    "gap": 0.046099,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.300634,
+    "share_positive": 0.846154,
+    "targets": 65,
+    "z": 8.258256
+   },
+   "unrel": {
+    "base": 0.291621,
+    "gap": 0.044368,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.335989,
+    "share_positive": 0.753846,
+    "targets": 65,
+    "z": 5.719532
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.284077,
+    "gap": 0.024265,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.308342,
+    "share_positive": 0.794118,
+    "targets": 68,
+    "z": 4.689093
+   },
+   "unrel": {
+    "base": 0.330241,
+    "gap": -0.011807,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.318435,
+    "share_positive": 0.441176,
+    "targets": 68,
+    "z": -2.834376
+   }
+  }
+ },
+ "english_med": {
+  "real": {
+   "rel": {
+    "base": 0.268542,
+    "gap": 0.068726,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.337268,
+    "share_positive": 0.885714,
+    "targets": 70,
+    "z": 9.852273
+   },
+   "unrel": {
+    "base": 0.295442,
+    "gap": 0.082138,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.37758,
+    "share_positive": 0.942857,
+    "targets": 70,
+    "z": 10.879367
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.281189,
+    "gap": 0.039314,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.320503,
+    "share_positive": 0.779412,
+    "targets": 68,
+    "z": 6.89515
+   },
+   "unrel": {
+    "base": 0.325581,
+    "gap": -0.000334,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.325247,
+    "share_positive": 0.455882,
+    "targets": 68,
+    "z": -0.091881
+   }
+  }
+ },
+ "english_pp": {
+  "real": {
+   "rel": {
+    "base": 0.288561,
+    "gap": 0.048973,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.337534,
+    "share_positive": 0.818182,
+    "targets": 77,
+    "z": 8.586585
+   },
+   "unrel": {
+    "base": 0.314045,
+    "gap": 0.03962,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.353665,
+    "share_positive": 0.75641,
+    "targets": 78,
+    "z": 6.501929
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.301189,
+    "gap": 0.02197,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.32316,
+    "share_positive": 0.675,
+    "targets": 80,
+    "z": 4.017505
+   },
+   "unrel": {
+    "base": 0.342356,
+    "gap": 0.001055,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.343411,
+    "share_positive": 0.525,
+    "targets": 80,
+    "z": 0.344441
+   }
+  }
+ },
+ "english_recipes": {
+  "real": {
+   "rel": {
+    "base": 0.248278,
+    "gap": 0.15341,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.401688,
+    "share_positive": 0.990741,
+    "targets": 108,
+    "z": 21.344832
+   },
+   "unrel": {
+    "base": 0.251945,
+    "gap": 0.187626,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.439571,
+    "share_positive": 0.972727,
+    "targets": 110,
+    "z": 19.865314
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.327115,
+    "gap": 0.013404,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.340519,
+    "share_positive": 0.5625,
+    "targets": 112,
+    "z": 3.362827
+   },
+   "unrel": {
+    "base": 0.345707,
+    "gap": 0.002514,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.348221,
+    "share_positive": 0.482456,
+    "targets": 114,
+    "z": 0.901777
+   }
+  }
+ },
+ "english_recipes2": {
+  "real": {
+   "rel": {
+    "base": 0.236496,
+    "gap": 0.088229,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.324725,
+    "share_positive": 0.926471,
+    "targets": 68,
+    "z": 11.243089
+   },
+   "unrel": {
+    "base": 0.2681,
+    "gap": 0.08012,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.34822,
+    "share_positive": 0.882353,
+    "targets": 68,
+    "z": 7.461551
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.284757,
+    "gap": 0.022341,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.307098,
+    "share_positive": 0.657143,
+    "targets": 70,
+    "z": 3.719724
+   },
+   "unrel": {
+    "base": 0.320928,
+    "gap": -0.014564,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.306364,
+    "share_positive": 0.285714,
+    "targets": 70,
+    "z": -3.627084
+   }
+  }
+ },
+ "english_tech": {
+  "real": {
+   "rel": {
+    "base": 0.268685,
+    "gap": 0.05458,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.323265,
+    "share_positive": 0.828571,
+    "targets": 70,
+    "z": 8.652892
+   },
+   "unrel": {
+    "base": 0.300111,
+    "gap": 0.054538,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.354649,
+    "share_positive": 0.842857,
+    "targets": 70,
+    "z": 8.507468
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.304888,
+    "gap": 0.021519,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.326407,
+    "share_positive": 0.716216,
+    "targets": 74,
+    "z": 4.319923
+   },
+   "unrel": {
+    "base": 0.343457,
+    "gap": -0.009881,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.333577,
+    "share_positive": 0.386667,
+    "targets": 75,
+    "z": -2.605575
+   }
+  }
+ },
+ "german_effi": {
+  "real": {
+   "rel": {
+    "base": 0.296582,
+    "gap": 0.048344,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.344926,
+    "share_positive": 0.794872,
+    "targets": 78,
+    "z": 7.580875
+   },
+   "unrel": {
+    "base": 0.329805,
+    "gap": 0.039058,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.368864,
+    "share_positive": 0.7375,
+    "targets": 80,
+    "z": 6.546996
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.31155,
+    "gap": 0.02891,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.34046,
+    "share_positive": 0.654762,
+    "targets": 84,
+    "z": 5.068287
+   },
+   "unrel": {
+    "base": 0.35478,
+    "gap": -0.002929,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.351852,
+    "share_positive": 0.470588,
+    "targets": 85,
+    "z": -0.893779
+   }
+  }
+ },
+ "german_pharm": {
+  "real": {
+   "rel": {
+    "base": 0.238276,
+    "gap": 0.057646,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.295923,
+    "share_positive": 0.944444,
+    "targets": 54,
+    "z": 9.290928
+   },
+   "unrel": {
+    "base": 0.297853,
+    "gap": 0.026237,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.32409,
+    "share_positive": 0.714286,
+    "targets": 56,
+    "z": 3.706958
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.240211,
+    "gap": 0.036802,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.277014,
+    "share_positive": 0.781818,
+    "targets": 55,
+    "z": 5.068011
+   },
+   "unrel": {
+    "base": 0.302108,
+    "gap": -0.005272,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.296836,
+    "share_positive": 0.454545,
+    "targets": 55,
+    "z": -0.998187
+   }
+  }
+ },
+ "german_prozess": {
+  "real": {
+   "rel": {
+    "base": 0.292669,
+    "gap": 0.045432,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.338101,
+    "share_positive": 0.802469,
+    "targets": 81,
+    "z": 7.76772
+   },
+   "unrel": {
+    "base": 0.322371,
+    "gap": 0.030104,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.352475,
+    "share_positive": 0.746988,
+    "targets": 83,
+    "z": 5.503283
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.304894,
+    "gap": 0.022072,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.326966,
+    "share_positive": 0.658824,
+    "targets": 85,
+    "z": 4.372278
+   },
+   "unrel": {
+    "base": 0.346353,
+    "gap": -0.009742,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.336611,
+    "share_positive": 0.372093,
+    "targets": 86,
+    "z": -2.967644
+   }
+  }
+ },
+ "german_recipes": {
+  "real": {
+   "rel": {
+    "base": 0.233296,
+    "gap": 0.085042,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.318338,
+    "share_positive": 0.924051,
+    "targets": 79,
+    "z": 11.739136
+   },
+   "unrel": {
+    "base": 0.253814,
+    "gap": 0.096273,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.350087,
+    "share_positive": 0.936709,
+    "targets": 79,
+    "z": 14.115486
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.29906,
+    "gap": 0.020334,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.319394,
+    "share_positive": 0.651685,
+    "targets": 89,
+    "z": 4.513706
+   },
+   "unrel": {
+    "base": 0.327977,
+    "gap": 0.003052,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.331029,
+    "share_positive": 0.58427,
+    "targets": 89,
+    "z": 0.867585
+   }
+  }
+ },
+ "hebrew": {
+  "real": {
+   "rel": {
+    "base": 0.286219,
+    "gap": 0.073872,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.360091,
+    "share_positive": 0.892308,
+    "targets": 65,
+    "z": 9.454294
+   },
+   "unrel": {
+    "base": 0.304967,
+    "gap": 0.066744,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.371711,
+    "share_positive": 0.867647,
+    "targets": 68,
+    "z": 7.508197
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.296585,
+    "gap": 0.029868,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.326453,
+    "share_positive": 0.745763,
+    "targets": 59,
+    "z": 4.727954
+   },
+   "unrel": {
+    "base": 0.335135,
+    "gap": 0.008273,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.343408,
+    "share_positive": 0.650794,
+    "targets": 63,
+    "z": 2.162611
+   }
+  }
+ },
+ "it2a": {
+  "iid": {
+   "rel": {
+    "base": 0.368673,
+    "gap": -0.005556,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.363116,
+    "share_positive": 0.353659,
+    "targets": 82,
+    "z": -1.380688
+   },
+   "unrel": {
+    "base": 0.368476,
+    "gap": 0.001415,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.369891,
+    "share_positive": 0.5,
+    "targets": 82,
+    "z": 0.406641
+   }
+  },
+  "markov1": {
+   "rel": {
+    "base": 0.308771,
+    "gap": 0.089961,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.398731,
+    "share_positive": 0.841584,
+    "targets": 101,
+    "z": 9.816277
+   },
+   "unrel": {
+    "base": 0.299966,
+    "gap": 0.083554,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.38352,
+    "share_positive": 0.821782,
+    "targets": 101,
+    "z": 9.083339
+   }
+  },
+  "real": {
+   "rel": {
+    "base": 0.350308,
+    "gap": 0.023759,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.374067,
+    "share_positive": 0.707317,
+    "targets": 82,
+    "z": 5.108247
+   },
+   "unrel": {
+    "base": 0.338695,
+    "gap": 0.025556,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.364252,
+    "share_positive": 0.719512,
+    "targets": 82,
+    "z": 5.343851
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.356056,
+    "gap": 0.00943,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.365487,
+    "share_positive": 0.582418,
+    "targets": 91,
+    "z": 2.990925
+   },
+   "unrel": {
+    "base": 0.356996,
+    "gap": -0.007106,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.349891,
+    "share_positive": 0.362637,
+    "targets": 91,
+    "z": -2.325256
+   }
+  },
+  "within": {
+   "rel": {
+    "base": 0.343793,
+    "gap": 0.023978,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.367771,
+    "share_positive": 0.756098,
+    "targets": 82,
+    "z": 6.177904
+   },
+   "unrel": {
+    "base": 0.34005,
+    "gap": 0.015096,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.355146,
+    "share_positive": 0.585366,
+    "targets": 82,
+    "z": 3.24095
+   }
+  }
+ },
+ "italian": {
+  "real": {
+   "rel": {
+    "base": 0.276443,
+    "gap": 0.038988,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.315431,
+    "share_positive": 0.71875,
+    "targets": 64,
+    "z": 4.741349
+   },
+   "unrel": {
+    "base": 0.305133,
+    "gap": 0.018994,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.324127,
+    "share_positive": 0.661538,
+    "targets": 65,
+    "z": 3.213109
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.300179,
+    "gap": 0.021143,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.321322,
+    "share_positive": 0.695652,
+    "targets": 69,
+    "z": 4.150447
+   },
+   "unrel": {
+    "base": 0.336907,
+    "gap": -0.002125,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.334783,
+    "share_positive": 0.414286,
+    "targets": 70,
+    "z": -0.586217
+   }
+  }
+ },
+ "italian_recipes": {
+  "real": {
+   "rel": {
+    "base": 0.264484,
+    "gap": 0.108848,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.373331,
+    "share_positive": 0.942029,
+    "targets": 69,
+    "z": 11.479938
+   },
+   "unrel": {
+    "base": 0.278648,
+    "gap": 0.093038,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.371686,
+    "share_positive": 0.915493,
+    "targets": 71,
+    "z": 10.285134
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.297302,
+    "gap": 0.023623,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.320925,
+    "share_positive": 0.632911,
+    "targets": 79,
+    "z": 3.82571
+   },
+   "unrel": {
+    "base": 0.334282,
+    "gap": -0.003852,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.33043,
+    "share_positive": 0.4375,
+    "targets": 80,
+    "z": -1.310226
+   }
+  }
+ },
+ "latin_agri": {
+  "iid": {
+   "rel": {
+    "base": 0.270411,
+    "gap": 0.042373,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.312783,
+    "share_positive": 0.945946,
+    "targets": 37,
+    "z": 8.445204
+   },
+   "unrel": {
+    "base": 0.342368,
+    "gap": -0.006893,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.335474,
+    "share_positive": 0.405405,
+    "targets": 37,
+    "z": -1.053397
+   }
+  },
+  "markov1": {
+   "rel": {
+    "base": 0.195156,
+    "gap": 0.154032,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.349189,
+    "share_positive": 0.934783,
+    "targets": 46,
+    "z": 10.495101
+   },
+   "unrel": {
+    "base": 0.252769,
+    "gap": 0.183533,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.436302,
+    "share_positive": 0.978261,
+    "targets": 46,
+    "z": 9.502247
+   }
+  },
+  "real": {
+   "rel": {
+    "base": 0.248809,
+    "gap": 0.061219,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.310028,
+    "share_positive": 0.85,
+    "targets": 40,
+    "z": 6.36142
+   },
+   "unrel": {
+    "base": 0.313151,
+    "gap": 0.010962,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.324113,
+    "share_positive": 0.525,
+    "targets": 40,
+    "z": 1.180769
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.258854,
+    "gap": 0.037738,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.296591,
+    "share_positive": 0.807692,
+    "targets": 52,
+    "z": 5.559549
+   },
+   "unrel": {
+    "base": 0.327543,
+    "gap": 0.003448,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.330991,
+    "share_positive": 0.480769,
+    "targets": 52,
+    "z": 0.723994
+   }
+  },
+  "within": {
+   "rel": {
+    "base": 0.257966,
+    "gap": 0.060588,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.318554,
+    "share_positive": 0.925,
+    "targets": 40,
+    "z": 7.508262
+   },
+   "unrel": {
+    "base": 0.319424,
+    "gap": 0.000299,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.319723,
+    "share_positive": 0.45,
+    "targets": 40,
+    "z": 0.040419
+   }
+  }
+ },
+ "latin_arch": {
+  "real": {
+   "rel": {
+    "base": 0.283336,
+    "gap": 0.063325,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.346661,
+    "share_positive": 0.913043,
+    "targets": 46,
+    "z": 8.299106
+   },
+   "unrel": {
+    "base": 0.331685,
+    "gap": 0.020144,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.351829,
+    "share_positive": 0.717391,
+    "targets": 46,
+    "z": 2.190808
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.275315,
+    "gap": 0.033403,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.308719,
+    "share_positive": 0.705882,
+    "targets": 51,
+    "z": 4.705772
+   },
+   "unrel": {
+    "base": 0.326446,
+    "gap": 0.001701,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.328147,
+    "share_positive": 0.529412,
+    "targets": 51,
+    "z": 0.403196
+   }
+  }
+ },
+ "latin_caesar": {
+  "real": {
+   "rel": {
+    "base": 0.270508,
+    "gap": 0.044331,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.314839,
+    "share_positive": 0.86,
+    "targets": 50,
+    "z": 6.257984
+   },
+   "unrel": {
+    "base": 0.310898,
+    "gap": 0.016791,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.327689,
+    "share_positive": 0.64,
+    "targets": 50,
+    "z": 2.506368
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.282058,
+    "gap": 0.026639,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.308698,
+    "share_positive": 0.634615,
+    "targets": 52,
+    "z": 3.481474
+   },
+   "unrel": {
+    "base": 0.325542,
+    "gap": -0.003174,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.322367,
+    "share_positive": 0.5,
+    "targets": 52,
+    "z": -0.667156
+   }
+  }
+ },
+ "latin_conf": {
+  "real": {
+   "rel": {
+    "base": 0.262363,
+    "gap": 0.066591,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.328954,
+    "share_positive": 0.859155,
+    "targets": 71,
+    "z": 8.555345
+   },
+   "unrel": {
+    "base": 0.290641,
+    "gap": 0.051924,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.342565,
+    "share_positive": 0.816901,
+    "targets": 71,
+    "z": 6.561947
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.283059,
+    "gap": 0.026324,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.309383,
+    "share_positive": 0.630137,
+    "targets": 73,
+    "z": 4.024726
+   },
+   "unrel": {
+    "base": 0.330804,
+    "gap": 0.001306,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.33211,
+    "share_positive": 0.506849,
+    "targets": 73,
+    "z": 0.339775
+   }
+  }
+ },
+ "latin_law": {
+  "real": {
+   "rel": {
+    "base": 0.296227,
+    "gap": 0.052264,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.348491,
+    "share_positive": 0.837838,
+    "targets": 74,
+    "z": 7.277788
+   },
+   "unrel": {
+    "base": 0.328883,
+    "gap": 0.046383,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.375266,
+    "share_positive": 0.810811,
+    "targets": 74,
+    "z": 5.81262
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.309985,
+    "gap": 0.027872,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.337857,
+    "share_positive": 0.675,
+    "targets": 80,
+    "z": 5.117793
+   },
+   "unrel": {
+    "base": 0.348686,
+    "gap": -0.003895,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.34479,
+    "share_positive": 0.5,
+    "targets": 80,
+    "z": -1.005396
+   }
+  }
+ },
+ "latin_nat": {
+  "real": {
+   "rel": {
+    "base": 0.245171,
+    "gap": 0.05954,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.304712,
+    "share_positive": 0.918919,
+    "targets": 37,
+    "z": 6.92826
+   },
+   "unrel": {
+    "base": 0.267948,
+    "gap": 0.039536,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.307484,
+    "share_positive": 0.72973,
+    "targets": 37,
+    "z": 3.428865
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.266716,
+    "gap": 0.021911,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.288627,
+    "share_positive": 0.72093,
+    "targets": 43,
+    "z": 3.132436
+   },
+   "unrel": {
+    "base": 0.298317,
+    "gap": 0.004984,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.303301,
+    "share_positive": 0.44186,
+    "targets": 43,
+    "z": 0.519406
+   }
+  }
+ },
+ "latin_recipes": {
+  "real": {
+   "rel": {
+    "base": 0.303398,
+    "gap": 0.183994,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.487392,
+    "share_positive": 1.0,
+    "targets": 10,
+    "z": 9.87543
+   },
+   "unrel": {
+    "base": 0.294473,
+    "gap": 0.198916,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.493389,
+    "share_positive": 1.0,
+    "targets": 12,
+    "z": 7.872565
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.362113,
+    "gap": 0.021523,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.383635,
+    "share_positive": 0.785714,
+    "targets": 14,
+    "z": 2.083262
+   },
+   "unrel": {
+    "base": 0.368861,
+    "gap": 0.013122,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.381983,
+    "share_positive": 0.571429,
+    "targets": 14,
+    "z": 0.963647
+   }
+  }
+ },
+ "spanish": {
+  "real": {
+   "rel": {
+    "base": 0.2798,
+    "gap": 0.055626,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.335426,
+    "share_positive": 0.777778,
+    "targets": 54,
+    "z": 6.159806
+   },
+   "unrel": {
+    "base": 0.317423,
+    "gap": 0.040341,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.357764,
+    "share_positive": 0.789474,
+    "targets": 57,
+    "z": 4.894733
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.282661,
+    "gap": 0.041851,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.324512,
+    "share_positive": 0.803279,
+    "targets": 61,
+    "z": 6.515683
+   },
+   "unrel": {
+    "base": 0.331743,
+    "gap": -0.001685,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.330059,
+    "share_positive": 0.507937,
+    "targets": 63,
+    "z": -0.496777
+   }
+  }
+ },
+ "voynich": {
+  "iid": {
+   "rel": {
+    "base": 0.362464,
+    "gap": 0.00369,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.366154,
+    "share_positive": 0.534091,
+    "targets": 88,
+    "z": 1.036023
+   },
+   "unrel": {
+    "base": 0.372681,
+    "gap": -0.00802,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.364662,
+    "share_positive": 0.420455,
+    "targets": 88,
+    "z": -2.50359
+   }
+  },
+  "markov1": {
+   "rel": {
+    "base": 0.309359,
+    "gap": 0.097916,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.407275,
+    "share_positive": 0.894231,
+    "targets": 104,
+    "z": 10.3559
+   },
+   "unrel": {
+    "base": 0.300179,
+    "gap": 0.078607,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.378786,
+    "share_positive": 0.836538,
+    "targets": 104,
+    "z": 10.053659
+   }
+  },
+  "real": {
+   "rel": {
+    "base": 0.354196,
+    "gap": 0.02022,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.374416,
+    "share_positive": 0.666667,
+    "targets": 87,
+    "z": 4.359624
+   },
+   "unrel": {
+    "base": 0.334006,
+    "gap": 0.027327,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.361333,
+    "share_positive": 0.712644,
+    "targets": 87,
+    "z": 5.645169
+   }
+  },
+  "rulegen": {
+   "rel": {
+    "base": 0.353826,
+    "gap": -0.000477,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.353348,
+    "share_positive": 0.41573,
+    "targets": 89,
+    "z": -0.120884
+   },
+   "unrel": {
+    "base": 0.355727,
+    "gap": -0.000508,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.355219,
+    "share_positive": 0.47191,
+    "targets": 89,
+    "z": -0.138621
+   }
+  },
+  "within": {
+   "rel": {
+    "base": 0.354369,
+    "gap": 0.009812,
+    "k": 10,
+    "min_count": 20,
+    "pool": "rel",
+    "score": 0.364181,
+    "share_positive": 0.528736,
+    "targets": 87,
+    "z": 2.160042
+   },
+   "unrel": {
+    "base": 0.342463,
+    "gap": 0.01742,
+    "k": 10,
+    "min_count": 20,
+    "pool": "unrel",
+    "score": 0.359883,
+    "share_positive": 0.643678,
+    "targets": 87,
+    "z": 4.209416
+   }
+  }
+ }
+}

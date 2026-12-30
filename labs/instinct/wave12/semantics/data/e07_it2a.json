@@ -1,0 +1,422 @@
+{
+ "it2a": {
+  "dist": {
+   "cmin": 5,
+   "dists": [
+    1,
+    2,
+    4,
+    8
+   ],
+   "n": 622,
+   "reps": 5,
+   "rows": [
+    {
+     "all": {
+      "assoc": 1.719781,
+      "attested": 502,
+      "attested_mass": 4480.0,
+      "excess": 1.287593,
+      "mass_share": 0.186201,
+      "null": 0.432187,
+      "oe_ratio": 1.057936,
+      "pairs": 386262
+     },
+     "d": 1,
+     "rel": {
+      "assoc": 1.561922,
+      "attested": 210,
+      "attested_mass": 1780.0,
+      "excess": 1.104516,
+      "mass_share": 0.15366,
+      "null": 0.457406,
+      "oe_ratio": 1.111196,
+      "pairs": 191382
+     },
+     "unrel": {
+      "assoc": 1.823851,
+      "attested": 292,
+      "attested_mass": 2700.0,
+      "excess": 1.411015,
+      "mass_share": 0.216416,
+      "null": 0.412835,
+      "oe_ratio": 1.01286,
+      "pairs": 194880
+     }
+    },
+    {
+     "all": {
+      "assoc": 1.062735,
+      "attested": 364,
+      "attested_mass": 2630.0,
+      "excess": 0.597041,
+      "mass_share": 0.126382,
+      "null": 0.465694,
+      "oe_ratio": 1.041229,
+      "pairs": 386262
+     },
+     "d": 2,
+     "rel": {
+      "assoc": 1.20757,
+      "attested": 200,
+      "attested_mass": 1460.0,
+      "excess": 0.701979,
+      "mass_share": 0.133333,
+      "null": 0.505591,
+      "oe_ratio": 1.201448,
+      "pairs": 191382
+     },
+     "unrel": {
+      "assoc": 0.882,
+      "attested": 164,
+      "attested_mass": 1170.0,
+      "excess": 0.445405,
+      "mass_share": 0.118661,
+      "null": 0.436595,
+      "oe_ratio": 0.906917,
+      "pairs": 194880
+     }
+    },
+    {
+     "all": {
+      "assoc": 0.937415,
+      "attested": 188,
+      "attested_mass": 1280.0,
+      "excess": 0.416758,
+      "mass_share": 0.086172,
+      "null": 0.520656,
+      "oe_ratio": 1.017871,
+      "pairs": 386262
+     },
+     "d": 4,
+     "rel": {
+      "assoc": 1.057359,
+      "attested": 90,
+      "attested_mass": 638.0,
+      "excess": 0.550866,
+      "mass_share": 0.086779,
+      "null": 0.506493,
+      "oe_ratio": 1.094438,
+      "pairs": 191382
+     },
+     "unrel": {
+      "assoc": 0.818218,
+      "attested": 98,
+      "attested_mass": 642.0,
+      "excess": 0.29265,
+      "mass_share": 0.085577,
+      "null": 0.525568,
+      "oe_ratio": 0.952562,
+      "pairs": 194880
+     }
+    },
+    {
+     "all": {
+      "assoc": 1.7486,
+      "attested": 8,
+      "attested_mass": 42.0,
+      "excess": 0.812592,
+      "mass_share": 0.008671,
+      "null": 0.936008,
+      "oe_ratio": 0.940875,
+      "pairs": 386262
+     },
+     "d": 8,
+     "rel": {
+      "assoc": 2.643856,
+      "attested": 2,
+      "attested_mass": 10.0,
+      "excess": 1.303696,
+      "mass_share": 0.004878,
+      "null": 1.34016,
+      "oe_ratio": 0.878622,
+      "pairs": 191382
+     },
+     "unrel": {
+      "assoc": 1.468833,
+      "attested": 6,
+      "attested_mass": 32.0,
+      "excess": 0.712385,
+      "mass_share": 0.011453,
+      "null": 0.756448,
+      "oe_ratio": 0.992469,
+      "pairs": 194880
+     }
+    }
+   ],
+   "thr": 5
+  },
+  "m_class": {
+   "n_types": 4,
+   "swap": {
+    "base": -2.612033,
+    "loss": 0.631318,
+    "loss_sd": 1.069246,
+    "n_slots": 154,
+    "share_positive": 0.484925,
+    "z": 11.779112
+   },
+   "tokens": 154
+  },
+  "n_types": 4820,
+  "neigh": {
+   "bands": {
+    "11-20": {
+     "gap": 0.133089,
+     "rest": 0.104368,
+     "topk": 0.237457,
+     "types": 120
+    },
+    "21-50": {
+     "gap": 0.138639,
+     "rest": 0.119833,
+     "topk": 0.258472,
+     "types": 115
+    },
+    "3-5": {
+     "gap": 0.137258,
+     "rest": 0.077329,
+     "topk": 0.214587,
+     "types": 89
+    },
+    "51+": {
+     "gap": 0.165904,
+     "rest": 0.141481,
+     "topk": 0.307385,
+     "types": 70
+    },
+    "6-10": {
+     "gap": 0.132756,
+     "rest": 0.089131,
+     "topk": 0.221887,
+     "types": 228
+    }
+   },
+   "gap": 0.138283,
+   "gap_bandmean": 0.141529,
+   "k": 10,
+   "n": 622,
+   "rest": 0.10195,
+   "topk": 0.240233,
+   "topk_bandmean": 0.247958
+  },
+  "top50_swap": {
+   "base": -4.706334,
+   "loss": 2.863047,
+   "loss_sd": 2.959844,
+   "n_slots": 8421,
+   "share_positive": 0.7825,
+   "z": 19.345933
+  }
+ },
+ "voynich": {
+  "dist": {
+   "cmin": 5,
+   "dists": [
+    1,
+    2,
+    4,
+    8
+   ],
+   "n": 613,
+   "reps": 5,
+   "rows": [
+    {
+     "all": {
+      "assoc": 1.915775,
+      "attested": 544,
+      "attested_mass": 4840.0,
+      "excess": 1.506272,
+      "mass_share": 0.195587,
+      "null": 0.409503,
+      "oe_ratio": 1.059278,
+      "pairs": 375156
+     },
+     "d": 1,
+     "rel": {
+      "assoc": 1.689981,
+      "attested": 214,
+      "attested_mass": 1830.0,
+      "excess": 1.232319,
+      "mass_share": 0.157001,
+      "null": 0.457662,
+      "oe_ratio": 1.109968,
+      "pairs": 183454
+     },
+     "unrel": {
+      "assoc": 2.053052,
+      "attested": 330,
+      "attested_mass": 3010.0,
+      "excess": 1.679224,
+      "mass_share": 0.229947,
+      "null": 0.373828,
+      "oe_ratio": 1.017885,
+      "pairs": 191702
+     }
+    },
+    {
+     "all": {
+      "assoc": 1.122436,
+      "attested": 442,
+      "attested_mass": 3030.0,
+      "excess": 0.674135,
+      "mass_share": 0.141457,
+      "null": 0.448301,
+      "oe_ratio": 1.037268,
+      "pairs": 375156
+     },
+     "d": 2,
+     "rel": {
+      "assoc": 1.373866,
+      "attested": 222,
+      "attested_mass": 1544.0,
+      "excess": 0.852213,
+      "mass_share": 0.14103,
+      "null": 0.521652,
+      "oe_ratio": 1.179233,
+      "pairs": 183454
+     },
+     "unrel": {
+      "assoc": 0.861192,
+      "attested": 220,
+      "attested_mass": 1486.0,
+      "excess": 0.460613,
+      "mass_share": 0.141902,
+      "null": 0.400579,
+      "oe_ratio": 0.921312,
+      "pairs": 191702
+     }
+    },
+    {
+     "all": {
+      "assoc": 0.96447,
+      "attested": 192,
+      "attested_mass": 1316.0,
+      "excess": 0.453469,
+      "mass_share": 0.085488,
+      "null": 0.511002,
+      "oe_ratio": 1.019551,
+      "pairs": 375156
+     },
+     "d": 4,
+     "rel": {
+      "assoc": 1.20578,
+      "attested": 92,
+      "attested_mass": 652.0,
+      "excess": 0.632412,
+      "mass_share": 0.087142,
+      "null": 0.573368,
+      "oe_ratio": 1.117717,
+      "pairs": 183454
+     },
+     "unrel": {
+      "assoc": 0.727522,
+      "attested": 100,
+      "attested_mass": 664.0,
+      "excess": 0.250717,
+      "mass_share": 0.083923,
+      "null": 0.476805,
+      "oe_ratio": 0.941367,
+      "pairs": 191702
+     }
+    },
+    {
+     "all": {
+      "assoc": 2.796819,
+      "attested": 14,
+      "attested_mass": 70.0,
+      "excess": 1.664377,
+      "mass_share": 0.013288,
+      "null": 1.132443,
+      "oe_ratio": 0.962649,
+      "pairs": 375156
+     },
+     "d": 8,
+     "rel": {
+      "assoc": 4.143856,
+      "attested": 4,
+      "attested_mass": 20.0,
+      "excess": 3.097723,
+      "mass_share": 0.009434,
+      "null": 1.046134,
+      "oe_ratio": 0.862911,
+      "pairs": 183454
+     },
+     "unrel": {
+      "assoc": 2.258005,
+      "attested": 10,
+      "attested_mass": 50.0,
+      "excess": 1.119918,
+      "mass_share": 0.015883,
+      "null": 1.138087,
+      "oe_ratio": 1.043905,
+      "pairs": 191702
+     }
+    }
+   ],
+   "thr": 5
+  },
+  "m_class": {
+   "n_types": 5,
+   "swap": {
+    "base": -2.676101,
+    "loss": 0.714477,
+    "loss_sd": 1.282317,
+    "n_slots": 175,
+    "share_positive": 0.444724,
+    "z": 11.115633
+   },
+   "tokens": 175
+  },
+  "n_types": 4823,
+  "neigh": {
+   "bands": {
+    "11-20": {
+     "gap": 0.133955,
+     "rest": 0.105633,
+     "topk": 0.239588,
+     "types": 119
+    },
+    "21-50": {
+     "gap": 0.138706,
+     "rest": 0.120341,
+     "topk": 0.259047,
+     "types": 110
+    },
+    "3-5": {
+     "gap": 0.1364,
+     "rest": 0.078307,
+     "topk": 0.214707,
+     "types": 94
+    },
+    "51+": {
+     "gap": 0.165484,
+     "rest": 0.14217,
+     "topk": 0.307654,
+     "types": 74
+    },
+    "6-10": {
+     "gap": 0.133333,
+     "rest": 0.090677,
+     "topk": 0.22401,
+     "types": 216
+    }
+   },
+   "gap": 0.138769,
+   "gap_bandmean": 0.141575,
+   "k": 10,
+   "n": 613,
+   "rest": 0.103223,
+   "topk": 0.241992,
+   "topk_bandmean": 0.249001
+  },
+  "top50_swap": {
+   "base": -4.6333,
+   "loss": 3.176774,
+   "loss_sd": 3.187993,
+   "n_slots": 8675,
+   "share_positive": 0.8025,
+   "z": 19.929619
+  }
+ }
+}

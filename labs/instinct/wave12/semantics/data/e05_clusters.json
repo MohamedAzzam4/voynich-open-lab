@@ -1,0 +1,2940 @@
+{
+ "arabic": {
+  "big_clusters": [
+   {
+    "cluster": 9,
+    "members": [
+     "\u0622\u062e\u0631",
+     "\u0622\u0644\u0647\u0629",
+     "\u0623\u062c\u0631",
+     "\u0623\u062c\u0631\u064a",
+     "\u0623\u062c\u0645\u0639\u064a\u0646",
+     "\u0623\u062d\u0633\u0646",
+     "\u0623\u0631\u0627\u062f",
+     "\u0623\u0631\u0633\u0644\u0646\u0627\u0643",
+     "\u0623\u0633\u0623\u0644\u0643\u0645",
+     "\u0623\u0641\u0644\u0645"
+    ],
+    "size": 122
+   },
+   {
+    "cluster": 2,
+    "members": [
+     "\u0622\u0645\u0646\u0627",
+     "\u0623\u0639\u0644\u0645",
+     "\u0623\u0643\u0648\u0646",
+     "\u0623\u0646",
+     "\u0625\u0628\u0644\u064a\u0633",
+     "\u0625\u0646",
+     "\u0627\u0644\u0623\u0648\u0644\u064a\u0646",
+     "\u0627\u0644\u0633\u0628\u064a\u0644",
+     "\u0627\u0644\u0634\u064a\u0637\u0627\u0646",
+     "\u0627\u0644\u0635\u0627\u062f\u0642\u064a\u0646"
+    ],
+    "size": 59
+   },
+   {
+    "cluster": 17,
+    "members": [
+     "\u0623\u062c\u0644",
+     "\u0623\u0645\u0629",
+     "\u0623\u0645\u0631",
+     "\u0623\u0645\u0631\u0646\u0627",
+     "\u0623\u0648",
+     "\u0625\u0644\u064a\u0646\u0627",
+     "\u0625\u0644\u064a\u0647",
+     "\u0625\u0646\u0643\u0645",
+     "\u0627\u0644\u0633\u0627\u0639\u0629",
+     "\u0627\u0644\u0633\u062d\u0631\u0629"
+    ],
+    "size": 48
+   },
+   {
+    "cluster": 19,
+    "members": [
+     "\u0622\u064a\u0629",
+     "\u0623\u0625\u0644\u0647",
+     "\u0623\u0632\u0648\u0627\u062c\u0627",
+     "\u0623\u0641\u0644\u0627",
+     "\u0623\u0645\u0646",
+     "\u0623\u0646\u0641\u0633\u0643\u0645",
+     "\u0627\u0644\u0623\u0631\u0636",
+     "\u0627\u0644\u0623\u0646\u0639\u0627\u0645",
+     "\u0627\u0644\u0628\u062d\u0631",
+     "\u0627\u0644\u062b\u0645\u0631\u0627\u062a"
+    ],
+    "size": 44
+   },
+   {
+    "cluster": 3,
+    "members": [
+     "\u0623\u0628\u0627\u0646\u0627",
+     "\u0623\u0646\u062a",
+     "\u0623\u0646\u062a\u0645",
+     "\u0623\u0648\u0644",
+     "\u0625\u0644\u064a\u0647\u0645",
+     "\u0625\u0646\u0627",
+     "\u0625\u0646\u0643",
+     "\u0627\u0644\u0630\u0643\u0631",
+     "\u0627\u0644\u0638\u0627\u0644\u0645\u0648\u0646",
+     "\u0627\u0644\u0645\u0624\u0645\u0646\u064a\u0646"
+    ],
+    "size": 44
+   }
+  ],
+  "cluster_share_pos": 0.130782,
+  "cluster_share_section": 0.254335,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.046543,
+   "mi": 0.048488,
+   "null": 0.001946,
+   "z": 97.510061
+  },
+  "mi_cluster_section": {
+   "excess": 0.03092,
+   "mi": 0.034458,
+   "null": 0.003537,
+   "z": 50.628952
+  },
+  "mi_word_pos": {
+   "excess": 0.355882,
+   "mi": 0.426702,
+   "null": 0.070821,
+   "z": 165.814911
+  },
+  "mi_word_section": {
+   "excess": 0.121573,
+   "mi": 0.27785,
+   "null": 0.156276,
+   "z": 32.481688
+  },
+  "n": 678
+ },
+ "english_herbal": {
+  "big_clusters": [
+   {
+    "cluster": 17,
+    "members": [
+     "according",
+     "air",
+     "always",
+     "are",
+     "authors",
+     "beauty",
+     "besides",
+     "best",
+     "better",
+     "binding"
+    ],
+    "size": 82
+   },
+   {
+    "cluster": 10,
+    "members": [
+     "against",
+     "agues",
+     "also",
+     "and",
+     "apply",
+     "been",
+     "biting",
+     "bleeding",
+     "breath",
+     "children"
+    ],
+    "size": 62
+   },
+   {
+    "cluster": 9,
+    "members": [
+     "a",
+     "add",
+     "afterwards",
+     "again",
+     "beat",
+     "beaten",
+     "bruise",
+     "cloth",
+     "cover",
+     "dly"
+    ],
+    "size": 55
+   },
+   {
+    "cluster": 0,
+    "members": [
+     "applied",
+     "ashes",
+     "away",
+     "bark",
+     "bathed",
+     "being",
+     "berries",
+     "between",
+     "boiled",
+     "bruised"
+    ],
+    "size": 53
+   },
+   {
+    "cluster": 15,
+    "members": [
+     "be",
+     "can",
+     "cannot",
+     "care",
+     "describe",
+     "do",
+     "done",
+     "easily",
+     "enough",
+     "find"
+    ],
+    "size": 48
+   }
+  ],
+  "cluster_share_pos": 0.133967,
+  "cluster_share_section": 0.543216,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.010889,
+   "mi": 0.012257,
+   "null": 0.001368,
+   "z": 47.966647
+  },
+  "mi_cluster_section": {
+   "excess": 0.106628,
+   "mi": 0.109543,
+   "null": 0.002915,
+   "z": 236.699125
+  },
+  "mi_word_pos": {
+   "excess": 0.081283,
+   "mi": 0.135576,
+   "null": 0.054293,
+   "z": 48.174953
+  },
+  "mi_word_section": {
+   "excess": 0.19629,
+   "mi": 0.307384,
+   "null": 0.111094,
+   "z": 69.283856
+  },
+  "n": 662
+ },
+ "english_index": {
+  "big_clusters": [
+   {
+    "cluster": 13,
+    "members": [
+     "a",
+     "acad\u00e9mie",
+     "almost",
+     "and",
+     "appearance",
+     "art",
+     "beginning",
+     "best",
+     "body",
+     "case"
+    ],
+    "size": 105
+   },
+   {
+    "cluster": 14,
+    "members": [
+     "about",
+     "again",
+     "against",
+     "age",
+     "alexander",
+     "assumed",
+     "bar",
+     "battle",
+     "becoming",
+     "began"
+    ],
+    "size": 80
+   },
+   {
+    "cluster": 9,
+    "members": [
+     "along",
+     "associated",
+     "be",
+     "been",
+     "brought",
+     "conceived",
+     "crowned",
+     "day",
+     "earth",
+     "egyptian"
+    ],
+    "size": 50
+   },
+   {
+    "cluster": 10,
+    "members": [
+     "among",
+     "any",
+     "as",
+     "believe",
+     "did",
+     "do",
+     "even",
+     "good",
+     "heart",
+     "if"
+    ],
+    "size": 39
+   },
+   {
+    "cluster": 11,
+    "members": [
+     "asia",
+     "austria",
+     "bay",
+     "black",
+     "climate",
+     "coast",
+     "course",
+     "e",
+     "empire",
+     "engaged"
+    ],
+    "size": 39
+   }
+  ],
+  "cluster_share_pos": 0.22157,
+  "cluster_share_section": 0.236025,
+  "clusters": 19,
+  "k": 19,
+  "mi_cluster_pos": {
+   "excess": 0.02403,
+   "mi": 0.025719,
+   "null": 0.001689,
+   "z": 70.455448
+  },
+  "mi_cluster_section": {
+   "excess": 0.017052,
+   "mi": 0.020253,
+   "null": 0.003202,
+   "z": 29.906023
+  },
+  "mi_word_pos": {
+   "excess": 0.108453,
+   "mi": 0.167108,
+   "null": 0.058655,
+   "z": 55.57947
+  },
+  "mi_word_section": {
+   "excess": 0.072245,
+   "mi": 0.192686,
+   "null": 0.120441,
+   "z": 19.891254
+  },
+  "n": 580
+ },
+ "english_law": {
+  "big_clusters": [
+   {
+    "cluster": 17,
+    "members": [
+     "a",
+     "absolute",
+     "absolutely",
+     "according",
+     "advise",
+     "affairs",
+     "alone",
+     "among",
+     "ancestors",
+     "and"
+    ],
+    "size": 126
+   },
+   {
+    "cluster": 14,
+    "members": [
+     "action",
+     "acts",
+     "advice",
+     "always",
+     "appears",
+     "appointed",
+     "as",
+     "because",
+     "born",
+     "bound"
+    ],
+    "size": 81
+   },
+   {
+    "cluster": 11,
+    "members": [
+     "act",
+     "against",
+     "all",
+     "an",
+     "any",
+     "are",
+     "at",
+     "be",
+     "being",
+     "but"
+    ],
+    "size": 63
+   },
+   {
+    "cluster": 19,
+    "members": [
+     "accordingly",
+     "administration",
+     "another",
+     "binding",
+     "church",
+     "com",
+     "come",
+     "command",
+     "community",
+     "delay"
+    ],
+    "size": 36
+   },
+   {
+    "cluster": 2,
+    "members": [
+     "abdication",
+     "arbitrary",
+     "better",
+     "calculated",
+     "continues",
+     "derived",
+     "duty",
+     "english",
+     "generally",
+     "guardian"
+    ],
+    "size": 32
+   }
+  ],
+  "cluster_share_pos": 0.479411,
+  "cluster_share_section": 0.305731,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.068744,
+   "mi": 0.070269,
+   "null": 0.001526,
+   "z": 217.128662
+  },
+  "mi_cluster_section": {
+   "excess": 0.034281,
+   "mi": 0.037253,
+   "null": 0.002972,
+   "z": 80.058532
+  },
+  "mi_word_pos": {
+   "excess": 0.143392,
+   "mi": 0.199444,
+   "null": 0.056052,
+   "z": 68.751448
+  },
+  "mi_word_section": {
+   "excess": 0.112127,
+   "mi": 0.226027,
+   "null": 0.1139,
+   "z": 40.907357
+  },
+  "n": 633
+ },
+ "english_med": {
+  "big_clusters": [
+   {
+    "cluster": 4,
+    "members": [
+     "a",
+     "able",
+     "according",
+     "affected",
+     "age",
+     "anasarca",
+     "animals",
+     "another",
+     "ascites",
+     "attacks"
+    ],
+    "size": 108
+   },
+   {
+    "cluster": 7,
+    "members": [
+     "affects",
+     "after",
+     "always",
+     "answer",
+     "any",
+     "bear",
+     "before",
+     "believe",
+     "best",
+     "better"
+    ],
+    "size": 73
+   },
+   {
+    "cluster": 12,
+    "members": [
+     "about",
+     "amusements",
+     "and",
+     "anxiety",
+     "astringent",
+     "becomes",
+     "belly",
+     "bleeding",
+     "bound",
+     "breast"
+    ],
+    "size": 58
+   },
+   {
+    "cluster": 17,
+    "members": [
+     "afflicted",
+     "agreeable",
+     "asthmatic",
+     "been",
+     "beneficial",
+     "benefit",
+     "brought",
+     "cannot",
+     "case",
+     "children"
+    ],
+    "size": 49
+   },
+   {
+    "cluster": 1,
+    "members": [
+     "aliments",
+     "all",
+     "as",
+     "avoid",
+     "avoided",
+     "bathed",
+     "bed",
+     "change",
+     "clothes",
+     "continue"
+    ],
+    "size": 48
+   }
+  ],
+  "cluster_share_pos": 0.160923,
+  "cluster_share_section": 0.251956,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.014292,
+   "mi": 0.015771,
+   "null": 0.001479,
+   "z": 49.667513
+  },
+  "mi_cluster_section": {
+   "excess": 0.021572,
+   "mi": 0.024368,
+   "null": 0.002796,
+   "z": 47.816991
+  },
+  "mi_word_pos": {
+   "excess": 0.088811,
+   "mi": 0.147375,
+   "null": 0.058565,
+   "z": 42.135491
+  },
+  "mi_word_section": {
+   "excess": 0.085619,
+   "mi": 0.20555,
+   "null": 0.119931,
+   "z": 38.418219
+  },
+  "n": 707
+ },
+ "english_pp": {
+  "big_clusters": [
+   {
+    "cluster": 16,
+    "members": [
+     "able",
+     "account",
+     "advantage",
+     "affected",
+     "affection",
+     "agreeable",
+     "air",
+     "allow",
+     "allowed",
+     "appeared"
+    ],
+    "size": 132
+   },
+   {
+    "cluster": 14,
+    "members": [
+     "an",
+     "anything",
+     "are",
+     "be",
+     "because",
+     "been",
+     "believe",
+     "better",
+     "blame",
+     "both"
+    ],
+    "size": 90
+   },
+   {
+    "cluster": 10,
+    "members": [
+     "again",
+     "against",
+     "almost",
+     "and",
+     "answer",
+     "as",
+     "back",
+     "being",
+     "between",
+     "brought"
+    ],
+    "size": 54
+   },
+   {
+    "cluster": 1,
+    "members": [
+     "answered",
+     "apprehension",
+     "astonishment",
+     "attended",
+     "attention",
+     "attentions",
+     "began",
+     "believed",
+     "call",
+     "carriage"
+    ],
+    "size": 53
+   },
+   {
+    "cluster": 7,
+    "members": [
+     "a",
+     "acquaintance",
+     "admiration",
+     "admire",
+     "all",
+     "appear",
+     "ask",
+     "bingley",
+     "care",
+     "charlotte"
+    ],
+    "size": 50
+   }
+  ],
+  "cluster_share_pos": 0.113689,
+  "cluster_share_section": 0.219272,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.013809,
+   "mi": 0.01514,
+   "null": 0.001331,
+   "z": 77.661863
+  },
+  "mi_cluster_section": {
+   "excess": 0.018522,
+   "mi": 0.021583,
+   "null": 0.003061,
+   "z": 37.10535
+  },
+  "mi_word_pos": {
+   "excess": 0.121463,
+   "mi": 0.175826,
+   "null": 0.054362,
+   "z": 90.344094
+  },
+  "mi_word_section": {
+   "excess": 0.084469,
+   "mi": 0.195319,
+   "null": 0.11085,
+   "z": 36.382743
+  },
+  "n": 651
+ },
+ "english_recipes": {
+  "big_clusters": [
+   {
+    "cluster": 15,
+    "members": [
+     "absorbed",
+     "adding",
+     "addition",
+     "again",
+     "allow",
+     "allowing",
+     "at",
+     "back",
+     "beating",
+     "between"
+    ],
+    "size": 70
+   },
+   {
+    "cluster": 6,
+    "members": [
+     "a",
+     "baking",
+     "balls",
+     "board",
+     "bottom",
+     "bowl",
+     "box",
+     "brush",
+     "buttered",
+     "cakes"
+    ],
+    "size": 62
+   },
+   {
+    "cluster": 12,
+    "members": [
+     "about",
+     "added",
+     "all",
+     "allowed",
+     "any",
+     "be",
+     "become",
+     "by",
+     "canned",
+     "cooked"
+    ],
+    "size": 52
+   },
+   {
+    "cluster": 13,
+    "members": [
+     "add",
+     "beaten",
+     "been",
+     "capers",
+     "cherries",
+     "chives",
+     "chop",
+     "chopped",
+     "dissolved",
+     "eighth"
+    ],
+    "size": 46
+   },
+   {
+    "cluster": 18,
+    "members": [
+     "banana",
+     "batter",
+     "beat",
+     "bread",
+     "broiled",
+     "brown",
+     "can",
+     "clean",
+     "coffee",
+     "corn"
+    ],
+    "size": 46
+   }
+  ],
+  "cluster_share_pos": 0.174318,
+  "cluster_share_section": 0.392752,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.040165,
+   "mi": 0.041427,
+   "null": 0.001262,
+   "z": 120.021062
+  },
+  "mi_cluster_section": {
+   "excess": 0.098713,
+   "mi": 0.101306,
+   "null": 0.002593,
+   "z": 276.967885
+  },
+  "mi_word_pos": {
+   "excess": 0.230414,
+   "mi": 0.27951,
+   "null": 0.049097,
+   "z": 155.550946
+  },
+  "mi_word_section": {
+   "excess": 0.251337,
+   "mi": 0.350577,
+   "null": 0.09924,
+   "z": 153.49123
+  },
+  "n": 641
+ },
+ "english_recipes2": {
+  "big_clusters": [
+   {
+    "cluster": 15,
+    "members": [
+     "a",
+     "according",
+     "again",
+     "air",
+     "and",
+     "another",
+     "appearance",
+     "away",
+     "back",
+     "body"
+    ],
+    "size": 113
+   },
+   {
+    "cluster": 9,
+    "members": [
+     "all",
+     "almost",
+     "also",
+     "animals",
+     "appears",
+     "as",
+     "bark",
+     "become",
+     "been",
+     "britain"
+    ],
+    "size": 77
+   },
+   {
+    "cluster": 18,
+    "members": [
+     "accompany",
+     "added",
+     "after",
+     "always",
+     "amongst",
+     "any",
+     "bacon",
+     "bones",
+     "c",
+     "carver"
+    ],
+    "size": 50
+   },
+   {
+    "cluster": 10,
+    "members": [
+     "an",
+     "chase",
+     "day",
+     "deer",
+     "during",
+     "eland",
+     "english",
+     "especially",
+     "extent",
+     "fallow"
+    ],
+    "size": 49
+   },
+   {
+    "cluster": 16,
+    "members": [
+     "above",
+     "boil",
+     "boiling",
+     "bone",
+     "cold",
+     "done",
+     "drain",
+     "gently",
+     "get",
+     "gradually"
+    ],
+    "size": 36
+   }
+  ],
+  "cluster_share_pos": 0.224714,
+  "cluster_share_section": 0.398048,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.030357,
+   "mi": 0.031725,
+   "null": 0.001368,
+   "z": 110.689054
+  },
+  "mi_cluster_section": {
+   "excess": 0.077975,
+   "mi": 0.080741,
+   "null": 0.002766,
+   "z": 197.659806
+  },
+  "mi_word_pos": {
+   "excess": 0.135093,
+   "mi": 0.194074,
+   "null": 0.058981,
+   "z": 76.817087
+  },
+  "mi_word_section": {
+   "excess": 0.195893,
+   "mi": 0.315075,
+   "null": 0.119182,
+   "z": 77.572999
+  },
+  "n": 675
+ },
+ "english_tech": {
+  "big_clusters": [
+   {
+    "cluster": 2,
+    "members": [
+     "a",
+     "admission",
+     "advisable",
+     "after",
+     "and",
+     "another",
+     "apparatus",
+     "appears",
+     "apt",
+     "area"
+    ],
+    "size": 135
+   },
+   {
+    "cluster": 14,
+    "members": [
+     "action",
+     "again",
+     "almost",
+     "amount",
+     "any",
+     "application",
+     "applied",
+     "away",
+     "be",
+     "can"
+    ],
+    "size": 65
+   },
+   {
+    "cluster": 13,
+    "members": [
+     "around",
+     "being",
+     "below",
+     "bolt",
+     "boss",
+     "bottom",
+     "bury",
+     "casing",
+     "chest",
+     "chimney"
+    ],
+    "size": 47
+   },
+   {
+    "cluster": 6,
+    "members": [
+     "at",
+     "bolts",
+     "both",
+     "cast",
+     "connected",
+     "copper",
+     "each",
+     "end",
+     "every",
+     "fitted"
+    ],
+    "size": 42
+   },
+   {
+    "cluster": 0,
+    "members": [
+     "advantage",
+     "appear",
+     "are",
+     "boilers",
+     "bridges",
+     "but",
+     "called",
+     "cases",
+     "constructed",
+     "corrosion"
+    ],
+    "size": 41
+   }
+  ],
+  "cluster_share_pos": 0.08658,
+  "cluster_share_section": 0.305057,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.005057,
+   "mi": 0.006437,
+   "null": 0.00138,
+   "z": 15.758653
+  },
+  "mi_cluster_section": {
+   "excess": 0.055738,
+   "mi": 0.058427,
+   "null": 0.00269,
+   "z": 134.715003
+  },
+  "mi_word_pos": {
+   "excess": 0.058408,
+   "mi": 0.110724,
+   "null": 0.052316,
+   "z": 33.075919
+  },
+  "mi_word_section": {
+   "excess": 0.182712,
+   "mi": 0.289922,
+   "null": 0.10721,
+   "z": 95.212025
+  },
+  "n": 657
+ },
+ "german_effi": {
+  "big_clusters": [
+   {
+    "cluster": 3,
+    "members": [
+     "allem",
+     "allen",
+     "allerlei",
+     "arme",
+     "augen",
+     "begann",
+     "beim",
+     "beinahe",
+     "beste",
+     "brief"
+    ],
+    "size": 126
+   },
+   {
+    "cluster": 11,
+    "members": [
+     "aber",
+     "alles",
+     "als",
+     "anderes",
+     "anders",
+     "auch",
+     "beinah",
+     "berlin",
+     "bin",
+     "bleibt"
+    ],
+    "size": 124
+   },
+   {
+    "cluster": 17,
+    "members": [
+     "all",
+     "also",
+     "alten",
+     "arm",
+     "auf",
+     "aus",
+     "bei",
+     "beide",
+     "crampas",
+     "damen"
+    ],
+    "size": 44
+   },
+   {
+    "cluster": 7,
+    "members": [
+     "ach",
+     "bist",
+     "bitte",
+     "bi\u00dfchen",
+     "dank",
+     "dich",
+     "dir",
+     "du",
+     "frau",
+     "ge"
+    ],
+    "size": 43
+   },
+   {
+    "cluster": 13,
+    "members": [
+     "ab",
+     "an",
+     "anderen",
+     "beiden",
+     "bis",
+     "dann",
+     "den",
+     "der",
+     "dicht",
+     "die"
+    ],
+    "size": 40
+   }
+  ],
+  "cluster_share_pos": 0.079978,
+  "cluster_share_section": 0.271295,
+  "clusters": 19,
+  "k": 19,
+  "mi_cluster_pos": {
+   "excess": 0.005885,
+   "mi": 0.007245,
+   "null": 0.001361,
+   "z": 19.802372
+  },
+  "mi_cluster_section": {
+   "excess": 0.015099,
+   "mi": 0.017871,
+   "null": 0.002773,
+   "z": 40.062234
+  },
+  "mi_word_pos": {
+   "excess": 0.073578,
+   "mi": 0.127273,
+   "null": 0.053695,
+   "z": 37.982731
+  },
+  "mi_word_section": {
+   "excess": 0.055654,
+   "mi": 0.165034,
+   "null": 0.10938,
+   "z": 16.121738
+  },
+  "n": 590
+ },
+ "german_pharm": {
+  "big_clusters": [
+   {
+    "cluster": 4,
+    "members": [
+     "acacien",
+     "alten",
+     "amygdalaceen",
+     "ansicht",
+     "art",
+     "autoren",
+     "au\u00dfen",
+     "au\u00dfer",
+     "bakterien",
+     "beijerinck"
+    ],
+    "size": 142
+   },
+   {
+    "cluster": 14,
+    "members": [
+     "abyssinien",
+     "afrika",
+     "am",
+     "andere",
+     "andreas",
+     "angora",
+     "arab",
+     "arabic",
+     "arabicum",
+     "arabischen"
+    ],
+    "size": 77
+   },
+   {
+    "cluster": 10,
+    "members": [
+     "aber",
+     "alle",
+     "alles",
+     "als",
+     "also",
+     "an",
+     "auch",
+     "auf",
+     "beim",
+     "bisweilen"
+    ],
+    "size": 76
+   },
+   {
+    "cluster": 1,
+    "members": [
+     "anderen",
+     "arten",
+     "astragalus",
+     "austritt",
+     "beobachtete",
+     "bergen",
+     "beschreibung",
+     "besitzt",
+     "besten",
+     "blatt"
+    ],
+    "size": 50
+   },
+   {
+    "cluster": 15,
+    "members": [
+     "beste",
+     "bilden",
+     "bildet",
+     "bl\u00e4tter",
+     "bl\u00e4ttertraganth",
+     "bl\u00fcten",
+     "boden",
+     "daher",
+     "dicke",
+     "drei"
+    ],
+    "size": 46
+   }
+  ],
+  "cluster_share_pos": 0.458534,
+  "cluster_share_section": 0.378166,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.104999,
+   "mi": 0.106678,
+   "null": 0.001679,
+   "z": 262.759283
+  },
+  "mi_cluster_section": {
+   "excess": 0.086198,
+   "mi": 0.089707,
+   "null": 0.00351,
+   "z": 197.172729
+  },
+  "mi_word_pos": {
+   "excess": 0.228988,
+   "mi": 0.306485,
+   "null": 0.077497,
+   "z": 117.062626
+  },
+  "mi_word_section": {
+   "excess": 0.227937,
+   "mi": 0.387688,
+   "null": 0.159751,
+   "z": 60.524454
+  },
+  "n": 714
+ },
+ "german_prozess": {
+  "big_clusters": [
+   {
+    "cluster": 19,
+    "members": [
+     "aber",
+     "advokat",
+     "alles",
+     "bin",
+     "damit",
+     "das",
+     "deiner",
+     "denn",
+     "dich",
+     "dir"
+    ],
+    "size": 65
+   },
+   {
+    "cluster": 4,
+    "members": [
+     "absicht",
+     "allem",
+     "allm\u00e4hlich",
+     "alten",
+     "anblick",
+     "anschein",
+     "art",
+     "bank",
+     "bemerkung",
+     "dabei"
+    ],
+    "size": 64
+   },
+   {
+    "cluster": 12,
+    "members": [
+     "allerdings",
+     "auch",
+     "besonders",
+     "besten",
+     "darauf",
+     "d\u00fcrfe",
+     "einfach",
+     "eingabe",
+     "einzelheiten",
+     "erhalten"
+    ],
+    "size": 56
+   },
+   {
+    "cluster": 2,
+    "members": [
+     "als",
+     "andern",
+     "armen",
+     "aufmerksam",
+     "b",
+     "bringen",
+     "da",
+     "denen",
+     "der",
+     "deshalb"
+    ],
+    "size": 54
+   },
+   {
+    "cluster": 18,
+    "members": [
+     "ach",
+     "antwortete",
+     "bemerkt",
+     "bist",
+     "bitte",
+     "darf",
+     "dar\u00fcber",
+     "denken",
+     "diesen",
+     "durchaus"
+    ],
+    "size": 42
+   }
+  ],
+  "cluster_share_pos": 0.236029,
+  "cluster_share_section": 0.181801,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.020331,
+   "mi": 0.021949,
+   "null": 0.001618,
+   "z": 58.365548
+  },
+  "mi_cluster_section": {
+   "excess": 0.025459,
+   "mi": 0.028628,
+   "null": 0.003168,
+   "z": 58.356464
+  },
+  "mi_word_pos": {
+   "excess": 0.086137,
+   "mi": 0.141425,
+   "null": 0.055288,
+   "z": 46.734082
+  },
+  "mi_word_section": {
+   "excess": 0.14004,
+   "mi": 0.252659,
+   "null": 0.112619,
+   "z": 44.134026
+  },
+  "n": 616
+ },
+ "german_recipes": {
+  "big_clusters": [
+   {
+    "cluster": 0,
+    "members": [
+     "abgeschmeckt",
+     "aepfeln",
+     "alles",
+     "angebraten",
+     "aufgeloest",
+     "aufgesetzt",
+     "aussehen",
+     "begossen",
+     "beides",
+     "bestaeubt"
+    ],
+    "size": 101
+   },
+   {
+    "cluster": 3,
+    "members": [
+     "alle",
+     "andere",
+     "anderen",
+     "aufgekocht",
+     "backt",
+     "blech",
+     "broetchen",
+     "darunter",
+     "dazwischen",
+     "der"
+    ],
+    "size": 77
+   },
+   {
+    "cluster": 19,
+    "members": [
+     "brotrinde",
+     "bruehe",
+     "butter",
+     "dill",
+     "ei",
+     "eigelb",
+     "eiweiss",
+     "essig",
+     "essl",
+     "fett"
+    ],
+    "size": 56
+   },
+   {
+    "cluster": 11,
+    "members": [
+     "an",
+     "auf",
+     "backen",
+     "bestreut",
+     "bindet",
+     "brett",
+     "darauf",
+     "darueber",
+     "deckt",
+     "den"
+    ],
+    "size": 55
+   },
+   {
+    "cluster": 14,
+    "members": [
+     "als",
+     "angerichtet",
+     "auch",
+     "aufkochen",
+     "belieben",
+     "bemerkung",
+     "bemerkungen",
+     "bildet",
+     "blatt",
+     "braune"
+    ],
+    "size": 47
+   }
+  ],
+  "cluster_share_pos": 0.247671,
+  "cluster_share_section": 0.263337,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.071739,
+   "mi": 0.073128,
+   "null": 0.001389,
+   "z": 211.191135
+  },
+  "mi_cluster_section": {
+   "excess": 0.037786,
+   "mi": 0.04057,
+   "null": 0.002784,
+   "z": 89.977787
+  },
+  "mi_word_pos": {
+   "excess": 0.289653,
+   "mi": 0.341087,
+   "null": 0.051434,
+   "z": 136.646921
+  },
+  "mi_word_section": {
+   "excess": 0.143488,
+   "mi": 0.248112,
+   "null": 0.104623,
+   "z": 63.751254
+  },
+  "n": 620
+ },
+ "hebrew": {
+  "big_clusters": [
+   {
+    "cluster": 15,
+    "members": [
+     "nbsp",
+     "\u05d0\u05d1\u05dc",
+     "\u05d0\u05d1\u05ea\u05d9",
+     "\u05d0\u05d3\u05de\u05ea",
+     "\u05d0\u05d3\u05e0\u05d9\u05d5",
+     "\u05d0\u05d7\u05ea\u05d5",
+     "\u05d0\u05dc\u05d4\u05d9\u05dd\u05c3",
+     "\u05d0\u05de\u05e8\u05d4",
+     "\u05d0\u05e8\u05d1\u05e2\u05d9\u05dd",
+     "\u05d0\u05e9"
+    ],
+    "size": 140
+   },
+   {
+    "cluster": 14,
+    "members": [
+     "\u05d0\u05d1\u05d9\u05d4\u05dd",
+     "\u05d0\u05d7\u05d9\u05d5",
+     "\u05d0\u05d7\u05e8",
+     "\u05d0\u05d9\u05e9",
+     "\u05d0\u05dc\u05d9\u05d4\u05dd",
+     "\u05d0\u05e4\u05e8\u05d9\u05dd",
+     "\u05d0\u05ea\u05d5",
+     "\u05d0\u05ea\u05d5\u05c3",
+     "\u05d1\u05d0\u05d5",
+     "\u05d1\u05d9\u05d3"
+    ],
+    "size": 70
+   },
+   {
+    "cluster": 3,
+    "members": [
+     "thinsp",
+     "\u05d0\u05d1\u05d9",
+     "\u05d0\u05d1\u05d9\u05da",
+     "\u05d0\u05d4\u05d9\u05d4",
+     "\u05d0\u05d5",
+     "\u05d0\u05d7\u05d9\u05da",
+     "\u05d0\u05d7\u05ea\u05d9",
+     "\u05d0\u05dc\u05d4\u05d9",
+     "\u05d0\u05dc\u05d4\u05d9\u05dd",
+     "\u05d0\u05dc\u05d9"
+    ],
+    "size": 65
+   },
+   {
+    "cluster": 7,
+    "members": [
+     "\u05d0\u05d1\u05d9\u05d5",
+     "\u05d0\u05d1\u05d9\u05d5\u05c3",
+     "\u05d0\u05d1\u05d9\u05de\u05dc\u05da",
+     "\u05d0\u05d7\u05d9",
+     "\u05d0\u05d7\u05e8\u05d9",
+     "\u05d0\u05de\u05d5",
+     "\u05d0\u05e8\u05dd",
+     "\u05d0\u05e9\u05ea\u05d5",
+     "\u05d1\u05d1\u05e7\u05e8",
+     "\u05d1\u05d4\u05e8"
+    ],
+    "size": 59
+   },
+   {
+    "cluster": 8,
+    "members": [
+     "\u05d0\u05d4\u05e8\u05df",
+     "\u05d0\u05dc",
+     "\u05d0\u05dc\u05d4\u05dd",
+     "\u05d0\u05dc\u05d9\u05da\u05c3",
+     "\u05d0\u05de\u05e8",
+     "\u05d0\u05e0\u05d9",
+     "\u05d0\u05ea\u05dd\u05c3",
+     "\u05d1\u05d0",
+     "\u05d3\u05d1\u05e8",
+     "\u05d4\u05d3\u05d1\u05e8\u05d9\u05dd"
+    ],
+    "size": 56
+   }
+  ],
+  "cluster_share_pos": 0.122669,
+  "cluster_share_section": 0.369715,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.04013,
+   "mi": 0.041955,
+   "null": 0.001825,
+   "z": 104.611891
+  },
+  "mi_cluster_section": {
+   "excess": 0.118085,
+   "mi": 0.121507,
+   "null": 0.003422,
+   "z": 286.404854
+  },
+  "mi_word_pos": {
+   "excess": 0.327138,
+   "mi": 0.394507,
+   "null": 0.067369,
+   "z": 184.113184
+  },
+  "mi_word_section": {
+   "excess": 0.319394,
+   "mi": 0.47866,
+   "null": 0.159265,
+   "z": 87.196884
+  },
+  "n": 748
+ },
+ "it2a": {
+  "big_clusters": [
+   {
+    "cluster": 6,
+    "members": [
+     "arol",
+     "chckhedy",
+     "chckhy",
+     "chcthy",
+     "chdain",
+     "checkhey",
+     "checthy",
+     "chedol",
+     "cheedy",
+     "chkar"
+    ],
+    "size": 101
+   },
+   {
+    "cluster": 8,
+    "members": [
+     "arar",
+     "chckhhy",
+     "chcthey",
+     "chcthhy",
+     "chedy",
+     "cheeol",
+     "chekey",
+     "chkedy",
+     "chkeey",
+     "chodain"
+    ],
+    "size": 67
+   },
+   {
+    "cluster": 15,
+    "members": [
+     "ain",
+     "al",
+     "alam",
+     "aror",
+     "ched",
+     "chedain",
+     "ches",
+     "chetain",
+     "choaiin",
+     "chokaiin"
+    ],
+    "size": 54
+   },
+   {
+    "cluster": 19,
+    "members": [
+     "alkam",
+     "alol",
+     "ary",
+     "chdaiin",
+     "chdar",
+     "chdy",
+     "cheky",
+     "chocthy",
+     "chodaiin",
+     "choty"
+    ],
+    "size": 43
+   },
+   {
+    "cluster": 4,
+    "members": [
+     "chckhey",
+     "cheey",
+     "cheol",
+     "cheor",
+     "chl",
+     "kain",
+     "l",
+     "lcheedy",
+     "lcheey",
+     "lchey"
+    ],
+    "size": 43
+   }
+  ],
+  "cluster_share_pos": 0.066551,
+  "cluster_share_section": 0.470052,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.013504,
+   "mi": 0.01518,
+   "null": 0.001676,
+   "z": 30.611554
+  },
+  "mi_cluster_section": {
+   "excess": 0.092164,
+   "mi": 0.095583,
+   "null": 0.003419,
+   "z": 155.423952
+  },
+  "mi_word_pos": {
+   "excess": 0.202906,
+   "mi": 0.26035,
+   "null": 0.057444,
+   "z": 131.864403
+  },
+  "mi_word_section": {
+   "excess": 0.196072,
+   "mi": 0.304599,
+   "null": 0.108527,
+   "z": 75.194621
+  },
+  "n": 622
+ },
+ "italian": {
+  "big_clusters": [
+   {
+    "cluster": 12,
+    "members": [
+     "adda",
+     "affare",
+     "agnese",
+     "amico",
+     "andasse",
+     "aperta",
+     "appunto",
+     "aria",
+     "avr\u00e0",
+     "baggiano"
+    ],
+    "size": 81
+   },
+   {
+    "cluster": 17,
+    "members": [
+     "alte",
+     "altre",
+     "anima",
+     "avevan",
+     "avevano",
+     "bella",
+     "birri",
+     "bisognava",
+     "brutte",
+     "buona"
+    ],
+    "size": 79
+   },
+   {
+    "cluster": 16,
+    "members": [
+     "al",
+     "all",
+     "alla",
+     "alle",
+     "allora",
+     "altra",
+     "altro",
+     "anche",
+     "avesse",
+     "aveva"
+    ],
+    "size": 76
+   },
+   {
+    "cluster": 15,
+    "members": [
+     "affatto",
+     "agli",
+     "aiuto",
+     "almeno",
+     "alz\u00f2",
+     "amicizia",
+     "ancor",
+     "animo",
+     "avere",
+     "capo"
+    ],
+    "size": 74
+   },
+   {
+    "cluster": 9,
+    "members": [
+     "addosso",
+     "bocca",
+     "bosco",
+     "braccia",
+     "campo",
+     "ch",
+     "circostanze",
+     "corte",
+     "croce",
+     "cuore"
+    ],
+    "size": 44
+   }
+  ],
+  "cluster_share_pos": 0.090974,
+  "cluster_share_section": 0.134663,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.008457,
+   "mi": 0.010188,
+   "null": 0.001731,
+   "z": 18.83257
+  },
+  "mi_cluster_section": {
+   "excess": 0.014172,
+   "mi": 0.017266,
+   "null": 0.003094,
+   "z": 28.044849
+  },
+  "mi_word_pos": {
+   "excess": 0.092956,
+   "mi": 0.157439,
+   "null": 0.064483,
+   "z": 43.977511
+  },
+  "mi_word_section": {
+   "excess": 0.105242,
+   "mi": 0.234422,
+   "null": 0.12918,
+   "z": 40.361105
+  },
+  "n": 684
+ },
+ "italian_recipes": {
+  "big_clusters": [
+   {
+    "cluster": 2,
+    "members": [
+     "agro",
+     "al",
+     "alloro",
+     "altro",
+     "avanti",
+     "bianco",
+     "canovaccio",
+     "collocate",
+     "colma",
+     "con"
+    ],
+    "size": 87
+   },
+   {
+    "cluster": 10,
+    "members": [
+     "aggiungere",
+     "alle",
+     "altra",
+     "apparenza",
+     "assai",
+     "bella",
+     "bisogna",
+     "buono",
+     "cacciucco",
+     "caso"
+    ],
+    "size": 74
+   },
+   {
+    "cluster": 7,
+    "members": [
+     "ad",
+     "alcuni",
+     "bisogno",
+     "carni",
+     "che",
+     "chi",
+     "conchiglie",
+     "condimento",
+     "degli",
+     "delicato"
+    ],
+    "size": 73
+   },
+   {
+    "cluster": 13,
+    "members": [
+     "alla",
+     "cappone",
+     "carne",
+     "cio\u00e8",
+     "coda",
+     "comune",
+     "cotta",
+     "cucina",
+     "dal",
+     "del"
+    ],
+    "size": 48
+   },
+   {
+    "cluster": 14,
+    "members": [
+     "aggiungete",
+     "allorch\u00e8",
+     "alquanto",
+     "avranno",
+     "avr\u00e0",
+     "brodo",
+     "buona",
+     "collocateci",
+     "color",
+     "colore"
+    ],
+    "size": 42
+   }
+  ],
+  "cluster_share_pos": 0.100101,
+  "cluster_share_section": 0.254599,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.010054,
+   "mi": 0.011415,
+   "null": 0.00136,
+   "z": 32.019876
+  },
+  "mi_cluster_section": {
+   "excess": 0.026831,
+   "mi": 0.029795,
+   "null": 0.002964,
+   "z": 53.9271
+  },
+  "mi_word_pos": {
+   "excess": 0.100442,
+   "mi": 0.162916,
+   "null": 0.062474,
+   "z": 63.425412
+  },
+  "mi_word_section": {
+   "excess": 0.105386,
+   "mi": 0.232909,
+   "null": 0.127523,
+   "z": 33.505848
+  },
+  "n": 723
+ },
+ "latin_agri": {
+  "big_clusters": [
+   {
+    "cluster": 15,
+    "members": [
+     "adhuc",
+     "aditus",
+     "aestatem",
+     "agni",
+     "agrestis",
+     "agris",
+     "agro",
+     "aliae",
+     "aliis",
+     "annos"
+    ],
+    "size": 118
+   },
+   {
+    "cluster": 3,
+    "members": [
+     "aestivo",
+     "alio",
+     "capite",
+     "caseus",
+     "cervice",
+     "cervix",
+     "cibo",
+     "cibos",
+     "convenit",
+     "cornibus"
+    ],
+    "size": 69
+   },
+   {
+    "cluster": 13,
+    "members": [
+     "accidit",
+     "affert",
+     "ait",
+     "appellant",
+     "avis",
+     "bos",
+     "bovem",
+     "citra",
+     "coloris",
+     "desiderat"
+    ],
+    "size": 60
+   },
+   {
+    "cluster": 4,
+    "members": [
+     "alterum",
+     "altitudinem",
+     "arbor",
+     "arbores",
+     "arboribus",
+     "bene",
+     "cacumina",
+     "e",
+     "eos",
+     "erunt"
+    ],
+    "size": 51
+   },
+   {
+    "cluster": 2,
+    "members": [
+     "a",
+     "ab",
+     "ac",
+     "ad",
+     "aut",
+     "autem",
+     "deinde",
+     "dum",
+     "ea",
+     "eius"
+    ],
+    "size": 46
+   }
+  ],
+  "cluster_share_pos": 0.18886,
+  "cluster_share_section": 0.423612,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.030787,
+   "mi": 0.03315,
+   "null": 0.002364,
+   "z": 54.561604
+  },
+  "mi_cluster_section": {
+   "excess": 0.063639,
+   "mi": 0.067933,
+   "null": 0.004294,
+   "z": 81.631217
+  },
+  "mi_word_pos": {
+   "excess": 0.163013,
+   "mi": 0.240816,
+   "null": 0.077804,
+   "z": 62.532032
+  },
+  "mi_word_section": {
+   "excess": 0.150229,
+   "mi": 0.339981,
+   "null": 0.189752,
+   "z": 44.262525
+  },
+  "n": 710
+ },
+ "latin_arch": {
+  "big_clusters": [
+   {
+    "cluster": 5,
+    "members": [
+     "a",
+     "aede",
+     "aer",
+     "alienum",
+     "aliter",
+     "animadvertendum",
+     "ante",
+     "aquam",
+     "aspectus",
+     "at"
+    ],
+    "size": 118
+   },
+   {
+    "cluster": 0,
+    "members": [
+     "aere",
+     "alii",
+     "aliis",
+     "animadvertere",
+     "aqua",
+     "arte",
+     "atria",
+     "auctoritatem",
+     "caelo",
+     "calce"
+    ],
+    "size": 84
+   },
+   {
+    "cluster": 11,
+    "members": [
+     "aedes",
+     "aedificia",
+     "aequales",
+     "altitudines",
+     "altitudinibus",
+     "anguli",
+     "angulis",
+     "angulos",
+     "asseres",
+     "bene"
+    ],
+    "size": 67
+   },
+   {
+    "cluster": 6,
+    "members": [
+     "aeris",
+     "alia",
+     "cursu",
+     "facere",
+     "faciunt",
+     "habent",
+     "habentes",
+     "impetus",
+     "loci",
+     "mundi"
+    ],
+    "size": 36
+   },
+   {
+    "cluster": 7,
+    "members": [
+     "ad",
+     "aedem",
+     "aliam",
+     "caeli",
+     "caelum",
+     "capita",
+     "conlocantur",
+     "debent",
+     "deorum",
+     "eundem"
+    ],
+    "size": 35
+   }
+  ],
+  "cluster_share_pos": 0.163245,
+  "cluster_share_section": 0.36913,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.045944,
+   "mi": 0.047946,
+   "null": 0.002002,
+   "z": 119.513384
+  },
+  "mi_cluster_section": {
+   "excess": 0.076288,
+   "mi": 0.080276,
+   "null": 0.003988,
+   "z": 102.987969
+  },
+  "mi_word_pos": {
+   "excess": 0.281444,
+   "mi": 0.352257,
+   "null": 0.070813,
+   "z": 152.009985
+  },
+  "mi_word_section": {
+   "excess": 0.20667,
+   "mi": 0.371627,
+   "null": 0.164957,
+   "z": 73.29946
+  },
+  "n": 701
+ },
+ "latin_caesar": {
+  "big_clusters": [
+   {
+    "cluster": 19,
+    "members": [
+     "aciem",
+     "acriter",
+     "aeduorum",
+     "aggere",
+     "agmine",
+     "allobrogum",
+     "auxilium",
+     "bello",
+     "bellovaci",
+     "caesare"
+    ],
+    "size": 81
+   },
+   {
+    "cluster": 7,
+    "members": [
+     "a",
+     "ab",
+     "ac",
+     "atque",
+     "aut",
+     "bellum",
+     "causa",
+     "cognita",
+     "constituit",
+     "contra"
+    ],
+    "size": 64
+   },
+   {
+    "cluster": 12,
+    "members": [
+     "acie",
+     "castra",
+     "castris",
+     "castrorum",
+     "civitatem",
+     "coepit",
+     "compluribus",
+     "confecto",
+     "conspectu",
+     "copia"
+    ],
+    "size": 58
+   },
+   {
+    "cluster": 6,
+    "members": [
+     "agros",
+     "amicus",
+     "annos",
+     "appellatus",
+     "auxilio",
+     "civitate",
+     "coactis",
+     "dare",
+     "datis",
+     "facilius"
+    ],
+    "size": 48
+   },
+   {
+    "cluster": 18,
+    "members": [
+     "acceptis",
+     "agri",
+     "aliter",
+     "amissis",
+     "arbitratus",
+     "bene",
+     "caesari",
+     "calamitate",
+     "civitati",
+     "coactus"
+    ],
+    "size": 47
+   }
+  ],
+  "cluster_share_pos": 0.116802,
+  "cluster_share_section": 0.204566,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.017778,
+   "mi": 0.019748,
+   "null": 0.00197,
+   "z": 43.786989
+  },
+  "mi_cluster_section": {
+   "excess": 0.019594,
+   "mi": 0.023493,
+   "null": 0.003899,
+   "z": 44.393054
+  },
+  "mi_word_pos": {
+   "excess": 0.152204,
+   "mi": 0.22599,
+   "null": 0.073786,
+   "z": 96.056147
+  },
+  "mi_word_section": {
+   "excess": 0.095783,
+   "mi": 0.283166,
+   "null": 0.187383,
+   "z": 33.342057
+  },
+  "n": 804
+ },
+ "latin_conf": {
+  "big_clusters": [
+   {
+    "cluster": 13,
+    "members": [
+     "a",
+     "ad",
+     "alia",
+     "alioquin",
+     "aliqua",
+     "aliquando",
+     "amat",
+     "amo",
+     "amore",
+     "amoris"
+    ],
+    "size": 120
+   },
+   {
+    "cluster": 5,
+    "members": [
+     "alias",
+     "aliud",
+     "at",
+     "audiunt",
+     "aurem",
+     "bona",
+     "canticum",
+     "cantu",
+     "certe",
+     "claret"
+    ],
+    "size": 90
+   },
+   {
+    "cluster": 8,
+    "members": [
+     "amplius",
+     "attende",
+     "bene",
+     "bonis",
+     "bonum",
+     "da",
+     "dedisti",
+     "desiderium",
+     "deus",
+     "dixisti"
+    ],
+    "size": 70
+   },
+   {
+    "cluster": 16,
+    "members": [
+     "ac",
+     "ante",
+     "atque",
+     "aut",
+     "autem",
+     "cantus",
+     "causa",
+     "cum",
+     "de",
+     "dei"
+    ],
+    "size": 57
+   },
+   {
+    "cluster": 3,
+    "members": [
+     "abs",
+     "aliquid",
+     "aliquod",
+     "alterum",
+     "animo",
+     "cernimus",
+     "coelo",
+     "co\u00e6terna",
+     "creata",
+     "deinde"
+    ],
+    "size": 55
+   }
+  ],
+  "cluster_share_pos": 0.096175,
+  "cluster_share_section": 0.406954,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.013218,
+   "mi": 0.014972,
+   "null": 0.001754,
+   "z": 43.933575
+  },
+  "mi_cluster_section": {
+   "excess": 0.093012,
+   "mi": 0.096453,
+   "null": 0.003442,
+   "z": 176.978534
+  },
+  "mi_word_pos": {
+   "excess": 0.137438,
+   "mi": 0.205341,
+   "null": 0.067903,
+   "z": 56.501452
+  },
+  "mi_word_section": {
+   "excess": 0.228556,
+   "mi": 0.368091,
+   "null": 0.139535,
+   "z": 79.652016
+  },
+  "n": 687
+ },
+ "latin_law": {
+  "big_clusters": [
+   {
+    "cluster": 12,
+    "members": [
+     "accipiat",
+     "actiones",
+     "actionibus",
+     "adhuc",
+     "adoptionem",
+     "aduersus",
+     "agi",
+     "agitur",
+     "agnatus",
+     "aliquid"
+    ],
+    "size": 131
+   },
+   {
+    "cluster": 19,
+    "members": [
+     "a",
+     "alia",
+     "alio",
+     "aliquando",
+     "causa",
+     "cui",
+     "cum",
+     "de",
+     "directo",
+     "donec"
+    ],
+    "size": 84
+   },
+   {
+    "cluster": 6,
+    "members": [
+     "accidit",
+     "actio",
+     "actionem",
+     "alicuius",
+     "alienam",
+     "aliquis",
+     "aliquo",
+     "alium",
+     "alius",
+     "at"
+    ],
+    "size": 81
+   },
+   {
+    "cluster": 15,
+    "members": [
+     "adierit",
+     "adire",
+     "aditam",
+     "agit",
+     "alienus",
+     "alii",
+     "aliqua",
+     "ante",
+     "antequam",
+     "cedat"
+    ],
+    "size": 49
+   },
+   {
+    "cluster": 10,
+    "members": [
+     "aeque",
+     "altero",
+     "duo",
+     "eius",
+     "extraneus",
+     "familias",
+     "filia",
+     "filiaue",
+     "filii",
+     "filio"
+    ],
+    "size": 49
+   }
+  ],
+  "cluster_share_pos": 0.158826,
+  "cluster_share_section": 0.24089,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.040979,
+   "mi": 0.042714,
+   "null": 0.001735,
+   "z": 112.441187
+  },
+  "mi_cluster_section": {
+   "excess": 0.059631,
+   "mi": 0.062923,
+   "null": 0.003292,
+   "z": 100.712349
+  },
+  "mi_word_pos": {
+   "excess": 0.258012,
+   "mi": 0.325452,
+   "null": 0.067439,
+   "z": 153.21205
+  },
+  "mi_word_section": {
+   "excess": 0.247545,
+   "mi": 0.402524,
+   "null": 0.154979,
+   "z": 81.640986
+  },
+  "n": 817
+ },
+ "latin_nat": {
+  "big_clusters": [
+   {
+    "cluster": 14,
+    "members": [
+     "accolunt",
+     "adeo",
+     "agro",
+     "agrum",
+     "alba",
+     "aliae",
+     "aliqui",
+     "alter",
+     "ancona",
+     "apollinis"
+    ],
+    "size": 110
+   },
+   {
+    "cluster": 15,
+    "members": [
+     "a",
+     "ab",
+     "abest",
+     "alpes",
+     "amplior",
+     "amplius",
+     "britannia",
+     "caeli",
+     "cc",
+     "circuitu"
+    ],
+    "size": 62
+   },
+   {
+    "cluster": 8,
+    "members": [
+     "ac",
+     "alia",
+     "aliud",
+     "aqua",
+     "aquarum",
+     "aquas",
+     "aut",
+     "de",
+     "eam",
+     "eius"
+    ],
+    "size": 60
+   },
+   {
+    "cluster": 1,
+    "members": [
+     "alto",
+     "alveo",
+     "angustias",
+     "ante",
+     "appellavere",
+     "argos",
+     "asia",
+     "baetica",
+     "cos",
+     "dictae"
+    ],
+    "size": 57
+   },
+   {
+    "cluster": 3,
+    "members": [
+     "ad",
+     "alpibus",
+     "altero",
+     "ambitu",
+     "amnem",
+     "at",
+     "baetis",
+     "conditum",
+     "dextra",
+     "duo"
+    ],
+    "size": 45
+   }
+  ],
+  "cluster_share_pos": 0.121477,
+  "cluster_share_section": 0.4603,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.015279,
+   "mi": 0.018048,
+   "null": 0.00277,
+   "z": 24.544788
+  },
+  "mi_cluster_section": {
+   "excess": 0.094558,
+   "mi": 0.099691,
+   "null": 0.005133,
+   "z": 108.182439
+  },
+  "mi_word_pos": {
+   "excess": 0.125775,
+   "mi": 0.211091,
+   "null": 0.085316,
+   "z": 63.642097
+  },
+  "mi_word_section": {
+   "excess": 0.205427,
+   "mi": 0.402785,
+   "null": 0.197358,
+   "z": 63.241954
+  },
+  "n": 673
+ },
+ "latin_recipes": {
+  "big_clusters": [
+   {
+    "cluster": 7,
+    "members": [
+     "a",
+     "ac",
+     "accipies",
+     "ad",
+     "agitabis",
+     "agitas",
+     "aliter",
+     "amulo",
+     "aqua",
+     "aquam"
+    ],
+    "size": 92
+   },
+   {
+    "cluster": 4,
+    "members": [
+     "adicies",
+     "caccabo",
+     "cepam",
+     "cocturam",
+     "concides",
+     "concidis",
+     "concisa",
+     "conteres",
+     "coquantur",
+     "coquitur"
+    ],
+    "size": 39
+   },
+   {
+    "cluster": 1,
+    "members": [
+     "aceto",
+     "aut",
+     "corpus",
+     "cruda",
+     "de",
+     "defritum",
+     "dissolves",
+     "exinanies",
+     "fricabis",
+     "ius"
+    ],
+    "size": 26
+   },
+   {
+    "cluster": 0,
+    "members": [
+     "acetum",
+     "apii",
+     "caseum",
+     "coriandri",
+     "cuminum",
+     "gingiber",
+     "laser",
+     "laseris",
+     "mel",
+     "mentam"
+    ],
+    "size": 21
+   },
+   {
+    "cluster": 5,
+    "members": [
+     "ciatum",
+     "i",
+     "ii",
+     "iii",
+     "liquaminis",
+     "mellis",
+     "piperis",
+     "postea",
+     "rutae",
+     "scripulos"
+    ],
+    "size": 16
+   }
+  ],
+  "cluster_share_pos": 0.056408,
+  "cluster_share_section": 0.244859,
+  "clusters": 8,
+  "k": 8,
+  "mi_cluster_pos": {
+   "excess": 0.016067,
+   "mi": 0.01903,
+   "null": 0.002964,
+   "z": 14.454464
+  },
+  "mi_cluster_section": {
+   "excess": 0.057881,
+   "mi": 0.062862,
+   "null": 0.004982,
+   "z": 46.02344
+  },
+  "mi_word_pos": {
+   "excess": 0.284833,
+   "mi": 0.377302,
+   "null": 0.09247,
+   "z": 61.293136
+  },
+  "mi_word_section": {
+   "excess": 0.236384,
+   "mi": 0.429017,
+   "null": 0.192633,
+   "z": 35.283964
+  },
+  "n": 232
+ },
+ "spanish": {
+  "big_clusters": [
+   {
+    "cluster": 5,
+    "members": [
+     "a",
+     "acad\u00e9mico",
+     "adonde",
+     "agravios",
+     "aldea",
+     "ama",
+     "amo",
+     "aquella",
+     "argamasilla",
+     "armas"
+    ],
+    "size": 121
+   },
+   {
+    "cluster": 2,
+    "members": [
+     "algo",
+     "alg\u00fan",
+     "amigo",
+     "as\u00ed",
+     "aun",
+     "aunque",
+     "a\u00fan",
+     "bueno",
+     "cosa",
+     "cuando"
+    ],
+    "size": 76
+   },
+   {
+    "cluster": 14,
+    "members": [
+     "andantes",
+     "aquellos",
+     "caballeros",
+     "caballer\u00edas",
+     "causa",
+     "cien",
+     "como",
+     "cuantos",
+     "dicen",
+     "diferentes"
+    ],
+    "size": 45
+   },
+   {
+    "cluster": 0,
+    "members": [
+     "adelante",
+     "agora",
+     "ahora",
+     "aqu\u00ed",
+     "bien",
+     "casi",
+     "criado",
+     "cuanto",
+     "cuerdo",
+     "decir"
+    ],
+    "size": 33
+   },
+   {
+    "cluster": 4,
+    "members": [
+     "ah\u00ed",
+     "al",
+     "bachiller",
+     "barbero",
+     "can\u00f3nigo",
+     "carrasco",
+     "cerca",
+     "cura",
+     "diciendo",
+     "dije"
+    ],
+    "size": 32
+   }
+  ],
+  "cluster_share_pos": 0.057621,
+  "cluster_share_section": 0.203944,
+  "clusters": 19,
+  "k": 19,
+  "mi_cluster_pos": {
+   "excess": 0.002539,
+   "mi": 0.004168,
+   "null": 0.001629,
+   "z": 6.694041
+  },
+  "mi_cluster_section": {
+   "excess": 0.021007,
+   "mi": 0.023951,
+   "null": 0.002944,
+   "z": 73.131279
+  },
+  "mi_word_pos": {
+   "excess": 0.044069,
+   "mi": 0.09731,
+   "null": 0.053241,
+   "z": 24.806352
+  },
+  "mi_word_section": {
+   "excess": 0.103004,
+   "mi": 0.21393,
+   "null": 0.110926,
+   "z": 59.664486
+  },
+  "n": 579
+ },
+ "voynich": {
+  "big_clusters": [
+   {
+    "cluster": 19,
+    "members": [
+     "aldy",
+     "alor",
+     "as",
+     "ch",
+     "chedam",
+     "cheedaiin",
+     "cheeor",
+     "chekain",
+     "cheodaiin",
+     "cheodain"
+    ],
+    "size": 77
+   },
+   {
+    "cluster": 1,
+    "members": [
+     "chal",
+     "chckhy",
+     "chcthy",
+     "ched",
+     "cheedy",
+     "cheeky",
+     "cheol",
+     "chkar",
+     "cphedy",
+     "dal"
+    ],
+    "size": 73
+   },
+   {
+    "cluster": 15,
+    "members": [
+     "cham",
+     "chckhedy",
+     "chcthdy",
+     "chcthey",
+     "chdor",
+     "cheal",
+     "checkhey",
+     "chedaiin",
+     "chedy",
+     "cheeol"
+    ],
+    "size": 73
+   },
+   {
+    "cluster": 18,
+    "members": [
+     "a",
+     "aiiin",
+     "aiin",
+     "ain",
+     "air",
+     "al",
+     "alkain",
+     "ar",
+     "arody",
+     "arol"
+    ],
+    "size": 62
+   },
+   {
+    "cluster": 9,
+    "members": [
+     "aiir",
+     "alol",
+     "am",
+     "ary",
+     "chd",
+     "chdar",
+     "chees",
+     "cheky",
+     "chepy",
+     "chocthy"
+    ],
+    "size": 62
+   }
+  ],
+  "cluster_share_pos": 0.081235,
+  "cluster_share_section": 0.413971,
+  "clusters": 20,
+  "k": 20,
+  "mi_cluster_pos": {
+   "excess": 0.01613,
+   "mi": 0.017761,
+   "null": 0.001631,
+   "z": 37.554062
+  },
+  "mi_cluster_section": {
+   "excess": 0.079612,
+   "mi": 0.082887,
+   "null": 0.003275,
+   "z": 176.477042
+  },
+  "mi_word_pos": {
+   "excess": 0.198558,
+   "mi": 0.253595,
+   "null": 0.055037,
+   "z": 96.308265
+  },
+  "mi_word_section": {
+   "excess": 0.192313,
+   "mi": 0.295453,
+   "null": 0.10314,
+   "z": 62.10809
+  },
+  "n": 613
+ }
+}
