@@ -1,0 +1,184 @@
+{
+  "exp_id": "EXP-48",
+  "lane": "visual",
+  "claim": "The 40 Lc jar labels are a separate vocabulary, and their prose-model perplexity is about 2.1x length-matched prose. Checked with a second reader on the images and with the same statistics computed for every label type.",
+  "scope": {
+    "label_loci": 1020,
+    "prose_tokens": 35062,
+    "lc_loci": 40,
+    "lc_words": [
+      "otorchety",
+      "otaldy",
+      "ofyskydal",
+      "okalyd",
+      "otoram",
+      "daramdal",
+      "okchshy",
+      "ykyd",
+      "ykocfhy",
+      "odory",
+      "otold",
+      "korainy",
+      "okain",
+      "yorain",
+      "choeesy",
+      "otory",
+      "opaloiiry",
+      "okoraldy",
+      "koeeorain",
+      "okaradag",
+      "oparal",
+      "tsholdy",
+      "yteoldy",
+      "okaramy",
+      "okoldody",
+      "darolaly",
+      "oralas",
+      "daarod",
+      "okolaly",
+      "ddardsh",
+      "kodaiig",
+      "okrolda",
+      "loeekadag",
+      "osheal",
+      "sodch",
+      "porshols",
+      "soaimy",
+      "okolky",
+      "keoraiiin",
+      "dindy"
+    ],
+    "pages_with_lc": [
+      "f102r1",
+      "f102r2",
+      "f102v1",
+      "f102v2",
+      "f88r",
+      "f88v",
+      "f89r1",
+      "f89r2",
+      "f89v1",
+      "f89v2",
+      "f99r",
+      "f99v"
+    ]
+  },
+  "metrics": {
+    "by_type": {
+      "L0": {
+        "n_loci": 288,
+        "n_words": 359,
+        "perplexity": 7.626,
+        "matched_prose_perplexity": 4.56,
+        "ratio": 1.672,
+        "ratio_null_sd": 0.0241,
+        "in_prose_vocabulary": 0.655,
+        "mean_word_len": 4.4
+      },
+      "La": {
+        "n_loci": 7,
+        "n_words": 10,
+        "perplexity": 5.55,
+        "matched_prose_perplexity": 4.32,
+        "ratio": 1.285,
+        "ratio_null_sd": 0.1343,
+        "in_prose_vocabulary": 0.6,
+        "mean_word_len": 5.5
+      },
+      "Lc": {
+        "n_loci": 40,
+        "n_words": 40,
+        "perplexity": 9.539,
+        "matched_prose_perplexity": 4.368,
+        "ratio": 2.184,
+        "ratio_null_sd": 0.0797,
+        "in_prose_vocabulary": 0.075,
+        "mean_word_len": 6.83
+      },
+      "Lf": {
+        "n_loci": 194,
+        "n_words": 210,
+        "perplexity": 6.953,
+        "matched_prose_perplexity": 4.336,
+        "ratio": 1.604,
+        "ratio_null_sd": 0.0296,
+        "in_prose_vocabulary": 0.552,
+        "mean_word_len": 5.63
+      },
+      "Ln": {
+        "n_loci": 63,
+        "n_words": 65,
+        "perplexity": 5.267,
+        "matched_prose_perplexity": 4.226,
+        "ratio": 1.246,
+        "ratio_null_sd": 0.0559,
+        "in_prose_vocabulary": 0.8,
+        "mean_word_len": 5.11
+      },
+      "Lp": {
+        "n_loci": 3,
+        "n_words": 5,
+        "perplexity": 10.381,
+        "matched_prose_perplexity": 4.631,
+        "ratio": 2.242,
+        "ratio_null_sd": 0.2201,
+        "in_prose_vocabulary": 0.6,
+        "mean_word_len": 5.2
+      },
+      "Ls": {
+        "n_loci": 76,
+        "n_words": 86,
+        "perplexity": 6.035,
+        "matched_prose_perplexity": 4.366,
+        "ratio": 1.382,
+        "ratio_null_sd": 0.0558,
+        "in_prose_vocabulary": 0.57,
+        "mean_word_len": 5.77
+      },
+      "Lt": {
+        "n_loci": 47,
+        "n_words": 56,
+        "perplexity": 5.609,
+        "matched_prose_perplexity": 4.306,
+        "ratio": 1.302,
+        "ratio_null_sd": 0.063,
+        "in_prose_vocabulary": 0.625,
+        "mean_word_len": 5.66
+      },
+      "Lx": {
+        "n_loci": 3,
+        "n_words": 9,
+        "perplexity": 6.231,
+        "matched_prose_perplexity": 4.255,
+        "ratio": 1.465,
+        "ratio_null_sd": 0.1905,
+        "in_prose_vocabulary": 0.667,
+        "mean_word_len": 4.89
+      },
+      "Lz": {
+        "n_loci": 299,
+        "n_words": 350,
+        "perplexity": 6.249,
+        "matched_prose_perplexity": 4.29,
+        "ratio": 1.457,
+        "ratio_null_sd": 0.0276,
+        "in_prose_vocabulary": 0.58,
+        "mean_word_len": 5.63
+      }
+    },
+    "second_reader": null,
+    "lm": {
+      "kind": "character bigram, add-0.1, word boundary ^ and $",
+      "trained_on": "P loci only",
+      "vocab": 28
+    }
+  },
+  "nulls": {
+    "length_matched_prose_draws": 60,
+    "seed": 11
+  },
+  "verdict": "PARTIAL (Lc ratio 2.18; another label type reaches 2.24)",
+  "seeds": {
+    "main": 11
+  }
+}

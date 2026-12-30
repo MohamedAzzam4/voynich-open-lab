@@ -1,0 +1,471 @@
+{
+  "exp_id": "EXP-47",
+  "lane": "visual",
+  "claim": "The Quire 20 red-versus-hollow marginal-star test of EXP-39 Part 1 is reproduced from the Yale IIIF page images, without the manuscript PDF the earlier branch depended on.",
+  "scope": {
+    "pages_with_images": 24,
+    "pages_used": [
+      "f103r",
+      "f103v",
+      "f104r",
+      "f105v",
+      "f106v",
+      "f107r",
+      "f107v",
+      "f108r",
+      "f111v",
+      "f113v",
+      "f115r"
+    ],
+    "paragraphs_assigned": 97,
+    "paragraphs_used": 61,
+    "images": "Yale IIIF canvases from manifests/2002046, 1400 px wide, sha256 in data/images.sha256",
+    "classifier": "within-page relative red fraction (threshold max(0.10, 0.5 x page p75))",
+    "alignment": "each paragraph start placed by line number on the text block; nearest star within [-0.9, +0.55] line pitches assigned, one star per paragraph"
+  },
+  "metrics": {
+    "features": {
+      "len": {
+        "observed": 146.8167,
+        "null_mean": -1.0426,
+        "null_sd": 65.4944,
+        "Z": 2.258,
+        "p": 0.0258
+      },
+      "open_pf": {
+        "observed": -0.7889,
+        "null_mean": 0.0002,
+        "null_sd": 2.3257,
+        "Z": -0.339,
+        "p": 0.7568
+      },
+      "open_kt": {
+        "observed": -0.95,
+        "null_mean": -0.0077,
+        "null_sd": 2.0847,
+        "Z": -0.452,
+        "p": 0.6603
+      },
+      "qo": {
+        "observed": 0.3848,
+        "null_mean": 0.0082,
+        "null_sd": 0.37,
+        "Z": 1.018,
+        "p": 0.3177
+      },
+      "lk": {
+        "observed": -0.0792,
+        "null_mean": -0.0009,
+        "null_sd": 0.1434,
+        "Z": -0.546,
+        "p": 0.5975
+      },
+      "chedy": {
+        "observed": 0.3126,
+        "null_mean": 0.0022,
+        "null_sd": 0.1279,
+        "Z": 2.428,
+        "p": 0.0118
+      },
+      "daiin": {
+        "observed": -0.1362,
+        "null_mean": -0.0018,
+        "null_sd": 0.0746,
+        "Z": -1.802,
+        "p": 0.0732
+      }
+    },
+    "f49v_margin": {
+      "sequence": [
+        "f",
+        "o",
+        "r",
+        "y",
+        "e",
+        "@140;",
+        "k",
+        "s",
+        "p",
+        "o",
+        "@192;",
+        "y",
+        "e",
+        "@140;",
+        "@164;",
+        "p",
+        "o",
+        "@192;",
+        "y",
+        "e",
+        "@140;",
+        "d",
+        "y",
+        "e",
+        "k",
+        "y"
+      ],
+      "n": 26,
+      "lags": {
+        "1": {
+          "pairs": 25,
+          "repeats": 0,
+          "rate": 0.0
+        },
+        "2": {
+          "pairs": 24,
+          "repeats": 0,
+          "rate": 0.0
+        },
+        "3": {
+          "pairs": 23,
+          "repeats": 1,
+          "rate": 0.0435
+        },
+        "4": {
+          "pairs": 22,
+          "repeats": 2,
+          "rate": 0.0909
+        },
+        "5": {
+          "pairs": 21,
+          "repeats": 0,
+          "rate": 0.0
+        },
+        "6": {
+          "pairs": 20,
+          "repeats": 0,
+          "rate": 0.0
+        },
+        "7": {
+          "pairs": 19,
+          "repeats": 7,
+          "rate": 0.3684
+        },
+        "8": {
+          "pairs": 18,
+          "repeats": 4,
+          "rate": 0.2222
+        }
+      },
+      "coupling_mi_bits": 3.1958,
+      "coupling_null_mean": 3.2081,
+      "coupling_p": 0.9866,
+      "exp35b_published": {
+        "n": 26,
+        "lag7_rate": 0.3684
+      }
+    },
+    "per_page": [
+      {
+        "folio": "f103r",
+        "n_stars": 18,
+        "n_paras": 18,
+        "n_assigned": 5,
+        "pitch_px": 41.75,
+        "n_red": 7,
+        "mean_abs_resid": 0.156
+      },
+      {
+        "folio": "f103v",
+        "n_stars": 22,
+        "n_paras": 13,
+        "n_assigned": 6,
+        "pitch_px": 37.73,
+        "n_red": 8,
+        "mean_abs_resid": 0.151
+      },
+      {
+        "folio": "f104r",
+        "n_stars": 22,
+        "n_paras": 13,
+        "n_assigned": 6,
+        "pitch_px": 46.57,
+        "n_red": 7,
+        "mean_abs_resid": 0.114
+      },
+      {
+        "folio": "f104v",
+        "n_stars": 10,
+        "n_paras": 13,
+        "n_assigned": 3,
+        "pitch_px": 50.27,
+        "n_red": 4,
+        "mean_abs_resid": 0.023
+      },
+      {
+        "folio": "f105r",
+        "n_stars": 14,
+        "n_paras": 10,
+        "n_assigned": 3,
+        "pitch_px": 52.41,
+        "n_red": 2,
+        "mean_abs_resid": 0.034
+      },
+      {
+        "folio": "f105v",
+        "n_stars": 14,
+        "n_paras": 10,
+        "n_assigned": 4,
+        "pitch_px": 50.81,
+        "n_red": 5,
+        "mean_abs_resid": 0.097
+      },
+      {
+        "folio": "f106r",
+        "n_stars": 11,
+        "n_paras": 15,
+        "n_assigned": 3,
+        "pitch_px": 37.57,
+        "n_red": 3,
+        "mean_abs_resid": 0.125
+      },
+      {
+        "folio": "f106v",
+        "n_stars": 20,
+        "n_paras": 15,
+        "n_assigned": 4,
+        "pitch_px": 43.39,
+        "n_red": 6,
+        "mean_abs_resid": 0.062
+      },
+      {
+        "folio": "f107r",
+        "n_stars": 23,
+        "n_paras": 14,
+        "n_assigned": 5,
+        "pitch_px": 37.97,
+        "n_red": 6,
+        "mean_abs_resid": 0.133
+      },
+      {
+        "folio": "f107v",
+        "n_stars": 18,
+        "n_paras": 15,
+        "n_assigned": 6,
+        "pitch_px": 43.52,
+        "n_red": 8,
+        "mean_abs_resid": 0.11
+      },
+      {
+        "folio": "f108r",
+        "n_stars": 33,
+        "n_paras": 14,
+        "n_assigned": 10,
+        "pitch_px": 37.5,
+        "n_red": 5,
+        "mean_abs_resid": 0.152
+      },
+      {
+        "folio": "f108v",
+        "n_stars": 19,
+        "n_paras": 7,
+        "n_assigned": 2,
+        "pitch_px": 35.27,
+        "n_red": 2,
+        "mean_abs_resid": 0.013
+      },
+      {
+        "folio": "f111r",
+        "n_stars": 21,
+        "n_paras": 6,
+        "n_assigned": 2,
+        "pitch_px": 39.36,
+        "n_red": 2,
+        "mean_abs_resid": 0.027
+      },
+      {
+        "folio": "f111v",
+        "n_stars": 22,
+        "n_paras": 8,
+        "n_assigned": 6,
+        "pitch_px": 33.04,
+        "n_red": 7,
+        "mean_abs_resid": 0.117
+      },
+      {
+        "folio": "f112r",
+        "n_stars": 13,
+        "n_paras": 11,
+        "n_assigned": 2,
+        "pitch_px": 51.91,
+        "n_red": 0,
+        "mean_abs_resid": 0.1
+      },
+      {
+        "folio": "f112v",
+        "n_stars": 11,
+        "n_paras": 13,
+        "n_assigned": 3,
+        "pitch_px": 44.41,
+        "n_red": 4,
+        "mean_abs_resid": 0.075
+      },
+      {
+        "folio": "f113r",
+        "n_stars": 22,
+        "n_paras": 16,
+        "n_assigned": 7,
+        "pitch_px": 45.91,
+        "n_red": 0,
+        "mean_abs_resid": 0.048
+      },
+      {
+        "folio": "f113v",
+        "n_stars": 15,
+        "n_paras": 15,
+        "n_assigned": 5,
+        "pitch_px": 37.83,
+        "n_red": 8,
+        "mean_abs_resid": 0.153
+      },
+      {
+        "folio": "f114r",
+        "n_stars": 12,
+        "n_paras": 13,
+        "n_assigned": 4,
+        "pitch_px": 45.07,
+        "n_red": 0,
+        "mean_abs_resid": 0.077
+      },
+      {
+        "folio": "f114v",
+        "n_stars": 10,
+        "n_paras": 12,
+        "n_assigned": 3,
+        "pitch_px": 48.13,
+        "n_red": 7,
+        "mean_abs_resid": 0.064
+      },
+      {
+        "folio": "f115r",
+        "n_stars": 12,
+        "n_paras": 13,
+        "n_assigned": 4,
+        "pitch_px": 39.9,
+        "n_red": 2,
+        "mean_abs_resid": 0.103
+      },
+      {
+        "folio": "f115v",
+        "n_stars": 10,
+        "n_paras": 13,
+        "n_assigned": 2,
+        "pitch_px": 47.42,
+        "n_red": 5,
+        "mean_abs_resid": 0.086
+      },
+      {
+        "folio": "f116r",
+        "n_stars": 10,
+        "n_paras": 8,
+        "n_assigned": 2,
+        "pitch_px": 41.12,
+        "n_red": 2,
+        "mean_abs_resid": 0.061
+      },
+      {
+        "folio": "f116v",
+        "n_stars": 2,
+        "n_paras": 0,
+        "n_assigned": 0,
+        "pitch_px": 1855.0,
+        "n_red": 0,
+        "mean_abs_resid": null
+      }
+    ],
+    "alternation": {
+      "f103r": {
+        "n": 5,
+        "runs": 4,
+        "expected_runs": 2.5,
+        "red_share": 0.4
+      },
+      "f103v": {
+        "n": 6,
+        "runs": 3,
+        "expected_runs": 1.8,
+        "red_share": 0.167
+      },
+      "f104r": {
+        "n": 6,
+        "runs": 5,
+        "expected_runs": 2.6,
+        "red_share": 0.333
+      },
+      "f105v": {
+        "n": 4,
+        "runs": 2,
+        "expected_runs": 1.67,
+        "red_share": 0.25
+      },
+      "f106v": {
+        "n": 4,
+        "runs": 4,
+        "expected_runs": 3.0,
+        "red_share": 0.5
+      },
+      "f107r": {
+        "n": 5,
+        "runs": 2,
+        "expected_runs": 1.5,
+        "red_share": 0.2
+      },
+      "f107v": {
+        "n": 6,
+        "runs": 4,
+        "expected_runs": 2.2,
+        "red_share": 0.333
+      },
+      "f108r": {
+        "n": 10,
+        "runs": 3,
+        "expected_runs": 1.44,
+        "red_share": 0.1
+      },
+      "f111v": {
+        "n": 6,
+        "runs": 3,
+        "expected_runs": 1.8,
+        "red_share": 0.167
+      },
+      "f113r": {
+        "n": 7,
+        "runs": 1,
+        "expected_runs": 1.0,
+        "red_share": 0.0
+      },
+      "f113v": {
+        "n": 5,
+        "runs": 2,
+        "expected_runs": 1.5,
+        "red_share": 0.2
+      },
+      "f114r": {
+        "n": 4,
+        "runs": 1,
+        "expected_runs": 1.0,
+        "red_share": 0.0
+      },
+      "f115r": {
+        "n": 4,
+        "runs": 2,
+        "expected_runs": 1.67,
+        "red_share": 0.25
+      }
+    }
+  },
+  "nulls": {
+    "method": "within-page label permutation",
+    "n": 5000,
+    "seed": 11
+  },
+  "verdict": "SPLIT: f49v margin column reproduced; Quire 20 red/hollow test INCONCLUSIVE (underpowered: 11 pages entered the test)",
+  "seeds": {
+    "main": 11,
+    "permutations": 5000
+  },
+  "verdict_parts": {
+    "f49v_margin_column": "REPRODUCED to the digit: 26 L0 glyphs, lag-7 repeat rate 36.84 percent (7/19), and the column does not couple to the line beside it (MI 3.196 vs 3.208, p = 0.987). The repeats come from one repeated six-glyph run, not a global period.",
+    "q20_red_vs_hollow": "INCONCLUSIVE (underpowered: 11 pages entered the test)"
+  }
+}

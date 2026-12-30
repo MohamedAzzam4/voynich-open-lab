@@ -1,0 +1,596 @@
+{
+ "100r.jpg": {
+  "bytes": 666084,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006248",
+  "folio_label": "100r",
+  "image_id": "1006248",
+  "sha256": "6659b5b00709aed142a88f9d4750a8cfa0401022aec5b005c7c3d62b6788f06f",
+  "url": "https://collections.library.yale.edu/iiif/2/1006248/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "100v_and_101r.jpg": {
+  "bytes": 211033,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006249",
+  "folio_label": "100v and 101r",
+  "image_id": "1006249",
+  "sha256": "28c104760fb33ae2cb0cddd847d0041406e12a1fff19e0a8fd7ba0a9ac8951cf",
+  "url": "https://collections.library.yale.edu/iiif/2/1006249/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "101v__part__and_102r.jpg": {
+  "bytes": 200217,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006251",
+  "folio_label": "101v (part) and 102r",
+  "image_id": "1006251",
+  "sha256": "d2755d2118df7ca162066628c19bf53d0cc6f3956a2b5f9b7d223bbbad275b97",
+  "url": "https://collections.library.yale.edu/iiif/2/1006251/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "102v__part_0.jpg": {
+  "bytes": 551314,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006252",
+  "folio_label": "102v (part)",
+  "image_id": "1006252",
+  "sha256": "9d5dde0e10a10dbc8cf2c4edc340c24a191f3d27b487a68c49864785e11a559a",
+  "url": "https://collections.library.yale.edu/iiif/2/1006252/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "102v__part_1.jpg": {
+  "bytes": 544004,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006253",
+  "folio_label": "102v (part)",
+  "image_id": "1006253",
+  "sha256": "742683df9bc238f6ecbfc702ef9237785cf91bbae440481581953b1fcef8b289",
+  "url": "https://collections.library.yale.edu/iiif/2/1006253/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "103r.jpg": {
+  "bytes": 702372,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006254",
+  "folio_label": "103r",
+  "image_id": "1006254",
+  "sha256": "64235902899a48a2ee7c1eddbb7f650ffc1e754a26be59ff8ec5d3de18f7a967",
+  "url": "https://collections.library.yale.edu/iiif/2/1006254/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "103v.jpg": {
+  "bytes": 696468,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006255",
+  "folio_label": "103v",
+  "image_id": "1006255",
+  "sha256": "5e103dc72062abcc4a461f7ac5a665301a3f2a3211617f135404130df1c07fee",
+  "url": "https://collections.library.yale.edu/iiif/2/1006255/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "104r.jpg": {
+  "bytes": 760711,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006256",
+  "folio_label": "104r",
+  "image_id": "1006256",
+  "sha256": "8330fa610d86a1b9703fc673ecbb427434a9a56e78cb6b5a583d08b35e5f7374",
+  "url": "https://collections.library.yale.edu/iiif/2/1006256/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "104v.jpg": {
+  "bytes": 672426,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006257",
+  "folio_label": "104v",
+  "image_id": "1006257",
+  "sha256": "ef5678a42aa2e316d6a6c0c1b85c907017b52e59e6290e1b056b802d9be72ccc",
+  "url": "https://collections.library.yale.edu/iiif/2/1006257/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "105r.jpg": {
+  "bytes": 731752,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006258",
+  "folio_label": "105r",
+  "image_id": "1006258",
+  "sha256": "28c0276d01f8c695d885a6bf0d5ddb9599488ffc65c367fc554abde513fe7fbc",
+  "url": "https://collections.library.yale.edu/iiif/2/1006258/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "105v.jpg": {
+  "bytes": 658604,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006259",
+  "folio_label": "105v",
+  "image_id": "1006259",
+  "sha256": "4063857d8dfd85381c049d22bd0fec4a600560c986a53b7c9bd629f4352a9ea6",
+  "url": "https://collections.library.yale.edu/iiif/2/1006259/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "106r.jpg": {
+  "bytes": 725300,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006260",
+  "folio_label": "106r",
+  "image_id": "1006260",
+  "sha256": "8292f053728ea4d98aad9b474984c36b1d85db78481845fee92d0e900fc3c11c",
+  "url": "https://collections.library.yale.edu/iiif/2/1006260/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "106v.jpg": {
+  "bytes": 645042,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006261",
+  "folio_label": "106v",
+  "image_id": "1006261",
+  "sha256": "b76bd6feabc871961fe17ca6784724f891b8fcdf5264fc001eb5a72b3829cba7",
+  "url": "https://collections.library.yale.edu/iiif/2/1006261/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "107r.jpg": {
+  "bytes": 679228,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006262",
+  "folio_label": "107r",
+  "image_id": "1006262",
+  "sha256": "14a37a395a8dda5a3a952122ed64ea9f456ee92b4595adece3a7da1d0563e9c1",
+  "url": "https://collections.library.yale.edu/iiif/2/1006262/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "107v.jpg": {
+  "bytes": 710872,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006263",
+  "folio_label": "107v",
+  "image_id": "1006263",
+  "sha256": "3514c51b4aeb28be1b13da9caa9f67314a602540a22b384c9446c75a6978ad72",
+  "url": "https://collections.library.yale.edu/iiif/2/1006263/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "108r.jpg": {
+  "bytes": 764553,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006264",
+  "folio_label": "108r",
+  "image_id": "1006264",
+  "sha256": "c473186bd4e1a20e9672c4d25cd90e6d9a4c2b6ff85400c3e85df4552fffe19c",
+  "url": "https://collections.library.yale.edu/iiif/2/1006264/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "108v.jpg": {
+  "bytes": 738245,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006265",
+  "folio_label": "108v",
+  "image_id": "1006265",
+  "sha256": "63516147bf5632dc7fe954df83938bd80a46c26295840058204e752df268cd58",
+  "url": "https://collections.library.yale.edu/iiif/2/1006265/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "111r.jpg": {
+  "bytes": 745517,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006266",
+  "folio_label": "111r",
+  "image_id": "1006266",
+  "sha256": "6e4e65b71da8467a69d0afe781b25e6e9e1d649114f3dde4ed8f8787f4e8d56d",
+  "url": "https://collections.library.yale.edu/iiif/2/1006266/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "111v.jpg": {
+  "bytes": 744809,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006267",
+  "folio_label": "111v",
+  "image_id": "1006267",
+  "sha256": "5851a11058a1012890812403aacf44c63bcfda71d5c48a347d2a250f3b387bdf",
+  "url": "https://collections.library.yale.edu/iiif/2/1006267/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "112r.jpg": {
+  "bytes": 713979,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006268",
+  "folio_label": "112r",
+  "image_id": "1006268",
+  "sha256": "101d09c687edd9a0edce5eeb8c7ffa579ca7688618b9b6f18e353ef38ac28a2e",
+  "url": "https://collections.library.yale.edu/iiif/2/1006268/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "112v.jpg": {
+  "bytes": 610331,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006269",
+  "folio_label": "112v",
+  "image_id": "1006269",
+  "sha256": "e621c7140130f82c575089f65a74e74fe067c8b20900dec926468a51eb9040f1",
+  "url": "https://collections.library.yale.edu/iiif/2/1006269/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "113r.jpg": {
+  "bytes": 681120,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006270",
+  "folio_label": "113r",
+  "image_id": "1006270",
+  "sha256": "4e01986a1352e7375caecca2ffd21b75e3588b053e5c72f581c5e18bac1d4b6a",
+  "url": "https://collections.library.yale.edu/iiif/2/1006270/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "113v.jpg": {
+  "bytes": 692315,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006271",
+  "folio_label": "113v",
+  "image_id": "1006271",
+  "sha256": "c817ee827376c09e368abe1b13f29c3926439a915aeed203fe94450c8741e806",
+  "url": "https://collections.library.yale.edu/iiif/2/1006271/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "114r.jpg": {
+  "bytes": 692033,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006272",
+  "folio_label": "114r",
+  "image_id": "1006272",
+  "sha256": "c118630922d1dd5648738a0ad5ca8ea51ee16b5d2e5b8d0fc76daa0306f69a56",
+  "url": "https://collections.library.yale.edu/iiif/2/1006272/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "114v.jpg": {
+  "bytes": 699424,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006273",
+  "folio_label": "114v",
+  "image_id": "1006273",
+  "sha256": "c42b5690205bc1e177e527c07bf7ac15c02d6c156e749ddf353c0ce0ba3245f6",
+  "url": "https://collections.library.yale.edu/iiif/2/1006273/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "115r.jpg": {
+  "bytes": 670899,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006274",
+  "folio_label": "115r",
+  "image_id": "1006274",
+  "sha256": "4ddca04f93aca651da04b8b85689165f77c9146c04de702750e4d8b384061aa1",
+  "url": "https://collections.library.yale.edu/iiif/2/1006274/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "115v.jpg": {
+  "bytes": 661807,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006275",
+  "folio_label": "115v",
+  "image_id": "1006275",
+  "sha256": "08468b08fb2426024bee2c5c7d8a84a635456123624b8901186997e49f181c11",
+  "url": "https://collections.library.yale.edu/iiif/2/1006275/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "116r.jpg": {
+  "bytes": 699092,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006276",
+  "folio_label": "116r",
+  "image_id": "1006276",
+  "sha256": "777b3447383b71fdfeed52cdf7d4848d7cbf75b1ab1df37ac3300e60de76fc40",
+  "url": "https://collections.library.yale.edu/iiif/2/1006276/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "116v.jpg": {
+  "bytes": 547080,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006277",
+  "folio_label": "116v",
+  "image_id": "1006277",
+  "sha256": "c695167b2fca35a122487276c85eb535b25eec2be8dd070773565dd76e2b9073",
+  "url": "https://collections.library.yale.edu/iiif/2/1006277/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "17r.jpg": {
+  "bytes": 645283,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006106",
+  "folio_label": "17r",
+  "image_id": "1006106",
+  "sha256": "f6857f1a87ce11789619e7dcd9330501933421935939331fa8b1dc9115673592",
+  "url": "https://collections.library.yale.edu/iiif/2/1006106/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "1r.jpg": {
+  "bytes": 459061,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006076",
+  "folio_label": "1r",
+  "image_id": "1006076",
+  "sha256": "26529f361b912a6bd0284cf8199494976de3223c95f67690594902bc675981e5",
+  "url": "https://collections.library.yale.edu/iiif/2/1006076/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "2r.jpg": {
+  "bytes": 611682,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006078",
+  "folio_label": "2r",
+  "image_id": "1006078",
+  "sha256": "1a0252774961eac98adda3ab9f75bac161663f88ed6abb2cb6480d3ba58fccfc",
+  "url": "https://collections.library.yale.edu/iiif/2/1006078/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "32r.jpg": {
+  "bytes": 694420,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006136",
+  "folio_label": "32r",
+  "image_id": "1006136",
+  "sha256": "824b1ec41f044df79bafab3515d43fd7bc02081ee1267348105c252853c95383",
+  "url": "https://collections.library.yale.edu/iiif/2/1006136/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "33r.jpg": {
+  "bytes": 651171,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006138",
+  "folio_label": "33r",
+  "image_id": "1006138",
+  "sha256": "e72bc69e35f50ba79b1cd724c94ae79ae8cf33ccce87dc33744f61c94b11fc28",
+  "url": "https://collections.library.yale.edu/iiif/2/1006138/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "38r.jpg": {
+  "bytes": 653766,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006148",
+  "folio_label": "38r",
+  "image_id": "1006148",
+  "sha256": "31e1da80ac433344fcc52a4128f453ce0ccdb2d640652430115b91438fe06d65",
+  "url": "https://collections.library.yale.edu/iiif/2/1006148/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "41r.jpg": {
+  "bytes": 524051,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006154",
+  "folio_label": "41r",
+  "image_id": "1006154",
+  "sha256": "150f9185ebf082a18e81df0271e8a03cb5de21ecf2ddaf4ba86987eaca106ffe",
+  "url": "https://collections.library.yale.edu/iiif/2/1006154/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "45r.jpg": {
+  "bytes": 535700,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006162",
+  "folio_label": "45r",
+  "image_id": "1006162",
+  "sha256": "77fc0aa85423af9e4fa2b1ddb32bb0ce21546b263461c4ffcecafccabf2b79d6",
+  "url": "https://collections.library.yale.edu/iiif/2/1006162/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "53r.jpg": {
+  "bytes": 677296,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006178",
+  "folio_label": "53r",
+  "image_id": "1006178",
+  "sha256": "048f7622991b3c281392558b11092c248512e1e1c76d26bda5f3f73118b6bafb",
+  "url": "https://collections.library.yale.edu/iiif/2/1006178/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "56r.jpg": {
+  "bytes": 633103,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006184",
+  "folio_label": "56r",
+  "image_id": "1006184",
+  "sha256": "e1f3b797da6d4b7519818a1b030bd309e3410c99270aa6b167d4343d67b4b4f0",
+  "url": "https://collections.library.yale.edu/iiif/2/1006184/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "57v.jpg": {
+  "bytes": 485675,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006187",
+  "folio_label": "57v",
+  "image_id": "1006187",
+  "sha256": "9927b4f2889f15e612086c75fc0c4d3dd1ede44f4282fac85d40de6f4109e330",
+  "url": "https://collections.library.yale.edu/iiif/2/1006187/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "67r.jpg": {
+  "bytes": 328471,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006194",
+  "folio_label": "67r",
+  "image_id": "1006194",
+  "sha256": "f54f2691ffba7f92ad58264688d79f429718ddb7bca28e8fc6c3b1f9f238efe2",
+  "url": "https://collections.library.yale.edu/iiif/2/1006194/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "67v.jpg": {
+  "bytes": 315658,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006195",
+  "folio_label": "67v",
+  "image_id": "1006195",
+  "sha256": "8bac8abb85aef88b20f9b1a592f7db593b2968ac4c39ec81e0331f097d360307",
+  "url": "https://collections.library.yale.edu/iiif/2/1006195/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "68r.jpg": {
+  "bytes": 158203,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006196",
+  "folio_label": "68r",
+  "image_id": "1006196",
+  "sha256": "4773f59a6468150b593ea47a627c41715bf050a270ac78412da4ade6ab8cb85c",
+  "url": "https://collections.library.yale.edu/iiif/2/1006196/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "68v.jpg": {
+  "bytes": 168423,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006197",
+  "folio_label": "68v",
+  "image_id": "1006197",
+  "sha256": "443affebc3341eff93e96e3f6fd8aba42dbd428a1ad7552dd3cd9fec58db1fa6",
+  "url": "https://collections.library.yale.edu/iiif/2/1006197/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "69r.jpg": {
+  "bytes": 600554,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006198",
+  "folio_label": "69r",
+  "image_id": "1006198",
+  "sha256": "602fd4ad8092cd41324f3c375bc1aadab971b9235740683bb515a96ea9b9b0ac",
+  "url": "https://collections.library.yale.edu/iiif/2/1006198/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "69v_and_70r.jpg": {
+  "bytes": 153718,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006199",
+  "folio_label": "69v and 70r",
+  "image_id": "1006199",
+  "sha256": "1bbec491597b33952644e15dd77fcf062529c5be5c8fc01c9893bc71fe781e1c",
+  "url": "https://collections.library.yale.edu/iiif/2/1006199/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "70v__part_0.jpg": {
+  "bytes": 415900,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006200",
+  "folio_label": "70v (part)",
+  "image_id": "1006200",
+  "sha256": "b37f2eca0fe08752bcfdd20c4e13e27d85a3cf9e70ccc0858380bc35981d87ad",
+  "url": "https://collections.library.yale.edu/iiif/2/1006200/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "70v__part_1.jpg": {
+  "bytes": 499615,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006201",
+  "folio_label": "70v (part)",
+  "image_id": "1006201",
+  "sha256": "efeacb809c4f73daf3a5ee199601f3061c46bea403ce5f445f03a73975f4c139",
+  "url": "https://collections.library.yale.edu/iiif/2/1006201/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "71r.jpg": {
+  "bytes": 664377,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006202",
+  "folio_label": "71r",
+  "image_id": "1006202",
+  "sha256": "0a62d7a4695bb6b972ec1a21d73560860bf5778b9bd8e48b5e3831eb64411554",
+  "url": "https://collections.library.yale.edu/iiif/2/1006202/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "71v_and_72r.jpg": {
+  "bytes": 102059,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006203",
+  "folio_label": "71v and 72r",
+  "image_id": "1006203",
+  "sha256": "1e6e84f456c9a506df24356c4bf9a38144e50ea8314ecd89d8fe8463744d9586",
+  "url": "https://collections.library.yale.edu/iiif/2/1006203/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "72v__part_0.jpg": {
+  "bytes": 210470,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006204",
+  "folio_label": "72v (part)",
+  "image_id": "1006204",
+  "sha256": "b13a89566aa17c5404affd90af43ed460e2a5eecc6187eefce10a42aec0f2415",
+  "url": "https://collections.library.yale.edu/iiif/2/1006204/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "72v__part_1.jpg": {
+  "bytes": 560708,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006205",
+  "folio_label": "72v (part)",
+  "image_id": "1006205",
+  "sha256": "770ffe18ac81fa342df273eaad02fd8bba11aaad6ede97002d8cb1f1ebc34a85",
+  "url": "https://collections.library.yale.edu/iiif/2/1006205/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "73r.jpg": {
+  "bytes": 544971,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006206",
+  "folio_label": "73r",
+  "image_id": "1006206",
+  "sha256": "99a4a2781129b0fba557174f2ae7f9806d394b731425eb6f89e84fcf505e8855",
+  "url": "https://collections.library.yale.edu/iiif/2/1006206/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "73v.jpg": {
+  "bytes": 505297,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006207",
+  "folio_label": "73v",
+  "image_id": "1006207",
+  "sha256": "9e7543bb59a1f4981ef10f0f9e5a69eb00443f9384a651337cf4ac2b9331c2d2",
+  "url": "https://collections.library.yale.edu/iiif/2/1006207/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "85r__part___part_of_85_86_foldout.jpg": {
+  "bytes": 655643,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006228",
+  "folio_label": "85r (part) (part of 85-86 foldout)",
+  "image_id": "1006228",
+  "sha256": "6f2a51f64dd383e2d47180ace4df1e1213cafe76db1193dc936c514b6779a199",
+  "url": "https://collections.library.yale.edu/iiif/2/1006228/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "85v_and_86r__foldout.jpg": {
+  "bytes": 395238,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006231",
+  "folio_label": "85v and 86r (foldout)",
+  "image_id": "1006231",
+  "sha256": "04abe2d63c64cefbf5bc91578acbfe34a44949b190531d45e7533cbbbf4b8646",
+  "url": "https://collections.library.yale.edu/iiif/2/1006231/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "86v__part___part_of_85_86_foldout.jpg": {
+  "bytes": 366220,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006230",
+  "folio_label": "86v (part) (part of 85-86 foldout)",
+  "image_id": "1006230",
+  "sha256": "e65babc90ae7f83d065e91b0245f4adca46cd33fd31b98a6cb054d38fcc3a840",
+  "url": "https://collections.library.yale.edu/iiif/2/1006230/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "87v.jpg": {
+  "bytes": 567211,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1043429",
+  "folio_label": "87v",
+  "image_id": "1043429",
+  "sha256": "3df41f3793bac15f78d3020714f7a5ee74a5a6198bbc3c2bd72649c5792bd287",
+  "url": "https://collections.library.yale.edu/iiif/2/1043429/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "88r.jpg": {
+  "bytes": 612976,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1037112",
+  "folio_label": "88r",
+  "image_id": "1037112",
+  "sha256": "3d353a4e7d7b275207474f53826064c806026f67cc09ffd479e47efe172abc00",
+  "url": "https://collections.library.yale.edu/iiif/2/1037112/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "88v_and_89r.jpg": {
+  "bytes": 172063,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006233",
+  "folio_label": "88v and 89r",
+  "image_id": "1006233",
+  "sha256": "ba655f0d73801a67916dca1a101764a187e2bde11411f690bb76c10999f79bcb",
+  "url": "https://collections.library.yale.edu/iiif/2/1006233/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "89v__part__and_90r.jpg": {
+  "bytes": 175569,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006235",
+  "folio_label": "89v (part) and 90r",
+  "image_id": "1006235",
+  "sha256": "a765443ea1ab0e529018dd9632d31f79dab51d921faf5c6c7cbf2cfc968b6a32",
+  "url": "https://collections.library.yale.edu/iiif/2/1006235/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "93r.jpg": {
+  "bytes": 647755,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006238",
+  "folio_label": "93r",
+  "image_id": "1006238",
+  "sha256": "df1b69e48e63581834a0e6cc06079340f4053f2bc115c6619464bea2224be466",
+  "url": "https://collections.library.yale.edu/iiif/2/1006238/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "96r.jpg": {
+  "bytes": 667364,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006244",
+  "folio_label": "96r",
+  "image_id": "1006244",
+  "sha256": "c249e76a4ec4341fef11a5026a6df640dbc13ba7b262c08cf230ca078675d60d",
+  "url": "https://collections.library.yale.edu/iiif/2/1006244/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "99r.jpg": {
+  "bytes": 659428,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006246",
+  "folio_label": "99r",
+  "image_id": "1006246",
+  "sha256": "c75bb3f7f9158be053b932d726690e3540dc9df5bc44ac2e1765b7a85e723ea2",
+  "url": "https://collections.library.yale.edu/iiif/2/1006246/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "99v.jpg": {
+  "bytes": 645982,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006247",
+  "folio_label": "99v",
+  "image_id": "1006247",
+  "sha256": "a979b78801a624fb81e13cb2a71eca63185d57af015a5938a51c3cde380ee588",
+  "url": "https://collections.library.yale.edu/iiif/2/1006247/full/1400,/0/default.jpg",
+  "width_px": 1400
+ },
+ "9r.jpg": {
+  "bytes": 685656,
+  "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006092",
+  "folio_label": "9r",
+  "image_id": "1006092",
+  "sha256": "2107eaa1d723295265e3bc55d7c1749bb7be92b81c0649696f59ff167e60a1e8",
+  "url": "https://collections.library.yale.edu/iiif/2/1006092/full/1400,/0/default.jpg",
+  "width_px": 1400
+ }
+}
