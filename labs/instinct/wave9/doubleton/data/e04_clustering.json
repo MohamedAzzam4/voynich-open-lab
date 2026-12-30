@@ -1,0 +1,816 @@
+{
+ "rows": {
+  "voynich": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 526,
+    "same": 17,
+    "same_share": 0.03231939163498099,
+    "ratio": 2.6594927395059402
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 526,
+    "same": 105,
+    "same_share": 0.19961977186311788,
+    "ratio": 1.5974413486266033
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 526,
+    "same": 318,
+    "same_share": 0.6045627376425855,
+    "ratio": 1.209177723382798
+   }
+  },
+  "it2a": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 278.3,
+    "expected": 0.012151871136068278,
+    "doubletons": 563,
+    "same": 22,
+    "same_share": 0.03907637655417407,
+    "ratio": 3.2156674570215347
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2852.8,
+    "expected": 0.12496166100197423,
+    "doubletons": 563,
+    "same": 104,
+    "same_share": 0.1847246891651865,
+    "ratio": 1.478250910591434
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11411.0,
+    "expected": 0.49997809035537444,
+    "doubletons": 563,
+    "same": 336,
+    "same_share": 0.5968028419182948,
+    "ratio": 1.19365798908128
+   }
+  },
+  "latin_caesar": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 1027,
+    "same": 61,
+    "same_share": 0.05939629990262902,
+    "ratio": 4.8875928770140105
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 1027,
+    "same": 234,
+    "same_share": 0.22784810126582278,
+    "ratio": 1.82333630968013
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 1027,
+    "same": 607,
+    "same_share": 0.5910418695228822,
+    "ratio": 1.1821348186300287
+   }
+  },
+  "latin_conf": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 739,
+    "same": 148,
+    "same_share": 0.20027063599458728,
+    "ratio": 16.479836884904756
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 739,
+    "same": 277,
+    "same_share": 0.37483085250338294,
+    "ratio": 2.9995540869591255
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 739,
+    "same": 504,
+    "same_share": 0.6820027063599459,
+    "ratio": 1.3640643534083678
+   }
+  },
+  "italian": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 683,
+    "same": 71,
+    "same_share": 0.10395314787701318,
+    "ratio": 8.554079394504251
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 683,
+    "same": 188,
+    "same_share": 0.2752562225475842,
+    "ratio": 2.2027160298819988
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 683,
+    "same": 420,
+    "same_share": 0.6149341142020498,
+    "ratio": 1.2299213728267253
+   }
+  },
+  "german_effi": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 608,
+    "same": 80,
+    "same_share": 0.13157894736842105,
+    "ratio": 10.82734660201335
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 608,
+    "same": 168,
+    "same_share": 0.27631578947368424,
+    "ratio": 2.211195129941035
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 608,
+    "same": 358,
+    "same_share": 0.5888157894736842,
+    "ratio": 1.1776824661472192
+   }
+  },
+  "german_prozess": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 614,
+    "same": 67,
+    "same_share": 0.10912052117263844,
+    "ratio": 8.979291351376544
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 614,
+    "same": 162,
+    "same_share": 0.26384364820846906,
+    "ratio": 2.111387811372268
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 614,
+    "same": 345,
+    "same_share": 0.5618892508143323,
+    "ratio": 1.123827061757505
+   }
+  },
+  "spanish": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 631,
+    "same": 85,
+    "same_share": 0.1347068145800317,
+    "ratio": 11.084732020444727
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 631,
+    "same": 192,
+    "same_share": 0.30427892234548337,
+    "ratio": 2.434967876846999
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 631,
+    "same": 397,
+    "same_share": 0.6291600633914421,
+    "ratio": 1.2583745006540614
+   }
+  },
+  "english_pp": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 564,
+    "same": 44,
+    "same_share": 0.07801418439716312,
+    "ratio": 6.419618268995149
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 564,
+    "same": 149,
+    "same_share": 0.2641843971631206,
+    "ratio": 2.114114627782192
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 564,
+    "same": 343,
+    "same_share": 0.6081560283687943,
+    "ratio": 1.2163646153780148
+   }
+  },
+  "arabic": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 1055,
+    "same": 147,
+    "same_share": 0.13933649289099526,
+    "ratio": 11.465698221582288
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 1055,
+    "same": 360,
+    "same_share": 0.3412322274881517,
+    "ratio": 2.730683762364555
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 1055,
+    "same": 649,
+    "same_share": 0.6151658767772512,
+    "ratio": 1.2303849180067343
+   }
+  },
+  "hebrew": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 890,
+    "same": 217,
+    "same_share": 0.24382022471910111,
+    "ratio": 20.06343822027013
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 890,
+    "same": 416,
+    "same_share": 0.46741573033707867,
+    "ratio": 3.740457208572272
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 890,
+    "same": 659,
+    "same_share": 0.7404494382022472,
+    "ratio": 1.4809628682321845
+   }
+  },
+  "english_herbal": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 458,
+    "same": 47,
+    "same_share": 0.10262008733624454,
+    "ratio": 8.444384729779843
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 458,
+    "same": 145,
+    "same_share": 0.3165938864628821,
+    "ratio": 2.5335173977906225
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 458,
+    "same": 353,
+    "same_share": 0.7707423580786026,
+    "ratio": 1.5415513259885143
+   }
+  },
+  "english_index": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 832,
+    "same": 126,
+    "same_share": 0.15144230769230768,
+    "ratio": 12.461859502509595
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 832,
+    "same": 237,
+    "same_share": 0.2848557692307692,
+    "ratio": 2.279535638764762
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 832,
+    "same": 517,
+    "same_share": 0.6213942307692307,
+    "ratio": 1.2428421642634437
+   }
+  },
+  "english_law": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 642,
+    "same": 113,
+    "same_share": 0.17601246105919002,
+    "ratio": 14.483684208425334
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 642,
+    "same": 230,
+    "same_share": 0.3582554517133956,
+    "ratio": 2.8669107603745214
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 642,
+    "same": 409,
+    "same_share": 0.6370716510903427,
+    "ratio": 1.2741983597946418
+   }
+  },
+  "english_med": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 440,
+    "same": 44,
+    "same_share": 0.1,
+    "ratio": 8.228783417530146
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 440,
+    "same": 122,
+    "same_share": 0.2772727272727273,
+    "ratio": 2.2188529485728656
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 440,
+    "same": 242,
+    "same_share": 0.55,
+    "ratio": 1.100047532624665
+   }
+  },
+  "english_recipes": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 283,
+    "same": 45,
+    "same_share": 0.15901060070671377,
+    "ratio": 13.084637943069136
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 283,
+    "same": 102,
+    "same_share": 0.36042402826855124,
+    "ratio": 2.8842646217908303
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 283,
+    "same": 204,
+    "same_share": 0.7208480565371025,
+    "ratio": 1.44175841089259
+   }
+  },
+  "english_recipes2": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 525,
+    "same": 86,
+    "same_share": 0.16380952380952382,
+    "ratio": 13.47953093157319
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 525,
+    "same": 193,
+    "same_share": 0.3676190476190476,
+    "ratio": 2.941842191925179
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 525,
+    "same": 346,
+    "same_share": 0.659047619047619,
+    "ratio": 1.318152194937261
+   }
+  },
+  "english_tech": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 380,
+    "same": 62,
+    "same_share": 0.1631578947368421,
+    "ratio": 13.425909786496554
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 380,
+    "same": 131,
+    "same_share": 0.3447368421052632,
+    "ratio": 2.7587291621169108
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 380,
+    "same": 232,
+    "same_share": 0.6105263157894737,
+    "ratio": 1.2211053950666138
+   }
+  },
+  "german_pharm": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 942,
+    "same": 195,
+    "same_share": 0.2070063694267516,
+    "ratio": 17.034105800619727
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 942,
+    "same": 437,
+    "same_share": 0.46390658174097665,
+    "ratio": 3.7123755260136315
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 942,
+    "same": 668,
+    "same_share": 0.7091295116772823,
+    "ratio": 1.4183203084216875
+   }
+  },
+  "german_recipes": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 451,
+    "same": 81,
+    "same_share": 0.17960088691796008,
+    "ratio": 14.778968000442166
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 451,
+    "same": 174,
+    "same_share": 0.3858093126385809,
+    "ratio": 3.087408341076998
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 451,
+    "same": 316,
+    "same_share": 0.7006651884700665,
+    "ratio": 1.401390930495441
+   }
+  },
+  "italian_recipes": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 538,
+    "same": 59,
+    "same_share": 0.10966542750929369,
+    "ratio": 9.0241305136483
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 538,
+    "same": 159,
+    "same_share": 0.2955390334572491,
+    "ratio": 2.3650276110999706
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 538,
+    "same": 327,
+    "same_share": 0.6078066914498141,
+    "ratio": 1.2156659113493258
+   }
+  },
+  "latin_agri": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 1230,
+    "same": 104,
+    "same_share": 0.08455284552845528,
+    "ratio": 6.957670531895407
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 1230,
+    "same": 369,
+    "same_share": 0.3,
+    "ratio": 2.400726141078838
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 1230,
+    "same": 815,
+    "same_share": 0.6626016260162602,
+    "ratio": 1.3252605160223236
+   }
+  },
+  "latin_arch": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 1016,
+    "same": 179,
+    "same_share": 0.17618110236220472,
+    "ratio": 14.497561336002914
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 1016,
+    "same": 413,
+    "same_share": 0.406496062992126,
+    "ratio": 3.252952415569423
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 1016,
+    "same": 694,
+    "same_share": 0.6830708661417323,
+    "ratio": 1.3662007652854646
+   }
+  },
+  "latin_law": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 747,
+    "same": 218,
+    "same_share": 0.2918340026773762,
+    "ratio": 24.014388019030413
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 747,
+    "same": 367,
+    "same_share": 0.49129852744310576,
+    "ratio": 3.9315773930206768
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 747,
+    "same": 549,
+    "same_share": 0.7349397590361446,
+    "ratio": 1.4699430337372306
+   }
+  },
+  "latin_nat": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 282.2,
+    "expected": 0.01215246469933399,
+    "doubletons": 1167,
+    "same": 158,
+    "same_share": 0.1353898886032562,
+    "ratio": 11.140940702397282
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 2892.9,
+    "expected": 0.12496219159140994,
+    "doubletons": 1167,
+    "same": 412,
+    "same_share": 0.35304198800342756,
+    "ratio": 2.8251904316609004
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 11571.5,
+    "expected": 0.4999783951950914,
+    "doubletons": 1167,
+    "same": 812,
+    "same_share": 0.6958011996572407,
+    "ratio": 1.3916625325095084
+   }
+  },
+  "latin_recipes": {
+   "page": {
+    "blocks": 82,
+    "block_tokens": 71.5,
+    "expected": 0.012027236730261386,
+    "doubletons": 237,
+    "same": 21,
+    "same_share": 0.08860759493670886,
+    "ratio": 7.367244606881797
+   },
+   "section": {
+    "blocks": 8,
+    "block_tokens": 733.0,
+    "expected": 0.12485075899710046,
+    "doubletons": 237,
+    "same": 95,
+    "same_share": 0.4008438818565401,
+    "ratio": 3.210584261372807
+   },
+   "half": {
+    "blocks": 2,
+    "block_tokens": 2932.0,
+    "expected": 0.49991471942691457,
+    "doubletons": 237,
+    "same": 175,
+    "same_share": 0.7383966244725738,
+    "ratio": 1.4770451754632208
+   }
+  }
+ },
+ "envelope": {
+  "page": {
+   "key": "x",
+   "zl": 2.6594927395059402,
+   "it": 3.2156674570215347,
+   "real_min": 4.8875928770140105,
+   "real_max": 24.014388019030413,
+   "real_median": 11.303319461989785,
+   "rank": 1,
+   "of": 25,
+   "inside": false
+  },
+  "section": {
+   "key": "x",
+   "zl": 1.5974413486266033,
+   "it": 1.478250910591434,
+   "real_min": 1.82333630968013,
+   "real_max": 3.9315773930206768,
+   "real_median": 2.7447064622407327,
+   "rank": 1,
+   "of": 25,
+   "inside": false
+  },
+  "half": {
+   "key": "x",
+   "zl": 1.209177723382798,
+   "it": 1.19365798908128,
+   "real_min": 1.100047532624665,
+   "real_max": 1.5415513259885143,
+   "real_median": 1.2961752773659514,
+   "rank": 5,
+   "of": 25,
+   "inside": true
+  }
+ },
+ "regressions": {
+  "page": {
+   "slope": 2.4742385030682072e-05,
+   "r2": 6.946450555156414e-05,
+   "resid_sd": 0.01370716226031854,
+   "zl_z": -3.189180239197509,
+   "it_z": -2.6252073725231533
+  },
+  "section": {
+   "slope": 0.00047012604748783833,
+   "r2": 0.00038464388348313783,
+   "resid_sd": 0.013705001832564302,
+   "zl_z": -3.1674656627927673,
+   "it_z": -2.5983111812570407
+  },
+  "half": {
+   "slope": -0.00010152945987557388,
+   "r2": 8.632177361800331e-07,
+   "resid_sd": 0.013707632449407913,
+   "zl_z": -3.206624949232544,
+   "it_z": -2.6417824790785605
+  }
+ }
+}
