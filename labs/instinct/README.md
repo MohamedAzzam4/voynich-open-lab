@@ -45,6 +45,7 @@ labs/instinct/
 
 The 13-round generator arc and its final report are in [generator/](generator/README.md).
 The follow-on meaning, morphology, register, and verifier results are in [wave2/](wave2/README.md).
+The transcription-robustness, key-test, line-final, and generator-verification results are in [wave3/](wave3/README.md).
 
 The transcriptions are already in this repository at `data/ZL3b-n.txt` (Zandbergen-Landini, EVA, IVTFF 2.0) and `data/IT2a-n.txt` (Takahashi). Nothing here needs to download them again.
 
