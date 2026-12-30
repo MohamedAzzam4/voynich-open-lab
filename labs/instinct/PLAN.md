@@ -4,6 +4,30 @@ Instinct lab, branch `instinct-four`, 2026-12-30.
 
 Companion: `labs/instinct/checks/verify.py` recomputes the numbers in section 3 and 4 from `data/` with its own parser and imports none of the existing scripts. Its output is in `checks/results.json`.
 
+> ## Status, corrected the same hour this was written
+>
+> **This document was written against `main`, which is a day-old seed. It is not the state of this repository.**
+>
+> After writing it I found four further branches on the remote, all from today:
+>
+> | branch | last commit | what it carries |
+> |---|---|---|
+> | `Instinct` | 20:33 | **wave 23**, 1,129 files, 1.23 M lines: a 171 KB `STATE_OF_KNOWLEDGE.md`, 24 lane reports, a 13-round generator arc, 28 real control corpora, a fifteen-measurement band, and an explicit list of withdrawn claims |
+> | `Instinct-3` | 19:47 | waves 8 and 9, nomenclator verification, line-state lane, verifier reports |
+> | `instinct-two` | 14:16 | EXP-47/48 and EXP-67, a visual lane with the Beinecke IIIF images already fetched and indexed |
+> | `gemini-neon` | 06:37 | rounds 11 and 12 (EXP-34 to EXP-39), the round the base snapshot proposes as "next" |
+>
+> So the lanes proposed below are not untried, and three of the four are already done better elsewhere in this repo:
+>
+> - **Lane 1**, forward simulation of a lossy word-level code, is the `Instinct` branch's 13-round generator arc (`labs/instinct/generator/`), scored against 28 real corpora on fifteen measurements.
+> - **Lane 3**, a frozen benchmark, is that branch's fifteen-measurement band with its nulls and its bias corrections.
+> - **Lane 4**, parallel passages, is killed there too, by the phrase-stock lane (`wave19/phrasestock`): 110 types from 70 words, the frequency head recombined. My independent check in section 6 reaches the same conclusion by a cheaper route.
+> - **Lane 2**, the word unit and the EVA question, is partly done: `Instinct` §1.15 tests the character level against the merge and finds it does not depend on it, and §4.7 narrows what is left to a non-EVA witness (CD2a, FG2a, GC2a). `instinct-two` has already fetched and indexed the IIIF images.
+>
+> **Read `labs/instinct/STATE_OF_KNOWLEDGE.md` on branch `Instinct` before this document.** Its §4 lists thirteen open items, each with the number that shows it is open, and its §8 ranks what a new researcher should do next. That is the live programme; this is a snapshot of the seed it grew from.
+>
+> What survives here as new: the cross-transcription split in section 3 (the boundary effect holds as strongly on the 44% of lines where ZL3b and IT2a agree exactly as on the 56% where they disagree), and the calibration in section 4.1, which is consistent with the `Instinct` branch's band rather than a correction to it. Everything else is re-derivation. The verification script is worth keeping because it imports none of the existing code.
+
 ---
 
 ## 1. What this repository is
@@ -94,6 +118,8 @@ That also puts a specific and historically ordinary answer on the table that the
 ---
 
 ## 6. The attack: four lanes, three worth opening, one to kill
+
+> Read the status block at the top first. Three of these four are already done on branch `Instinct`, and better. What follows is the reasoning that led to them, kept because the reasoning is still the right frame, not because the lanes are unclaimed.
 
 ### Lane 1 — forward simulation of a lossy medical abbreviation code. Open.
 
