@@ -67,14 +67,18 @@ the digit from the images: 26 original-ink glyphs, lag-7 match 36.84% against a 
 (p = 0.0001), and it does not couple to the line beside it (p = 0.987). (`EXP-47`)
 
 **No generator built from the agreed constraints yet matches the text, and the distance is
-real.** Round 1 sits at 15-feature AUC 0.779 (protocol A) and 0.760 (protocol B) against a
-target below 0.65. Round 2 fixed the largest single feature (per-page H2, single-feature
-AUC 0.691 to 0.530) and made protocol A worse (0.811) while protocol B improved (0.743),
-because the refitted letter mix over-tightens the letter layer (boundary MI 0.27 against
-0.247) while the length constraint pushes the type count below the band. The nulls are the
-important part: an i.i.d. draw from each page's own word frequencies is separable from the
-real text at AUC 1.000, and a global i.i.d. draw at 0.952 / 0.879, so the 0.72 to 0.78 band
-is genuine distance from a trivial process, not a classifier floor. (`EXP-44`, `EXP-53`)
+real.** Three rounds so far. Round 1: 15-feature AUC 0.779 (protocol A) and 0.760 (protocol
+B). Round 2: worse on A (0.811) but it fixed the largest single feature, per-page H2 (single
+feature AUC 0.691 to 0.530), at the cost of over-tightening the letter layer. Round 3, the
+best: 0.763 on A and 0.753 on B, with the type count (4,807 against 4,911) and boundary MI
+(0.243 against 0.247) inside their gates and line fill failed (-0.060 against -0.197). Four
+mechanisms are load-bearing (boundary lift, per-page letter mix, H2 fit, rare inventory),
+two are negative as implemented (collocation, line-final `-m`), and the sandhi multipliers
+now look suspect: removing them improves the score by 0.058. The remaining gap is in line
+fill and the word-level features, not in the letter layer. The nulls are the important part:
+an i.i.d. draw from each page's own word frequencies is separable from the real text at AUC
+1.000, and a global i.i.d. draw at 0.952 / 0.879, so the 0.72 to 0.78 band is genuine
+distance from a trivial process, not a classifier floor. (`EXP-44`, `EXP-53`, `EXP-54`)
 
 **No single model survives both blocks.** A constrained grammar with junction, line-edge and
 repeat rules reproduces the whole arrangement block and fails the lexicon (types 2x, H2
