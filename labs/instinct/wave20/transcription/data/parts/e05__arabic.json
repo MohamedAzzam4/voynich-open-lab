@@ -1,0 +1,143 @@
+{
+ "arms": {
+  "letters_only": {
+   "absorbed": 0.09715,
+   "alphabet": 42,
+   "breadth1": 1.21188,
+   "breadth1_insample": 1.21919,
+   "breadth4": 2.88388,
+   "breadth4_gap": -0.1083,
+   "breadth4_insample": 2.99219,
+   "gen_types": 1884.66667,
+   "mean_len": 3.73862,
+   "novel": 0.44672,
+   "ratio": 1.19057,
+   "real_types": 1583,
+   "rules": [
+    "\u0627\u0644",
+    "\u0645\u0646",
+    "\u0646\u0627",
+    "\u0644\u0627",
+    "\u0647\u0645",
+    "\u0648\u0627"
+   ],
+   "tokens": 23400,
+   "train_tokens": 3231
+  },
+  "none": {
+   "alphabet": 36,
+   "breadth1": 1.18546,
+   "breadth1_insample": 1.19097,
+   "breadth4": 2.77763,
+   "breadth4_gap": -0.10123,
+   "breadth4_insample": 2.87886,
+   "gen_types": 1958.66667,
+   "mean_len": 4.14092,
+   "novel": 0.50925,
+   "ratio": 1.23731,
+   "real_types": 1583,
+   "tokens": 25918,
+   "train_tokens": 3231
+  },
+  "random11": {
+   "absorbed": 0.02743,
+   "alphabet": 42,
+   "breadth1": 1.18919,
+   "breadth1_insample": 1.19598,
+   "breadth4": 2.79686,
+   "breadth4_gap": -0.10288,
+   "breadth4_insample": 2.89975,
+   "gen_types": 1916.66667,
+   "mean_len": 4.02732,
+   "novel": 0.48701,
+   "ratio": 1.21078,
+   "real_types": 1583,
+   "rules": [
+    "\u064a\u0646",
+    "\u0628\u0631",
+    "\u0630\u0643",
+    "\u064a\u0644",
+    "\u0627\u0646",
+    "\u0625\u0644"
+   ],
+   "tokens": 25207,
+   "train_tokens": 3231
+  },
+  "random12": {
+   "absorbed": 0.02581,
+   "alphabet": 42,
+   "breadth1": 1.19427,
+   "breadth1_insample": 1.19869,
+   "breadth4": 2.80421,
+   "breadth4_gap": -0.09807,
+   "breadth4_insample": 2.90227,
+   "gen_types": 1944.33333,
+   "mean_len": 4.03403,
+   "novel": 0.49868,
+   "ratio": 1.22826,
+   "real_types": 1583,
+   "rules": [
+    "\u0642\u0644",
+    "\u0644\u0635",
+    "\u0627\u062a",
+    "\u0644\u0645",
+    "\u0648\u0644",
+    "\u062a\u0643"
+   ],
+   "tokens": 25249,
+   "train_tokens": 3231
+  },
+  "rare": {
+   "absorbed": 0.00023,
+   "alphabet": 38,
+   "breadth1": 1.18546,
+   "breadth1_insample": 1.19094,
+   "breadth4": 2.7777,
+   "breadth4_gap": -0.10123,
+   "breadth4_insample": 2.87892,
+   "gen_types": 1963.33333,
+   "mean_len": 4.13996,
+   "novel": 0.50782,
+   "ratio": 1.24026,
+   "real_types": 1583,
+   "rules": [
+    "\u0621\u062a",
+    "\u0621\u0644",
+    "@\u0648",
+    "%\u0627",
+    "\u0622\u0631",
+    "*\u0628"
+   ],
+   "tokens": 25912,
+   "train_tokens": 3231
+  },
+  "top": {
+   "absorbed": 0.09715,
+   "alphabet": 42,
+   "breadth1": 1.21188,
+   "breadth1_insample": 1.21919,
+   "breadth4": 2.88388,
+   "breadth4_gap": -0.1083,
+   "breadth4_insample": 2.99219,
+   "gen_types": 1884.66667,
+   "mean_len": 3.73862,
+   "novel": 0.44672,
+   "ratio": 1.19057,
+   "real_types": 1583,
+   "rules": [
+    "\u0627\u0644",
+    "\u0645\u0646",
+    "\u0646\u0627",
+    "\u0644\u0627",
+    "\u0647\u0645",
+    "\u0648\u0627"
+   ],
+   "tokens": 23400,
+   "train_tokens": 3231
+  }
+ },
+ "meta": {
+  "language": "Arabic",
+  "register": "scripture"
+ }
+}

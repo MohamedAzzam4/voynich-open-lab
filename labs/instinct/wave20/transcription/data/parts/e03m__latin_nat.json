@@ -1,0 +1,47 @@
+{
+ "after": {
+  "absorbed": 0.09975,
+  "alphabet": 30,
+  "breadth1": 1.17886,
+  "breadth1_insample": 1.17867,
+  "breadth4": 2.81179,
+  "breadth4_gap": -0.05577,
+  "breadth4_insample": 2.86756,
+  "gen_types": 2320.33333,
+  "mean_len": 5.58731,
+  "novel": 0.72357,
+  "ratio": 1.27421,
+  "real_types": 1821,
+  "rules": [
+   "in",
+   "um",
+   "en",
+   "er",
+   "an",
+   "es"
+  ],
+  "tokens": 34971,
+  "train_tokens": 3295
+ },
+ "before": {
+  "alphabet": 24,
+  "breadth1": 1.13929,
+  "breadth1_insample": 1.13851,
+  "breadth4": 2.74498,
+  "breadth4_gap": -0.03889,
+  "breadth4_insample": 2.78386,
+  "gen_types": 2329.33333,
+  "mean_len": 6.20642,
+  "novel": 0.76957,
+  "ratio": 1.27915,
+  "real_types": 1821,
+  "tokens": 38846,
+  "train_tokens": 3295
+ },
+ "m": 6,
+ "meta": {
+  "language": "Latin",
+  "register": "natural history"
+ },
+ "target": 0.0942
+}

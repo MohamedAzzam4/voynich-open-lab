@@ -1,0 +1,98 @@
+{
+ "m": {
+  "0": {
+   "absorbed": 0.0,
+   "alphabet": 26,
+   "breadth1": 1.10595,
+   "breadth1_insample": 1.11113,
+   "breadth4": 2.47955,
+   "breadth4_gap": -0.05438,
+   "breadth4_insample": 2.53393,
+   "gen_types": 1601.66667,
+   "mean_len": 4.3721,
+   "novel": 0.53817,
+   "ratio": 1.86457,
+   "real_types": 859,
+   "rules": [],
+   "tokens": 27365,
+   "train_tokens": 3307
+  },
+  "10": {
+   "absorbed": 0.16185,
+   "alphabet": 36,
+   "breadth1": 1.15297,
+   "breadth1_insample": 1.15892,
+   "breadth4": 2.62809,
+   "breadth4_gap": -0.06426,
+   "breadth4_insample": 2.69235,
+   "gen_types": 1425.33333,
+   "mean_len": 3.66448,
+   "novel": 0.42751,
+   "ratio": 1.65929,
+   "real_types": 859,
+   "rules": [
+    "th",
+    "#e",
+    "in",
+    "an",
+    "re",
+    "ou",
+    "to",
+    "&d",
+    "st",
+    "er"
+   ],
+   "tokens": 22936,
+   "train_tokens": 3307
+  },
+  "3": {
+   "absorbed": 0.07857,
+   "alphabet": 29,
+   "breadth1": 1.1335,
+   "breadth1_insample": 1.13929,
+   "breadth4": 2.56511,
+   "breadth4_gap": -0.06046,
+   "breadth4_insample": 2.62557,
+   "gen_types": 1555,
+   "mean_len": 4.0286,
+   "novel": 0.49322,
+   "ratio": 1.81024,
+   "real_types": 859,
+   "rules": [
+    "th",
+    "#e",
+    "in"
+   ],
+   "tokens": 25215,
+   "train_tokens": 3307
+  },
+  "6": {
+   "absorbed": 0.12322,
+   "alphabet": 32,
+   "breadth1": 1.14567,
+   "breadth1_insample": 1.15124,
+   "breadth4": 2.60233,
+   "breadth4_gap": -0.05793,
+   "breadth4_insample": 2.66027,
+   "gen_types": 1483.66667,
+   "mean_len": 3.83336,
+   "novel": 0.45585,
+   "ratio": 1.7272,
+   "real_types": 859,
+   "rules": [
+    "th",
+    "#e",
+    "in",
+    "an",
+    "re",
+    "ou"
+   ],
+   "tokens": 23993,
+   "train_tokens": 3307
+  }
+ },
+ "meta": {
+  "language": "English",
+  "register": "devotional treatise"
+ }
+}

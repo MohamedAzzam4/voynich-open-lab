@@ -1,0 +1,45 @@
+{
+ "after": {
+  "absorbed": 0.09527,
+  "alphabet": 30,
+  "breadth1": 1.13842,
+  "breadth1_insample": 1.14372,
+  "breadth4": 2.58753,
+  "breadth4_gap": -0.05669,
+  "breadth4_insample": 2.64422,
+  "gen_types": 1532,
+  "mean_len": 3.95558,
+  "novel": 0.48487,
+  "ratio": 1.78347,
+  "real_types": 859,
+  "rules": [
+   "th",
+   "#e",
+   "in",
+   "an"
+  ],
+  "tokens": 24758,
+  "train_tokens": 3307
+ },
+ "before": {
+  "alphabet": 26,
+  "breadth1": 1.10595,
+  "breadth1_insample": 1.11113,
+  "breadth4": 2.47955,
+  "breadth4_gap": -0.05438,
+  "breadth4_insample": 2.53393,
+  "gen_types": 1601.66667,
+  "mean_len": 4.3721,
+  "novel": 0.53817,
+  "ratio": 1.86457,
+  "real_types": 859,
+  "tokens": 27365,
+  "train_tokens": 3307
+ },
+ "m": 4,
+ "meta": {
+  "language": "English",
+  "register": "devotional treatise"
+ },
+ "target": 0.0942
+}

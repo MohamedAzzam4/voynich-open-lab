@@ -1,0 +1,29 @@
+corpus,language,register,positions,mean_len,alphabet,m_for_mass,absorbed_at_m,rules
+latin_caesar,Latin,commentary,38507,6.152,22,6,0.108,er qu nt um is it
+latin_conf,Latin,confession,32727,5.229,24,6,0.1037,te qu um et on it
+italian,Italian,novel,28233,4.511,29,7,0.0998,er to on re di ch an
+german_effi,German,novel,31696,5.064,29,3,0.0985,ch en er
+german_prozess,German,novel,33378,5.333,27,3,0.1059,en er ch
+spanish,Spanish,novel,27362,4.372,30,6,0.1064,en de ue er os es
+english_pp,English,novel,27884,4.455,28,6,0.1019,he in an t# on re
+arabic,Arabic,scripture,25918,4.141,36,6,0.0972,ال من نا لا هم وا
+hebrew,Hebrew,scripture,24377,3.895,35,7,0.0982,וי את אל ים יו מר ני
+english_recipes,English,recipe collection,29589,4.727,36,6,0.1057,in es er an on th
+english_recipes2,English,recipe / household manual,27503,4.394,30,4,0.098,th #e in an
+english_herbal,English,herbal,26487,4.232,27,4,0.1057,th #e in an
+english_law,English,legal treatise,28775,4.597,26,5,0.1058,th #e in re an
+english_tech,English,technical manual,27216,4.348,26,4,0.1064,th #e in en
+english_index,English,dictionary / index,29229,4.67,35,5,0.1043,th in an #e of
+english_med,English,medical manual,28039,4.48,28,5,0.1024,th #e in er an
+italian_recipes,Italian,recipe collection,30471,4.868,29,6,0.0972,te co li to di er
+german_recipes,German,recipe collection,36085,5.765,24,3,0.0942,er en ch
+german_pharm,German,pharmacognosy manual,36081,5.765,65,4,0.1019,en er ch ei
+latin_recipes,Latin,recipe collection,33554,5.722,23,4,0.0966,um er es in
+latin_law,Latin,legal textbook,35040,5.598,23,5,0.0957,er at it es qu
+latin_agri,Latin,agricultural manual,36918,5.898,24,6,0.0978,er qu is in us um
+latin_arch,Latin,technical manual,38381,6.132,23,6,0.098,ti in er um tu on
+latin_nat,Latin,natural history,38846,6.206,24,6,0.0998,in um en er an es
+english_catalogue,English,bookseller catalogue,29599,4.729,31,6,0.0954,on th er an in es
+english_prayer,English,liturgy,23171,3.702,26,5,0.1044,th #e an to in
+english_imitation,English,devotional treatise,27365,4.372,26,4,0.0953,th #e in an
+latin_plin_ep,Latin,correspondence,36880,5.892,23,6,0.0973,qu er um is us in

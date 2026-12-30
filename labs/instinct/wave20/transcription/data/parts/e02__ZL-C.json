@@ -1,0 +1,113 @@
+{
+ "k": {
+  "0": {
+   "absorbed": 0.0,
+   "alphabet": 20,
+   "breadth1": 0.82571,
+   "breadth1_insample": 0.84959,
+   "breadth4": 1.52681,
+   "breadth4_gap": -0.14411,
+   "breadth4_insample": 1.67092,
+   "mean_len": 5.1621,
+   "novel": null,
+   "ratio": null,
+   "rules": [],
+   "tokens": 2261
+  },
+  "1": {
+   "absorbed": 0.05175,
+   "alphabet": 21,
+   "breadth1": 0.83381,
+   "breadth1_insample": 0.86348,
+   "breadth4": 1.54324,
+   "breadth4_gap": -0.18067,
+   "breadth4_insample": 1.72391,
+   "mean_len": 4.89498,
+   "novel": null,
+   "ratio": null,
+   "rules": [
+    "ch"
+   ],
+   "tokens": 2144
+  },
+  "2": {
+   "absorbed": 0.07563,
+   "alphabet": 22,
+   "breadth1": 0.8364,
+   "breadth1_insample": 0.86823,
+   "breadth4": 1.56466,
+   "breadth4_gap": -0.18075,
+   "breadth4_insample": 1.7454,
+   "mean_len": 4.77169,
+   "novel": null,
+   "ratio": null,
+   "rules": [
+    "ch",
+    "sh"
+   ],
+   "tokens": 2090
+  },
+  "3": {
+   "absorbed": 0.08271,
+   "alphabet": 23,
+   "breadth1": 0.83455,
+   "breadth1_insample": 0.86729,
+   "breadth4": 1.56358,
+   "breadth4_gap": -0.18312,
+   "breadth4_insample": 1.7467,
+   "mean_len": 4.73516,
+   "novel": null,
+   "ratio": null,
+   "rules": [
+    "ch",
+    "sh",
+    "ckh"
+   ],
+   "tokens": 2074
+  },
+  "6": {
+   "absorbed": 0.08713,
+   "alphabet": 24,
+   "breadth1": 0.83127,
+   "breadth1_insample": 0.86624,
+   "breadth4": 1.56044,
+   "breadth4_gap": -0.18705,
+   "breadth4_insample": 1.74749,
+   "mean_len": 4.71233,
+   "novel": null,
+   "ratio": null,
+   "rules": [
+    "ch",
+    "sh",
+    "ckh",
+    "cth",
+    "cfh",
+    "cph"
+   ],
+   "tokens": 2064
+  },
+  "6+ct": {
+   "absorbed": 0.08713,
+   "alphabet": 24,
+   "breadth1": 0.83127,
+   "breadth1_insample": 0.86624,
+   "breadth4": 1.56044,
+   "breadth4_gap": -0.18705,
+   "breadth4_insample": 1.74749,
+   "mean_len": 4.71233,
+   "novel": null,
+   "ratio": null,
+   "rules": [
+    "ch",
+    "sh",
+    "ckh",
+    "cth",
+    "ct",
+    "cfh"
+   ],
+   "tokens": 2064
+  }
+ },
+ "tokens": 2261,
+ "types": 281
+}

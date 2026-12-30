@@ -1,0 +1,98 @@
+{
+ "m": {
+  "0": {
+   "absorbed": 0.0,
+   "alphabet": 44,
+   "breadth1": 1.13876,
+   "breadth1_insample": 1.14783,
+   "breadth4": 2.58403,
+   "breadth4_gap": -0.08123,
+   "breadth4_insample": 2.66526,
+   "gen_types": 2072,
+   "mean_len": 5.76466,
+   "novel": 0.66385,
+   "ratio": 1.62128,
+   "real_types": 1278,
+   "rules": [],
+   "tokens": 36081,
+   "train_tokens": 3296
+  },
+  "10": {
+   "absorbed": 0.16895,
+   "alphabet": 54,
+   "breadth1": 1.20388,
+   "breadth1_insample": 1.21433,
+   "breadth4": 2.69712,
+   "breadth4_gap": -0.10296,
+   "breadth4_insample": 2.80008,
+   "gen_types": 1912,
+   "mean_len": 4.7907,
+   "novel": 0.54551,
+   "ratio": 1.49609,
+   "real_types": 1278,
+   "rules": [
+    "en",
+    "er",
+    "ch",
+    "ei",
+    "an",
+    "st",
+    "un",
+    "ie",
+    "ra",
+    "in"
+   ],
+   "tokens": 29985,
+   "train_tokens": 3296
+  },
+  "3": {
+   "absorbed": 0.08575,
+   "alphabet": 47,
+   "breadth1": 1.17836,
+   "breadth1_insample": 1.18769,
+   "breadth4": 2.66321,
+   "breadth4_gap": -0.09241,
+   "breadth4_insample": 2.75562,
+   "gen_types": 2047,
+   "mean_len": 5.27033,
+   "novel": 0.62302,
+   "ratio": 1.60172,
+   "real_types": 1278,
+   "rules": [
+    "en",
+    "er",
+    "ch"
+   ],
+   "tokens": 32987,
+   "train_tokens": 3296
+  },
+  "6": {
+   "absorbed": 0.12879,
+   "alphabet": 50,
+   "breadth1": 1.19349,
+   "breadth1_insample": 1.2051,
+   "breadth4": 2.67544,
+   "breadth4_gap": -0.10222,
+   "breadth4_insample": 2.77766,
+   "gen_types": 1991.33333,
+   "mean_len": 5.02221,
+   "novel": 0.58623,
+   "ratio": 1.55816,
+   "real_types": 1278,
+   "rules": [
+    "en",
+    "er",
+    "ch",
+    "ei",
+    "an",
+    "st"
+   ],
+   "tokens": 31434,
+   "train_tokens": 3296
+  }
+ },
+ "meta": {
+  "language": "German",
+  "register": "pharmacognosy manual"
+ }
+}

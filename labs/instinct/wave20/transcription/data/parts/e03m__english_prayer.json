@@ -1,0 +1,46 @@
+{
+ "after": {
+  "absorbed": 0.1044,
+  "alphabet": 31,
+  "breadth1": 1.12552,
+  "breadth1_insample": 1.12925,
+  "breadth4": 2.56246,
+  "breadth4_gap": -0.04034,
+  "breadth4_insample": 2.60281,
+  "gen_types": 1172.66667,
+  "mean_len": 3.31555,
+  "novel": 0.35008,
+  "ratio": 1.74245,
+  "real_types": 673,
+  "rules": [
+   "th",
+   "#e",
+   "an",
+   "to",
+   "in"
+  ],
+  "tokens": 20752,
+  "train_tokens": 3294
+ },
+ "before": {
+  "alphabet": 26,
+  "breadth1": 1.09965,
+  "breadth1_insample": 1.10535,
+  "breadth4": 2.45301,
+  "breadth4_gap": -0.04663,
+  "breadth4_insample": 2.49964,
+  "gen_types": 1293,
+  "mean_len": 3.70203,
+  "novel": 0.41664,
+  "ratio": 1.92125,
+  "real_types": 673,
+  "tokens": 23171,
+  "train_tokens": 3294
+ },
+ "m": 5,
+ "meta": {
+  "language": "English",
+  "register": "liturgy"
+ },
+ "target": 0.0942
+}

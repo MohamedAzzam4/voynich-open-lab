@@ -1,0 +1,47 @@
+{
+ "after": {
+  "absorbed": 0.09781,
+  "alphabet": 29,
+  "breadth1": 1.1607,
+  "breadth1_insample": 1.1619,
+  "breadth4": 2.75535,
+  "breadth4_gap": -0.06853,
+  "breadth4_insample": 2.82388,
+  "gen_types": 2300.33333,
+  "mean_len": 5.32146,
+  "novel": 0.68811,
+  "ratio": 1.25908,
+  "real_types": 1827,
+  "rules": [
+   "er",
+   "qu",
+   "is",
+   "in",
+   "us",
+   "um"
+  ],
+  "tokens": 33307,
+  "train_tokens": 3181
+ },
+ "before": {
+  "alphabet": 24,
+  "breadth1": 1.12921,
+  "breadth1_insample": 1.13022,
+  "breadth4": 2.68136,
+  "breadth4_gap": -0.05256,
+  "breadth4_insample": 2.73393,
+  "gen_types": 2335,
+  "mean_len": 5.89839,
+  "novel": 0.75839,
+  "ratio": 1.27805,
+  "real_types": 1827,
+  "tokens": 36918,
+  "train_tokens": 3181
+ },
+ "m": 6,
+ "meta": {
+  "language": "Latin",
+  "register": "agricultural manual"
+ },
+ "target": 0.0942
+}

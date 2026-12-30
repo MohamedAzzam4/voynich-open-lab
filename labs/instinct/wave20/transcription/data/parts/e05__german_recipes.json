@@ -1,0 +1,143 @@
+{
+ "arms": {
+  "letters_only": {
+   "absorbed": 0.14042,
+   "alphabet": 30,
+   "breadth1": 1.13018,
+   "breadth1_insample": 1.12761,
+   "breadth4": 2.39433,
+   "breadth4_gap": -0.00441,
+   "breadth4_insample": 2.39874,
+   "gen_types": 1849.66667,
+   "mean_len": 4.95574,
+   "novel": 0.60692,
+   "ratio": 2.66907,
+   "real_types": 693,
+   "rules": [
+    "er",
+    "en",
+    "ch",
+    "ge",
+    "ei",
+    "el"
+   ],
+   "tokens": 31018,
+   "train_tokens": 3291
+  },
+  "none": {
+   "alphabet": 24,
+   "breadth1": 1.08881,
+   "breadth1_insample": 1.08642,
+   "breadth4": 2.3316,
+   "breadth4_gap": 0.00189,
+   "breadth4_insample": 2.32971,
+   "gen_types": 1951,
+   "mean_len": 5.7653,
+   "novel": 0.68419,
+   "ratio": 2.8153,
+   "real_types": 693,
+   "tokens": 36085,
+   "train_tokens": 3291
+  },
+  "random11": {
+   "absorbed": 0.04021,
+   "alphabet": 30,
+   "breadth1": 1.09177,
+   "breadth1_insample": 1.08973,
+   "breadth4": 2.32474,
+   "breadth4_gap": 0.00416,
+   "breadth4_insample": 2.32059,
+   "gen_types": 1893.33333,
+   "mean_len": 5.53347,
+   "novel": 0.65004,
+   "ratio": 2.73208,
+   "real_types": 693,
+   "rules": [
+    "is",
+    "tu",
+    "hm",
+    "ck",
+    "ss",
+    "es"
+   ],
+   "tokens": 34634,
+   "train_tokens": 3291
+  },
+  "random12": {
+   "absorbed": 0.05246,
+   "alphabet": 30,
+   "breadth1": 1.09737,
+   "breadth1_insample": 1.09331,
+   "breadth4": 2.34477,
+   "breadth4_gap": 0.00498,
+   "breadth4_insample": 2.33979,
+   "gen_types": 1870,
+   "mean_len": 5.46285,
+   "novel": 0.65128,
+   "ratio": 2.69841,
+   "real_types": 693,
+   "rules": [
+    "an",
+    "it",
+    "ns",
+    "ar",
+    "ge",
+    "od"
+   ],
+   "tokens": 34192,
+   "train_tokens": 3291
+  },
+  "rare": {
+   "absorbed": 0.00017,
+   "alphabet": 25,
+   "breadth1": 1.08878,
+   "breadth1_insample": 1.08639,
+   "breadth4": 2.33156,
+   "breadth4_gap": 0.0019,
+   "breadth4_insample": 2.32965,
+   "gen_types": 1955,
+   "mean_len": 5.76434,
+   "novel": 0.68475,
+   "ratio": 2.82107,
+   "real_types": 693,
+   "rules": [
+    "bf",
+    "#a",
+    "@e",
+    "%l",
+    "&l",
+    "*e"
+   ],
+   "tokens": 36079,
+   "train_tokens": 3291
+  },
+  "top": {
+   "absorbed": 0.14042,
+   "alphabet": 30,
+   "breadth1": 1.13018,
+   "breadth1_insample": 1.12761,
+   "breadth4": 2.39433,
+   "breadth4_gap": -0.00441,
+   "breadth4_insample": 2.39874,
+   "gen_types": 1849.66667,
+   "mean_len": 4.95574,
+   "novel": 0.60692,
+   "ratio": 2.66907,
+   "real_types": 693,
+   "rules": [
+    "er",
+    "en",
+    "ch",
+    "ge",
+    "ei",
+    "el"
+   ],
+   "tokens": 31018,
+   "train_tokens": 3291
+  }
+ },
+ "meta": {
+  "language": "German",
+  "register": "recipe collection"
+ }
+}

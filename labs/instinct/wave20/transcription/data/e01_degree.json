@@ -1,0 +1,622 @@
+{
+ "manuscript": {
+  "ZL:B": {
+   "alphabet": 21,
+   "mean_len": 4.99664,
+   "rules": {
+    "1": {
+     "absorbed": 0.04297,
+     "alphabet": 22,
+     "rules": [
+      "ch"
+     ]
+    },
+    "2": {
+     "absorbed": 0.07457,
+     "alphabet": 23,
+     "rules": [
+      "ch",
+      "sh"
+     ]
+    },
+    "3": {
+     "absorbed": 0.08595,
+     "alphabet": 24,
+     "rules": [
+      "ch",
+      "sh",
+      "ckh"
+     ]
+    },
+    "6": {
+     "absorbed": 0.0942,
+     "alphabet": 27,
+     "rules": [
+      "ch",
+      "sh",
+      "ckh",
+      "cth",
+      "cph",
+      "cfh"
+     ]
+    }
+   },
+   "tokens": 31274
+  },
+  "ZL:C": {
+   "alphabet": 20,
+   "mean_len": 5.1621,
+   "rules": {
+    "1": {
+     "absorbed": 0.05175,
+     "alphabet": 21,
+     "rules": [
+      "ch"
+     ]
+    },
+    "2": {
+     "absorbed": 0.07563,
+     "alphabet": 22,
+     "rules": [
+      "ch",
+      "sh"
+     ]
+    },
+    "3": {
+     "absorbed": 0.08271,
+     "alphabet": 23,
+     "rules": [
+      "ch",
+      "sh",
+      "ckh"
+     ]
+    },
+    "6": {
+     "absorbed": 0.08713,
+     "alphabet": 25,
+     "rules": [
+      "ch",
+      "sh",
+      "ckh",
+      "cth",
+      "cfh",
+      "cph"
+     ]
+    }
+   },
+   "tokens": 2261
+  },
+  "ZL:H": {
+   "alphabet": 20,
+   "mean_len": 4.86594,
+   "rules": {
+    "1": {
+     "absorbed": 0.05788,
+     "alphabet": 21,
+     "rules": [
+      "ch"
+     ]
+    },
+    "2": {
+     "absorbed": 0.07976,
+     "alphabet": 22,
+     "rules": [
+      "ch",
+      "sh"
+     ]
+    },
+    "3": {
+     "absorbed": 0.09241,
+     "alphabet": 23,
+     "rules": [
+      "ch",
+      "sh",
+      "ckh"
+     ]
+    },
+    "6": {
+     "absorbed": 0.1014,
+     "alphabet": 26,
+     "rules": [
+      "ch",
+      "sh",
+      "ckh",
+      "cth",
+      "cph",
+      "cfh"
+     ]
+    }
+   },
+   "tokens": 16914
+  },
+  "ZL:S": {
+   "alphabet": 22,
+   "mean_len": 5.22968,
+   "rules": {
+    "1": {
+     "absorbed": 0.05704,
+     "alphabet": 23,
+     "rules": [
+      "ch"
+     ]
+    },
+    "2": {
+     "absorbed": 0.07651,
+     "alphabet": 24,
+     "rules": [
+      "ch",
+      "sh"
+     ]
+    },
+    "3": {
+     "absorbed": 0.08354,
+     "alphabet": 25,
+     "rules": [
+      "ch",
+      "sh",
+      "ckh"
+     ]
+    },
+    "6": {
+     "absorbed": 0.08919,
+     "alphabet": 28,
+     "rules": [
+      "ch",
+      "sh",
+      "ckh",
+      "cth",
+      "cph",
+      "cfh"
+     ]
+    }
+   },
+   "tokens": 56946
+  },
+  "ZL:T": {
+   "alphabet": 21,
+   "mean_len": 4.95435,
+   "rules": {
+    "1": {
+     "absorbed": 0.04646,
+     "alphabet": 22,
+     "rules": [
+      "ch"
+     ]
+    },
+    "2": {
+     "absorbed": 0.07682,
+     "alphabet": 23,
+     "rules": [
+      "ch",
+      "sh"
+     ]
+    },
+    "3": {
+     "absorbed": 0.084,
+     "alphabet": 24,
+     "rules": [
+      "ch",
+      "sh",
+      "ckh"
+     ]
+    },
+    "6": {
+     "absorbed": 0.09525,
+     "alphabet": 27,
+     "rules": [
+      "ch",
+      "sh",
+      "ckh",
+      "cth",
+      "cph",
+      "cfh"
+     ]
+    }
+   },
+   "tokens": 10310
+  }
+ },
+ "mass_target": {
+  "absorbed": 0.0942,
+  "section": "ZL:B"
+ },
+ "protocol": "merge degree: absorbed share of symbol positions, and the m that reaches section B's own absorbed share",
+ "real": {
+  "arabic": {
+   "absorbed_at_m": 0.09715,
+   "alphabet": 36,
+   "m_for_mass": 6,
+   "mean_len": 4.14092,
+   "rules": [
+    "\u0627\u0644",
+    "\u0645\u0646",
+    "\u0646\u0627",
+    "\u0644\u0627",
+    "\u0647\u0645",
+    "\u0648\u0627"
+   ],
+   "tokens": 25918
+  },
+  "english_catalogue": {
+   "absorbed_at_m": 0.09544,
+   "alphabet": 31,
+   "m_for_mass": 6,
+   "mean_len": 4.72903,
+   "rules": [
+    "on",
+    "th",
+    "er",
+    "an",
+    "in",
+    "es"
+   ],
+   "tokens": 29599
+  },
+  "english_herbal": {
+   "absorbed_at_m": 0.10571,
+   "alphabet": 27,
+   "m_for_mass": 4,
+   "mean_len": 4.23183,
+   "rules": [
+    "th",
+    "#e",
+    "in",
+    "an"
+   ],
+   "tokens": 26487
+  },
+  "english_imitation": {
+   "absorbed_at_m": 0.09527,
+   "alphabet": 26,
+   "m_for_mass": 4,
+   "mean_len": 4.3721,
+   "rules": [
+    "th",
+    "#e",
+    "in",
+    "an"
+   ],
+   "tokens": 27365
+  },
+  "english_index": {
+   "absorbed_at_m": 0.10435,
+   "alphabet": 35,
+   "m_for_mass": 5,
+   "mean_len": 4.66992,
+   "rules": [
+    "th",
+    "in",
+    "an",
+    "#e",
+    "of"
+   ],
+   "tokens": 29229
+  },
+  "english_law": {
+   "absorbed_at_m": 0.10575,
+   "alphabet": 26,
+   "m_for_mass": 5,
+   "mean_len": 4.59738,
+   "rules": [
+    "th",
+    "#e",
+    "in",
+    "re",
+    "an"
+   ],
+   "tokens": 28775
+  },
+  "english_med": {
+   "absorbed_at_m": 0.10239,
+   "alphabet": 28,
+   "m_for_mass": 5,
+   "mean_len": 4.47979,
+   "rules": [
+    "th",
+    "#e",
+    "in",
+    "er",
+    "an"
+   ],
+   "tokens": 28039
+  },
+  "english_pp": {
+   "absorbed_at_m": 0.10192,
+   "alphabet": 28,
+   "m_for_mass": 6,
+   "mean_len": 4.45502,
+   "rules": [
+    "he",
+    "in",
+    "an",
+    "t#",
+    "on",
+    "re"
+   ],
+   "tokens": 27884
+  },
+  "english_prayer": {
+   "absorbed_at_m": 0.1044,
+   "alphabet": 26,
+   "m_for_mass": 5,
+   "mean_len": 3.70203,
+   "rules": [
+    "th",
+    "#e",
+    "an",
+    "to",
+    "in"
+   ],
+   "tokens": 23171
+  },
+  "english_recipes": {
+   "absorbed_at_m": 0.10575,
+   "alphabet": 36,
+   "m_for_mass": 6,
+   "mean_len": 4.72743,
+   "rules": [
+    "in",
+    "es",
+    "er",
+    "an",
+    "on",
+    "th"
+   ],
+   "tokens": 29589
+  },
+  "english_recipes2": {
+   "absorbed_at_m": 0.09803,
+   "alphabet": 30,
+   "m_for_mass": 4,
+   "mean_len": 4.39415,
+   "rules": [
+    "th",
+    "#e",
+    "in",
+    "an"
+   ],
+   "tokens": 27503
+  },
+  "english_tech": {
+   "absorbed_at_m": 0.10637,
+   "alphabet": 26,
+   "m_for_mass": 4,
+   "mean_len": 4.3483,
+   "rules": [
+    "th",
+    "#e",
+    "in",
+    "en"
+   ],
+   "tokens": 27216
+  },
+  "german_effi": {
+   "absorbed_at_m": 0.0985,
+   "alphabet": 29,
+   "m_for_mass": 3,
+   "mean_len": 5.06407,
+   "rules": [
+    "ch",
+    "en",
+    "er"
+   ],
+   "tokens": 31696
+  },
+  "german_pharm": {
+   "absorbed_at_m": 0.10185,
+   "alphabet": 65,
+   "m_for_mass": 4,
+   "mean_len": 5.76466,
+   "rules": [
+    "en",
+    "er",
+    "ch",
+    "ei"
+   ],
+   "tokens": 36081
+  },
+  "german_prozess": {
+   "absorbed_at_m": 0.10588,
+   "alphabet": 27,
+   "m_for_mass": 3,
+   "mean_len": 5.3328,
+   "rules": [
+    "en",
+    "er",
+    "ch"
+   ],
+   "tokens": 33378
+  },
+  "german_recipes": {
+   "absorbed_at_m": 0.09422,
+   "alphabet": 24,
+   "m_for_mass": 3,
+   "mean_len": 5.7653,
+   "rules": [
+    "er",
+    "en",
+    "ch"
+   ],
+   "tokens": 36085
+  },
+  "hebrew": {
+   "absorbed_at_m": 0.09821,
+   "alphabet": 35,
+   "m_for_mass": 7,
+   "mean_len": 3.89471,
+   "rules": [
+    "\u05d5\u05d9",
+    "\u05d0\u05ea",
+    "\u05d0\u05dc",
+    "\u05d9\u05dd",
+    "\u05d9\u05d5",
+    "\u05de\u05e8",
+    "\u05e0\u05d9"
+   ],
+   "tokens": 24377
+  },
+  "italian": {
+   "absorbed_at_m": 0.09981,
+   "alphabet": 29,
+   "m_for_mass": 7,
+   "mean_len": 4.51078,
+   "rules": [
+    "er",
+    "to",
+    "on",
+    "re",
+    "di",
+    "ch",
+    "an"
+   ],
+   "tokens": 28233
+  },
+  "italian_recipes": {
+   "absorbed_at_m": 0.09724,
+   "alphabet": 29,
+   "m_for_mass": 6,
+   "mean_len": 4.86835,
+   "rules": [
+    "te",
+    "co",
+    "li",
+    "to",
+    "di",
+    "er"
+   ],
+   "tokens": 30471
+  },
+  "latin_agri": {
+   "absorbed_at_m": 0.09781,
+   "alphabet": 24,
+   "m_for_mass": 6,
+   "mean_len": 5.89839,
+   "rules": [
+    "er",
+    "qu",
+    "is",
+    "in",
+    "us",
+    "um"
+   ],
+   "tokens": 36918
+  },
+  "latin_arch": {
+   "absorbed_at_m": 0.09797,
+   "alphabet": 23,
+   "m_for_mass": 6,
+   "mean_len": 6.13213,
+   "rules": [
+    "ti",
+    "in",
+    "er",
+    "um",
+    "tu",
+    "on"
+   ],
+   "tokens": 38381
+  },
+  "latin_caesar": {
+   "absorbed_at_m": 0.10801,
+   "alphabet": 22,
+   "m_for_mass": 6,
+   "mean_len": 6.15226,
+   "rules": [
+    "er",
+    "qu",
+    "nt",
+    "um",
+    "is",
+    "it"
+   ],
+   "tokens": 38507
+  },
+  "latin_conf": {
+   "absorbed_at_m": 0.10368,
+   "alphabet": 24,
+   "m_for_mass": 6,
+   "mean_len": 5.22879,
+   "rules": [
+    "te",
+    "qu",
+    "um",
+    "et",
+    "on",
+    "it"
+   ],
+   "tokens": 32727
+  },
+  "latin_law": {
+   "absorbed_at_m": 0.09566,
+   "alphabet": 23,
+   "m_for_mass": 5,
+   "mean_len": 5.59834,
+   "rules": [
+    "er",
+    "at",
+    "it",
+    "es",
+    "qu"
+   ],
+   "tokens": 35040
+  },
+  "latin_nat": {
+   "absorbed_at_m": 0.09975,
+   "alphabet": 24,
+   "m_for_mass": 6,
+   "mean_len": 6.20642,
+   "rules": [
+    "in",
+    "um",
+    "en",
+    "er",
+    "an",
+    "es"
+   ],
+   "tokens": 38846
+  },
+  "latin_plin_ep": {
+   "absorbed_at_m": 0.09734,
+   "alphabet": 23,
+   "m_for_mass": 6,
+   "mean_len": 5.89232,
+   "rules": [
+    "qu",
+    "er",
+    "um",
+    "is",
+    "us",
+    "in"
+   ],
+   "tokens": 36880
+  },
+  "latin_recipes": {
+   "absorbed_at_m": 0.09662,
+   "alphabet": 23,
+   "m_for_mass": 4,
+   "mean_len": 5.72203,
+   "rules": [
+    "um",
+    "er",
+    "es",
+    "in"
+   ],
+   "tokens": 33554
+  },
+  "spanish": {
+   "absorbed_at_m": 0.10635,
+   "alphabet": 30,
+   "m_for_mass": 6,
+   "mean_len": 4.37162,
+   "rules": [
+    "en",
+    "de",
+    "ue",
+    "er",
+    "os",
+    "es"
+   ],
+   "tokens": 27362
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "after": {
+  "absorbed": 0.09821,
+  "alphabet": 42,
+  "breadth1": 1.16506,
+  "breadth1_insample": 1.17355,
+  "breadth4": 2.79386,
+  "breadth4_gap": -0.09123,
+  "breadth4_insample": 2.88509,
+  "gen_types": 1663.33333,
+  "mean_len": 3.51222,
+  "novel": 0.39675,
+  "ratio": 1.22755,
+  "real_types": 1355,
+  "rules": [
+   "\u05d5\u05d9",
+   "\u05d0\u05ea",
+   "\u05d0\u05dc",
+   "\u05d9\u05dd",
+   "\u05d9\u05d5",
+   "\u05de\u05e8",
+   "\u05e0\u05d9"
+  ],
+  "tokens": 21983,
+  "train_tokens": 3326
+ },
+ "before": {
+  "alphabet": 35,
+  "breadth1": 1.13885,
+  "breadth1_insample": 1.14646,
+  "breadth4": 2.67291,
+  "breadth4_gap": -0.08502,
+  "breadth4_insample": 2.75793,
+  "gen_types": 1746.66667,
+  "mean_len": 3.89471,
+  "novel": 0.44903,
+  "ratio": 1.28905,
+  "real_types": 1355,
+  "tokens": 24377,
+  "train_tokens": 3326
+ },
+ "m": 7,
+ "meta": {
+  "language": "Hebrew",
+  "register": "scripture"
+ },
+ "target": 0.0942
+}

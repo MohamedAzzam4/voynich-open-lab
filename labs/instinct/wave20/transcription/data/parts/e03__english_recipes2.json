@@ -1,0 +1,98 @@
+{
+ "m": {
+  "0": {
+   "absorbed": 0.0,
+   "alphabet": 28,
+   "breadth1": 1.1091,
+   "breadth1_insample": 1.11385,
+   "breadth4": 2.50631,
+   "breadth4_gap": -0.0687,
+   "breadth4_insample": 2.57501,
+   "gen_types": 1689.33333,
+   "mean_len": 4.39415,
+   "novel": 0.54685,
+   "ratio": 1.67261,
+   "real_types": 1010,
+   "rules": [],
+   "tokens": 27503,
+   "train_tokens": 3285
+  },
+  "10": {
+   "absorbed": 0.16635,
+   "alphabet": 38,
+   "breadth1": 1.16357,
+   "breadth1_insample": 1.1734,
+   "breadth4": 2.6692,
+   "breadth4_gap": -0.0856,
+   "breadth4_insample": 2.7548,
+   "gen_types": 1560,
+   "mean_len": 3.6632,
+   "novel": 0.44967,
+   "ratio": 1.54455,
+   "real_types": 1010,
+   "rules": [
+    "th",
+    "#e",
+    "in",
+    "an",
+    "er",
+    "re",
+    "en",
+    "as",
+    "on",
+    "&d"
+   ],
+   "tokens": 22928,
+   "train_tokens": 3285
+  },
+  "3": {
+   "absorbed": 0.08108,
+   "alphabet": 31,
+   "breadth1": 1.13353,
+   "breadth1_insample": 1.14076,
+   "breadth4": 2.60267,
+   "breadth4_gap": -0.07645,
+   "breadth4_insample": 2.67913,
+   "gen_types": 1638.33333,
+   "mean_len": 4.03787,
+   "novel": 0.49933,
+   "ratio": 1.62211,
+   "real_types": 1010,
+   "rules": [
+    "th",
+    "#e",
+    "in"
+   ],
+   "tokens": 25273,
+   "train_tokens": 3285
+  },
+  "6": {
+   "absorbed": 0.12559,
+   "alphabet": 34,
+   "breadth1": 1.1483,
+   "breadth1_insample": 1.1584,
+   "breadth4": 2.63489,
+   "breadth4_gap": -0.08025,
+   "breadth4_insample": 2.71514,
+   "gen_types": 1589.33333,
+   "mean_len": 3.84231,
+   "novel": 0.47086,
+   "ratio": 1.5736,
+   "real_types": 1010,
+   "rules": [
+    "th",
+    "#e",
+    "in",
+    "an",
+    "er",
+    "re"
+   ],
+   "tokens": 24049,
+   "train_tokens": 3285
+  }
+ },
+ "meta": {
+  "language": "English",
+  "register": "recipe / household manual"
+ }
+}

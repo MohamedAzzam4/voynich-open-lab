@@ -1,0 +1,47 @@
+{
+ "after": {
+  "absorbed": 0.09724,
+  "alphabet": 33,
+  "breadth1": 1.11198,
+  "breadth1_insample": 1.11679,
+  "breadth4": 2.53688,
+  "breadth4_gap": -0.06198,
+  "breadth4_insample": 2.59885,
+  "gen_types": 1660,
+  "mean_len": 4.39495,
+  "novel": 0.51282,
+  "ratio": 1.65174,
+  "real_types": 1005,
+  "rules": [
+   "te",
+   "co",
+   "li",
+   "to",
+   "di",
+   "er"
+  ],
+  "tokens": 27508,
+  "train_tokens": 3295
+ },
+ "before": {
+  "alphabet": 27,
+  "breadth1": 1.08153,
+  "breadth1_insample": 1.08512,
+  "breadth4": 2.46028,
+  "breadth4_gap": -0.05146,
+  "breadth4_insample": 2.51174,
+  "gen_types": 1716,
+  "mean_len": 4.86835,
+  "novel": 0.56635,
+  "ratio": 1.70746,
+  "real_types": 1005,
+  "tokens": 30471,
+  "train_tokens": 3295
+ },
+ "m": 6,
+ "meta": {
+  "language": "Italian",
+  "register": "recipe collection"
+ },
+ "target": 0.0942
+}

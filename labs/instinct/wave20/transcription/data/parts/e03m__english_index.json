@@ -1,0 +1,46 @@
+{
+ "after": {
+  "absorbed": 0.10435,
+  "alphabet": 38,
+  "breadth1": 1.15801,
+  "breadth1_insample": 1.16121,
+  "breadth4": 2.71889,
+  "breadth4_gap": -0.09626,
+  "breadth4_insample": 2.81515,
+  "gen_types": 1665.33333,
+  "mean_len": 4.18262,
+  "novel": 0.50696,
+  "ratio": 1.3259,
+  "real_types": 1256,
+  "rules": [
+   "th",
+   "in",
+   "an",
+   "#e",
+   "of"
+  ],
+  "tokens": 26179,
+  "train_tokens": 3289
+ },
+ "before": {
+  "alphabet": 33,
+  "breadth1": 1.12979,
+  "breadth1_insample": 1.13225,
+  "breadth4": 2.60849,
+  "breadth4_gap": -0.08373,
+  "breadth4_insample": 2.69223,
+  "gen_types": 1805.66667,
+  "mean_len": 4.66992,
+  "novel": 0.57677,
+  "ratio": 1.43763,
+  "real_types": 1256,
+  "tokens": 29229,
+  "train_tokens": 3289
+ },
+ "m": 5,
+ "meta": {
+  "language": "English",
+  "register": "dictionary / index"
+ },
+ "target": 0.0942
+}

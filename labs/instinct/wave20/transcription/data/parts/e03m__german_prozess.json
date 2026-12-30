@@ -1,0 +1,44 @@
+{
+ "after": {
+  "absorbed": 0.10588,
+  "alphabet": 30,
+  "breadth1": 1.14175,
+  "breadth1_insample": 1.14264,
+  "breadth4": 2.58875,
+  "breadth4_gap": -0.02897,
+  "breadth4_insample": 2.61772,
+  "gen_types": 1840.33333,
+  "mean_len": 4.76817,
+  "novel": 0.5928,
+  "ratio": 1.70244,
+  "real_types": 1081,
+  "rules": [
+   "en",
+   "er",
+   "ch"
+  ],
+  "tokens": 29844,
+  "train_tokens": 3285
+ },
+ "before": {
+  "alphabet": 27,
+  "breadth1": 1.09941,
+  "breadth1_insample": 1.09908,
+  "breadth4": 2.48398,
+  "breadth4_gap": -0.01637,
+  "breadth4_insample": 2.50035,
+  "gen_types": 1902.66667,
+  "mean_len": 5.3328,
+  "novel": 0.64784,
+  "ratio": 1.7601,
+  "real_types": 1081,
+  "tokens": 33378,
+  "train_tokens": 3285
+ },
+ "m": 3,
+ "meta": {
+  "language": "German",
+  "register": "novel"
+ },
+ "target": 0.0942
+}

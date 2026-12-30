@@ -1,0 +1,46 @@
+{
+ "after": {
+  "absorbed": 0.09566,
+  "alphabet": 27,
+  "breadth1": 1.1372,
+  "breadth1_insample": 1.13686,
+  "breadth4": 2.52064,
+  "breadth4_gap": -0.04581,
+  "breadth4_insample": 2.56645,
+  "gen_types": 1877,
+  "mean_len": 5.06279,
+  "novel": 0.60439,
+  "ratio": 1.81704,
+  "real_types": 1033,
+  "rules": [
+   "er",
+   "at",
+   "it",
+   "es",
+   "qu"
+  ],
+  "tokens": 31688,
+  "train_tokens": 3283
+ },
+ "before": {
+  "alphabet": 22,
+  "breadth1": 1.10555,
+  "breadth1_insample": 1.10668,
+  "breadth4": 2.46462,
+  "breadth4_gap": -0.04092,
+  "breadth4_insample": 2.50554,
+  "gen_types": 2016.33333,
+  "mean_len": 5.59834,
+  "novel": 0.67832,
+  "ratio": 1.95192,
+  "real_types": 1033,
+  "tokens": 35040,
+  "train_tokens": 3283
+ },
+ "m": 5,
+ "meta": {
+  "language": "Latin",
+  "register": "legal textbook"
+ },
+ "target": 0.0942
+}

@@ -1,0 +1,47 @@
+{
+ "after": {
+  "absorbed": 0.09734,
+  "alphabet": 28,
+  "breadth1": 1.16289,
+  "breadth1_insample": 1.16143,
+  "breadth4": 2.78048,
+  "breadth4_gap": -0.0617,
+  "breadth4_insample": 2.84219,
+  "gen_types": 2196.33333,
+  "mean_len": 5.31874,
+  "novel": 0.69654,
+  "ratio": 1.28817,
+  "real_types": 1705,
+  "rules": [
+   "qu",
+   "er",
+   "um",
+   "is",
+   "us",
+   "in"
+  ],
+  "tokens": 33290,
+  "train_tokens": 3336
+ },
+ "before": {
+  "alphabet": 23,
+  "breadth1": 1.12877,
+  "breadth1_insample": 1.12832,
+  "breadth4": 2.69781,
+  "breadth4_gap": -0.04664,
+  "breadth4_insample": 2.74446,
+  "gen_types": 2228.66667,
+  "mean_len": 5.89232,
+  "novel": 0.74627,
+  "ratio": 1.30714,
+  "real_types": 1705,
+  "tokens": 36880,
+  "train_tokens": 3336
+ },
+ "m": 6,
+ "meta": {
+  "language": "Latin",
+  "register": "correspondence"
+ },
+ "target": 0.0942
+}

@@ -1,0 +1,131 @@
+{
+ "k": {
+  "0": {
+   "absorbed": 0.0,
+   "alphabet": 20,
+   "breadth1": 0.8833,
+   "breadth1_insample": 0.8802,
+   "breadth4": 1.87791,
+   "breadth4_gap": -0.00306,
+   "breadth4_insample": 1.88097,
+   "gen_types": 809.66667,
+   "mean_len": 4.86594,
+   "novel": 0.26391,
+   "ratio": 1.05288,
+   "real_types": 769,
+   "rules": [],
+   "tokens": 16914,
+   "train_tokens": 1781
+  },
+  "1": {
+   "absorbed": 0.05788,
+   "alphabet": 21,
+   "breadth1": 0.89833,
+   "breadth1_insample": 0.89551,
+   "breadth4": 1.94483,
+   "breadth4_gap": -0.00682,
+   "breadth4_insample": 1.95166,
+   "gen_types": 800.66667,
+   "mean_len": 4.58429,
+   "novel": 0.24936,
+   "ratio": 1.04118,
+   "real_types": 769,
+   "rules": [
+    "ch"
+   ],
+   "tokens": 15935,
+   "train_tokens": 1781
+  },
+  "2": {
+   "absorbed": 0.07976,
+   "alphabet": 22,
+   "breadth1": 0.90367,
+   "breadth1_insample": 0.90043,
+   "breadth4": 1.96877,
+   "breadth4_gap": -0.00819,
+   "breadth4_insample": 1.97696,
+   "gen_types": 800.66667,
+   "mean_len": 4.47785,
+   "novel": 0.23776,
+   "ratio": 1.04118,
+   "real_types": 769,
+   "rules": [
+    "ch",
+    "sh"
+   ],
+   "tokens": 15565,
+   "train_tokens": 1781
+  },
+  "3": {
+   "absorbed": 0.09241,
+   "alphabet": 23,
+   "breadth1": 0.90324,
+   "breadth1_insample": 0.90008,
+   "breadth4": 1.97771,
+   "breadth4_gap": -0.00872,
+   "breadth4_insample": 1.98643,
+   "gen_types": 784,
+   "mean_len": 4.41628,
+   "novel": 0.22419,
+   "ratio": 1.01951,
+   "real_types": 769,
+   "rules": [
+    "ch",
+    "sh",
+    "ckh"
+   ],
+   "tokens": 15351,
+   "train_tokens": 1781
+  },
+  "6": {
+   "absorbed": 0.1014,
+   "alphabet": 26,
+   "breadth1": 0.9029,
+   "breadth1_insample": 0.89965,
+   "breadth4": 1.98279,
+   "breadth4_gap": -0.00877,
+   "breadth4_insample": 1.99156,
+   "gen_types": 782.33333,
+   "mean_len": 4.37255,
+   "novel": 0.22242,
+   "ratio": 1.01734,
+   "real_types": 769,
+   "rules": [
+    "ch",
+    "sh",
+    "ckh",
+    "cth",
+    "cph",
+    "cfh"
+   ],
+   "tokens": 15199,
+   "train_tokens": 1781
+  },
+  "6+ct": {
+   "absorbed": 0.09726,
+   "alphabet": 25,
+   "breadth1": 0.90183,
+   "breadth1_insample": 0.89847,
+   "breadth4": 1.97829,
+   "breadth4_gap": -0.00827,
+   "breadth4_insample": 1.98656,
+   "gen_types": 780,
+   "mean_len": 4.39269,
+   "novel": 0.22458,
+   "ratio": 1.0143,
+   "real_types": 769,
+   "rules": [
+    "ch",
+    "sh",
+    "ckh",
+    "ct",
+    "cth",
+    "cph"
+   ],
+   "tokens": 15269,
+   "train_tokens": 1781
+  }
+ },
+ "tokens": 16914,
+ "types": 1327
+}

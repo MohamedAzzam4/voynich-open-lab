@@ -1,0 +1,45 @@
+{
+ "after": {
+  "absorbed": 0.10637,
+  "alphabet": 30,
+  "breadth1": 1.13631,
+  "breadth1_insample": 1.13643,
+  "breadth4": 2.57058,
+  "breadth4_gap": -0.02679,
+  "breadth4_insample": 2.59737,
+  "gen_types": 1516.66667,
+  "mean_len": 3.88576,
+  "novel": 0.4844,
+  "ratio": 1.94444,
+  "real_types": 780,
+  "rules": [
+   "th",
+   "#e",
+   "in",
+   "en"
+  ],
+  "tokens": 24321,
+  "train_tokens": 3300
+ },
+ "before": {
+  "alphabet": 26,
+  "breadth1": 1.10189,
+  "breadth1_insample": 1.10123,
+  "breadth4": 2.45279,
+  "breadth4_gap": -0.02745,
+  "breadth4_insample": 2.48024,
+  "gen_types": 1579.33333,
+  "mean_len": 4.3483,
+  "novel": 0.5423,
+  "ratio": 2.02479,
+  "real_types": 780,
+  "tokens": 27216,
+  "train_tokens": 3300
+ },
+ "m": 4,
+ "meta": {
+  "language": "English",
+  "register": "technical manual"
+ },
+ "target": 0.0942
+}

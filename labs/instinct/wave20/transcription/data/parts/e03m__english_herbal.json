@@ -1,0 +1,45 @@
+{
+ "after": {
+  "absorbed": 0.10571,
+  "alphabet": 31,
+  "breadth1": 1.14396,
+  "breadth1_insample": 1.14624,
+  "breadth4": 2.63575,
+  "breadth4_gap": -0.04664,
+  "breadth4_insample": 2.68239,
+  "gen_types": 1559.33333,
+  "mean_len": 3.78447,
+  "novel": 0.47635,
+  "ratio": 1.75601,
+  "real_types": 888,
+  "rules": [
+   "th",
+   "#e",
+   "in",
+   "an"
+  ],
+  "tokens": 23687,
+  "train_tokens": 3306
+ },
+ "before": {
+  "alphabet": 27,
+  "breadth1": 1.10783,
+  "breadth1_insample": 1.10751,
+  "breadth4": 2.51587,
+  "breadth4_gap": -0.0336,
+  "breadth4_insample": 2.54947,
+  "gen_types": 1616.66667,
+  "mean_len": 4.23183,
+  "novel": 0.54148,
+  "ratio": 1.82057,
+  "real_types": 888,
+  "tokens": 26487,
+  "train_tokens": 3306
+ },
+ "m": 4,
+ "meta": {
+  "language": "English",
+  "register": "herbal"
+ },
+ "target": 0.0942
+}

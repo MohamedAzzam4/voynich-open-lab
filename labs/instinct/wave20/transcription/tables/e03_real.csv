@@ -1,0 +1,113 @@
+corpus,language,register,m,absorbed,alphabet,breadth4,breadth1,ratio,novel
+arabic,Arabic,scripture,0,0.0,36,2.778,1.185,1.237,0.509
+arabic,Arabic,scripture,10,0.1334,46,2.929,1.224,1.164,0.418
+arabic,Arabic,scripture,3,0.0612,39,2.829,1.197,1.212,0.468
+arabic,Arabic,scripture,6,0.0972,42,2.884,1.212,1.191,0.447
+english_catalogue,English,bookseller catalogue,0,0.0,30,2.586,1.145,1.89,0.535
+english_catalogue,English,bookseller catalogue,10,0.1398,40,2.659,1.181,1.655,0.43
+english_catalogue,English,bookseller catalogue,3,0.0503,33,2.612,1.161,1.797,0.494
+english_catalogue,English,bookseller catalogue,6,0.0954,36,2.644,1.177,1.772,0.47
+english_herbal,English,herbal,0,0.0,27,2.516,1.108,1.821,0.541
+english_herbal,English,herbal,10,0.1737,37,2.693,1.166,1.658,0.423
+english_herbal,English,herbal,3,0.0865,30,2.614,1.138,1.747,0.485
+english_herbal,English,herbal,6,0.1316,33,2.645,1.153,1.731,0.453
+english_imitation,English,devotional treatise,0,0.0,26,2.48,1.106,1.865,0.538
+english_imitation,English,devotional treatise,10,0.1618,36,2.628,1.153,1.659,0.428
+english_imitation,English,devotional treatise,3,0.0786,29,2.565,1.133,1.81,0.493
+english_imitation,English,devotional treatise,6,0.1232,32,2.602,1.146,1.727,0.456
+english_index,English,dictionary / index,0,0.0,33,2.608,1.13,1.438,0.577
+english_index,English,dictionary / index,10,0.1649,43,2.772,1.182,1.309,0.48
+english_index,English,dictionary / index,3,0.0694,36,2.671,1.152,1.365,0.532
+english_index,English,dictionary / index,6,0.1176,39,2.723,1.164,1.326,0.499
+english_law,English,legal treatise,0,0.0,26,2.51,1.115,1.705,0.525
+english_law,English,legal treatise,10,0.1661,36,2.648,1.171,1.582,0.428
+english_law,English,legal treatise,3,0.0719,29,2.59,1.138,1.653,0.481
+english_law,English,legal treatise,6,0.1193,32,2.624,1.154,1.62,0.457
+english_med,English,medical manual,0,0.0,28,2.505,1.114,1.92,0.573
+english_med,English,medical manual,10,0.1613,38,2.642,1.166,1.729,0.462
+english_med,English,medical manual,3,0.0737,31,2.592,1.139,1.843,0.521
+english_med,English,medical manual,6,0.115,34,2.616,1.154,1.767,0.489
+english_pp,English,novel,0,0.0,28,2.55,1.122,1.883,0.559
+english_pp,English,novel,10,0.1459,38,2.669,1.167,1.698,0.455
+english_pp,English,novel,3,0.063,31,2.613,1.142,1.833,0.531
+english_pp,English,novel,6,0.1019,34,2.644,1.155,1.779,0.504
+english_prayer,English,liturgy,0,0.0,26,2.453,1.1,1.921,0.417
+english_prayer,English,liturgy,10,0.1668,36,2.626,1.143,1.678,0.323
+english_prayer,English,liturgy,3,0.0724,29,2.541,1.122,1.821,0.371
+english_prayer,English,liturgy,6,0.1183,32,2.574,1.128,1.733,0.344
+english_recipes,English,recipe collection,0,0.0,35,2.406,1.12,3.133,0.604
+english_recipes,English,recipe collection,10,0.156,45,2.498,1.153,2.807,0.496
+english_recipes,English,recipe collection,3,0.0594,38,2.436,1.135,3.033,0.568
+english_recipes,English,recipe collection,6,0.1057,41,2.466,1.141,2.958,0.533
+english_recipes2,English,recipe / household manual,0,0.0,28,2.506,1.109,1.673,0.547
+english_recipes2,English,recipe / household manual,10,0.1663,38,2.669,1.164,1.545,0.45
+english_recipes2,English,recipe / household manual,3,0.0811,31,2.603,1.134,1.622,0.499
+english_recipes2,English,recipe / household manual,6,0.1256,34,2.635,1.148,1.574,0.471
+english_tech,English,technical manual,0,0.0,26,2.453,1.102,2.025,0.542
+english_tech,English,technical manual,10,0.1759,36,2.614,1.155,1.83,0.423
+english_tech,English,technical manual,3,0.0926,29,2.565,1.132,1.955,0.499
+english_tech,English,technical manual,6,0.1323,32,2.576,1.142,1.898,0.467
+german_effi,German,novel,0,0.0,28,2.468,1.098,1.544,0.598
+german_effi,German,novel,10,0.1935,38,2.631,1.167,1.373,0.461
+german_effi,German,novel,3,0.0985,31,2.563,1.138,1.519,0.556
+german_effi,German,novel,6,0.149,34,2.6,1.155,1.453,0.506
+german_pharm,German,pharmacognosy manual,0,0.0,44,2.584,1.139,1.621,0.664
+german_pharm,German,pharmacognosy manual,10,0.1689,54,2.697,1.204,1.496,0.546
+german_pharm,German,pharmacognosy manual,3,0.0858,47,2.663,1.178,1.602,0.623
+german_pharm,German,pharmacognosy manual,6,0.1288,50,2.675,1.193,1.558,0.586
+german_prozess,German,novel,0,0.0,27,2.484,1.099,1.76,0.648
+german_prozess,German,novel,10,0.2003,37,2.653,1.169,1.575,0.508
+german_prozess,German,novel,3,0.1059,30,2.589,1.142,1.702,0.593
+german_prozess,German,novel,6,0.1565,33,2.62,1.155,1.64,0.552
+german_recipes,German,recipe collection,0,0.0,24,2.332,1.089,2.815,0.684
+german_recipes,German,recipe collection,10,0.1917,34,2.406,1.132,2.473,0.537
+german_recipes,German,recipe collection,3,0.0942,27,2.391,1.121,2.693,0.626
+german_recipes,German,recipe collection,6,0.1404,30,2.394,1.13,2.669,0.607
+hebrew,Hebrew,scripture,0,0.0,35,2.673,1.139,1.289,0.449
+hebrew,Hebrew,scripture,10,0.1226,45,2.818,1.17,1.202,0.375
+hebrew,Hebrew,scripture,3,0.0569,38,2.746,1.154,1.241,0.414
+hebrew,Hebrew,scripture,6,0.0894,41,2.782,1.162,1.215,0.4
+italian,Italian,novel,0,0.0,27,2.558,1.089,1.541,0.516
+italian,Italian,novel,10,0.1286,37,2.663,1.134,1.466,0.444
+italian,Italian,novel,3,0.05,30,2.596,1.107,1.512,0.488
+italian,Italian,novel,6,0.0886,33,2.646,1.123,1.511,0.477
+italian_recipes,Italian,recipe collection,0,0.0,27,2.46,1.082,1.707,0.566
+italian_recipes,Italian,recipe collection,10,0.1396,37,2.563,1.123,1.599,0.488
+italian_recipes,Italian,recipe collection,3,0.0602,30,2.509,1.102,1.665,0.528
+italian_recipes,Italian,recipe collection,6,0.0972,33,2.537,1.112,1.652,0.513
+latin_agri,Latin,agricultural manual,0,0.0,24,2.681,1.129,1.278,0.758
+latin_agri,Latin,agricultural manual,10,0.1461,33,2.799,1.184,1.239,0.661
+latin_agri,Latin,agricultural manual,3,0.0517,26,2.716,1.145,1.266,0.725
+latin_agri,Latin,agricultural manual,6,0.0978,29,2.755,1.161,1.259,0.688
+latin_arch,Latin,technical manual,0,0.0,22,2.575,1.122,1.401,0.674
+latin_arch,Latin,technical manual,10,0.1474,31,2.635,1.167,1.318,0.585
+latin_arch,Latin,technical manual,3,0.0525,25,2.593,1.141,1.372,0.637
+latin_arch,Latin,technical manual,6,0.098,28,2.616,1.153,1.388,0.634
+latin_caesar,Latin,commentary,0,0.0,22,2.611,1.122,1.376,0.758
+latin_caesar,Latin,commentary,10,0.1596,31,2.727,1.18,1.318,0.663
+latin_caesar,Latin,commentary,3,0.0599,24,2.65,1.141,1.362,0.722
+latin_caesar,Latin,commentary,6,0.108,27,2.689,1.16,1.331,0.69
+latin_conf,Latin,confession,0,0.0,24,2.494,1.109,1.905,0.663
+latin_conf,Latin,confession,10,0.1517,33,2.59,1.147,1.755,0.545
+latin_conf,Latin,confession,3,0.0606,26,2.535,1.122,1.857,0.626
+latin_conf,Latin,confession,6,0.1037,29,2.571,1.137,1.804,0.596
+latin_law,Latin,legal textbook,0,0.0,22,2.465,1.106,1.952,0.678
+latin_law,Latin,legal textbook,10,0.16,32,2.558,1.155,1.771,0.557
+latin_law,Latin,legal textbook,3,0.0638,25,2.491,1.128,1.882,0.636
+latin_law,Latin,legal textbook,6,0.11,28,2.526,1.141,1.823,0.604
+latin_nat,Latin,natural history,0,0.0,24,2.745,1.139,1.279,0.77
+latin_nat,Latin,natural history,10,0.1443,33,2.853,1.196,1.263,0.699
+latin_nat,Latin,natural history,3,0.0587,27,2.786,1.158,1.275,0.749
+latin_nat,Latin,natural history,6,0.0998,30,2.812,1.179,1.274,0.724
+latin_plin_ep,Latin,correspondence,0,0.0,23,2.698,1.129,1.307,0.746
+latin_plin_ep,Latin,correspondence,10,0.1488,32,2.814,1.185,1.256,0.655
+latin_plin_ep,Latin,correspondence,3,0.0534,25,2.744,1.145,1.295,0.714
+latin_plin_ep,Latin,correspondence,6,0.0973,28,2.78,1.163,1.288,0.697
+latin_recipes,Latin,recipe collection,0,0.0,23,2.395,1.098,2.197,0.716
+latin_recipes,Latin,recipe collection,10,0.1827,33,2.513,1.141,1.999,0.577
+latin_recipes,Latin,recipe collection,3,0.0759,26,2.446,1.114,2.122,0.676
+latin_recipes,Latin,recipe collection,6,0.1322,29,2.48,1.127,2.024,0.622
+spanish,Spanish,novel,0,0.0,30,2.533,1.088,1.533,0.523
+spanish,Spanish,novel,10,0.1537,40,2.685,1.145,1.424,0.435
+spanish,Spanish,novel,3,0.0624,33,2.593,1.109,1.491,0.486
+spanish,Spanish,novel,6,0.1064,36,2.623,1.124,1.467,0.469

@@ -1,0 +1,491 @@
+{
+ "crossing": {
+  "english_pp": {
+   "points": [
+    {
+     "breadth4": 2.68381,
+     "m": 12,
+     "novel": 0.45439
+    },
+    {
+     "breadth4": 2.70026,
+     "m": 14,
+     "novel": 0.44721
+    },
+    {
+     "breadth4": 2.71887,
+     "m": 16,
+     "novel": 0.42679
+    },
+    {
+     "breadth4": 2.73628,
+     "m": 18,
+     "novel": 0.41221
+    },
+    {
+     "breadth4": 2.73937,
+     "m": 20,
+     "novel": 0.40817
+    },
+    {
+     "breadth4": 2.75722,
+     "m": 24,
+     "novel": 0.38506
+    },
+    {
+     "breadth4": 2.77098,
+     "m": 28,
+     "novel": 0.36688
+    }
+   ],
+   "reaches_020": null,
+   "reaches_033": null
+  },
+  "german_recipes": {
+   "points": [
+    {
+     "breadth4": 2.42519,
+     "m": 12,
+     "novel": 0.52493
+    },
+    {
+     "breadth4": 2.43542,
+     "m": 14,
+     "novel": 0.5064
+    },
+    {
+     "breadth4": 2.44317,
+     "m": 16,
+     "novel": 0.4881
+    },
+    {
+     "breadth4": 2.43872,
+     "m": 18,
+     "novel": 0.47743
+    },
+    {
+     "breadth4": 2.45185,
+     "m": 20,
+     "novel": 0.4717
+    },
+    {
+     "breadth4": 2.45058,
+     "m": 24,
+     "novel": 0.44306
+    },
+    {
+     "breadth4": 2.46704,
+     "m": 28,
+     "novel": 0.42644
+    }
+   ],
+   "reaches_020": null,
+   "reaches_033": null
+  },
+  "latin_nat": {
+   "points": [
+    {
+     "breadth4": 2.87037,
+     "m": 12,
+     "novel": 0.67949
+    },
+    {
+     "breadth4": 2.87349,
+     "m": 14,
+     "novel": 0.66689
+    },
+    {
+     "breadth4": 2.88337,
+     "m": 16,
+     "novel": 0.64721
+    },
+    {
+     "breadth4": 2.89061,
+     "m": 18,
+     "novel": 0.63866
+    },
+    {
+     "breadth4": 2.89733,
+     "m": 20,
+     "novel": 0.62607
+    },
+    {
+     "breadth4": 2.90704,
+     "m": 24,
+     "novel": 0.59773
+    },
+    {
+     "breadth4": 2.90803,
+     "m": 28,
+     "novel": 0.58592
+    }
+   ],
+   "reaches_020": null,
+   "reaches_033": null
+  }
+ },
+ "manuscript": {
+  "IT-B": {
+   "0": {
+    "absorbed": 0.0,
+    "breadth1": 0.82095,
+    "breadth4": 1.60369,
+    "novel": 0.17555,
+    "ratio": 1.11098
+   },
+   "1": {
+    "absorbed": 0.04265,
+    "breadth1": 0.82996,
+    "breadth4": 1.64622,
+    "novel": 0.16489,
+    "ratio": 1.10196
+   },
+   "2": {
+    "absorbed": 0.07409,
+    "breadth1": 0.83752,
+    "breadth4": 1.68232,
+    "novel": 0.15034,
+    "ratio": 1.07333
+   },
+   "3": {
+    "absorbed": 0.08559,
+    "breadth1": 0.83626,
+    "breadth4": 1.68774,
+    "novel": 0.14461,
+    "ratio": 1.05843
+   },
+   "6": {
+    "absorbed": 0.09377,
+    "breadth1": 0.83549,
+    "breadth4": 1.69205,
+    "novel": 0.13865,
+    "ratio": 1.05373
+   },
+   "6+ct": {
+    "absorbed": 0.09012,
+    "breadth1": 0.83411,
+    "breadth4": 1.68656,
+    "novel": 0.14335,
+    "ratio": 1.06196
+   }
+  },
+  "ZL-B": {
+   "0": {
+    "absorbed": 0.0,
+    "breadth1": 0.82068,
+    "breadth4": 1.60849,
+    "novel": 0.17427,
+    "ratio": 1.11164
+   },
+   "1": {
+    "absorbed": 0.04297,
+    "breadth1": 0.82965,
+    "breadth4": 1.65163,
+    "novel": 0.16258,
+    "ratio": 1.09552
+   },
+   "2": {
+    "absorbed": 0.07457,
+    "breadth1": 0.83718,
+    "breadth4": 1.68808,
+    "novel": 0.15838,
+    "ratio": 1.0853
+   },
+   "3": {
+    "absorbed": 0.08595,
+    "breadth1": 0.83598,
+    "breadth4": 1.69385,
+    "novel": 0.14248,
+    "ratio": 1.04088
+   },
+   "6": {
+    "absorbed": 0.0942,
+    "breadth1": 0.83547,
+    "breadth4": 1.69865,
+    "novel": 0.13896,
+    "ratio": 1.04245
+   },
+   "6+ct": {
+    "absorbed": 0.09059,
+    "breadth1": 0.83417,
+    "breadth4": 1.69318,
+    "novel": 0.14294,
+    "ratio": 1.04914
+   }
+  },
+  "ZL-C": {
+   "0": {
+    "absorbed": 0.0,
+    "breadth1": 0.82571,
+    "breadth4": 1.52681,
+    "novel": null,
+    "ratio": null
+   },
+   "1": {
+    "absorbed": 0.05175,
+    "breadth1": 0.83381,
+    "breadth4": 1.54324,
+    "novel": null,
+    "ratio": null
+   },
+   "2": {
+    "absorbed": 0.07563,
+    "breadth1": 0.8364,
+    "breadth4": 1.56466,
+    "novel": null,
+    "ratio": null
+   },
+   "3": {
+    "absorbed": 0.08271,
+    "breadth1": 0.83455,
+    "breadth4": 1.56358,
+    "novel": null,
+    "ratio": null
+   },
+   "6": {
+    "absorbed": 0.08713,
+    "breadth1": 0.83127,
+    "breadth4": 1.56044,
+    "novel": null,
+    "ratio": null
+   },
+   "6+ct": {
+    "absorbed": 0.08713,
+    "breadth1": 0.83127,
+    "breadth4": 1.56044,
+    "novel": null,
+    "ratio": null
+   }
+  },
+  "ZL-H": {
+   "0": {
+    "absorbed": 0.0,
+    "breadth1": 0.8833,
+    "breadth4": 1.87791,
+    "novel": 0.26391,
+    "ratio": 1.05288
+   },
+   "1": {
+    "absorbed": 0.05788,
+    "breadth1": 0.89833,
+    "breadth4": 1.94483,
+    "novel": 0.24936,
+    "ratio": 1.04118
+   },
+   "2": {
+    "absorbed": 0.07976,
+    "breadth1": 0.90367,
+    "breadth4": 1.96877,
+    "novel": 0.23776,
+    "ratio": 1.04118
+   },
+   "3": {
+    "absorbed": 0.09241,
+    "breadth1": 0.90324,
+    "breadth4": 1.97771,
+    "novel": 0.22419,
+    "ratio": 1.01951
+   },
+   "6": {
+    "absorbed": 0.1014,
+    "breadth1": 0.9029,
+    "breadth4": 1.98279,
+    "novel": 0.22242,
+    "ratio": 1.01734
+   },
+   "6+ct": {
+    "absorbed": 0.09726,
+    "breadth1": 0.90183,
+    "breadth4": 1.97829,
+    "novel": 0.22458,
+    "ratio": 1.0143
+   }
+  },
+  "ZL-S": {
+   "0": {
+    "absorbed": 0.0,
+    "breadth1": 0.86667,
+    "breadth4": 1.83851,
+    "novel": 0.22292,
+    "ratio": 1.12838
+   },
+   "1": {
+    "absorbed": 0.05704,
+    "breadth1": 0.88282,
+    "breadth4": 1.91305,
+    "novel": 0.20229,
+    "ratio": 1.09124
+   },
+   "2": {
+    "absorbed": 0.07651,
+    "breadth1": 0.88757,
+    "breadth4": 1.93725,
+    "novel": 0.21087,
+    "ratio": 1.11105
+   },
+   "3": {
+    "absorbed": 0.08354,
+    "breadth1": 0.88707,
+    "breadth4": 1.9417,
+    "novel": 0.2055,
+    "ratio": 1.11048
+   },
+   "6": {
+    "absorbed": 0.08919,
+    "breadth1": 0.88637,
+    "breadth4": 1.94376,
+    "novel": 0.19745,
+    "ratio": 1.092
+   },
+   "6+ct": {
+    "absorbed": 0.08692,
+    "breadth1": 0.88567,
+    "breadth4": 1.9409,
+    "novel": 0.19993,
+    "ratio": 1.09429
+   }
+  },
+  "ZL-T": {
+   "0": {
+    "absorbed": 0.0,
+    "breadth1": 0.87075,
+    "breadth4": 1.81795,
+    "novel": 0.32702,
+    "ratio": 1.25909
+   },
+   "1": {
+    "absorbed": 0.04646,
+    "breadth1": 0.88272,
+    "breadth4": 1.86509,
+    "novel": 0.29439,
+    "ratio": 1.23202
+   },
+   "2": {
+    "absorbed": 0.07682,
+    "breadth1": 0.89225,
+    "breadth4": 1.90379,
+    "novel": 0.3,
+    "ratio": 1.24903
+   },
+   "3": {
+    "absorbed": 0.084,
+    "breadth1": 0.89171,
+    "breadth4": 1.9074,
+    "novel": 0.28772,
+    "ratio": 1.22583
+   },
+   "6": {
+    "absorbed": 0.09525,
+    "breadth1": 0.891,
+    "breadth4": 1.91376,
+    "novel": 0.26772,
+    "ratio": 1.19412
+   },
+   "6+ct": {
+    "absorbed": 0.09059,
+    "breadth1": 0.88974,
+    "breadth4": 1.90778,
+    "novel": 0.26772,
+    "ratio": 1.1949
+   }
+  }
+ },
+ "matched": {
+  "delta_breadth4": [
+   0.041,
+   0.121
+  ],
+  "delta_mean": 0.08832,
+  "m_values": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "n": 28
+ },
+ "protocol": "every table above, plus the reachable-gap arithmetic",
+ "real_ranges": {
+  "0": {
+   "breadth1": [
+    1.08153,
+    1.18546
+   ],
+   "breadth4": [
+    2.3316,
+    2.77763
+   ],
+   "breadth4_mean": 2.53947,
+   "n": 28,
+   "novel": [
+    0.41664,
+    0.76957
+   ],
+   "ratio": [
+    1.23731,
+    3.13263
+   ]
+  },
+  "10": {
+   "breadth1": [
+    1.12265,
+    1.22369
+   ],
+   "breadth4": [
+    2.40639,
+    2.92912
+   ],
+   "breadth4_mean": 2.66618,
+   "n": 28,
+   "novel": [
+    0.32288,
+    0.69894
+   ],
+   "ratio": [
+    1.16425,
+    2.80692
+   ]
+  },
+  "3": {
+   "breadth1": [
+    1.10181,
+    1.19694
+   ],
+   "breadth4": [
+    2.39097,
+    2.82913
+   ],
+   "breadth4_mean": 2.60158,
+   "n": 28,
+   "novel": [
+    0.37055,
+    0.7491
+   ],
+   "ratio": [
+    1.21247,
+    3.03286
+   ]
+  },
+  "6": {
+   "breadth1": [
+    1.11198,
+    1.21188
+   ],
+   "breadth4": [
+    2.39433,
+    2.88388
+   ],
+   "breadth4_mean": 2.63357,
+   "n": 28,
+   "novel": [
+    0.34446,
+    0.72357
+   ],
+   "ratio": [
+    1.19057,
+    2.95775
+   ]
+  }
+ }
+}

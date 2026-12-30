@@ -1,0 +1,47 @@
+{
+ "after": {
+  "absorbed": 0.09544,
+  "alphabet": 36,
+  "breadth1": 1.17748,
+  "breadth1_insample": 1.17816,
+  "breadth4": 2.6438,
+  "breadth4_gap": -0.06262,
+  "breadth4_insample": 2.70642,
+  "gen_types": 1614,
+  "mean_len": 4.27768,
+  "novel": 0.47025,
+  "ratio": 1.77168,
+  "real_types": 911,
+  "rules": [
+   "on",
+   "th",
+   "er",
+   "an",
+   "in",
+   "es"
+  ],
+  "tokens": 26774,
+  "train_tokens": 3279
+ },
+ "before": {
+  "alphabet": 30,
+  "breadth1": 1.14469,
+  "breadth1_insample": 1.14649,
+  "breadth4": 2.58563,
+  "breadth4_gap": -0.06069,
+  "breadth4_insample": 2.64632,
+  "gen_types": 1721.66667,
+  "mean_len": 4.72903,
+  "novel": 0.53501,
+  "ratio": 1.88986,
+  "real_types": 911,
+  "tokens": 29599,
+  "train_tokens": 3279
+ },
+ "m": 6,
+ "meta": {
+  "language": "English",
+  "register": "bookseller catalogue"
+ },
+ "target": 0.0942
+}

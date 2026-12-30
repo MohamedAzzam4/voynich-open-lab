@@ -1,0 +1,98 @@
+{
+ "m": {
+  "0": {
+   "absorbed": 0.0,
+   "alphabet": 22,
+   "breadth1": 1.10555,
+   "breadth1_insample": 1.10668,
+   "breadth4": 2.46462,
+   "breadth4_gap": -0.04092,
+   "breadth4_insample": 2.50554,
+   "gen_types": 2016.33333,
+   "mean_len": 5.59834,
+   "novel": 0.67832,
+   "ratio": 1.95192,
+   "real_types": 1033,
+   "rules": [],
+   "tokens": 35040,
+   "train_tokens": 3283
+  },
+  "10": {
+   "absorbed": 0.15996,
+   "alphabet": 32,
+   "breadth1": 1.15499,
+   "breadth1_insample": 1.15466,
+   "breadth4": 2.55821,
+   "breadth4_gap": -0.04846,
+   "breadth4_insample": 2.60667,
+   "gen_types": 1829.33333,
+   "mean_len": 4.70283,
+   "novel": 0.55724,
+   "ratio": 1.77089,
+   "real_types": 1033,
+   "rules": [
+    "er",
+    "at",
+    "it",
+    "es",
+    "qu",
+    "on",
+    "in",
+    "um",
+    "is",
+    "us"
+   ],
+   "tokens": 29435,
+   "train_tokens": 3283
+  },
+  "3": {
+   "absorbed": 0.06378,
+   "alphabet": 25,
+   "breadth1": 1.12757,
+   "breadth1_insample": 1.12819,
+   "breadth4": 2.4912,
+   "breadth4_gap": -0.04658,
+   "breadth4_insample": 2.53779,
+   "gen_types": 1943.66667,
+   "mean_len": 5.24125,
+   "novel": 0.63564,
+   "ratio": 1.88157,
+   "real_types": 1033,
+   "rules": [
+    "er",
+    "at",
+    "it"
+   ],
+   "tokens": 32805,
+   "train_tokens": 3283
+  },
+  "6": {
+   "absorbed": 0.11005,
+   "alphabet": 28,
+   "breadth1": 1.14084,
+   "breadth1_insample": 1.14075,
+   "breadth4": 2.52557,
+   "breadth4_gap": -0.04562,
+   "breadth4_insample": 2.57119,
+   "gen_types": 1882.66667,
+   "mean_len": 4.98227,
+   "novel": 0.60372,
+   "ratio": 1.82252,
+   "real_types": 1033,
+   "rules": [
+    "er",
+    "at",
+    "it",
+    "es",
+    "qu",
+    "on"
+   ],
+   "tokens": 31184,
+   "train_tokens": 3283
+  }
+ },
+ "meta": {
+  "language": "Latin",
+  "register": "legal textbook"
+ }
+}

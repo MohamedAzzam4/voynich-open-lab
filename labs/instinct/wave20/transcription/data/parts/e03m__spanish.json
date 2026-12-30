@@ -1,0 +1,47 @@
+{
+ "after": {
+  "absorbed": 0.10635,
+  "alphabet": 36,
+  "breadth1": 1.12379,
+  "breadth1_insample": 1.12454,
+  "breadth4": 2.62254,
+  "breadth4_gap": -0.04952,
+  "breadth4_insample": 2.67205,
+  "gen_types": 1534.66667,
+  "mean_len": 3.90669,
+  "novel": 0.46946,
+  "ratio": 1.46718,
+  "real_types": 1046,
+  "rules": [
+   "en",
+   "de",
+   "ue",
+   "er",
+   "os",
+   "es"
+  ],
+  "tokens": 24452,
+  "train_tokens": 3296
+ },
+ "before": {
+  "alphabet": 30,
+  "breadth1": 1.088,
+  "breadth1_insample": 1.08743,
+  "breadth4": 2.53335,
+  "breadth4_gap": -0.03476,
+  "breadth4_insample": 2.56811,
+  "gen_types": 1604,
+  "mean_len": 4.37162,
+  "novel": 0.52256,
+  "ratio": 1.53346,
+  "real_types": 1046,
+  "tokens": 27362,
+  "train_tokens": 3296
+ },
+ "m": 6,
+ "meta": {
+  "language": "Spanish",
+  "register": "novel"
+ },
+ "target": 0.0942
+}

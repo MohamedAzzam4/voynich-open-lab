@@ -1,0 +1,46 @@
+{
+ "after": {
+  "absorbed": 0.10239,
+  "alphabet": 33,
+  "breadth1": 1.14894,
+  "breadth1_insample": 1.15249,
+  "breadth4": 2.61223,
+  "breadth4_gap": -0.05396,
+  "breadth4_insample": 2.66619,
+  "gen_types": 1617.33333,
+  "mean_len": 4.02109,
+  "novel": 0.5064,
+  "ratio": 1.81315,
+  "real_types": 892,
+  "rules": [
+   "th",
+   "#e",
+   "in",
+   "er",
+   "an"
+  ],
+  "tokens": 25168,
+  "train_tokens": 3291
+ },
+ "before": {
+  "alphabet": 28,
+  "breadth1": 1.11414,
+  "breadth1_insample": 1.11812,
+  "breadth4": 2.50539,
+  "breadth4_gap": -0.05597,
+  "breadth4_insample": 2.56136,
+  "gen_types": 1712.66667,
+  "mean_len": 4.47979,
+  "novel": 0.57334,
+  "ratio": 1.92003,
+  "real_types": 892,
+  "tokens": 28039,
+  "train_tokens": 3291
+ },
+ "m": 5,
+ "meta": {
+  "language": "English",
+  "register": "medical manual"
+ },
+ "target": 0.0942
+}

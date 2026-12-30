@@ -1,0 +1,143 @@
+{
+ "arms": {
+  "letters_only": {
+   "absorbed": 0.10042,
+   "alphabet": 34,
+   "breadth1": 1.1516,
+   "breadth1_insample": 1.15364,
+   "breadth4": 2.63092,
+   "breadth4_gap": -0.03718,
+   "breadth4_insample": 2.6681,
+   "gen_types": 1612.66667,
+   "mean_len": 4.00767,
+   "novel": 0.51172,
+   "ratio": 1.80388,
+   "real_types": 894,
+   "rules": [
+    "he",
+    "in",
+    "an",
+    "on",
+    "re",
+    "ou"
+   ],
+   "tokens": 25084,
+   "train_tokens": 3288
+  },
+  "none": {
+   "alphabet": 28,
+   "breadth1": 1.12173,
+   "breadth1_insample": 1.12063,
+   "breadth4": 2.54953,
+   "breadth4_gap": -0.02924,
+   "breadth4_insample": 2.57878,
+   "gen_types": 1683.66667,
+   "mean_len": 4.45502,
+   "novel": 0.55862,
+   "ratio": 1.8833,
+   "real_types": 894,
+   "tokens": 27884,
+   "train_tokens": 3288
+  },
+  "random11": {
+   "absorbed": 0.04519,
+   "alphabet": 34,
+   "breadth1": 1.13337,
+   "breadth1_insample": 1.13483,
+   "breadth4": 2.56286,
+   "breadth4_gap": -0.03829,
+   "breadth4_insample": 2.60115,
+   "gen_types": 1652.66667,
+   "mean_len": 4.25371,
+   "novel": 0.53775,
+   "ratio": 1.84862,
+   "real_types": 894,
+   "rules": [
+    "ve",
+    "ge",
+    "te",
+    "ul",
+    "si",
+    "in"
+   ],
+   "tokens": 26624,
+   "train_tokens": 3288
+  },
+  "random12": {
+   "absorbed": 0.03687,
+   "alphabet": 34,
+   "breadth1": 1.12942,
+   "breadth1_insample": 1.1288,
+   "breadth4": 2.56113,
+   "breadth4_gap": -0.03364,
+   "breadth4_insample": 2.59478,
+   "gen_types": 1652.33333,
+   "mean_len": 4.29078,
+   "novel": 0.53843,
+   "ratio": 1.84825,
+   "real_types": 894,
+   "rules": [
+    "ho",
+    "ac",
+    "to",
+    "mi",
+    "is",
+    "re"
+   ],
+   "tokens": 26856,
+   "train_tokens": 3288
+  },
+  "rare": {
+   "absorbed": 0.00022,
+   "alphabet": 28,
+   "breadth1": 1.12167,
+   "breadth1_insample": 1.12059,
+   "breadth4": 2.54954,
+   "breadth4_gap": -0.02911,
+   "breadth4_insample": 2.57865,
+   "gen_types": 1683.66667,
+   "mean_len": 4.45407,
+   "novel": 0.55862,
+   "ratio": 1.8833,
+   "real_types": 894,
+   "rules": [
+    "bh",
+    "#o",
+    "@r",
+    "%r",
+    "&e",
+    "*n"
+   ],
+   "tokens": 27878,
+   "train_tokens": 3288
+  },
+  "top": {
+   "absorbed": 0.10192,
+   "alphabet": 34,
+   "breadth1": 1.15475,
+   "breadth1_insample": 1.15695,
+   "breadth4": 2.64398,
+   "breadth4_gap": -0.03901,
+   "breadth4_insample": 2.68298,
+   "gen_types": 1590.66667,
+   "mean_len": 4.00096,
+   "novel": 0.50443,
+   "ratio": 1.77927,
+   "real_types": 894,
+   "rules": [
+    "he",
+    "in",
+    "an",
+    "t#",
+    "on",
+    "re"
+   ],
+   "tokens": 25042,
+   "train_tokens": 3288
+  }
+ },
+ "meta": {
+  "language": "English",
+  "register": "novel"
+ }
+}

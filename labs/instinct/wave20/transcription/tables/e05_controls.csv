@@ -1,0 +1,37 @@
+corpus,arm,absorbed,alphabet,breadth4,ratio,novel,rules
+arabic,letters_only,0.0972,42,2.884,1.191,0.447,ال من نا لا هم وا
+arabic,none,0.0,36,2.778,1.237,0.509,
+arabic,random11,0.0274,42,2.797,1.211,0.487,ين بر ذك يل ان إل
+arabic,random12,0.0258,42,2.804,1.228,0.499,قل لص ات لم ول تك
+arabic,rare,0.0002,38,2.778,1.24,0.508,ءت ءل @و %ا آر *ب
+arabic,top,0.0972,42,2.884,1.191,0.447,ال من نا لا هم وا
+english_herbal,letters_only,0.1189,33,2.613,1.731,0.462,th in an er es or
+english_herbal,none,0.0,27,2.516,1.821,0.541,
+english_herbal,random11,0.0297,33,2.511,1.814,0.516,pl at ur ro em ti
+english_herbal,random12,0.0368,33,2.527,1.79,0.508,vi on ak ea or il
+english_herbal,rare,0.0002,29,2.516,1.822,0.542,az #u @r %e bh *o
+english_herbal,top,0.1316,33,2.645,1.731,0.453,th #e in an re er
+english_pp,letters_only,0.1004,34,2.631,1.804,0.512,he in an on re ou
+english_pp,none,0.0,28,2.55,1.883,0.559,
+english_pp,random11,0.0452,34,2.563,1.849,0.538,ve ge te ul si in
+english_pp,random12,0.0369,34,2.561,1.848,0.538,ho ac to mi is re
+english_pp,rare,0.0002,28,2.55,1.883,0.559,bh #o @r %r &e *n
+english_pp,top,0.1019,34,2.644,1.779,0.504,he in an t# on re
+german_recipes,letters_only,0.1404,30,2.394,2.669,0.607,er en ch ge ei el
+german_recipes,none,0.0,24,2.332,2.815,0.684,
+german_recipes,random11,0.0402,30,2.325,2.732,0.65,is tu hm ck ss es
+german_recipes,random12,0.0525,30,2.345,2.698,0.651,an it ns ar ge od
+german_recipes,rare,0.0002,25,2.332,2.821,0.685,bf #a @e %l &l *e
+german_recipes,top,0.1404,30,2.394,2.669,0.607,er en ch ge ei el
+hebrew,letters_only,0.0894,41,2.782,1.215,0.4,וי את אל ים יו מר
+hebrew,none,0.0,35,2.673,1.289,0.449,
+hebrew,random11,0.0282,41,2.696,1.258,0.429,שר שת פה נו דו ות
+hebrew,random12,0.0541,41,2.736,1.252,0.416,נו אל עד או וי חר
+hebrew,rare,0.0003,36,2.673,1.295,0.453,אג #ד @ל אט &י אף
+hebrew,top,0.0894,41,2.782,1.215,0.4,וי את אל ים יו מר
+latin_nat,letters_only,0.0998,30,2.812,1.274,0.724,in um en er an es
+latin_nat,none,0.0,24,2.745,1.279,0.77,
+latin_nat,random11,0.0245,30,2.757,1.27,0.751,ei ma ub ti da th
+latin_nat,random12,0.0489,29,2.766,1.277,0.746,el om at qu ri ar
+latin_nat,rare,0.0001,25,2.745,1.279,0.77,bd #i @s bt &i *l
+latin_nat,top,0.0998,30,2.812,1.274,0.724,in um en er an es

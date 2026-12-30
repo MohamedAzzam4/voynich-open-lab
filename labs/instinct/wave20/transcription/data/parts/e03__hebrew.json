@@ -1,0 +1,98 @@
+{
+ "m": {
+  "0": {
+   "absorbed": 0.0,
+   "alphabet": 35,
+   "breadth1": 1.13885,
+   "breadth1_insample": 1.14646,
+   "breadth4": 2.67291,
+   "breadth4_gap": -0.08502,
+   "breadth4_insample": 2.75793,
+   "gen_types": 1746.66667,
+   "mean_len": 3.89471,
+   "novel": 0.44903,
+   "ratio": 1.28905,
+   "real_types": 1355,
+   "rules": [],
+   "tokens": 24377,
+   "train_tokens": 3326
+  },
+  "10": {
+   "absorbed": 0.12257,
+   "alphabet": 45,
+   "breadth1": 1.17013,
+   "breadth1_insample": 1.17947,
+   "breadth4": 2.81762,
+   "breadth4_gap": -0.09716,
+   "breadth4_insample": 2.91478,
+   "gen_types": 1629,
+   "mean_len": 3.41732,
+   "novel": 0.37516,
+   "ratio": 1.20221,
+   "real_types": 1355,
+   "rules": [
+    "\u05d5\u05d9",
+    "\u05d0\u05ea",
+    "\u05d0\u05dc",
+    "\u05d9\u05dd",
+    "\u05d9\u05d5",
+    "\u05de\u05e8",
+    "\u05e0\u05d9",
+    "\u05d5\u05ea",
+    "\u05e9\u05e8",
+    "\u05d0+"
+   ],
+   "tokens": 21389,
+   "train_tokens": 3326
+  },
+  "3": {
+   "absorbed": 0.05694,
+   "alphabet": 38,
+   "breadth1": 1.1543,
+   "breadth1_insample": 1.16156,
+   "breadth4": 2.74639,
+   "breadth4_gap": -0.0873,
+   "breadth4_insample": 2.83369,
+   "gen_types": 1681.66667,
+   "mean_len": 3.67295,
+   "novel": 0.41414,
+   "ratio": 1.24108,
+   "real_types": 1355,
+   "rules": [
+    "\u05d5\u05d9",
+    "\u05d0\u05ea",
+    "\u05d0\u05dc"
+   ],
+   "tokens": 22989,
+   "train_tokens": 3326
+  },
+  "6": {
+   "absorbed": 0.08939,
+   "alphabet": 41,
+   "breadth1": 1.16175,
+   "breadth1_insample": 1.17088,
+   "breadth4": 2.78208,
+   "breadth4_gap": -0.09151,
+   "breadth4_insample": 2.87359,
+   "gen_types": 1645.66667,
+   "mean_len": 3.54657,
+   "novel": 0.39959,
+   "ratio": 1.21451,
+   "real_types": 1355,
+   "rules": [
+    "\u05d5\u05d9",
+    "\u05d0\u05ea",
+    "\u05d0\u05dc",
+    "\u05d9\u05dd",
+    "\u05d9\u05d5",
+    "\u05de\u05e8"
+   ],
+   "tokens": 22198,
+   "train_tokens": 3326
+  }
+ },
+ "meta": {
+  "language": "Hebrew",
+  "register": "scripture"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "after": {
+  "absorbed": 0.09715,
+  "alphabet": 42,
+  "breadth1": 1.21188,
+  "breadth1_insample": 1.21919,
+  "breadth4": 2.88388,
+  "breadth4_gap": -0.1083,
+  "breadth4_insample": 2.99219,
+  "gen_types": 1884.66667,
+  "mean_len": 3.73862,
+  "novel": 0.44672,
+  "ratio": 1.19057,
+  "real_types": 1583,
+  "rules": [
+   "\u0627\u0644",
+   "\u0645\u0646",
+   "\u0646\u0627",
+   "\u0644\u0627",
+   "\u0647\u0645",
+   "\u0648\u0627"
+  ],
+  "tokens": 23400,
+  "train_tokens": 3231
+ },
+ "before": {
+  "alphabet": 36,
+  "breadth1": 1.18546,
+  "breadth1_insample": 1.19097,
+  "breadth4": 2.77763,
+  "breadth4_gap": -0.10123,
+  "breadth4_insample": 2.87886,
+  "gen_types": 1958.66667,
+  "mean_len": 4.14092,
+  "novel": 0.50925,
+  "ratio": 1.23731,
+  "real_types": 1583,
+  "tokens": 25918,
+  "train_tokens": 3231
+ },
+ "m": 6,
+ "meta": {
+  "language": "Arabic",
+  "register": "scripture"
+ },
+ "target": 0.0942
+}

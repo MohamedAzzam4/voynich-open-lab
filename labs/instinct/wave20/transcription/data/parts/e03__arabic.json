@@ -1,0 +1,98 @@
+{
+ "m": {
+  "0": {
+   "absorbed": 0.0,
+   "alphabet": 36,
+   "breadth1": 1.18546,
+   "breadth1_insample": 1.19097,
+   "breadth4": 2.77763,
+   "breadth4_gap": -0.10123,
+   "breadth4_insample": 2.87886,
+   "gen_types": 1958.66667,
+   "mean_len": 4.14092,
+   "novel": 0.50925,
+   "ratio": 1.23731,
+   "real_types": 1583,
+   "rules": [],
+   "tokens": 25918,
+   "train_tokens": 3231
+  },
+  "10": {
+   "absorbed": 0.13342,
+   "alphabet": 46,
+   "breadth1": 1.22369,
+   "breadth1_insample": 1.23178,
+   "breadth4": 2.92912,
+   "breadth4_gap": -0.1111,
+   "breadth4_insample": 3.04021,
+   "gen_types": 1843,
+   "mean_len": 3.58843,
+   "novel": 0.41821,
+   "ratio": 1.16425,
+   "real_types": 1583,
+   "rules": [
+    "\u0627\u0644",
+    "\u0645\u0646",
+    "\u0646\u0627",
+    "\u0644\u0627",
+    "\u0647\u0645",
+    "\u0648\u0627",
+    "\u0645\u0627",
+    "\u0639\u0644",
+    "\u0648\u0646",
+    "\u064a\u0646"
+   ],
+   "tokens": 22460,
+   "train_tokens": 3231
+  },
+  "3": {
+   "absorbed": 0.06115,
+   "alphabet": 39,
+   "breadth1": 1.19694,
+   "breadth1_insample": 1.20425,
+   "breadth4": 2.82913,
+   "breadth4_gap": -0.10865,
+   "breadth4_insample": 2.93778,
+   "gen_types": 1919.33333,
+   "mean_len": 3.88768,
+   "novel": 0.46786,
+   "ratio": 1.21247,
+   "real_types": 1583,
+   "rules": [
+    "\u0627\u0644",
+    "\u0645\u0646",
+    "\u0646\u0627"
+   ],
+   "tokens": 24333,
+   "train_tokens": 3231
+  },
+  "6": {
+   "absorbed": 0.09715,
+   "alphabet": 42,
+   "breadth1": 1.21188,
+   "breadth1_insample": 1.21919,
+   "breadth4": 2.88388,
+   "breadth4_gap": -0.1083,
+   "breadth4_insample": 2.99219,
+   "gen_types": 1884.66667,
+   "mean_len": 3.73862,
+   "novel": 0.44672,
+   "ratio": 1.19057,
+   "real_types": 1583,
+   "rules": [
+    "\u0627\u0644",
+    "\u0645\u0646",
+    "\u0646\u0627",
+    "\u0644\u0627",
+    "\u0647\u0645",
+    "\u0648\u0627"
+   ],
+   "tokens": 23400,
+   "train_tokens": 3231
+  }
+ },
+ "meta": {
+  "language": "Arabic",
+  "register": "scripture"
+ }
+}
