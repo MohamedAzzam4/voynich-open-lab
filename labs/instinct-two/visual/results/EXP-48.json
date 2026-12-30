@@ -166,7 +166,14 @@
         "mean_word_len": 5.63
       }
     },
-    "second_reader": null,
+    "second_reader": {
+      "n": 3,
+      "verdicts": {
+        "yes": 2,
+        "no": 1
+      },
+      "agrees_with_Lc": 0.667
+    },
     "lm": {
       "kind": "character bigram, add-0.1, word boundary ^ and $",
       "trained_on": "P loci only",
