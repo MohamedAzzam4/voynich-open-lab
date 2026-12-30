@@ -193,3 +193,34 @@ The three candidate walls, each measurable:
   two numbers are not interchangeable with the old lab's 0.726, which came from a
   parser and page set that are no longer in the repository.
 - The per-page feature values are convention-free once the parse and page set are fixed.
+
+## 11. Round 2 (EXP-49, post-hoc) — the parent asked for three changes mid-session
+
+`PRE_REGISTRATION-R2.md` records the setting and, plainly, that it was written after the
+run: main asked for the round mid-session and it was executed in the same call, so this
+round is post-hoc, not pre-registered. Fresh seeds 26–30.
+
+| | round 1 | round 2 | real / target |
+| --- | --- | --- | --- |
+| Protocol A, 15 features | 0.779 | **0.811** (sd 0.029) | < 0.65 |
+| Protocol B, 15 features | 0.760 | **0.743** | < 0.65 |
+| types | 4,867 | 4,399–4,624 | 4,911 ± 3 % ✘ |
+| `BMI_within` | 0.254 | 0.261–0.289 | 0.247 |
+| `linefill_corr` | −0.086 | −0.024 to −0.101 | −0.197 ✘ |
+| per-page H2 (single-feature AUC) | 0.691 | **0.530** | 0.5 |
+
+What worked: fitting each page's letter mix to a target H2 drawn from the real per-page
+distribution removed the largest single feature in Protocol A (0.691 → 0.530) and put the
+corpus H2 at 1.995 against 2.008.
+
+What it cost: the refit letter mix also raised boundary MI above the real value
+(0.27 against 0.247) and the length constraint cut the type inventory below the 3 %
+band (4,400–4,620). Protocol A moved the wrong way, Protocol B the right way. The two
+protocols disagree because Protocol A carries H1, IoC and length-shape features that the
+refit letter mix distorts, while Protocol B carries `freq_spread` and the boundary
+harmony terms that the lower collocation rate helps.
+
+That disagreement is the useful output of the round: with the arrangement mechanisms
+removed, the corpus's letter-level structure is over-tight (BMI high, types low) and its
+word-level structure is loose. Round 3 has to move them together, which is the
+"per-page covariance" wall of section 8, now with a mechanism that can address it.

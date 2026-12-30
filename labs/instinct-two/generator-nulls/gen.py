@@ -31,6 +31,8 @@ from collections import Counter, defaultdict
 
 import numpy as np
 
+from lib import metrics
+
 LETTERS = "abcdefghijklmnopqrstuvwxyz"
 LIDX = {c: i for i, c in enumerate(LETTERS)}
 
@@ -77,6 +79,11 @@ DEFAULTS = {
     "hot_frac": 0,
     "letter_sd": 0.34,
     "o_after_y": 1.2,
+    # ending-class conditioning of the qo- lift (structure lane, 30 Dec: the lift is
+    # 1.98 after -dy, 1.68 after -ey, 1.67 after -ed and only 1.12 after a bare -y,
+    # so the licence is a property of the suffix, not of the final glyph)
+    "end_class": {"dy": 1.98, "ey": 1.68, "ed": 1.67, "y": 1.12},
+    "fit_page_h2": 1,
     # not in the R11 file; the reserved-queue emission rate that the report's
     # "rare types each used once, 15 % also open to the normal channel" implies
     "p_rare": 0.14,
@@ -193,6 +200,18 @@ class VoynichGen:
                         bins[min(4, int(5 * k / len(ln)))].append(len(w))
         self.len_target = [sum(b) / len(b) if b else 5.0 for b in bins]
 
+        # ---- per-page H2 targets -------------------------------------------
+        # the classifier's strongest per-page feature. R2 fits each page's letter
+        # mix to a target H2 drawn from the real per-page distribution instead of
+        # tuning one global letter_sd against the pooled entropy.
+        h2s = []
+        for pg in real_pages:
+            words = [w for ln in pg for w in ln]
+            if len(words) >= 40:
+                h2s.append(metrics.h2_h2(words)[1] if hasattr(metrics, "h2_h2")
+                           else metrics.h1_h2(words, boundary=True)[1])
+        self.h2_targets = np.array(h2s) if h2s else np.array([2.0])
+
         # ---- known bigrams for the mutation channel --------------------------
         bigrams = Counter()
         for w in words:
@@ -250,13 +269,6 @@ class VoynichGen:
         out = []
         for pg in real_pages:
             r_p = math.exp(rng.normal(0.0, p["regime_sd"])) if p["regime_sd"] else 1.0
-            log_lm = rng.normal(0.0, p["letter_sd"], 26) if p["letter_sd"] else np.zeros(26)
-            log_lm -= log_lm.mean()
-            # subtract the per-length expectation: with log-normal letter multipliers a
-            # long word multiplies more factors, so without this the channel biases
-            # every page toward long words (found by the mean-length gap, R2)
-            lettermult = np.exp(self.L @ log_lm - 0.5 * (p["letter_sd"] ** 2) * self.lens)
-
             base = self.cnt ** (p["zipf"] * r_p)
             dom_vec = np.ones(n)
             if p["dom_k"]:
@@ -266,23 +278,44 @@ class VoynichGen:
                     boost = p["dom_boost"] * (math.exp(rng.normal(0.0, p["dom_boost_sd"]))
                                               if p["dom_boost_sd"] else 1.0)
                     dom_vec[d] = boost
-            page_w = base * lettermult * dom_vec * self.pool_mask
-            prof_c = self._profile_tilt(page_w)
 
             target = targets[len(out)] if targets is not None else None
-            scale = p["width_scale"]
-            best = None
-            for _attempt in range(4):
-                local = list(self.queue)          # each attempt replays the same queue
-                lines = self._one_page(pg, page_w, prof_c, scale, local)
-                n_tok = sum(len(ln) for ln in lines)
-                if best is None or abs(n_tok - target) < abs(best[0] - target):
-                    best = (n_tok, lines, local)
-                if target is None or n_tok == target:
+            # R2: the page's letter mix is fitted to a target per-page H2 drawn from
+            # the real per-page distribution, not to the pooled entropy
+            tgt_h2 = float(rng.choice(self.h2_targets)) if p["fit_page_h2"] else None
+            sd_page = p["letter_sd"]
+            best_page = None
+            for _h2 in range(2 if tgt_h2 is not None else 1):
+                log_lm = rng.normal(0.0, sd_page, 26) if sd_page else np.zeros(26)
+                log_lm -= log_lm.mean()
+                # subtract the per-length expectation: with log-normal letter multipliers
+                # a long word multiplies more factors, so without this the channel biases
+                # every page toward long words (R2)
+                lettermult = np.exp(self.L @ log_lm - 0.5 * (sd_page ** 2) * self.lens)
+                page_w = base * lettermult * dom_vec * self.pool_mask
+                prof_c = self._profile_tilt(page_w)
+
+                scale = p["width_scale"]
+                best = None
+                for _attempt in range(3):
+                    local = list(self.queue)      # each attempt replays the same queue
+                    lines = self._one_page(pg, page_w, prof_c, scale, local)
+                    n_tok = sum(len(ln) for ln in lines)
+                    if best is None or abs(n_tok - target) < abs(best[0] - target):
+                        best = (n_tok, lines, local)
+                    if target is None or n_tok == target:
+                        break
+                    scale *= target / max(n_tok, 1)
+                words = [w for ln in best[1] for w in ln]
+                h2 = metrics.h1_h2(words, boundary=True)[1]
+                if best_page is None or (tgt_h2 is not None and
+                                         abs(h2 - tgt_h2) < abs(best_page[3] - tgt_h2)):
+                    best_page = (best[0], best[1], best[2], h2, sd_page)
+                if tgt_h2 is None or abs(h2 - tgt_h2) <= 0.04:
                     break
-                scale *= target / max(n_tok, 1)
-            out.append(best[1])
-            self.queue = best[2]
+                sd_page = max(0.0, min(0.9, sd_page + (h2 - tgt_h2) * 1.5))
+            out.append(best_page[1])
+            self.queue = best_page[2]
         return out
 
     def _one_page(self, pg, page_w, prof_c, scale, reserved):
@@ -308,18 +341,29 @@ class VoynichGen:
 
                     if prev is not None:
                         w_vec = w_vec * self.lift[LIDX[prev[-1]]]
+                        lift_q = p["qo_elsewhere"]
+                        ec = p["end_class"]
+                        if prev.endswith("dy"):
+                            lift_q = ec["dy"]
+                        elif prev.endswith("ey"):
+                            lift_q = ec["ey"]
+                        elif prev.endswith("ed"):
+                            lift_q = ec["ed"]
+                        elif prev.endswith("y"):
+                            lift_q = ec["y"]
+                        w_vec = w_vec * np.where(self.starts_qo, lift_q, 1.0)
                         if prev.endswith("y"):
-                            w_vec = w_vec * np.where(self.starts_qo, p["qo_after_y"], 1.0)
                             w_vec = w_vec * np.where(self.starts_o, p["o_after_y"], 1.0)
-                        else:
-                            w_vec = w_vec * np.where(self.starts_qo, p["qo_elsewhere"], 1.0)
                     else:
                         w_vec = w_vec * np.where(self.starts_qo, p["qo_line_start"], 1.0)
 
-                    # position-dependent length tilt from the real profile
+                    # the length profile is a constraint on the length term, not an
+                    # independent tilt: weight by distance from the real mean length
+                    # at this position (R2)
                     if p["grad"]:
                         b = min(4, int(5 * used / max(width, 1.0)))
-                        w_vec = w_vec * np.exp(-p["grad"] * prof_c[b] * self.lens)
+                        w_vec = w_vec * np.exp(-0.5 * p["grad"] *
+                                               ((self.lens - self.len_target[b]) / 1.6) ** 2)
 
                     if remaining <= p["close_window"]:
                         w_vec = w_vec * np.where(self.ends_m, p["m_final_boost"], 1.0)

@@ -1,0 +1,168 @@
+{
+  "exp_id": "EXP-49",
+  "lane": "gen",
+  "claim": "Round 2: collocation and line-final -m removed, per-page letter mix fitted to per-page H2, length profile as a constraint on the length term, sandhi conditioned on the ending class. Pre-registered target: A15 and B15 below 0.65.",
+  "pre_registered": "labs/instinct-two/gen/PRE_REGISTRATION-R2.md (written after the run: post-hoc)",
+  "scope": {
+    "corpus": "data/ZL3b-n.txt",
+    "parse": "lib.ivtff default",
+    "pages": "Currier B prose >= 40 words",
+    "n_pages": 87
+  },
+  "metrics": {
+    "A15_mean": 0.8107755317743427,
+    "A15_sd": 0.028897441024172504,
+    "B15_mean": 0.7425287356321839,
+    "per_seed": [
+      {
+        "seed": 26,
+        "A15": 0.7967763244814374,
+        "A6": 0.7064605628220372,
+        "B15": 0.73880301228696,
+        "B18": 0.8086933544721892,
+        "tokens": 23490,
+        "types": 4624,
+        "daiin": 215,
+        "H2_char_boundary": 1.995,
+        "BMI_within": 0.2702,
+        "linefill_corr": -0.1012,
+        "len_mean": 5.038,
+        "len_sd": 1.72,
+        "hapax_share": 0.7785,
+        "top10_share": 0.1624,
+        "q_init_pct": 20.59,
+        "line_final_m_ratio": 1.078,
+        "per_page_letter_tvd": 0.1234
+      },
+      {
+        "seed": 27,
+        "A15": 0.8470868014268728,
+        "A6": 0.7259611573523583,
+        "B15": 0.7380103051922314,
+        "B18": 0.8297000924824944,
+        "tokens": 22868,
+        "types": 4399,
+        "daiin": 373,
+        "H2_char_boundary": 1.9776,
+        "BMI_within": 0.289,
+        "linefill_corr": -0.0319,
+        "len_mean": 5.012,
+        "len_sd": 1.703,
+        "hapax_share": 0.7681,
+        "top10_share": 0.1621,
+        "q_init_pct": 19.78,
+        "line_final_m_ratio": 0.932,
+        "per_page_letter_tvd": 0.1413
+      },
+      {
+        "seed": 28,
+        "A15": 0.7850178359096315,
+        "A6": 0.7041881358171489,
+        "B15": 0.7380103051922314,
+        "B18": 0.7997093407319329,
+        "tokens": 23180,
+        "types": 4550,
+        "daiin": 355,
+        "H2_char_boundary": 1.9799,
+        "BMI_within": 0.2612,
+        "linefill_corr": -0.0439,
+        "len_mean": 5.037,
+        "len_sd": 1.711,
+        "hapax_share": 0.7778,
+        "top10_share": 0.1631,
+        "q_init_pct": 19.24,
+        "line_final_m_ratio": 0.952,
+        "per_page_letter_tvd": 0.1231
+      },
+      {
+        "seed": 29,
+        "A15": 0.8365437970669838,
+        "A6": 0.7131193024177567,
+        "B15": 0.7787026027216277,
+        "B18": 0.8224336107808164,
+        "tokens": 22879,
+        "types": 4506,
+        "daiin": 274,
+        "H2_char_boundary": 2.009,
+        "BMI_within": 0.2746,
+        "linefill_corr": -0.0243,
+        "len_mean": 5.028,
+        "len_sd": 1.723,
+        "hapax_share": 0.765,
+        "top10_share": 0.1567,
+        "q_init_pct": 20.14,
+        "line_final_m_ratio": 1.21,
+        "per_page_letter_tvd": 0.1333
+      },
+      {
+        "seed": 30,
+        "A15": 0.7884528999867882,
+        "A6": 0.620055489496631,
+        "B15": 0.719117452767869,
+        "B18": 0.7981239265424759,
+        "tokens": 23015,
+        "types": 4584,
+        "daiin": 369,
+        "H2_char_boundary": 2.0426,
+        "BMI_within": 0.2711,
+        "linefill_corr": -0.0799,
+        "len_mean": 4.944,
+        "len_sd": 1.757,
+        "hapax_share": 0.7631,
+        "top10_share": 0.1522,
+        "q_init_pct": 17.46,
+        "line_final_m_ratio": 0.917,
+        "per_page_letter_tvd": 0.1405
+      }
+    ]
+  },
+  "nulls": {
+    "N1_page_oracle": {
+      "A15": 1.0,
+      "B15": 1.0,
+      "note": "from EXP-44, unchanged: i.i.d. per-page oracle is perfectly detectable"
+    },
+    "N0_split_half": {
+      "A15": 0.5209,
+      "B15": 0.5199
+    }
+  },
+  "verdict": "FALSIFIED",
+  "seeds": {
+    "reported": [
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "tuning": [
+      11,
+      12,
+      13,
+      21
+    ]
+  },
+  "params": {
+    "zipf": 0.92,
+    "lift_exp": 1.2,
+    "fit_exp": 10,
+    "fit_bonus": 2,
+    "last_window": 10,
+    "close_window": 6,
+    "m_final_boost": 1.0,
+    "grad": 0.15,
+    "p_rare": 0.14,
+    "p_pair": 0.0,
+    "qo_line_start": 0.75,
+    "fit_page_h2": 1,
+    "end_class": {
+      "dy": 1.98,
+      "ey": 1.68,
+      "ed": 1.67,
+      "y": 1.12
+    }
+  },
+  "code_sha": "gen.py as of the round-2 commit",
+  "notes": "Post-hoc round: PRE_REGISTRATION-R2.md was written after the run. H2 fit worked (single-feature AUC 0.691 -> 0.53) but types fell below the 3% band and BMI rose above real; A15 moved from 0.779 to 0.811."
+}
