@@ -1,0 +1,154 @@
+{
+ "best_key": "0.0400|0.0000",
+ "rows": [
+  {
+   "cl11": 0.97,
+   "cl82": 1.26,
+   "dbl": 0.101,
+   "estimated": "3 character models",
+   "fitted": 2,
+   "hapax": 0.735,
+   "model": "S2 (wave 12 base)",
+   "types": 5791
+  },
+  {
+   "estimated": "none",
+   "fitted": 1,
+   "model": "M1 page memory",
+   "note": "returns to the page's own earlier words"
+  },
+  {
+   "estimated": "none",
+   "fitted": 2,
+   "model": "M2 window memory",
+   "note": "returns to the last W words of the page"
+  },
+  {
+   "estimated": "sampled vocabularies",
+   "fitted": 3,
+   "model": "M3 concept segments",
+   "note": "K segments, C forms each"
+  },
+  {
+   "estimated": "Dirichlet per page",
+   "fitted": 1,
+   "model": "M4 page tilt",
+   "note": "alpha"
+  },
+  {
+   "estimated": "none",
+   "fitted": 1,
+   "model": "M6 section memory",
+   "note": "returns to the section's own earlier words"
+  },
+  {
+   "estimated": "none",
+   "fitted": 2,
+   "model": "M6+M1 (the fit)",
+   "note": "two rates, two scales"
+  }
+ ],
+ "score": {
+  "bins": {
+   "1": 3969.375,
+   "10": 26.875,
+   "11": 23,
+   "12": 19.375,
+   "13": 14.625,
+   "2": 671.75,
+   "3": 244.375,
+   "4": 150.25,
+   "5": 94.75,
+   "6": 62.375,
+   "7": 43.25,
+   "8": 30.25,
+   "9": 29
+  },
+  "cl11": 1.7243,
+  "cl164": 3.4813,
+  "cl41": 2.3994,
+  "cl82": 2.9602,
+  "d10": 5.1486,
+  "d100": 3.0919,
+  "d1000": 1.7696,
+  "d30": 4.025,
+  "d300": 2.4148,
+  "d3000": 1.4542,
+  "doubleton": 0.1197,
+  "hapax": 0.7072,
+  "kink": -0.3827,
+  "line": {
+   "cls": 811.25,
+   "coverage": 0.5307,
+   "end_am": 0.7988,
+   "len_pos_ratio": 1.5344,
+   "lf_m": 0.1795,
+   "li_gallows": 0.2398,
+   "p_final_given_m": 0.8009,
+   "single_m": 0.8246,
+   "tok_sd": 2.7263
+  },
+  "obs82": 24.125,
+  "page_curve": [
+   {
+    "hi": 100,
+    "lo": 0,
+    "obs": 1.625,
+    "ratio": 14.8552
+   },
+   {
+    "hi": 150,
+    "lo": 100,
+    "obs": 1.125,
+    "ratio": 3.9541
+   },
+   {
+    "hi": 210,
+    "lo": 150,
+    "obs": 1,
+    "ratio": 8.3664
+   },
+   {
+    "hi": 280,
+    "lo": 210,
+    "obs": 0,
+    "ratio": 0.0
+   },
+   {
+    "hi": 350,
+    "lo": 280,
+    "obs": 5,
+    "ratio": 3.6824
+   },
+   {
+    "hi": 430,
+    "lo": 350,
+    "obs": 7.125,
+    "ratio": 2.8727
+   },
+   {
+    "hi": 700,
+    "lo": 430,
+    "obs": 12.625,
+    "ratio": 1.9956
+   }
+  ],
+  "r21": 0.1693,
+  "reps": 8,
+  "rpage": 2.5944,
+  "rpw": 1.7965,
+  "rsec": 1.4398,
+  "same_sec": 314.875,
+  "sd": {
+   "cl82": 0.6581,
+   "doubleton": 0.0027,
+   "r21": 0.0043,
+   "rpage": 0.5769,
+   "rpw": 0.368,
+   "rsec": 0.0459
+  },
+  "top10": 0.1497,
+  "types": 5612.75,
+  "wp": 0.0424
+ }
+}

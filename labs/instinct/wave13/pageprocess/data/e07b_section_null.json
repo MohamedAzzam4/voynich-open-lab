@@ -1,0 +1,58 @@
+{
+ "permuted_ps0.02_base0": {
+  "dbl": 0.1118,
+  "rpage": 1.6856,
+  "rpw": 1.571,
+  "rsec": 1.0728,
+  "types": 5679.25
+ },
+ "permuted_ps0.02_base1": {
+  "dbl": 0.1092,
+  "rpage": 1.6898,
+  "rpw": 1.6702,
+  "rsec": 1.0098,
+  "types": 5717.75
+ },
+ "permuted_ps0.04_base0": {
+  "dbl": 0.1195,
+  "rpage": 2.2595,
+  "rpw": 2.0195,
+  "rsec": 1.1199,
+  "types": 5596
+ },
+ "permuted_ps0.04_base1": {
+  "dbl": 0.1172,
+  "rpage": 2.285,
+  "rpw": 2.1242,
+  "rsec": 1.0754,
+  "types": 5631.5
+ },
+ "true_ps0.02_base0": {
+  "dbl": 0.1116,
+  "rpage": 1.6862,
+  "rpw": 1.3184,
+  "rsec": 1.279,
+  "types": 5683.5
+ },
+ "true_ps0.02_base1": {
+  "dbl": 0.1082,
+  "rpage": 1.781,
+  "rpw": 1.4619,
+  "rsec": 1.2197,
+  "types": 5715
+ },
+ "true_ps0.04_base0": {
+  "dbl": 0.1196,
+  "rpage": 2.672,
+  "rpw": 1.8017,
+  "rsec": 1.4815,
+  "types": 5602.5
+ },
+ "true_ps0.04_base1": {
+  "dbl": 0.1146,
+  "rpage": 2.4937,
+  "rpw": 1.7884,
+  "rsec": 1.3953,
+  "types": 5622.5
+ }
+}
