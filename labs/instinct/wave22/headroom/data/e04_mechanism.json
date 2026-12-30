@@ -1,0 +1,82 @@
+{
+ "B": {
+  "beta": 0.67299,
+  "breadth4": 1.60849,
+  "hapax": 0.66572,
+  "head": 1.41745,
+  "novel": 0.17427,
+  "tail": 0.69884,
+  "tail_401": 0.67557,
+  "top10": 0.23422,
+  "types": 1403
+ },
+ "arms": {
+  "lex_iid": {
+   "beta": 0.46642,
+   "breadth4": 1.60786,
+   "hapax": 0.38569,
+   "head": 1.41419,
+   "novel": 0.20214,
+   "tail": 0.67958,
+   "tail_401": 0.68508,
+   "top10": 0.23438,
+   "types": 1032
+  },
+  "lex_pos": {
+   "beta": 0.46451,
+   "breadth4": 1.6219,
+   "hapax": 0.39128,
+   "head": 1.43921,
+   "novel": 0.1938,
+   "tail": 0.69831,
+   "tail_401": 0.67938,
+   "top10": 0.24093,
+   "types": 1041.5
+  },
+  "s2_bound9": {
+   "beta": 0.66935,
+   "breadth4": 1.56211,
+   "hapax": 0.6663,
+   "head": 1.56933,
+   "novel": 0.15741,
+   "tail": 0.81258,
+   "tail_401": 0.55325,
+   "top10": 0.27183,
+   "types": 1443
+  },
+  "s2_lenctrl": {
+   "beta": 0.71379,
+   "breadth4": 1.63215,
+   "hapax": 0.67275,
+   "head": 1.25536,
+   "novel": 0.16153,
+   "tail": 0.89148,
+   "tail_401": 0.62799,
+   "top10": 0.2248,
+   "types": 1546.5
+  },
+  "s2_plain": {
+   "beta": 0.7003,
+   "breadth4": 1.59487,
+   "hapax": 0.70304,
+   "head": 1.47728,
+   "novel": 0.18734,
+   "tail": 0.907,
+   "tail_401": 0.57471,
+   "top10": 0.26682,
+   "types": 1599.5
+  },
+  "template": {
+   "beta": 0.21117,
+   "breadth4": 1.65382,
+   "hapax": 0.21384,
+   "head": 0.0,
+   "novel": 0.22156,
+   "tail": 3.3492,
+   "tail_401": 0.0,
+   "top10": 0.12893,
+   "types": 865
+  }
+ },
+ "note": "one seed each, at B's token count, on the same generator wave 21 scored; the tilt is measured against the same ZL corpus reference the manuscript sections use, so the column is comparable to section B's 1.42 / 0.68"
+}
