@@ -1,0 +1,1023 @@
+{
+  "exp_id": "EXP-46",
+  "lane": "structure",
+  "claim": "Which channel supplies the ~37% of types a stationary process cannot supply, and is the excess page-local?",
+  "pre_registered": "structure/PREREGISTRATION.md",
+  "scope": "ZL3b, ParseSpec default, prose loci, Currier B page set (87 pages, 23,510 tokens, 4,911 types); i.i.d. resampling null at matched tokens, 200 reps, seed 11",
+  "metrics": {
+    "tokens": 23510,
+    "types": 4911,
+    "iid_types": {
+      "mean": 3587.5,
+      "lo": 3533,
+      "hi": 3636,
+      "reps": 200
+    },
+    "excess_ratio": 1.369,
+    "types_by_length": {
+      "1": {
+        "observed": 13,
+        "iid_expected": 12.1,
+        "excess": 0.9,
+        "tokens": 612
+      },
+      "2": {
+        "observed": 64,
+        "iid_expected": 54.0,
+        "excess": 10.0,
+        "tokens": 1592
+      },
+      "3": {
+        "observed": 189,
+        "iid_expected": 156.6,
+        "excess": 32.4,
+        "tokens": 1951
+      },
+      "4": {
+        "observed": 438,
+        "iid_expected": 345.9,
+        "excess": 92.1,
+        "tokens": 3828
+      },
+      "5": {
+        "observed": 907,
+        "iid_expected": 688.2,
+        "excess": 218.8,
+        "tokens": 5922
+      },
+      "6": {
+        "observed": 1080,
+        "iid_expected": 800.0,
+        "excess": 280.0,
+        "tokens": 4970
+      },
+      "7": {
+        "observed": 1019,
+        "iid_expected": 725.5,
+        "excess": 293.5,
+        "tokens": 2938
+      },
+      "8": {
+        "observed": 670,
+        "iid_expected": 459.3,
+        "excess": 210.7,
+        "tokens": 1096
+      },
+      "9": {
+        "observed": 347,
+        "iid_expected": 229.3,
+        "excess": 117.7,
+        "tokens": 409
+      },
+      "10": {
+        "observed": 126,
+        "iid_expected": 80.0,
+        "excess": 46.0,
+        "tokens": 132
+      },
+      "11": {
+        "observed": 37,
+        "iid_expected": 23.4,
+        "excess": 13.6,
+        "tokens": 39
+      },
+      "12": {
+        "observed": 14,
+        "iid_expected": 8.8,
+        "excess": 5.2,
+        "tokens": 14
+      },
+      "13": {
+        "observed": 6,
+        "iid_expected": 3.9,
+        "excess": 2.1,
+        "tokens": 6
+      },
+      "14": {
+        "observed": 1,
+        "iid_expected": 0.7,
+        "excess": 0.3,
+        "tokens": 1
+      }
+    },
+    "pages": 87,
+    "hapax_neighbour_mean": 0.2006,
+    "freq_neighbour_mean": 0.7361,
+    "pages_hapax_below_half_freq": 0.977,
+    "page_rows": [
+      {
+        "page": "psheoky",
+        "tokens": 90,
+        "types": 64,
+        "hapax_n": 15,
+        "freq_n": 46,
+        "hapax_nb": 0.0,
+        "freq_nb": 0.5434782608695652
+      },
+      {
+        "page": "pchedar",
+        "tokens": 93,
+        "types": 78,
+        "hapax_n": 17,
+        "freq_n": 58,
+        "hapax_nb": 0.11764705882352941,
+        "freq_nb": 0.6379310344827587
+      },
+      {
+        "page": "keedey",
+        "tokens": 103,
+        "types": 79,
+        "hapax_n": 14,
+        "freq_n": 62,
+        "hapax_nb": 0.21428571428571427,
+        "freq_nb": 0.6290322580645161
+      },
+      {
+        "page": "podair",
+        "tokens": 110,
+        "types": 97,
+        "hapax_n": 17,
+        "freq_n": 71,
+        "hapax_nb": 0.11764705882352941,
+        "freq_nb": 0.7323943661971831
+      },
+      {
+        "page": "tshdar",
+        "tokens": 74,
+        "types": 60,
+        "hapax_n": 10,
+        "freq_n": 48,
+        "hapax_nb": 0.1,
+        "freq_nb": 0.5
+      },
+      {
+        "page": "tar",
+        "tokens": 114,
+        "types": 75,
+        "hapax_n": 6,
+        "freq_n": 64,
+        "hapax_nb": 0.0,
+        "freq_nb": 0.71875
+      },
+      {
+        "page": "pcheoepchy",
+        "tokens": 149,
+        "types": 121,
+        "hapax_n": 23,
+        "freq_n": 92,
+        "hapax_nb": 0.17391304347826086,
+        "freq_nb": 0.6739130434782609
+      },
+      {
+        "page": "kechdy",
+        "tokens": 117,
+        "types": 92,
+        "hapax_n": 15,
+        "freq_n": 69,
+        "hapax_nb": 0.0,
+        "freq_nb": 0.6521739130434783
+      },
+      {
+        "page": "tedo",
+        "tokens": 157,
+        "types": 119,
+        "hapax_n": 30,
+        "freq_n": 81,
+        "hapax_nb": 0.16666666666666666,
+        "freq_nb": 0.6419753086419753
+      },
+      {
+        "page": "pdair",
+        "tokens": 146,
+        "types": 106,
+        "hapax_n": 18,
+        "freq_n": 83,
+        "hapax_nb": 0.16666666666666666,
+        "freq_nb": 0.7349397590361446
+      },
+      {
+        "page": "pchey",
+        "tokens": 103,
+        "types": 77,
+        "hapax_n": 12,
+        "freq_n": 63,
+        "hapax_nb": 0.3333333333333333,
+        "freq_nb": 0.7142857142857143
+      },
+      {
+        "page": "pchedain",
+        "tokens": 105,
+        "types": 80,
+        "hapax_n": 11,
+        "freq_n": 66,
+        "hapax_nb": 0.09090909090909091,
+        "freq_nb": 0.6515151515151515
+      },
+      {
+        "page": "pshey",
+        "tokens": 97,
+        "types": 78,
+        "hapax_n": 27,
+        "freq_n": 47,
+        "hapax_nb": 0.18518518518518517,
+        "freq_nb": 0.46808510638297873
+      },
+      {
+        "page": "pcheody",
+        "tokens": 65,
+        "types": 57,
+        "hapax_n": 11,
+        "freq_n": 43,
+        "hapax_nb": 0.0,
+        "freq_nb": 0.46511627906976744
+      },
+      {
+        "page": "tarodaiin",
+        "tokens": 153,
+        "types": 116,
+        "hapax_n": 22,
+        "freq_n": 81,
+        "hapax_nb": 0.09090909090909091,
+        "freq_nb": 0.691358024691358
+      },
+      {
+        "page": "pdsairy",
+        "tokens": 151,
+        "types": 127,
+        "hapax_n": 29,
+        "freq_n": 88,
+        "hapax_nb": 0.13793103448275862,
+        "freq_nb": 0.7613636363636364
+      },
+      {
+        "page": "pcheocphy",
+        "tokens": 163,
+        "types": 125,
+        "hapax_n": 27,
+        "freq_n": 87,
+        "hapax_nb": 0.2222222222222222,
+        "freq_nb": 0.7011494252873564
+      },
+      {
+        "page": "pody",
+        "tokens": 111,
+        "types": 89,
+        "hapax_n": 17,
+        "freq_n": 68,
+        "hapax_nb": 0.11764705882352941,
+        "freq_nb": 0.6029411764705882
+      },
+      {
+        "page": "pshdaiin",
+        "tokens": 89,
+        "types": 87,
+        "hapax_n": 21,
+        "freq_n": 62,
+        "hapax_nb": 0.19047619047619047,
+        "freq_nb": 0.532258064516129
+      },
+      {
+        "page": "pcheodchy",
+        "tokens": 128,
+        "types": 105,
+        "hapax_n": 13,
+        "freq_n": 84,
+        "hapax_nb": 0.15384615384615385,
+        "freq_nb": 0.75
+      },
+      {
+        "page": "psheor",
+        "tokens": 93,
+        "types": 78,
+        "hapax_n": 15,
+        "freq_n": 61,
+        "hapax_nb": 0.13333333333333333,
+        "freq_nb": 0.5245901639344263
+      },
+      {
+        "page": "tchy",
+        "tokens": 100,
+        "types": 85,
+        "hapax_n": 14,
+        "freq_n": 66,
+        "hapax_nb": 0.21428571428571427,
+        "freq_nb": 0.6060606060606061
+      },
+      {
+        "page": "podaiin",
+        "tokens": 124,
+        "types": 91,
+        "hapax_n": 17,
+        "freq_n": 68,
+        "hapax_nb": 0.058823529411764705,
+        "freq_nb": 0.7205882352941176
+      },
+      {
+        "page": "kcheedchdy",
+        "tokens": 105,
+        "types": 74,
+        "hapax_n": 14,
+        "freq_n": 58,
+        "hapax_nb": 0.07142857142857142,
+        "freq_nb": 0.6379310344827587
+      },
+      {
+        "page": "poeeockhey",
+        "tokens": 87,
+        "types": 77,
+        "hapax_n": 22,
+        "freq_n": 49,
+        "hapax_nb": 0.13636363636363635,
+        "freq_nb": 0.4897959183673469
+      },
+      {
+        "page": "pdaiin",
+        "tokens": 294,
+        "types": 220,
+        "hapax_n": 56,
+        "freq_n": 153,
+        "hapax_nb": 0.19642857142857142,
+        "freq_nb": 0.7908496732026143
+      },
+      {
+        "page": "okeodof",
+        "tokens": 114,
+        "types": 94,
+        "hapax_n": 33,
+        "freq_n": 57,
+        "hapax_nb": 0.06060606060606061,
+        "freq_nb": 0.6842105263157895
+      },
+      {
+        "page": "teeodaiin",
+        "tokens": 41,
+        "types": 33,
+        "hapax_n": 7,
+        "freq_n": 23,
+        "hapax_nb": 0.0,
+        "freq_nb": 0.34782608695652173
+      },
+      {
+        "page": "opodchol",
+        "tokens": 126,
+        "types": 106,
+        "hapax_n": 38,
+        "freq_n": 57,
+        "hapax_nb": 0.15789473684210525,
+        "freq_nb": 0.6666666666666666
+      },
+      {
+        "page": "tchedy",
+        "tokens": 55,
+        "types": 48,
+        "hapax_n": 15,
+        "freq_n": 29,
+        "hapax_nb": 0.0,
+        "freq_nb": 0.13793103448275862
+      },
+      {
+        "page": "teeody",
+        "tokens": 44,
+        "types": 43,
+        "hapax_n": 8,
+        "freq_n": 31,
+        "hapax_nb": 0.125,
+        "freq_nb": 0.41935483870967744
+      },
+      {
+        "page": "otchey",
+        "tokens": 101,
+        "types": 75,
+        "hapax_n": 20,
+        "freq_n": 49,
+        "hapax_nb": 0.25,
+        "freq_nb": 0.7142857142857143
+      },
+      {
+        "page": "kchedykary",
+        "tokens": 418,
+        "types": 203,
+        "hapax_n": 35,
+        "freq_n": 154,
+        "hapax_nb": 0.3142857142857143,
+        "freq_nb": 0.922077922077922
+      },
+      {
+        "page": "pchedar",
+        "tokens": 323,
+        "types": 172,
+        "hapax_n": 27,
+        "freq_n": 130,
+        "hapax_nb": 0.3333333333333333,
+        "freq_nb": 0.9307692307692308
+      },
+      {
+        "page": "potchokor",
+        "tokens": 560,
+        "types": 256,
+        "hapax_n": 52,
+        "freq_n": 191,
+        "hapax_nb": 0.2692307692307692,
+        "freq_nb": 0.8795811518324608
+      },
+      {
+        "page": "polarar",
+        "tokens": 400,
+        "types": 227,
+        "hapax_n": 49,
+        "freq_n": 159,
+        "hapax_nb": 0.14285714285714285,
+        "freq_nb": 0.8364779874213837
+      },
+      {
+        "page": "poldarais",
+        "tokens": 321,
+        "types": 167,
+        "hapax_n": 21,
+        "freq_n": 135,
+        "hapax_nb": 0.14285714285714285,
+        "freq_nb": 0.8
+      },
+      {
+        "page": "qetedy",
+        "tokens": 321,
+        "types": 164,
+        "hapax_n": 35,
+        "freq_n": 118,
+        "hapax_nb": 0.2857142857142857,
+        "freq_nb": 0.864406779661017
+      },
+      {
+        "page": "tshedor",
+        "tokens": 290,
+        "types": 159,
+        "hapax_n": 25,
+        "freq_n": 126,
+        "hapax_nb": 0.28,
+        "freq_nb": 0.8095238095238095
+      },
+      {
+        "page": "ykedy",
+        "tokens": 295,
+        "types": 158,
+        "hapax_n": 18,
+        "freq_n": 131,
+        "hapax_nb": 0.3333333333333333,
+        "freq_nb": 0.8549618320610687
+      },
+      {
+        "page": "torain",
+        "tokens": 383,
+        "types": 213,
+        "hapax_n": 41,
+        "freq_n": 156,
+        "hapax_nb": 0.3170731707317073,
+        "freq_nb": 0.8525641025641025
+      },
+      {
+        "page": "poldshedy",
+        "tokens": 356,
+        "types": 200,
+        "hapax_n": 40,
+        "freq_n": 153,
+        "hapax_nb": 0.175,
+        "freq_nb": 0.8758169934640523
+      },
+      {
+        "page": "pdol",
+        "tokens": 436,
+        "types": 230,
+        "hapax_n": 47,
+        "freq_n": 165,
+        "hapax_nb": 0.2553191489361702,
+        "freq_nb": 0.8848484848484849
+      },
+      {
+        "page": "pchedy",
+        "tokens": 376,
+        "types": 199,
+        "hapax_n": 32,
+        "freq_n": 150,
+        "hapax_nb": 0.125,
+        "freq_nb": 0.9
+      },
+      {
+        "page": "polchoy",
+        "tokens": 210,
+        "types": 128,
+        "hapax_n": 15,
+        "freq_n": 107,
+        "hapax_nb": 0.4666666666666667,
+        "freq_nb": 0.8037383177570093
+      },
+      {
+        "page": "par",
+        "tokens": 253,
+        "types": 154,
+        "hapax_n": 24,
+        "freq_n": 127,
+        "hapax_nb": 0.16666666666666666,
+        "freq_nb": 0.84251968503937
+      },
+      {
+        "page": "qosheedy",
+        "tokens": 278,
+        "types": 161,
+        "hapax_n": 27,
+        "freq_n": 126,
+        "hapax_nb": 0.18518518518518517,
+        "freq_nb": 0.8015873015873016
+      },
+      {
+        "page": "tokol",
+        "tokens": 306,
+        "types": 178,
+        "hapax_n": 31,
+        "freq_n": 134,
+        "hapax_nb": 0.1935483870967742,
+        "freq_nb": 0.835820895522388
+      },
+      {
+        "page": "tchedy",
+        "tokens": 341,
+        "types": 195,
+        "hapax_n": 43,
+        "freq_n": 139,
+        "hapax_nb": 0.32558139534883723,
+        "freq_nb": 0.8057553956834532
+      },
+      {
+        "page": "poldaky",
+        "tokens": 257,
+        "types": 144,
+        "hapax_n": 30,
+        "freq_n": 104,
+        "hapax_nb": 0.3333333333333333,
+        "freq_nb": 0.7692307692307693
+      },
+      {
+        "page": "kol",
+        "tokens": 354,
+        "types": 181,
+        "hapax_n": 25,
+        "freq_n": 144,
+        "hapax_nb": 0.36,
+        "freq_nb": 0.8333333333333334
+      },
+      {
+        "page": "otdy",
+        "tokens": 341,
+        "types": 164,
+        "hapax_n": 26,
+        "freq_n": 131,
+        "hapax_nb": 0.2692307692307692,
+        "freq_nb": 0.816793893129771
+      },
+      {
+        "page": "pdsheody",
+        "tokens": 347,
+        "types": 239,
+        "hapax_n": 53,
+        "freq_n": 162,
+        "hapax_nb": 0.22641509433962265,
+        "freq_nb": 0.8395061728395061
+      },
+      {
+        "page": "sain",
+        "tokens": 108,
+        "types": 85,
+        "hapax_n": 19,
+        "freq_n": 61,
+        "hapax_nb": 0.21052631578947367,
+        "freq_nb": 0.47540983606557374
+      },
+      {
+        "page": "pcheodar",
+        "tokens": 49,
+        "types": 37,
+        "hapax_n": 7,
+        "freq_n": 26,
+        "hapax_nb": 0.0,
+        "freq_nb": 0.4230769230769231
+      },
+      {
+        "page": "pcheypchdar",
+        "tokens": 490,
+        "types": 287,
+        "hapax_n": 72,
+        "freq_n": 196,
+        "hapax_nb": 0.18055555555555555,
+        "freq_nb": 0.826530612244898
+      },
+      {
+        "page": "pshdal",
+        "tokens": 390,
+        "types": 231,
+        "hapax_n": 48,
+        "freq_n": 166,
+        "hapax_nb": 0.1875,
+        "freq_nb": 0.8313253012048193
+      },
+      {
+        "page": "tchedy",
+        "tokens": 281,
+        "types": 198,
+        "hapax_n": 45,
+        "freq_n": 140,
+        "hapax_nb": 0.2222222222222222,
+        "freq_nb": 0.7785714285714286
+      },
+      {
+        "page": "tchedy",
+        "tokens": 79,
+        "types": 74,
+        "hapax_n": 11,
+        "freq_n": 58,
+        "hapax_nb": 0.09090909090909091,
+        "freq_nb": 0.4827586206896552
+      },
+      {
+        "page": "tshedy",
+        "tokens": 97,
+        "types": 85,
+        "hapax_n": 8,
+        "freq_n": 71,
+        "hapax_nb": 0.0,
+        "freq_nb": 0.647887323943662
+      },
+      {
+        "page": "kshdor",
+        "tokens": 102,
+        "types": 80,
+        "hapax_n": 16,
+        "freq_n": 60,
+        "hapax_nb": 0.375,
+        "freq_nb": 0.6333333333333333
+      },
+      {
+        "page": "kshedy",
+        "tokens": 79,
+        "types": 62,
+        "hapax_n": 7,
+        "freq_n": 51,
+        "hapax_nb": 0.2857142857142857,
+        "freq_nb": 0.7254901960784313
+      },
+      {
+        "page": "tchody",
+        "tokens": 60,
+        "types": 55,
+        "hapax_n": 15,
+        "freq_n": 37,
+        "hapax_nb": 0.13333333333333333,
+        "freq_nb": 0.6216216216216216
+      },
+      {
+        "page": "cholteedy",
+        "tokens": 118,
+        "types": 104,
+        "hapax_n": 24,
+        "freq_n": 73,
+        "hapax_nb": 0.16666666666666666,
+        "freq_nb": 0.7671232876712328
+      },
+      {
+        "page": "pchedal",
+        "tokens": 531,
+        "types": 288,
+        "hapax_n": 80,
+        "freq_n": 192,
+        "hapax_nb": 0.3375,
+        "freq_nb": 0.8854166666666666
+      },
+      {
+        "page": "pol",
+        "tokens": 454,
+        "types": 238,
+        "hapax_n": 46,
+        "freq_n": 170,
+        "hapax_nb": 0.2608695652173913,
+        "freq_nb": 0.8764705882352941
+      },
+      {
+        "page": "pchdar",
+        "tokens": 448,
+        "types": 313,
+        "hapax_n": 92,
+        "freq_n": 200,
+        "hapax_nb": 0.2717391304347826,
+        "freq_nb": 0.815
+      },
+      {
+        "page": "pchdoiin",
+        "tokens": 476,
+        "types": 309,
+        "hapax_n": 80,
+        "freq_n": 206,
+        "hapax_nb": 0.3625,
+        "freq_nb": 0.8689320388349514
+      },
+      {
+        "page": "aiin",
+        "tokens": 379,
+        "types": 272,
+        "hapax_n": 78,
+        "freq_n": 172,
+        "hapax_nb": 0.23076923076923078,
+        "freq_nb": 0.813953488372093
+      },
+      {
+        "page": "polairy",
+        "tokens": 399,
+        "types": 284,
+        "hapax_n": 94,
+        "freq_n": 172,
+        "hapax_nb": 0.19148936170212766,
+        "freq_nb": 0.7906976744186046
+      },
+      {
+        "page": "pshdar",
+        "tokens": 432,
+        "types": 306,
+        "hapax_n": 89,
+        "freq_n": 186,
+        "hapax_nb": 0.20224719101123595,
+        "freq_nb": 0.8333333333333334
+      },
+      {
+        "page": "fsheda",
+        "tokens": 444,
+        "types": 313,
+        "hapax_n": 80,
+        "freq_n": 204,
+        "hapax_nb": 0.275,
+        "freq_nb": 0.8333333333333334
+      },
+      {
+        "page": "pchdlar",
+        "tokens": 487,
+        "types": 317,
+        "hapax_n": 90,
+        "freq_n": 198,
+        "hapax_nb": 0.2111111111111111,
+        "freq_nb": 0.8787878787878788
+      },
+      {
+        "page": "kaisar",
+        "tokens": 462,
+        "types": 260,
+        "hapax_n": 62,
+        "freq_n": 186,
+        "hapax_nb": 0.25806451612903225,
+        "freq_nb": 0.8817204301075269
+      },
+      {
+        "page": "teodeeor",
+        "tokens": 494,
+        "types": 279,
+        "hapax_n": 68,
+        "freq_n": 183,
+        "hapax_nb": 0.23529411764705882,
+        "freq_nb": 0.8524590163934426
+      },
+      {
+        "page": "pchedal",
+        "tokens": 581,
+        "types": 299,
+        "hapax_n": 67,
+        "freq_n": 208,
+        "hapax_nb": 0.29850746268656714,
+        "freq_nb": 0.8557692307692307
+      },
+      {
+        "page": "kcholchdar",
+        "tokens": 624,
+        "types": 355,
+        "hapax_n": 86,
+        "freq_n": 235,
+        "hapax_nb": 0.3023255813953488,
+        "freq_nb": 0.8723404255319149
+      },
+      {
+        "page": "koshey",
+        "tokens": 567,
+        "types": 304,
+        "hapax_n": 69,
+        "freq_n": 210,
+        "hapax_nb": 0.2898550724637681,
+        "freq_nb": 0.8571428571428571
+      },
+      {
+        "page": "folchey",
+        "tokens": 401,
+        "types": 256,
+        "hapax_n": 52,
+        "freq_n": 191,
+        "hapax_nb": 0.23076923076923078,
+        "freq_nb": 0.8795811518324608
+      },
+      {
+        "page": "keeoal",
+        "tokens": 419,
+        "types": 260,
+        "hapax_n": 52,
+        "freq_n": 184,
+        "hapax_nb": 0.23076923076923078,
+        "freq_nb": 0.8097826086956522
+      },
+      {
+        "page": "pcheschy",
+        "tokens": 529,
+        "types": 370,
+        "hapax_n": 117,
+        "freq_n": 222,
+        "hapax_nb": 0.36752136752136755,
+        "freq_nb": 0.8648648648648649
+      },
+      {
+        "page": "folorarom",
+        "tokens": 502,
+        "types": 315,
+        "hapax_n": 75,
+        "freq_n": 212,
+        "hapax_nb": 0.26666666666666666,
+        "freq_nb": 0.8443396226415094
+      },
+      {
+        "page": "tchedol",
+        "tokens": 460,
+        "types": 319,
+        "hapax_n": 96,
+        "freq_n": 197,
+        "hapax_nb": 0.2708333333333333,
+        "freq_nb": 0.8477157360406091
+      },
+      {
+        "page": "pchdol",
+        "tokens": 376,
+        "types": 265,
+        "hapax_n": 65,
+        "freq_n": 181,
+        "hapax_nb": 0.23076923076923078,
+        "freq_nb": 0.8121546961325967
+      },
+      {
+        "page": "fchhdar",
+        "tokens": 461,
+        "types": 310,
+        "hapax_n": 76,
+        "freq_n": 203,
+        "hapax_nb": 0.15789473684210525,
+        "freq_nb": 0.8472906403940886
+      },
+      {
+        "page": "tchedor",
+        "tokens": 410,
+        "types": 317,
+        "hapax_n": 82,
+        "freq_n": 214,
+        "hapax_nb": 0.3170731707317073,
+        "freq_nb": 0.8317757009345794
+      },
+      {
+        "page": "kchdpy",
+        "tokens": 553,
+        "types": 271,
+        "hapax_n": 69,
+        "freq_n": 186,
+        "hapax_nb": 0.3188405797101449,
+        "freq_nb": 0.8763440860215054
+      }
+    ],
+    "same_page_excess": {
+      "rare_types": 790,
+      "observed_single_page_share": 0.0278,
+      "null_mean": 0.0111,
+      "null_lo": 0.0051,
+      "null_hi": 0.0177
+    },
+    "page_spread": {
+      "2": {
+        "types": 542,
+        "observed_pages": 1.959,
+        "null_pages": 1.984,
+        "ratio": 0.988,
+        "null_lo": 1.974,
+        "null_hi": 1.993
+      },
+      "3": {
+        "types": 248,
+        "observed_pages": 2.879,
+        "null_pages": 2.953,
+        "ratio": 0.975,
+        "null_lo": 2.923,
+        "null_hi": 2.98
+      },
+      "4-5": {
+        "types": 247,
+        "observed_pages": 4.117,
+        "null_pages": 4.287,
+        "ratio": 0.96,
+        "null_lo": 4.247,
+        "null_hi": 4.32
+      },
+      "6-10": {
+        "types": 223,
+        "observed_pages": 6.749,
+        "null_pages": 7.144,
+        "ratio": 0.945,
+        "null_lo": 7.072,
+        "null_hi": 7.215
+      },
+      "11+": {
+        "types": 304,
+        "observed_pages": 23.753,
+        "null_pages": 27.625,
+        "ratio": 0.86,
+        "null_lo": 27.438,
+        "null_hi": 27.839
+      }
+    },
+    "mpd_glyph_corpus": 0.8188,
+    "mpd_char_corpus": 0.7821,
+    "excess_share_len_ge_7": 0.521,
+    "channel": "long compositional forms",
+    "verdicts": {
+      "excess_types": "CONFIRMED",
+      "page_local_hapax": "CONFIRMED",
+      "channel": "long compositional forms"
+    }
+  },
+  "nulls": {
+    "iid_types": {
+      "mean": 3587.5,
+      "lo": 3533,
+      "hi": 3636,
+      "reps": 200
+    },
+    "page_spread_null": {
+      "2": {
+        "types": 542,
+        "observed_pages": 1.959,
+        "null_pages": 1.984,
+        "ratio": 0.988,
+        "null_lo": 1.974,
+        "null_hi": 1.993
+      },
+      "3": {
+        "types": 248,
+        "observed_pages": 2.879,
+        "null_pages": 2.953,
+        "ratio": 0.975,
+        "null_lo": 2.923,
+        "null_hi": 2.98
+      },
+      "4-5": {
+        "types": 247,
+        "observed_pages": 4.117,
+        "null_pages": 4.287,
+        "ratio": 0.96,
+        "null_lo": 4.247,
+        "null_hi": 4.32
+      },
+      "6-10": {
+        "types": 223,
+        "observed_pages": 6.749,
+        "null_pages": 7.144,
+        "ratio": 0.945,
+        "null_lo": 7.072,
+        "null_hi": 7.215
+      },
+      "11+": {
+        "types": 304,
+        "observed_pages": 23.753,
+        "null_pages": 27.625,
+        "ratio": 0.86,
+        "null_lo": 27.438,
+        "null_hi": 27.839
+      }
+    },
+    "same_page_null": {
+      "rare_types": 790,
+      "observed_single_page_share": 0.0278,
+      "null_mean": 0.0111,
+      "null_lo": 0.0051,
+      "null_hi": 0.0177
+    }
+  },
+  "verdict": "CONFIRMED: 4,911 types observed against 3,588 expected from i.i.d. resampling of the same table (95% CI 3,533-3,636), ratio 1.369. CONFIRMED that hapax types rarely have a same-page one-glyph neighbour (20.1% vs 73.6% for types with count >= 3; 97.7% of pages below half). The channel is long compositional forms: 52.1% of the excess sits at word length >= 7, which carries only 19.7% of tokens. Page locality is weak and runs the wrong way for a per-page code: types appear on 86-99% of the pages the null predicts, and the concentration is strongest for frequent types, not rare ones. So the inventory is one shared table with mild drift, not a per-page invented code.",
+  "seeds": {
+    "smoke": 3,
+    "main": 11,
+    "band": [
+      3,
+      5,
+      11,
+      13,
+      17
+    ],
+    "permutations": 5000
+  },
+  "code_sha": "06ea016e58d7df7d",
+  "notes": "page-spread null: occurrences scattered across pages by page size, 200 reps"
+}

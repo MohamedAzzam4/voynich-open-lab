@@ -1,0 +1,745 @@
+{
+  "exp_id": "EXP-45",
+  "lane": "structure",
+  "claim": "Is the sandhi wall a self-compatibility loop that also generates the adjacent-repeat rate, is it a boundary or a population effect, and how much word-order information survives once the junction and line position are known?",
+  "pre_registered": "structure/PREREGISTRATION.md",
+  "scope": "ZL3b, ParseSpec default, prose loci, Currier B page set (87 pages, 23,510 tokens); controls latin_caesar and italian_dante pinned, chunked to the same line-length distribution",
+  "metrics": {
+    "score": {
+      "vms_b": {
+        "tokens": 23510,
+        "types": 4911,
+        "H1": 3.8706,
+        "H2_boundary": 2.0082,
+        "len_mean": 5.079,
+        "top10_share": 0.1458,
+        "BMI_within": 0.2468,
+        "BMI_sequence": 0.2232,
+        "sandhi_within": {
+          "qo_n": 3789,
+          "o_n": 4975,
+          "qo_pct": 78.06809184481394,
+          "o_pct": 37.949748743718594,
+          "gap_pts": 40.11834310109534
+        },
+        "lag1_pct": 0.841,
+        "line_final_m_ratio": 34.191,
+        "linefill_corr": -0.1965,
+        "mi_effective_cells": 16.84,
+        "mi_cells_90pct": 17,
+        "sandhi_cross_continuation": {
+          "qo_n": 301,
+          "o_n": 264,
+          "qo_pct": 45.182724252491695,
+          "o_pct": 38.63636363636363,
+          "gap_pts": 6.5463606161280605
+        },
+        "sandhi_cross_all": {
+          "qo_n": 309,
+          "o_n": 275,
+          "qo_pct": 45.63106796116505,
+          "o_pct": 39.27272727272727,
+          "gap_pts": 6.35834068843778
+        },
+        "bits_uni": 12.1251,
+        "bits_last": 12.2417,
+        "bits_prev": 11.9458,
+        "bits_prevpos": 11.755,
+        "extra_from_prev": -0.2959
+      },
+      "vms_all": {
+        "tokens": 34885,
+        "types": 7060,
+        "H1": 3.8706,
+        "H2_boundary": 2.1113,
+        "len_mean": 4.985,
+        "top10_share": 0.1278,
+        "BMI_within": 0.1952,
+        "BMI_sequence": 0.1725,
+        "sandhi_within": {
+          "qo_n": 4674,
+          "o_n": 6596,
+          "qo_pct": 72.72143774069319,
+          "o_pct": 35.38508186779867,
+          "gap_pts": 37.33635587289453
+        },
+        "lag1_pct": 0.851,
+        "line_final_m_ratio": 17.494,
+        "linefill_corr": -0.1369,
+        "mi_effective_cells": 20.62,
+        "mi_cells_90pct": 21,
+        "sandhi_cross_continuation": {
+          "qo_n": 301,
+          "o_n": 264,
+          "qo_pct": 45.182724252491695,
+          "o_pct": 38.63636363636363,
+          "gap_pts": 6.5463606161280605
+        },
+        "sandhi_cross_all": {
+          "qo_n": 517,
+          "o_n": 547,
+          "qo_pct": 40.61895551257253,
+          "o_pct": 35.10054844606947,
+          "gap_pts": 5.518407066503067
+        },
+        "bits_uni": 12.5805,
+        "bits_last": 12.9085,
+        "bits_prev": 12.5119,
+        "bits_prevpos": 12.3238,
+        "extra_from_prev": -0.3966
+      },
+      "latin": {
+        "tokens": 20547,
+        "types": 5687,
+        "H1": 4.0112,
+        "H2_boundary": 3.2968,
+        "len_mean": 6.004,
+        "top10_share": 0.1302,
+        "BMI_within": 0.0525,
+        "BMI_sequence": 0.0525,
+        "sandhi_within": {
+          "qo_n": 0,
+          "o_n": 549,
+          "qo_pct": NaN,
+          "o_pct": 0.0,
+          "gap_pts": NaN
+        },
+        "lag1_pct": 0.0,
+        "line_final_m_ratio": 1.168,
+        "linefill_corr": -0.0415,
+        "mi_effective_cells": 78.27,
+        "mi_cells_90pct": 79,
+        "bits_uni": 13.7591,
+        "bits_last": 14.7459,
+        "bits_prev": 12.143,
+        "bits_prevpos": 12.1038,
+        "extra_from_prev": -2.6029
+      },
+      "italian": {
+        "tokens": 23510,
+        "types": 5061,
+        "H1": 3.9297,
+        "H2_boundary": 3.1224,
+        "len_mean": 3.885,
+        "top10_share": 0.2242,
+        "BMI_within": 0.1316,
+        "BMI_sequence": 0.1316,
+        "sandhi_within": {
+          "qo_n": 0,
+          "o_n": 456,
+          "qo_pct": NaN,
+          "o_pct": 0.0,
+          "gap_pts": NaN
+        },
+        "lag1_pct": 0.048,
+        "line_final_m_ratio": 0.703,
+        "linefill_corr": -0.0653,
+        "mi_effective_cells": 68.65,
+        "mi_cells_90pct": 65,
+        "bits_uni": 12.0747,
+        "bits_last": 12.5428,
+        "bits_prev": 11.0768,
+        "bits_prevpos": 11.0557,
+        "extra_from_prev": -1.466
+      }
+    },
+    "concentration": {
+      "vms_b": {
+        "mi": 0.2468,
+        "effective_cells": 16.84,
+        "cells_for_90pct": 17
+      },
+      "vms_all": {
+        "mi": 0.1952,
+        "effective_cells": 20.62,
+        "cells_for_90pct": 21
+      },
+      "latin": {
+        "mi": 0.0525,
+        "effective_cells": 78.27,
+        "cells_for_90pct": 79
+      },
+      "italian": {
+        "mi": 0.1316,
+        "effective_cells": 68.65,
+        "cells_for_90pct": 65
+      }
+    },
+    "concentration_ratio_vs_latin": 0.215,
+    "concentration_ratio_vs_italian": 0.245,
+    "collapse": {
+      "within": {
+        "hit": 2958,
+        "n": 9498,
+        "p_qo": 0.3114
+      },
+      "across_continuation": {
+        "hit": 136,
+        "n": 995,
+        "p_qo": 0.1367
+      },
+      "across_all": {
+        "hit": 141,
+        "n": 1017,
+        "p_qo": 0.1386
+      },
+      "published_pairs": {
+        "within": {
+          "qo_n": 3789,
+          "o_n": 4975,
+          "qo_pct": 78.06809184481394,
+          "o_pct": 37.949748743718594,
+          "gap_pts": 40.11834310109534
+        },
+        "across_cont": {
+          "qo_n": 301,
+          "o_n": 264,
+          "qo_pct": 45.182724252491695,
+          "o_pct": 38.63636363636363,
+          "gap_pts": 6.5463606161280605
+        },
+        "across_all": {
+          "qo_n": 309,
+          "o_n": 275,
+          "qo_pct": 45.63106796116505,
+          "o_pct": 39.27272727272727,
+          "gap_pts": 6.35834068843778
+        }
+      },
+      "line_final_y_share": 0.4211
+    },
+    "onset_lift_after_y": {
+      "n": 1718,
+      "lifts": {
+        "o": [
+          0.215,
+          0.91
+        ],
+        "y": [
+          0.027,
+          0.86
+        ],
+        "sh": [
+          0.075,
+          0.81
+        ],
+        "d": [
+          0.112,
+          1.96
+        ],
+        "s": [
+          0.03,
+          1.79
+        ],
+        "e": [
+          0.003,
+          1.15
+        ],
+        "ch": [
+          0.142,
+          0.88
+        ],
+        "t": [
+          0.024,
+          1.41
+        ],
+        "k": [
+          0.03,
+          0.9
+        ],
+        "qo": [
+          0.203,
+          1.12
+        ],
+        "a": [
+          0.013,
+          0.18
+        ],
+        "f": [
+          0.003,
+          1.41
+        ],
+        "l": [
+          0.081,
+          1.35
+        ],
+        "p": [
+          0.005,
+          0.99
+        ],
+        "r": [
+          0.029,
+          1.59
+        ]
+      }
+    },
+    "pair_removal_50": {
+      "qo_n": 3405,
+      "o_n": 4854,
+      "qo_pct": 75.59471365638767,
+      "o_pct": 38.483724763081995,
+      "gap_pts": 37.110988893305674,
+      "dropped_tokens": 505
+    },
+    "loop_table": {
+      "y": {
+        "n": 1718,
+        "repeat_pct": 0.29,
+        "qo_pct": 20.3,
+        "qo_lift": 1.12
+      },
+      "ir": {
+        "n": 385,
+        "repeat_pct": 0.78,
+        "qo_pct": 4.7,
+        "qo_lift": 0.26
+      },
+      "ey": {
+        "n": 2578,
+        "repeat_pct": 0.85,
+        "qo_pct": 30.3,
+        "qo_lift": 1.68
+      },
+      "dy": {
+        "n": 5060,
+        "repeat_pct": 1.72,
+        "qo_pct": 35.8,
+        "qo_lift": 1.98
+      },
+      "in": {
+        "n": 3648,
+        "repeat_pct": 0.74,
+        "qo_pct": 6.9,
+        "qo_lift": 0.38
+      },
+      "o": {
+        "n": 504,
+        "repeat_pct": 0.2,
+        "qo_pct": 8.1,
+        "qo_lift": 0.45
+      },
+      "al": {
+        "n": 1226,
+        "repeat_pct": 0.9,
+        "qo_pct": 7.8,
+        "qo_lift": 0.43
+      },
+      "s": {
+        "n": 491,
+        "repeat_pct": 0.0,
+        "qo_pct": 3.9,
+        "qo_lift": 0.21
+      },
+      "ar": {
+        "n": 1752,
+        "repeat_pct": 0.57,
+        "qo_pct": 5.7,
+        "qo_lift": 0.31
+      },
+      "ol": {
+        "n": 1546,
+        "repeat_pct": 1.16,
+        "qo_pct": 10.3,
+        "qo_lift": 0.57
+      },
+      "or": {
+        "n": 820,
+        "repeat_pct": 0.98,
+        "qo_pct": 4.5,
+        "qo_lift": 0.25
+      },
+      "ed": {
+        "n": 172,
+        "repeat_pct": 0.0,
+        "qo_pct": 30.2,
+        "qo_lift": 1.67
+      },
+      "l": {
+        "n": 255,
+        "repeat_pct": 0.0,
+        "qo_pct": 2.0,
+        "qo_lift": 0.11
+      }
+    },
+    "loop_base_qo": 0.1806,
+    "loop_rank_corr": 0.352,
+    "repeat_asymmetry": {
+      "o/ir": {
+        "p": 0.0135,
+        "n": 74
+      },
+      "qo/y": {
+        "p": 0.0043,
+        "n": 234
+      },
+      "ch/ey": {
+        "p": 0.0021,
+        "n": 486
+      },
+      "y/dy": {
+        "p": 0.0065,
+        "n": 155
+      },
+      "a/in": {
+        "p": 0.0019,
+        "n": 520
+      },
+      "ch/o": {
+        "p": 0.0,
+        "n": 82
+      },
+      "y/ey": {
+        "p": 0.0135,
+        "n": 74
+      },
+      "ch/dy": {
+        "p": 0.0153,
+        "n": 849
+      },
+      "d/dy": {
+        "p": 0.0175,
+        "n": 171
+      },
+      "sh/y": {
+        "p": 0.0033,
+        "n": 299
+      },
+      "o/y": {
+        "p": 0.0047,
+        "n": 215
+      },
+      "o/dy": {
+        "p": 0.0086,
+        "n": 929
+      },
+      "d/al": {
+        "p": 0.0086,
+        "n": 116
+      },
+      "y/y": {
+        "p": 0.0,
+        "n": 124
+      },
+      "sh/ey": {
+        "p": 0.0,
+        "n": 349
+      },
+      "s/s": {
+        "p": 0.0,
+        "n": 95
+      },
+      "ch/s": {
+        "p": 0.0,
+        "n": 105
+      },
+      "qo/dy": {
+        "p": 0.0401,
+        "n": 1048
+      },
+      "d/in": {
+        "p": 0.0139,
+        "n": 288
+      },
+      "sh/dy": {
+        "p": 0.0161,
+        "n": 620
+      },
+      "ch/y": {
+        "p": 0.002,
+        "n": 488
+      },
+      "d/ar": {
+        "p": 0.0063,
+        "n": 160
+      },
+      "sh/o": {
+        "p": 0.0,
+        "n": 49
+      },
+      "qo/ar": {
+        "p": 0.0,
+        "n": 250
+      },
+      "o/ol": {
+        "p": 0.0142,
+        "n": 494
+      },
+      "a/ir": {
+        "p": 0.0128,
+        "n": 78
+      },
+      "o/or": {
+        "p": 0.0219,
+        "n": 319
+      },
+      "o/ar": {
+        "p": 0.0,
+        "n": 333
+      },
+      "ch/ol": {
+        "p": 0.009,
+        "n": 221
+      },
+      "o/in": {
+        "p": 0.0146,
+        "n": 753
+      },
+      "o/o": {
+        "p": 0.0,
+        "n": 124
+      },
+      "k/dy": {
+        "p": 0.0,
+        "n": 203
+      },
+      "o/s": {
+        "p": 0.0,
+        "n": 67
+      },
+      "y/in": {
+        "p": 0.0375,
+        "n": 80
+      },
+      "o/ey": {
+        "p": 0.0096,
+        "n": 522
+      },
+      "qo/ey": {
+        "p": 0.0259,
+        "n": 502
+      },
+      "r/r": {
+        "p": 0.0,
+        "n": 82
+      },
+      "a/ar": {
+        "p": 0.0255,
+        "n": 275
+      },
+      "s/in": {
+        "p": 0.0,
+        "n": 62
+      },
+      "sh/ol": {
+        "p": 0.0219,
+        "n": 137
+      },
+      "k/ey": {
+        "p": 0.0,
+        "n": 67
+      },
+      "ch/in": {
+        "p": 0.0043,
+        "n": 235
+      },
+      "qo/o": {
+        "p": 0.0137,
+        "n": 73
+      },
+      "sh/al": {
+        "p": 0.0,
+        "n": 56
+      },
+      "ch/ar": {
+        "p": 0.0,
+        "n": 188
+      },
+      "a/al": {
+        "p": 0.0112,
+        "n": 178
+      },
+      "ch/al": {
+        "p": 0.0068,
+        "n": 146
+      },
+      "o/al": {
+        "p": 0.0114,
+        "n": 263
+      },
+      "ch/or": {
+        "p": 0.0105,
+        "n": 95
+      },
+      "l/ey": {
+        "p": 0.0072,
+        "n": 139
+      },
+      "k/ar": {
+        "p": 0.0,
+        "n": 65
+      },
+      "sh/or": {
+        "p": 0.0,
+        "n": 49
+      },
+      "l/dy": {
+        "p": 0.0161,
+        "n": 311
+      },
+      "y/ar": {
+        "p": 0.0,
+        "n": 45
+      },
+      "l/in": {
+        "p": 0.0,
+        "n": 127
+      },
+      "qo/ol": {
+        "p": 0.0217,
+        "n": 230
+      },
+      "l/l": {
+        "p": 0.0,
+        "n": 142
+      },
+      "k/in": {
+        "p": 0.0,
+        "n": 113
+      },
+      "l/or": {
+        "p": 0.0,
+        "n": 45
+      },
+      "qo/al": {
+        "p": 0.0129,
+        "n": 232
+      },
+      "sh/ar": {
+        "p": 0.0143,
+        "n": 70
+      },
+      "t/dy": {
+        "p": 0.0,
+        "n": 106
+      },
+      "qo/in": {
+        "p": 0.0072,
+        "n": 692
+      },
+      "sh/in": {
+        "p": 0.0,
+        "n": 77
+      },
+      "p/dy": {
+        "p": 0.0,
+        "n": 42
+      },
+      "l/ol": {
+        "p": 0.0,
+        "n": 40
+      },
+      "qo/or": {
+        "p": 0.0,
+        "n": 63
+      },
+      "t/in": {
+        "p": 0.0,
+        "n": 43
+      },
+      "d/ol": {
+        "p": 0.0,
+        "n": 46
+      },
+      "l/ar": {
+        "p": 0.0,
+        "n": 53
+      },
+      "r/in": {
+        "p": 0.0,
+        "n": 83
+      }
+    },
+    "residual": {
+      "vms_b": {
+        "tokens": 23510,
+        "bits_uni": 12.1251,
+        "bits_last": 12.2417,
+        "bits_prev": 11.9458,
+        "bits_prevpos": 11.755,
+        "extra_from_prev": -0.2959
+      },
+      "vms_all": {
+        "tokens": 34885,
+        "bits_uni": 12.5805,
+        "bits_last": 12.9085,
+        "bits_prev": 12.5119,
+        "bits_prevpos": 12.3238,
+        "extra_from_prev": -0.3966
+      },
+      "latin": {
+        "tokens": 20547,
+        "bits_uni": 13.7591,
+        "bits_last": 14.7459,
+        "bits_prev": 12.143,
+        "bits_prevpos": 12.1038,
+        "extra_from_prev": -2.6029
+      },
+      "italian": {
+        "tokens": 23510,
+        "bits_uni": 12.0747,
+        "bits_last": 12.5428,
+        "bits_prev": 11.0768,
+        "bits_prevpos": 11.0557,
+        "extra_from_prev": -1.466
+      }
+    },
+    "verdicts": {
+      "concentration": "CONFIRMED",
+      "collapse_is_a_boundary_effect": "CONFIRMED",
+      "wall_is_qo_specific": "NOT_SPECIFIC_TO_QO",
+      "class_level_not_pair_level": "CONFIRMED",
+      "residual_word_order": "ABOVE_THRESHOLD"
+    },
+    "loop_reading": {
+      "rank_corr_repeat_vs_qo_lift": 0.352,
+      "note": "the -dy class tops both lists; the correlation across ending classes is weak, so repeats are not confined to the sandhi class"
+    }
+  },
+  "nulls": {
+    "boundary_mi_vms_b_shuffle": {
+      "observed": 0.24684570429352937,
+      "null_mean": 0.01678182600890952,
+      "null_sd": 0.0012352061299903884,
+      "Z": 186.25545380543898,
+      "p": 0.000999000999000999,
+      "n": 1000,
+      "seed": 11,
+      "alternative": "greater"
+    },
+    "boundary_mi_latin_shuffle": {
+      "observed": 0.052472748040522876,
+      "null_mean": 0.01630662263809419,
+      "null_sd": 0.001086638125575533,
+      "Z": 33.28258465372127,
+      "p": 0.004975124378109453,
+      "n": 200,
+      "seed": 11,
+      "alternative": "greater"
+    },
+    "boundary_mi_italian_shuffle": {
+      "observed": 0.1316346876500811,
+      "null_mean": 0.016027586223962637,
+      "null_sd": 0.0011020081730710493,
+      "Z": 104.90584757093718,
+      "p": 0.004975124378109453,
+      "n": 200,
+      "seed": 11,
+      "alternative": "greater"
+    }
+  },
+  "verdict": "CONFIRMED: the boundary MI is concentrated in ~17 effective cells against ~78 for Latin, so the junction constraint is a rule table. CONFIRMED: the sandhi conditional collapses across a line break (31.1% -> 13.7% after a -y word), so it is a boundary effect, not a line-final word-population effect. CONFIRMED: class-level, not pair-level (92.5% of the gap survives deleting the 50 commonest pairs). The loop claim is HALF supported: the -dy class carries both the sandhi and the repeats, but the rank correlation across ending classes is only 0.35. Residual word-to-word information is 0.30 bits/word against Latin's 2.60 on the same protocol: above the pre-registered 0.10 threshold, so that item is reported as missed, and it is ~11% of Latin's, ~2.4% of word entropy.",
+  "seeds": {
+    "smoke": 3,
+    "main": 11,
+    "band": [
+      3,
+      5,
+      11,
+      13,
+      17
+    ],
+    "permutations": 5000
+  },
+  "code_sha": "06ea016e58d7df7d",
+  "notes": "nulls: within-line word shuffle, 1000 permutations, seed 11"
+}
