@@ -2,7 +2,7 @@
   "exp_id": "EXP-51",
   "lane": "structure",
   "claim": "POST HOC: does the prose around the object-bound label layer behave differently from prose with no label layer, and does the junction rule cross the layer boundary?",
-  "pre_registered": "structure/PREREGISTRATION.md",
+  "pre_registered": "structure-codebook/PREREGISTRATION.md",
   "scope": "ZL3b, ParseSpec default, all prose loci split by whether the page carries any L locus, plus prose lines adjacent to an L locus; junctions taken in locus order",
   "metrics": {
     "prose_no_label": {
@@ -165,6 +165,6 @@
     ],
     "permutations": 5000
   },
-  "code_sha": "06ea016e58d7df7d",
+  "code_sha": "ad562e9244f047ea",
   "notes": "post hoc, added on the coordinator's request after EXP-49/50 were run"
 }

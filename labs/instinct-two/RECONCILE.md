@@ -37,3 +37,34 @@ Two corrections to carry forward:
 2. The antigravity lab's round 11 and 12 scripts do reproduce on a clean clone (round
    11 byte-identical, round 12 identical for `EXP-37` and `EXP-38`). The scripts are
    not the problem; the unpinned control corpora and the missing PDF are.
+
+## Addendum after the three lanes reported
+
+These change how the table above should be read. They are results, not conventions.
+
+- **The `-y` to `qo-` wall is a suffix-family wall.** Conditioning on the bare last glyph
+  understates it and names it wrongly: the `qo-` lift is 1.98 after `-dy`, 1.68 after
+  `-ey`, 1.67 after `-ed`, but only 1.12 after a bare `-y`. The 78.07 / 37.95 contrast
+  remains a correct measurement of a real effect; the mechanism is morphological, not
+  glyph-level (`EXP-45`).
+- **The sandhi is line-internal.** Across a continuing line break the conditional does not
+  merely weaken, it falls below the corpus baseline: 13.7% against 18.1% overall, from
+  31.1% within a line. A rule of a spoken language has no reason to stop at a line break; a
+  table read line by line does (`EXP-45`).
+- **The boundary MI is a small rule table.** 90% of it sits in 17 (last glyph, first glyph)
+  cells, effective cell count 16.8 against 78.3 for Latin and 68.7 for Italian measured the
+  same way (`EXP-45`).
+- **Conjugate bifolio symmetry is a production state, not shared content.** It survives
+  reading-order distance, hand, section and page length (adjusted coefficient +0.080, p =
+  0.0002), but it is carried by letter 3-gram and function-word profiles; rare content
+  vocabulary adds nothing under joint control, and phrase-level parallelism across sections
+  is falsified (`EXP-40`, `EXP-41`). A rule trained on eight quires recovers a held-out
+  quire's collation at 34/38 and 31/38 against a chance of 9 (`EXP-43`).
+- **The label layer's strong form is isolation, not perplexity.** Only 7% of jar-label words
+  occur anywhere in the prose against 55-80% for every other label type; the 2.1x
+  perplexity ratio reproduces (2.18) but another label type reaches 2.24, so it is the
+  weaker instrument (`EXP-48`).
+- **The red-versus-hollow star result is inconclusive, not a replication.** Red ink is a
+  different colour on different pages, stars are not one per paragraph, and two of seven
+  features fall below 0.05 without surviving Bonferroni (`EXP-47`). The published null was
+  measured with a fixed pixel threshold that does not hold across pages.

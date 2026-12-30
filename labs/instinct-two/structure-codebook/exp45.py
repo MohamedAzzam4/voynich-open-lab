@@ -7,6 +7,8 @@ from __future__ import annotations
 
 import collections
 import json
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
 import math
 import random
 
@@ -213,7 +215,7 @@ def main():
         "boundary_mi_latin_shuffle": common.boundary_null(latin, 200, SEED),
         "boundary_mi_italian_shuffle": common.boundary_null(ital, 200, SEED),
     }
-    with open("results/_exp45_raw.json", "w") as fh:
+    with open(os.path.join(HERE, "results", "_exp45_raw.json"), "w") as fh:
         json.dump({"out": out, "nulls": nulls}, fh, indent=1, default=str)
 
     # ---- verdicts against the pre-registered thresholds

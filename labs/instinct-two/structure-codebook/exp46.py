@@ -7,6 +7,8 @@ from __future__ import annotations
 
 import collections
 import json
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
 import random
 
 import common
@@ -249,7 +251,7 @@ def main():
         notes="page-spread null: occurrences scattered across pages by page size, 200 reps",
     )
     print("wrote results/EXP-46.json")
-    with open("results/_exp46_raw.json", "w") as fh:
+    with open(os.path.join(HERE, "results", "_exp46_raw.json"), "w") as fh:
         json.dump(out, fh, indent=1, default=str)
 
     print(json.dumps({k: v for k, v in out.items() if k != "page_rows"}, indent=1)[:4000])

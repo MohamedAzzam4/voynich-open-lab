@@ -2,7 +2,7 @@
   "exp_id": "EXP-50",
   "lane": "structure",
   "claim": "POST HOC: does a closed word table plus a boundary-junction rule plus position-conditioned word frequencies reproduce the arrangement block AND the character statistics, leaving the type inventory as the only unexplained channel?",
-  "pre_registered": "structure/PREREGISTRATION.md",
+  "pre_registered": "structure-codebook/PREREGISTRATION.md",
   "scope": "as EXP-49; models added after EXP-49's table was seen, so this is exploratory and the same fixed tolerances are applied for comparability, not as a pre-registration",
   "metrics": {
     "target": {
@@ -165,6 +165,6 @@
     ],
     "permutations": 5000
   },
-  "code_sha": "b8044233b1250c88",
+  "code_sha": "ad562e9244f047ea",
   "notes": "POST HOC: not pre-registered. Tolerances are EXP-49's, reused for comparability."
 }

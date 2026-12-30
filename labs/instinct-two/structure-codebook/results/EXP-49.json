@@ -2,7 +2,7 @@
   "exp_id": "EXP-49",
   "lane": "structure",
   "claim": "Which formal model (verbose cipher, codebook with a key, constrained grammar, hoax) survives the arrangement layer of the manuscript?",
-  "pre_registered": "structure/PREREGISTRATION.md",
+  "pre_registered": "structure-codebook/PREREGISTRATION.md",
   "scope": "ZL3b, ParseSpec default, prose loci, Currier B page set (87 pages, 23,510 tokens); models generated at the same token count and laid into lines with the manuscript's own line-length distribution; controls latin_caesar and italian_dante from the pinned lock",
   "metrics": {
     "target": {
@@ -629,6 +629,6 @@
     ],
     "permutations": 5000
   },
-  "code_sha": "b8044233b1250c88",
+  "code_sha": "ad562e9244f047ea",
   "notes": "arrangement block = BMI_within, sandhi gap, lag1, line-final -m; lexicon block = H2 boundary-inclusive, mean length, types, top-10 share"
 }

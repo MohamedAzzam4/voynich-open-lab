@@ -17,7 +17,7 @@ question, one owner. A lane claims its id here before it runs the experiment.
 | EXP-48 | visual | Jar labels (40 `Lc` loci): second reader, wider net over illustration labels, and the 2.1x prose-perplexity ratio on a pinned language model. | done | visual/results/EXP-48.json |
 | EXP-49 | structure-codebook | Which formal model (verbose cipher, codebook with a key, constrained grammar, hoax) survives the arrangement layer? | done | structure-codebook/results/EXP-49.json |
 | EXP-50 | structure-codebook | POST HOC, exploratory: does a closed position-conditioned word table plus a junction rule plus a repeat rate reproduce the arrangement block and the character statistics? | done (post hoc) | structure-codebook/results/EXP-50.json |
-| EXP-51 | any | Reserved. Claim it here before use. | open | - |
+| EXP-51 | structure-codebook | Does the prose around the object-bound label layer behave differently from prose with no label layer, and does the junction rule cross the layer boundary? | done (post hoc) | structure-codebook/results/EXP-51.json |
 
 Rules:
 

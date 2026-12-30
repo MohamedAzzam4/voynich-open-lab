@@ -2,7 +2,7 @@
   "exp_id": "EXP-45",
   "lane": "structure",
   "claim": "Is the sandhi wall a self-compatibility loop that also generates the adjacent-repeat rate, is it a boundary or a population effect, and how much word-order information survives once the junction and line position are known?",
-  "pre_registered": "structure/PREREGISTRATION.md",
+  "pre_registered": "structure-codebook/PREREGISTRATION.md",
   "scope": "ZL3b, ParseSpec default, prose loci, Currier B page set (87 pages, 23,510 tokens); controls latin_caesar and italian_dante pinned, chunked to the same line-length distribution",
   "metrics": {
     "score": {
@@ -740,6 +740,6 @@
     ],
     "permutations": 5000
   },
-  "code_sha": "06ea016e58d7df7d",
+  "code_sha": "ad562e9244f047ea",
   "notes": "nulls: within-line word shuffle, 1000 permutations, seed 11"
 }

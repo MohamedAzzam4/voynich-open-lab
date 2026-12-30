@@ -8,6 +8,8 @@ Run: python3 exp49.py
 from __future__ import annotations
 
 import json
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
 import random
 
 import common
@@ -175,7 +177,7 @@ def main():
         "vms_b_boundary_shuffle": common.boundary_null(vms_b, 1000, SEED),
         "latin_boundary_shuffle": common.boundary_null(latin, 200, SEED),
     }
-    with open("results/_exp49_raw.json", "w") as fh:
+    with open(os.path.join(HERE, "results", "_exp49_raw.json"), "w") as fh:
         json.dump({"target": TARGET, "tol": TOL, "table": table, "nulls": nulls},
                   fh, indent=1, default=str)
     survived = [k for k, v in table.items() if v["verdict"] == "SURVIVES"]

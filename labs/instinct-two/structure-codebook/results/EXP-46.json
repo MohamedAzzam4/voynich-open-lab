@@ -2,7 +2,7 @@
   "exp_id": "EXP-46",
   "lane": "structure",
   "claim": "Which channel supplies the ~37% of types a stationary process cannot supply, and is the excess page-local?",
-  "pre_registered": "structure/PREREGISTRATION.md",
+  "pre_registered": "structure-codebook/PREREGISTRATION.md",
   "scope": "ZL3b, ParseSpec default, prose loci, Currier B page set (87 pages, 23,510 tokens, 4,911 types); i.i.d. resampling null at matched tokens, 200 reps, seed 11",
   "metrics": {
     "tokens": 23510,
@@ -1018,6 +1018,6 @@
     ],
     "permutations": 5000
   },
-  "code_sha": "06ea016e58d7df7d",
+  "code_sha": "ad562e9244f047ea",
   "notes": "page-spread null: occurrences scattered across pages by page size, 200 reps"
 }
