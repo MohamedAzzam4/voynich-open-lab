@@ -1,7 +1,11 @@
 # Voynich: what the repo is, what is dead, what is left
 
-> **Committed as received. The citations are unverified.**
-> The literature claims below, including the five 2026 papers this review says contain the repository's headline finding, have not been checked against the papers by whoever committed this file. Treat section 2 and every row of section 3's evidence column as a lead to verify, not as a checked reference.
+> **Committed as received. One citation checked, the rest not.**
+> The load-bearing claim in section 2 was checked against the paper on 2026-12-30 and it holds. **Zhang & Sheng, "Can Statistics Tell Whether an Undeciphered Text Is Language? Calibrated Tests on the Voynich Manuscript", arXiv:2610.34499, 25 Oct 2026** (https://arxiv.org/abs/2610.34499) reports exactly what this review says it does, and its Table 4 gives the numbers: link across the space 0.204 bits on ZL and 0.187 on IT, against 0.034 to 0.144 across 29 plaintexts, and the same link kept at a line break at **-0.003** on ZL against **0.679 to 1.297** across the plaintexts. Its conclusion is also as reported: HABIT, SPACE and STRING all reach the link and none explains it, all three are rejected on the spaces, and the paper closes with no program passing.
+>
+> So the base snapshot's "sandhi wall" and its collapse at the line break are published, better controlled, on the same two files, with a plaintext band the snapshot never computes. That is the single most consequential thing in this folder.
+>
+> **Everything else in section 2 and every row of section 3's evidence column is still unverified** by whoever committed this file: Rozanova & Temerev (arXiv:2608.17096), Parisel (2026), Averyanov (2026), Schwartz (2026), Timm (2026) and the 2026 Cryptologia paper. Treat them as leads to check, not as checked references.
 
 Adversarial review for the `instinct-four` lane. Written 30 Dec 2026.
 Sources checked: the repo itself (cloned, read in full, headline numbers re-derived from `data/ZL3b-n.txt`), plus the 2026 literature below.
