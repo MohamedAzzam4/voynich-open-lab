@@ -1,0 +1,25 @@
+corpus,measure,mi_raw,mi_adj,null,cells,pairs_per_cell
+ZL,ctx1->first1,0.2609,0.2496,0.0112,24,861.5
+ZL,ctx2->first1,0.3424,0.2835,0.0588,174,118.8
+ZL,ctx3->first1,0.4942,0.3108,0.1834,620,33.3
+ZL,ctx4->first1,0.7077,0.3186,0.3891,1497,13.8
+ZL,last1->first1,0.2609,0.2496,0.0112,,
+ZL,last1->first2,0.3425,0.2787,0.0638,,
+ZL,last1->first3,0.4657,0.2854,0.1803,,
+ZL,onset class ceiling,0.2294,0.224,,8,
+ZL,full previous word,1.1676,0.2825,,4153,4.98
+ZL,grid diag 1,0.2609,,,,
+ZL,grid diag 2,0.5457,,,,
+ZL,grid diag 3,1.4928,,,,
+IT,ctx1->first1,0.2448,0.2343,0.0105,21,969.3
+IT,ctx2->first1,0.317,0.2614,0.0556,155,131.3
+IT,ctx3->first1,0.4709,0.2872,0.1836,604,33.7
+IT,ctx4->first1,0.6999,0.2993,0.4006,1514,13.4
+IT,last1->first1,0.2448,0.2343,0.0105,,
+IT,last1->first2,0.3184,0.258,0.0604,,
+IT,last1->first3,0.4436,0.267,0.1766,,
+IT,onset class ceiling,0.2169,0.212,,8,
+IT,full previous word,1.1781,0.2688,,4192,4.86
+IT,grid diag 1,0.2448,,,,
+IT,grid diag 2,0.5029,,,,
+IT,grid diag 3,1.4764,,,,

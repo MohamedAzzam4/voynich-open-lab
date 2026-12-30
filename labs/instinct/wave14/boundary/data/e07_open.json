@@ -1,0 +1,83 @@
+{
+ "items": [
+  {
+   "item": "the type inventory and the hapax share",
+   "real": {
+    "types": 4823,
+    "hapax": 0.681733360978644
+   },
+   "best": {
+    "name": "F2, the character machine",
+    "types": 5746.5,
+    "hapax": 0.734960409379163
+   },
+   "note": "every arm of the character machine is 19 per cent over on types and 0.05 over on hapax; wave 13 lane A needs a self-citation rate of 0.25 to reach 4,683 types, at which hapax is 0.591 and doubleton 0.164"
+  },
+  {
+   "item": "the content of the phrase stock",
+   "real": {
+    "repeated_trigram_types": 110,
+    "occurrences": 240
+   },
+   "best": {
+    "name": "wave 13 M1b / M2 / M4",
+    "types_reproduced": "0 or 1 of 110"
+   },
+   "note": "three generative mechanisms land on the count and reproduce none of the material; the stock is carried, not generated (wave 13 lane B)"
+  },
+  {
+   "item": "the line-length serial correlation within a page",
+   "real": {
+    "r": 0.3442,
+    "null": 0.2216,
+    "z": 7.2
+   },
+   "best": {
+    "name": "F1 / F2",
+    "r": -0.023346824216562846,
+    "r2": -0.002056509834967314
+   },
+   "note": "every joint model in the branch sits at zero; wave 11 measured the corpus value against a within-page shuffle null"
+  },
+  {
+   "item": "the word-length distribution, seen as the line character width",
+   "real": {
+    "char_cv": 0.27698855662706423
+   },
+   "best": {
+    "name": "F2",
+    "char_cv": 0.33034513456382314
+   },
+   "note": "the character model is 0.05 wide on a mean of 47.7 characters"
+  },
+  {
+   "item": "the length-position ratio under the form table",
+   "real": {
+    "len_pos": 1.6643141285253267
+   },
+   "best": {
+    "name": "F2",
+    "len_pos": 1.2344074937372649
+   },
+   "note": "a form table implemented by prefixing the character model costs the line-final short-word profile; wave 12 S4 has the same 1.20"
+  },
+  {
+   "item": "the distributional signal beyond form",
+   "real": {
+    "unrelated_collocation_bits": 1.68
+   },
+   "best": {
+    "name": "23 real corpora",
+    "range": "2.69 to 11.20"
+   },
+   "note": "wave 12 lane B: the manuscript is last of 25 on every distributional measure; nothing in this branch models it"
+  }
+ ],
+ "closed": {
+  "line_layer": "wave 12 S2",
+  "section_clustering": "wave 13 lane A",
+  "doubleton_share": "wave 13 lane A (0.120 against 0.109)",
+  "boundary_form_term": "this lane: MI 0.211 of 0.261, sandhi 0.363 of 0.401",
+  "sandhi_line_scope": "this lane: the cross gap is inside the independent-line-start null"
+ }
+}
