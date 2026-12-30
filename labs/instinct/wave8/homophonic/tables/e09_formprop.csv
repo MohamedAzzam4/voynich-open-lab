@@ -1,0 +1,7 @@
+tag,near_pairs,near_disjoint,expected_disjoint
+ZL,634,63,67.22
+IT,628,81,79.78
+german_effi:M20:k2:line,744,155,65.45
+german_effi:M20:k2:token,744,64,63.29
+latin_nat:M20:k2:line,495,165,102.81
+latin_nat:M20:k2:token,494,66,97.16

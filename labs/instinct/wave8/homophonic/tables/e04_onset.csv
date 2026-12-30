@@ -1,0 +1,11 @@
+family,counts,min_cooccur,total_tokens
+"['qokain', 'okain', 'kain']","[275, 128, 42]",2,445
+"['qokeedy', 'okeedy', 'keedy']","[307, 103, 62]",2,472
+"['qokaiin', 'okaiin', 'kaiin']","[243, 168, 59]",5,470
+"['qokedy', 'okedy', 'kedy']","[274, 109, 47]",5,430
+"['qokeey', 'okeey', 'keey']","[262, 123, 27]",1,412
+"['ol', 'qol', 'l']","[424, 136, 136]",7,696
+"['qokar', 'okar', 'kar']","[141, 108, 50]",2,299
+"['daiin', 'odaiin', 'qodaiin']","[305, 29, 29]",0,363
+"['aiin', 'oaiin', 'qoaiin']","[371, 11, 12]",0,394
+"['or', 'qor', 'r']","[260, 13, 83]",0,356

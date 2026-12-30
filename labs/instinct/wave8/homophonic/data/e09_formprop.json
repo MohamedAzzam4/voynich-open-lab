@@ -1,0 +1,160 @@
+{
+ "real": {
+  "ZL": {
+   "near_pairs": 634,
+   "near_disjoint": 63,
+   "expected_disjoint": 67.22,
+   "examples": [
+    [
+     "al",
+     "oly",
+     185,
+     46
+    ],
+    [
+     "y",
+     "oty",
+     164,
+     59
+    ],
+    [
+     "qokar",
+     "qotal",
+     141,
+     53
+    ],
+    [
+     "qokar",
+     "qokol",
+     141,
+     49
+    ],
+    [
+     "cheey",
+     "cheky",
+     134,
+     45
+    ],
+    [
+     "chdy",
+     "cheedy",
+     129,
+     54
+    ],
+    [
+     "chdy",
+     "chody",
+     129,
+     43
+    ],
+    [
+     "chdy",
+     "cheo",
+     129,
+     42
+    ],
+    [
+     "dal",
+     "kar",
+     128,
+     50
+    ],
+    [
+     "dal",
+     "sol",
+     128,
+     45
+    ]
+   ]
+  },
+  "IT": {
+   "near_pairs": 628,
+   "near_disjoint": 81,
+   "expected_disjoint": 79.78,
+   "examples": [
+    [
+     "qokar",
+     "qokol",
+     137,
+     56
+    ],
+    [
+     "qokar",
+     "qotal",
+     137,
+     53
+    ],
+    [
+     "chdy",
+     "cheedy",
+     133,
+     54
+    ],
+    [
+     "dal",
+     "am",
+     130,
+     54
+    ],
+    [
+     "dal",
+     "kar",
+     130,
+     46
+    ],
+    [
+     "cheey",
+     "cheky",
+     128,
+     45
+    ],
+    [
+     "okeey",
+     "kedy",
+     122,
+     44
+    ],
+    [
+     "lchedy",
+     "chody",
+     118,
+     46
+    ],
+    [
+     "lchedy",
+     "cheky",
+     118,
+     45
+    ],
+    [
+     "okedy",
+     "olkeey",
+     112,
+     38
+    ]
+   ]
+  }
+ },
+ "cipher": {
+  "german_effi:M20:k2:line": {
+   "near_pairs": 744,
+   "near_disjoint": 155,
+   "expected_disjoint": 65.45
+  },
+  "german_effi:M20:k2:token": {
+   "near_pairs": 744,
+   "near_disjoint": 64,
+   "expected_disjoint": 63.29
+  },
+  "latin_nat:M20:k2:line": {
+   "near_pairs": 495,
+   "near_disjoint": 165,
+   "expected_disjoint": 102.81
+  },
+  "latin_nat:M20:k2:token": {
+   "near_pairs": 494,
+   "near_disjoint": 66,
+   "expected_disjoint": 97.16
+  }
+ }
+}

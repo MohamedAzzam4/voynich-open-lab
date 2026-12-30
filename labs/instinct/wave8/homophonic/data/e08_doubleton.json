@@ -1,0 +1,156 @@
+{
+ "share_obs": 0.1091,
+ "T_obs": 4823,
+ "D_obs": 526.2,
+ "per_base": [
+  {
+   "tag": "latin_conf",
+   "types": 5443,
+   "share_und": 0.1358,
+   "E_needed": 1179.0
+  },
+  {
+   "tag": "italian",
+   "types": 4576,
+   "share_und": 0.1493,
+   "E_needed": 1775.0
+  },
+  {
+   "tag": "german_effi",
+   "types": 4400,
+   "share_und": 0.1382,
+   "E_needed": 1286.0
+  },
+  {
+   "tag": "german_prozess",
+   "types": 4053,
+   "share_und": 0.1515,
+   "E_needed": 1874.0
+  },
+  {
+   "tag": "spanish",
+   "types": 4568,
+   "share_und": 0.1381,
+   "E_needed": 1284.0
+  },
+  {
+   "tag": "english_pp",
+   "types": 3059,
+   "share_und": 0.1844,
+   "E_needed": 3328.0
+  },
+  {
+   "tag": "arabic",
+   "types": 6778,
+   "share_und": 0.1557,
+   "E_needed": 2058.0
+  },
+  {
+   "tag": "hebrew",
+   "types": 5934,
+   "share_und": 0.15,
+   "E_needed": 1807.0
+  },
+  {
+   "tag": "english_herbal",
+   "types": 2779,
+   "share_und": 0.1648,
+   "E_needed": 2463.0
+  },
+  {
+   "tag": "english_index",
+   "types": 5297,
+   "share_und": 0.1571,
+   "E_needed": 2121.0
+  },
+  {
+   "tag": "english_law",
+   "types": 3631,
+   "share_und": 0.1768,
+   "E_needed": 2993.0
+  },
+  {
+   "tag": "english_med",
+   "types": 2785,
+   "share_und": 0.158,
+   "E_needed": 2161.0
+  },
+  {
+   "tag": "english_recipes",
+   "types": 1804,
+   "share_und": 0.1569,
+   "E_needed": 2112.0
+  },
+  {
+   "tag": "english_recipes2",
+   "types": 3453,
+   "share_und": 0.152,
+   "E_needed": 1898.0
+  },
+  {
+   "tag": "english_tech",
+   "types": 2413,
+   "share_und": 0.1575,
+   "E_needed": 2139.0
+  },
+  {
+   "tag": "german_pharm",
+   "types": 6277,
+   "share_und": 0.1501,
+   "E_needed": 1811.0
+  },
+  {
+   "tag": "german_recipes",
+   "types": 3056,
+   "share_und": 0.1476,
+   "E_needed": 1701.0
+  },
+  {
+   "tag": "italian_recipes",
+   "types": 3602,
+   "share_und": 0.1494,
+   "E_needed": 1780.0
+  },
+  {
+   "tag": "latin_agri",
+   "types": 8330,
+   "share_und": 0.1477,
+   "E_needed": 1705.0
+  },
+  {
+   "tag": "latin_arch",
+   "types": 6960,
+   "share_und": 0.146,
+   "E_needed": 1630.0
+  },
+  {
+   "tag": "latin_law",
+   "types": 4318,
+   "share_und": 0.173,
+   "E_needed": 2825.0
+  },
+  {
+   "tag": "latin_nat",
+   "types": 9657,
+   "share_und": 0.1208,
+   "E_needed": 519.0
+  },
+  {
+   "tag": "latin_recipes",
+   "types": 1493,
+   "share_und": 0.1587,
+   "E_needed": 2194.0
+  }
+ ],
+ "v1_capacity": {
+  "mincount2": 762,
+  "mincount4": 370,
+  "mincount7": 218,
+  "mincount10": 154,
+  "mincount20": 87
+ },
+ "E_max_v1": 370,
+ "share_und_at_E_max": 0.1182,
+ "real_min": 0.1208,
+ "n_types_count_ge2": 1535
+}

@@ -1,0 +1,192 @@
+[
+ {
+  "family": [
+   "qokain",
+   "okain",
+   "kain"
+  ],
+  "counts": [
+   275,
+   128,
+   42
+  ],
+  "cooccur": {
+   "qokain|okain": 18,
+   "qokain|kain": 7,
+   "okain|kain": 2
+  },
+  "min_cooccur": 2,
+  "total_tokens": 445
+ },
+ {
+  "family": [
+   "qokeedy",
+   "okeedy",
+   "keedy"
+  ],
+  "counts": [
+   307,
+   103,
+   62
+  ],
+  "cooccur": {
+   "qokeedy|okeedy": 17,
+   "qokeedy|keedy": 7,
+   "okeedy|keedy": 2
+  },
+  "min_cooccur": 2,
+  "total_tokens": 472
+ },
+ {
+  "family": [
+   "qokaiin",
+   "okaiin",
+   "kaiin"
+  ],
+  "counts": [
+   243,
+   168,
+   59
+  ],
+  "cooccur": {
+   "qokaiin|okaiin": 23,
+   "qokaiin|kaiin": 7,
+   "okaiin|kaiin": 5
+  },
+  "min_cooccur": 5,
+  "total_tokens": 470
+ },
+ {
+  "family": [
+   "qokedy",
+   "okedy",
+   "kedy"
+  ],
+  "counts": [
+   274,
+   109,
+   47
+  ],
+  "cooccur": {
+   "qokedy|okedy": 25,
+   "qokedy|kedy": 10,
+   "okedy|kedy": 5
+  },
+  "min_cooccur": 5,
+  "total_tokens": 430
+ },
+ {
+  "family": [
+   "qokeey",
+   "okeey",
+   "keey"
+  ],
+  "counts": [
+   262,
+   123,
+   27
+  ],
+  "cooccur": {
+   "qokeey|okeey": 26,
+   "qokeey|keey": 4,
+   "okeey|keey": 1
+  },
+  "min_cooccur": 1,
+  "total_tokens": 412
+ },
+ {
+  "family": [
+   "ol",
+   "qol",
+   "l"
+  ],
+  "counts": [
+   424,
+   136,
+   136
+  ],
+  "cooccur": {
+   "ol|qol": 31,
+   "ol|l": 22,
+   "qol|l": 7
+  },
+  "min_cooccur": 7,
+  "total_tokens": 696
+ },
+ {
+  "family": [
+   "qokar",
+   "okar",
+   "kar"
+  ],
+  "counts": [
+   141,
+   108,
+   50
+  ],
+  "cooccur": {
+   "qokar|okar": 14,
+   "qokar|kar": 2,
+   "okar|kar": 4
+  },
+  "min_cooccur": 2,
+  "total_tokens": 299
+ },
+ {
+  "family": [
+   "daiin",
+   "odaiin",
+   "qodaiin"
+  ],
+  "counts": [
+   305,
+   29,
+   29
+  ],
+  "cooccur": {
+   "daiin|odaiin": 5,
+   "daiin|qodaiin": 4,
+   "odaiin|qodaiin": 0
+  },
+  "min_cooccur": 0,
+  "total_tokens": 363
+ },
+ {
+  "family": [
+   "aiin",
+   "oaiin",
+   "qoaiin"
+  ],
+  "counts": [
+   371,
+   11,
+   12
+  ],
+  "cooccur": {
+   "aiin|oaiin": 4,
+   "aiin|qoaiin": 4,
+   "oaiin|qoaiin": 0
+  },
+  "min_cooccur": 0,
+  "total_tokens": 394
+ },
+ {
+  "family": [
+   "or",
+   "qor",
+   "r"
+  ],
+  "counts": [
+   260,
+   13,
+   83
+  ],
+  "cooccur": {
+   "or|qor": 2,
+   "or|r": 4,
+   "qor|r": 0
+  },
+  "min_cooccur": 0,
+  "total_tokens": 356
+ }
+]

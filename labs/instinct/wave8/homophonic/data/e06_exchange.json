@@ -1,0 +1,366 @@
+{
+ "real": [
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.1102,
+   "min_pair": [
+    "chedy",
+    "shedy"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.3913,
+   "tag": "ZL"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.1063,
+   "min_pair": [
+    "in",
+    "ad"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.425,
+   "tag": "latin_conf"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.0717,
+   "min_pair": [
+    "la",
+    "le"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.37,
+   "tag": "italian"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.1408,
+   "min_pair": [
+    "die",
+    "der"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.4323,
+   "tag": "german_effi"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.1312,
+   "min_pair": [
+    "den",
+    "dem"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.4347,
+   "tag": "german_prozess"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.0569,
+   "min_pair": [
+    "los",
+    "las"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.4914,
+   "tag": "spanish"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.0519,
+   "min_pair": [
+    "the",
+    "his"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.5827,
+   "tag": "english_pp"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.1505,
+   "min_pair": [
+    "\u0648\u0644\u0627",
+    "\u0623\u0648"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.4486,
+   "tag": "arabic"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.1445,
+   "min_pair": [
+    "\u05e4\u05e8\u05e2\u05d4",
+    "\u05d9\u05d5\u05e1\u05e3"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.5322,
+   "tag": "hebrew"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.0881,
+   "min_pair": [
+    "and",
+    "or"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.5656,
+   "tag": "english_herbal"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.057,
+   "min_pair": [
+    "a",
+    "an"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.5352,
+   "tag": "english_index"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.0829,
+   "min_pair": [
+    "in",
+    "by"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.618,
+   "tag": "english_law"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.0722,
+   "min_pair": [
+    "a",
+    "an"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.6689,
+   "tag": "english_med"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.0937,
+   "min_pair": [
+    "sauce",
+    "dressing"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.8043,
+   "tag": "english_recipes"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.0888,
+   "min_pair": [
+    "the",
+    "its"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.5886,
+   "tag": "english_recipes2"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.0882,
+   "min_pair": [
+    "by",
+    "with"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.6703,
+   "tag": "english_tech"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.111,
+   "min_pair": [
+    "und",
+    "oder"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.3945,
+   "tag": "german_pharm"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.014,
+   "min_pair": [
+    "zubereitung",
+    "vorbereitung"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.8577,
+   "tag": "german_recipes"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.072,
+   "min_pair": [
+    "il",
+    "i"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.5145,
+   "tag": "italian_recipes"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.1155,
+   "min_pair": [
+    "vel",
+    "aut"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.4456,
+   "tag": "latin_agri"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.1021,
+   "min_pair": [
+    "in",
+    "ex"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.4608,
+   "tag": "latin_arch"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.0882,
+   "min_pair": [
+    "in",
+    "ex"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.5507,
+   "tag": "latin_law"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.1073,
+   "min_pair": [
+    "oppida",
+    "nec"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.3191,
+   "tag": "latin_nat"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.2308,
+   "min_pair": [
+    "ad",
+    "ova"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 1.0841,
+   "tag": "latin_recipes"
+  }
+ ],
+ "cipher": [
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.0848,
+   "min_pair": [
+    "ab",
+    "cum"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.2572,
+   "tag": "latin_nat:M20:k2:line"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.0328,
+   "min_pair": [
+    "in",
+    "io"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.2482,
+   "tag": "latin_nat:M20:k2:token"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.0331,
+   "min_pair": [
+    "io",
+    "in"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.2094,
+   "tag": "latin_nat:M50:k2:token"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.1184,
+   "min_pair": [
+    "die",
+    "der"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.3747,
+   "tag": "german_effi:M20:k2:line"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.0651,
+   "min_pair": [
+    "uny",
+    "und"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.3339,
+   "tag": "german_effi:M20:k2:token"
+  },
+  {
+   "ntop": 30,
+   "pairs": 435,
+   "min_js": 0.0469,
+   "min_pair": [
+    "uny",
+    "und"
+   ],
+   "pairs_below_0_01": 0,
+   "median_js": 0.3091,
+   "tag": "german_effi:M50:k2:token"
+  }
+ ]
+}

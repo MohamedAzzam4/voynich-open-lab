@@ -1,0 +1,204 @@
+{
+ "real": [
+  {
+   "tag": "ZL",
+   "residual40": 0.0462,
+   "residual100": 0.0311,
+   "doubleton_share": 0.1091
+  },
+  {
+   "tag": "IT",
+   "residual40": 0.0404,
+   "residual100": 0.0276,
+   "doubleton_share": 0.1168
+  },
+  {
+   "tag": "latin_conf",
+   "residual40": 0.0777,
+   "residual100": 0.0401,
+   "doubleton_share": 0.1358
+  },
+  {
+   "tag": "italian",
+   "residual40": 0.0726,
+   "residual100": 0.0357,
+   "doubleton_share": 0.1493
+  },
+  {
+   "tag": "german_effi",
+   "residual40": 0.0676,
+   "residual100": 0.0336,
+   "doubleton_share": 0.1382
+  },
+  {
+   "tag": "german_prozess",
+   "residual40": 0.043,
+   "residual100": 0.0274,
+   "doubleton_share": 0.1515
+  },
+  {
+   "tag": "spanish",
+   "residual40": 0.091,
+   "residual100": 0.045,
+   "doubleton_share": 0.1381
+  },
+  {
+   "tag": "english_pp",
+   "residual40": 0.046,
+   "residual100": 0.0315,
+   "doubleton_share": 0.1844
+  },
+  {
+   "tag": "arabic",
+   "residual40": 0.0895,
+   "residual100": 0.0423,
+   "doubleton_share": 0.1557
+  },
+  {
+   "tag": "hebrew",
+   "residual40": 0.0697,
+   "residual100": 0.0383,
+   "doubleton_share": 0.15
+  },
+  {
+   "tag": "english_herbal",
+   "residual40": 0.0891,
+   "residual100": 0.0431,
+   "doubleton_share": 0.1648
+  },
+  {
+   "tag": "english_index",
+   "residual40": 0.0629,
+   "residual100": 0.0335,
+   "doubleton_share": 0.1571
+  },
+  {
+   "tag": "english_law",
+   "residual40": 0.0845,
+   "residual100": 0.044,
+   "doubleton_share": 0.1768
+  },
+  {
+   "tag": "english_med",
+   "residual40": 0.091,
+   "residual100": 0.0444,
+   "doubleton_share": 0.158
+  },
+  {
+   "tag": "english_recipes",
+   "residual40": 0.0593,
+   "residual100": 0.0302,
+   "doubleton_share": 0.1569
+  },
+  {
+   "tag": "english_recipes2",
+   "residual40": 0.0927,
+   "residual100": 0.0444,
+   "doubleton_share": 0.152
+  },
+  {
+   "tag": "english_tech",
+   "residual40": 0.0839,
+   "residual100": 0.0395,
+   "doubleton_share": 0.1575
+  },
+  {
+   "tag": "german_pharm",
+   "residual40": 0.0496,
+   "residual100": 0.0315,
+   "doubleton_share": 0.1501
+  },
+  {
+   "tag": "german_recipes",
+   "residual40": 0.0727,
+   "residual100": 0.0371,
+   "doubleton_share": 0.1476
+  },
+  {
+   "tag": "italian_recipes",
+   "residual40": 0.0433,
+   "residual100": 0.0265,
+   "doubleton_share": 0.1494
+  },
+  {
+   "tag": "latin_agri",
+   "residual40": 0.0798,
+   "residual100": 0.0411,
+   "doubleton_share": 0.1477
+  },
+  {
+   "tag": "latin_arch",
+   "residual40": 0.0763,
+   "residual100": 0.0427,
+   "doubleton_share": 0.146
+  },
+  {
+   "tag": "latin_law",
+   "residual40": 0.0529,
+   "residual100": 0.0281,
+   "doubleton_share": 0.173
+  },
+  {
+   "tag": "latin_nat",
+   "residual40": 0.0614,
+   "residual100": 0.03,
+   "doubleton_share": 0.1208
+  },
+  {
+   "tag": "latin_recipes",
+   "residual40": 0.0871,
+   "residual100": 0.0446,
+   "doubleton_share": 0.1587
+  }
+ ],
+ "cipher": [
+  {
+   "tag": "latin_nat:M20:k2:line",
+   "residual40": 0.0173,
+   "residual100": 0.011,
+   "doubleton_share": 0.1206
+  },
+  {
+   "tag": "latin_nat:M20:k2:token",
+   "residual40": 0.0309,
+   "residual100": 0.0154,
+   "doubleton_share": 0.1206
+  },
+  {
+   "tag": "latin_nat:M50:k2:line",
+   "residual40": 0.0284,
+   "residual100": 0.0161,
+   "doubleton_share": 0.1202
+  },
+  {
+   "tag": "latin_nat:M100:k2:line",
+   "residual40": 0.0329,
+   "residual100": 0.016,
+   "doubleton_share": 0.1196
+  },
+  {
+   "tag": "german_effi:M20:k2:line",
+   "residual40": 0.0248,
+   "residual100": 0.0171,
+   "doubleton_share": 0.1376
+  },
+  {
+   "tag": "german_effi:M20:k2:token",
+   "residual40": 0.0203,
+   "residual100": 0.0155,
+   "doubleton_share": 0.1376
+  },
+  {
+   "tag": "german_effi:M50:k2:line",
+   "residual40": 0.0284,
+   "residual100": 0.0187,
+   "doubleton_share": 0.1366
+  },
+  {
+   "tag": "german_effi:M100:k2:line",
+   "residual40": 0.0284,
+   "residual100": 0.0216,
+   "doubleton_share": 0.1351
+  }
+ ]
+}

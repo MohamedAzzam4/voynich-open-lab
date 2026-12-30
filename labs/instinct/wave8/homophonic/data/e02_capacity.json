@@ -1,0 +1,396 @@
+{
+ "ZL": [
+  {
+   "word": "chedy",
+   "count": 493,
+   "max_disjoint": 23,
+   "max_disjoint_of": "otchdy",
+   "capacity_halffreq": 0,
+   "capacity_count10": 170,
+   "n_picked_10": 12
+  },
+  {
+   "word": "ol",
+   "count": 424,
+   "max_disjoint": 39,
+   "max_disjoint_of": "qokchedy",
+   "capacity_halffreq": 0,
+   "capacity_count10": 256,
+   "n_picked_10": 16
+  },
+  {
+   "word": "shedy",
+   "count": 422,
+   "max_disjoint": 38,
+   "max_disjoint_of": "lkeey",
+   "capacity_halffreq": 0,
+   "capacity_count10": 179,
+   "n_picked_10": 11
+  },
+  {
+   "word": "aiin",
+   "count": 371,
+   "max_disjoint": 36,
+   "max_disjoint_of": "pchedy",
+   "capacity_halffreq": 0,
+   "capacity_count10": 157,
+   "n_picked_10": 10
+  },
+  {
+   "word": "qokeedy",
+   "count": 307,
+   "max_disjoint": 50,
+   "max_disjoint_of": "kar",
+   "capacity_halffreq": 0,
+   "capacity_count10": 216,
+   "n_picked_10": 11
+  },
+  {
+   "word": "daiin",
+   "count": 305,
+   "max_disjoint": 36,
+   "max_disjoint_of": "pchedy",
+   "capacity_halffreq": 0,
+   "capacity_count10": 237,
+   "n_picked_10": 16
+  },
+  {
+   "word": "qokain",
+   "count": 275,
+   "max_disjoint": 37,
+   "max_disjoint_of": "lkeedy",
+   "capacity_halffreq": 0,
+   "capacity_count10": 323,
+   "n_picked_10": 19
+  },
+  {
+   "word": "qokedy",
+   "count": 274,
+   "max_disjoint": 53,
+   "max_disjoint_of": "cheody",
+   "capacity_halffreq": 0,
+   "capacity_count10": 318,
+   "n_picked_10": 17
+  },
+  {
+   "word": "ar",
+   "count": 266,
+   "max_disjoint": 35,
+   "max_disjoint_of": "olchedy",
+   "capacity_halffreq": 0,
+   "capacity_count10": 264,
+   "n_picked_10": 17
+  },
+  {
+   "word": "qokeey",
+   "count": 262,
+   "max_disjoint": 108,
+   "max_disjoint_of": "okar",
+   "capacity_halffreq": 0,
+   "capacity_count10": 315,
+   "n_picked_10": 13
+  },
+  {
+   "word": "or",
+   "count": 260,
+   "max_disjoint": 48,
+   "max_disjoint_of": "lkaiin",
+   "capacity_halffreq": 0,
+   "capacity_count10": 337,
+   "n_picked_10": 21
+  },
+  {
+   "word": "chey",
+   "count": 247,
+   "max_disjoint": 45,
+   "max_disjoint_of": "dair",
+   "capacity_halffreq": 0,
+   "capacity_count10": 300,
+   "n_picked_10": 17
+  },
+  {
+   "word": "qokaiin",
+   "count": 243,
+   "max_disjoint": 32,
+   "max_disjoint_of": "olaiin",
+   "capacity_halffreq": 0,
+   "capacity_count10": 372,
+   "n_picked_10": 22
+  },
+  {
+   "word": "shey",
+   "count": 201,
+   "max_disjoint": 43,
+   "max_disjoint_of": "chody",
+   "capacity_halffreq": 0,
+   "capacity_count10": 337,
+   "n_picked_10": 19
+  },
+  {
+   "word": "al",
+   "count": 185,
+   "max_disjoint": 46,
+   "max_disjoint_of": "checkhy",
+   "capacity_halffreq": 0,
+   "capacity_count10": 335,
+   "n_picked_10": 19
+  },
+  {
+   "word": "dar",
+   "count": 184,
+   "max_disjoint": 47,
+   "max_disjoint_of": "lchey",
+   "capacity_halffreq": 0,
+   "capacity_count10": 340,
+   "n_picked_10": 17
+  },
+  {
+   "word": "qokal",
+   "count": 170,
+   "max_disjoint": 42,
+   "max_disjoint_of": "cheo",
+   "capacity_halffreq": 0,
+   "capacity_count10": 294,
+   "n_picked_10": 16
+  },
+  {
+   "word": "okaiin",
+   "count": 168,
+   "max_disjoint": 57,
+   "max_disjoint_of": "shol",
+   "capacity_halffreq": 0,
+   "capacity_count10": 346,
+   "n_picked_10": 17
+  },
+  {
+   "word": "y",
+   "count": 164,
+   "max_disjoint": 59,
+   "max_disjoint_of": "oty",
+   "capacity_halffreq": 0,
+   "capacity_count10": 338,
+   "n_picked_10": 17
+  },
+  {
+   "word": "qokar",
+   "count": 141,
+   "max_disjoint": 98,
+   "max_disjoint_of": "sheey",
+   "capacity_halffreq": 98,
+   "capacity_count10": 351,
+   "n_picked_10": 14
+  }
+ ],
+ "IT": [
+  {
+   "word": "chedy",
+   "count": 487,
+   "max_disjoint": 31,
+   "max_disjoint_of": "ykaiin",
+   "capacity_halffreq": 0,
+   "capacity_count10": 163,
+   "n_picked_10": 10
+  },
+  {
+   "word": "ol",
+   "count": 417,
+   "max_disjoint": 38,
+   "max_disjoint_of": "qokchedy",
+   "capacity_halffreq": 0,
+   "capacity_count10": 208,
+   "n_picked_10": 12
+  },
+  {
+   "word": "shedy",
+   "count": 415,
+   "max_disjoint": 40,
+   "max_disjoint_of": "lkeey",
+   "capacity_halffreq": 0,
+   "capacity_count10": 182,
+   "n_picked_10": 11
+  },
+  {
+   "word": "aiin",
+   "count": 347,
+   "max_disjoint": 56,
+   "max_disjoint_of": "qoty",
+   "capacity_halffreq": 0,
+   "capacity_count10": 232,
+   "n_picked_10": 13
+  },
+  {
+   "word": "daiin",
+   "count": 311,
+   "max_disjoint": 34,
+   "max_disjoint_of": "pchedy",
+   "capacity_halffreq": 0,
+   "capacity_count10": 247,
+   "n_picked_10": 16
+  },
+  {
+   "word": "qokeedy",
+   "count": 305,
+   "max_disjoint": 46,
+   "max_disjoint_of": "kar",
+   "capacity_halffreq": 0,
+   "capacity_count10": 265,
+   "n_picked_10": 14
+  },
+  {
+   "word": "qokain",
+   "count": 275,
+   "max_disjoint": 41,
+   "max_disjoint_of": "lkeedy",
+   "capacity_halffreq": 0,
+   "capacity_count10": 326,
+   "n_picked_10": 20
+  },
+  {
+   "word": "qokedy",
+   "count": 271,
+   "max_disjoint": 51,
+   "max_disjoint_of": "cheody",
+   "capacity_halffreq": 0,
+   "capacity_count10": 307,
+   "n_picked_10": 15
+  },
+  {
+   "word": "qokeey",
+   "count": 264,
+   "max_disjoint": 101,
+   "max_disjoint_of": "okar",
+   "capacity_halffreq": 0,
+   "capacity_count10": 306,
+   "n_picked_10": 12
+  },
+  {
+   "word": "chey",
+   "count": 250,
+   "max_disjoint": 49,
+   "max_disjoint_of": "opchedy",
+   "capacity_halffreq": 0,
+   "capacity_count10": 329,
+   "n_picked_10": 17
+  },
+  {
+   "word": "or",
+   "count": 244,
+   "max_disjoint": 32,
+   "max_disjoint_of": "tchedy",
+   "capacity_halffreq": 0,
+   "capacity_count10": 304,
+   "n_picked_10": 17
+  },
+  {
+   "word": "ar",
+   "count": 244,
+   "max_disjoint": 38,
+   "max_disjoint_of": "lol",
+   "capacity_halffreq": 0,
+   "capacity_count10": 288,
+   "n_picked_10": 16
+  },
+  {
+   "word": "qokaiin",
+   "count": 240,
+   "max_disjoint": 33,
+   "max_disjoint_of": "olaiin",
+   "capacity_halffreq": 0,
+   "capacity_count10": 359,
+   "n_picked_10": 20
+  },
+  {
+   "word": "shey",
+   "count": 204,
+   "max_disjoint": 46,
+   "max_disjoint_of": "chody",
+   "capacity_halffreq": 0,
+   "capacity_count10": 366,
+   "n_picked_10": 22
+  },
+  {
+   "word": "al",
+   "count": 185,
+   "max_disjoint": 45,
+   "max_disjoint_of": "checkhy",
+   "capacity_halffreq": 0,
+   "capacity_count10": 361,
+   "n_picked_10": 22
+  },
+  {
+   "word": "dar",
+   "count": 184,
+   "max_disjoint": 44,
+   "max_disjoint_of": "lchey",
+   "capacity_halffreq": 0,
+   "capacity_count10": 363,
+   "n_picked_10": 20
+  },
+  {
+   "word": "okaiin",
+   "count": 167,
+   "max_disjoint": 60,
+   "max_disjoint_of": "shol",
+   "capacity_halffreq": 0,
+   "capacity_count10": 389,
+   "n_picked_10": 19
+  },
+  {
+   "word": "qokal",
+   "count": 167,
+   "max_disjoint": 38,
+   "max_disjoint_of": "qokchedy",
+   "capacity_halffreq": 0,
+   "capacity_count10": 377,
+   "n_picked_10": 20
+  },
+  {
+   "word": "qol",
+   "count": 145,
+   "max_disjoint": 103,
+   "max_disjoint_of": "otal",
+   "capacity_halffreq": 103,
+   "capacity_count10": 367,
+   "n_picked_10": 17
+  },
+  {
+   "word": "otedy",
+   "count": 138,
+   "max_disjoint": 46,
+   "max_disjoint_of": "kain",
+   "capacity_halffreq": 0,
+   "capacity_count10": 357,
+   "n_picked_10": 19
+  }
+ ],
+ "recut": {
+  "ZL_7": {
+   "zero_pairs_top20": 0,
+   "matching40": 8,
+   "top1": "chedy",
+   "top1_count": 493,
+   "top1_maxdisjoint": 27
+  },
+  "ZL_20": {
+   "zero_pairs_top20": 0,
+   "matching40": 1,
+   "top1": "chedy",
+   "top1_count": 493,
+   "top1_maxdisjoint": 10
+  },
+  "IT_7": {
+   "zero_pairs_top20": 0,
+   "matching40": 7,
+   "top1": "chedy",
+   "top1_count": 487,
+   "top1_maxdisjoint": 28
+  },
+  "IT_20": {
+   "zero_pairs_top20": 0,
+   "matching40": 0,
+   "top1": "chedy",
+   "top1_count": 487,
+   "top1_maxdisjoint": 9
+  }
+ }
+}
