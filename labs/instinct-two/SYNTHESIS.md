@@ -139,13 +139,23 @@ recto/verso) classify sections at 0.905, the same as the fifteen word features. 
 geometry component regressed out of the word features on each training fold, the real pages
 fall to 0.500, the majority baseline, and the control to 0.262. By the pre-registered rule
 that is INCONCLUSIVE, because the gap against the control stays at +0.238 while the absolute
-accuracy falls below 0.75. The substantive reading is that the Hand-2 section separation is
-layout. (`EXP-65`)
+accuracy falls below 0.75. Read alone, that says the Hand-2 section separation is layout.
+(`EXP-65`)
 
-The caveat that keeps this from being final: the geometry features are transcription-level
-proxies, and characters per line is partly a function of the words. The regression may remove
-lexical information along with the layout. A physical measurement of margins and headroom
-from the IIIF images, which the branch already pins, is the test that settles it.
+Then the decisive version. Physical page geometry measured from the pinned images, with no
+words in it at all (page box, headroom above the first text row, left and right margins,
+text-block width and height, ink density, line count), on the herbal and balneological pages
+where the images are measurable: 37 pages, held-out quire. Geometry alone classifies sections
+at 0.351, below the two-class chance level, so physical layout carries no section information.
+The word features reach 1.000 on this subset and 0.973 with the physical geometry regressed
+out, against a control at 0.730, gap +0.243. (`EXP-67`)
+
+The two controls disagree, and the disagreement is the finding. Transcription line geometry
+(characters per line, short-line share) separates sections almost perfectly, and it is partly
+a function of the words; physical margins and headroom do not separate them at all. So the
+section split is not page layout in Kummervold's sense, and it is not pure word choice either:
+it lives in the pattern of the written lines, which the branch cannot yet separate from the
+lexicon. Content in the weak sense still stands, with that layer named.
 
 ---
 
