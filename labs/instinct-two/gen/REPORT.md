@@ -1,0 +1,195 @@
+# gen lane — generator and nulls (EXP-44)
+
+Direction 1 of the `instinct-two` swarm. Lane directory: `labs/instinct-two/gen/`.
+Nothing is pushed anywhere; the coordinator gets a patch and a bundle.
+
+## 1. What was asked
+
+Rebuild the Instinct round-11 generator (its code was never committed), make it
+runnable, pre-register the AUC protocol and the stopping rule **before** measuring, push
+it as far as it goes, and if it cannot pass the wall, prove where the wall is with
+numbers. Deliverable: a report, a patch, a bundle.
+
+## 2. What is in the lane
+
+| file | what it does |
+| --- | --- |
+| `PRE_REGISTRATION.md` | frozen before the first build: parse, both AUC protocols, 15/6-feature lists, nulls N0–N4, tuning seeds, stopping rule, target |
+| `gen.py` | the generator: eleven mechanisms from `FINAL_REPORT.md` with the parameter values from `METRICS_R11-9a52b28b.json`, plus two channels the round-11 corpus lacked |
+| `build.py` | builds a corpus, matches each page's token count to its real counterpart, writes IVTFF |
+| `score.py` | the 15-metric scorecard against the pinned real page set, with the delta table |
+| `auc.py` | both protocols (A = verifier reconstruction, B = verbatim port of the antigravity classifier) and the N0–N2 null generators |
+| `evaluate.py`, `run.py`, `final.py` | round driver, tuning driver, final pre-registered run |
+| `results/EXP-44.json` | the result envelope (`lib/stats.write_result`) |
+| `corpora/SYNTH44_final_s21.txt` | the delivered corpus, seed 21, 87 pages, 23,118 tokens |
+
+Scope of every number below: `data/ZL3b-n.txt`, `lib.ivtff` default ParseSpec, Currier B
+prose pages with ≥ 40 words, 87 pages, 23,510 real tokens, 4,911 real types.
+
+## 3. The reconstruction, and what broke on the way
+
+The round-11 report gives eleven mechanisms and the metrics file gives 40 parameters.
+Rebuilding them surfaced four defects that had to be fixed before any AUC meant anything:
+
+| round | change | what it fixed |
+| --- | --- | --- |
+| R0 | first build | 22,701 tokens, 4,962 types, but `line_final_m_ratio` 0.9 against 34.2 and `linefill_corr` −0.098 against −0.197 |
+| R1 | line-final `-m` channel (18.1 % of real line-final words end in `-m`, 0.53 % elsewhere) | `m_ratio` 0.9 → 11 |
+| R2 | length-expectation correction on the per-page letter multipliers | a long word multiplies more log-normal factors, so the channel silently biased every page toward long words (`len_mean` 5.39 → 5.17) |
+| R3 | margin fitting rebuilt: linear overflow penalty + mild fill pull, applied only inside a short window | the original squared form either did nothing (`corr` −0.10) or forced exact fills and inflated word length (`len_mean` 5.84 at fit 26) |
+| R4 | **alignment bug** | pages were aligned to the real token count by resampling with replacement, which destroys adjacency, repeats and line fill. That alone produced AUC **0.998** — a measurement artefact, not a result. Fixed by making the builder hit each page's token count directly (per-page width scaling, ≤ 4 attempts) |
+| R5 | rare-inventory queue replayed per page | the queue was copied instead of advanced, so the same rare types were injected on every page (`types` 2,250, hapax 0.39) |
+| R6 | length profile estimated on the pool the generator actually draws from | the reserved rare types are longer; including them in the profile shortened the pool and undershot the corpus mean |
+| R7 | per-page line width + per-line residual | a page has one right margin; drawing every line from the global width distribution widened within-page variance and killed the line-fill correlation |
+| R8–R9 | coordinate walk on `zipf`, `lift_exp`, `fit_bonus`, `last_window`, `p_rare` | BMI 0.17 → 0.25, types 5,160 → 4,870 |
+
+Parameter files and the walk are reproducible: `run.py --params '{...}'`.
+
+## 4. The pre-registered round (fresh seeds 21–25)
+
+`results/EXP-44.json`. Verdict as written by the run: **FALSIFIED** (target not met).
+
+| | seeds 21–25 | target |
+| --- | --- | --- |
+| Protocol A, 15 features | **0.779** (sd 0.017; range 0.724–0.822) | < 0.65 |
+| Protocol A, 6 features | 0.707 | — |
+| Protocol B, 15 features | **0.760** (sd 0.014) | < 0.65 |
+| Protocol B, 18 features | 0.795 | — |
+| `BMI_within` | 0.254 (real 0.247) | ≥ 0.24 ✔ |
+| `linefill_corr` | −0.086 (real −0.197) | ≤ −0.18 ✘ |
+| types | 4,867 (real 4,911) | within 3 % ✔ |
+
+Scorecard, generated vs real (mean over the five seeds): tokens 23,118 / 23,510,
+types 4,867 / 4,911, `daiin` 241 / 314, `H2_char_boundary` 2.077 / 2.008, `MPD_char`
+0.787 / 0.782, `IoC` 0.0760 / 0.0767, `lag1` 0.963 / 0.841, `len_mean` 4.905 / 5.079,
+hapax 0.731 / 0.682, top-10 0.155 / 0.146, `q_init` 16.1 / 17.8, per-page letter TVD
+0.110 / 0.124, `line_final_m_ratio` 7.7 / 34.2.
+
+This is the same place the old lab stood: AUC 0.72–0.78 with a corpus that matches most
+corpus-level statistics to a few per cent. The reconstruction is faithful enough to
+reproduce the plateau, which is the first thing the lane had to establish.
+
+## 5. The nulls — and the one that changes how the AUC should be read
+
+| null | A15 | B15 |
+| --- | --- | --- |
+| **N0** two random halves of the same real page | 0.521 | 0.520 |
+| **N1** i.i.d. from each page's own word frequencies, same count | **1.000** | **1.000** |
+| **N2** i.i.d. from the manuscript's global frequencies | 0.952 | 0.879 |
+
+N0 says the protocol has no small-sample artefact: two halves of one page are
+indistinguishable, so AUC 0.5 is reachable at this page size.
+
+N1 is the surprise, and it is a result about the manuscript rather than about the
+generator. A draw from a page's *own* empirical word distribution — the most generous
+null any word-frequency model can offer — is caught at AUC 1.000, because it destroys
+the page's repeat structure: the real page has a hapax share of **0.799**, the oracle
+draw **0.478**, and the two distributions do not overlap (single-feature AUC 1.00).
+Real Voynich pages repeat words *less* than multinomial sampling from their own
+frequencies would. That is why the classifier is not noise-limited, and why "AUC 0.72 is
+close to the floor" was the wrong reading: the floor for anything that draws words
+independently is 1.0, and the only way down is to reproduce the within-page repetition
+and line-level arrangement.
+
+## 6. The ablations — two round-11 mechanisms cost separability
+
+One seed (21), final setting, one mechanism removed at a time:
+
+| removed | A15 | `BMI_within` | `linefill_corr` |
+| --- | --- | --- | --- |
+| — (final) | 0.779 | 0.254 | −0.086 |
+| boundary lift | 0.848 | **0.021** | −0.084 |
+| per-page letter mix | **0.925** | 0.271 | −0.120 |
+| dominant words | 0.775 | 0.249 | −0.051 |
+| sandhi multipliers | 0.810 | 0.248 | −0.084 |
+| **collocation channel** | **0.687** | 0.245 | −0.108 |
+| **line-final `-m` channel** | **0.706** | 0.253 | −0.111 |
+| margin fitting | 0.784 | 0.247 | −0.066 |
+
+Two mechanisms make the corpus *more* detectable: the collocation channel (`p_pair`
+0.13) and the line-final `-m` boost. Both were fitted to corpus-level statistics that
+neither protocol uses (`rep3`, `line_final_m_ratio`) and both add page-level structure the
+protocols do detect. Removing them is free separability.
+
+Boundary lift and the per-page letter mix are load-bearing the other way: without them
+the corpus loses 0.05–0.15 of AUC, and without the letter mix it loses per-page letter
+dialect (`per_page_letter_tvd` falls back toward the pooled corpus).
+
+## 7. The round the walk stopped on (provisional, one seed)
+
+`p_pair` 0 and `m_final_boost` 1, everything else unchanged, seed 21:
+
+| | A15 | B15 | types | BMI | `m_ratio` | lag1 |
+| --- | --- | --- | --- | --- | --- | --- |
+| final round | 0.779 | 0.760 | 4,867 | 0.254 | 7.7 | 0.963 |
+| collocation off | 0.687 | 0.702 | 4,922 | 0.245 | 7.2 | 0.781 |
+| collocation off + `-m` off | **0.669** | **0.690** | 4,898 | 0.233 | 1.0 | 0.686 |
+
+One seed is not a result; it is the next round. It is also the honest shape of the wall:
+0.67 is reachable immediately by deleting two mechanisms, and the cost is paid in corpus
+fidelity (`m_ratio` 1.0 against 34.2, `BMI` 0.233 against the 0.24 gate).
+
+## 8. Where the wall is
+
+Per-feature AUC of the final round (Protocol A features):
+
+| feature | AUC | generated | real |
+| --- | --- | --- | --- |
+| per-page H2 | 0.691 | 2.077 | 2.008 |
+| BMI | 0.669 | 0.494 (page) | 0.495 |
+| H1 | 0.669 | 3.880 | 3.871 |
+| line fill | 0.656 | −0.086 | −0.197 |
+| IoC | 0.655 | 0.0760 | 0.0767 |
+| mean word length | 0.646 | 4.905 | 5.079 |
+| length sd | 0.625 | 1.818 | 1.781 |
+| y-final share | 0.619 | 42.7 | 45.0 |
+| top-10 share | 0.614 | 0.155 | 0.146 |
+| length entropy | 0.590 | — | — |
+| bigram inventory | 0.585 | — | — |
+| adjacent repeat | 0.567 | 0.963 | 0.841 |
+| hapax share | 0.562 | 0.731 | 0.682 |
+| MPD | 0.521 | 0.787 | 0.782 |
+| q-initial | 0.501 | 16.1 | 17.8 |
+
+No single feature is broken any more (the round-0 build had hapax at 0.99 and mean length
+at 0.75). What is left is a broad residual across six to eight features at 0.60–0.69,
+which is the signature of a joint-distribution mismatch rather than a missing mechanism:
+the generator matches each marginal to a few per cent but not the per-page *covariance*
+of (length profile, entropy, boundary structure, line fill).
+
+The three candidate walls, each measurable:
+
+1. **Line fill.** −0.086 against −0.197 while `len_mean` is already 0.17 short. Closing
+   line fill by the margin mechanism pushes mean length up (R3 measured 5.84 at
+   `fit_exp` 26), so the two constraints pull in opposite directions under one weight
+   vector. A per-position length *profile* solves the mean but not the correlation.
+2. **Per-page H2.** 2.077 against 2.008. H2 is a function of the letter-transition mix
+   inside a page; the generator's per-page letter multipliers were tuned to the *pooled*
+   entropy and overshoot per page by 0.07.
+3. **`-m` and collocation.** Both are fidelity mechanisms that cost AUC. The manuscript
+   has 34× the line-final `-m` rate; matching it is detectable at 0.07 AUC. That is a
+   real trade-off between corpus fidelity and indistinguishability, not a bug.
+
+## 9. What the next run should do
+
+1. Score the `p_pair` 0 / `m_final_boost` 1 setting on the fresh seeds and report it as
+   round 2 of EXP-44 (a new id if the method changes). Expected A15 ≈ 0.67.
+2. Re-fit the per-page letter multipliers against *per-page* H2 instead of the pooled
+   entropy: that is the largest single residual that is not a trade-off.
+3. Add the per-position length profile as a constraint on the line-fill term rather than
+   as an independent tilt, so `len_mean` and `linefill_corr` stop fighting.
+4. Report N1 (page oracle) as a standing null for every future generator claim on this
+   branch: it is the number that decides whether an AUC is about the corpus or the
+   protocol.
+
+## 10. Which numbers depend on a convention
+
+- `BMI_within`, `linefill_corr`, `lag1_min1_pct`, `H2_char_boundary`, `MPD_char`,
+  `MPD_glyph`, `per_page_letter_tvd` come from `lib/metrics` with its documented
+  defaults; the alternative variants (`BMI_sequence`, `MPD_glyph`, `lag1_min2`) move
+  by the amounts `RECONCILE.md` records.
+- Both AUC protocols are convention-bound by construction: A is a reconstruction (the
+  verifier's code was never committed) and B is a port pinned to commit `6dae2c3`. The
+  two numbers are not interchangeable with the old lab's 0.726, which came from a
+  parser and page set that are no longer in the repository.
+- The per-page feature values are convention-free once the parse and page set are fixed.

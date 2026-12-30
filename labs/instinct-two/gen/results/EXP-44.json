@@ -1,0 +1,242 @@
+{
+  "exp_id": "EXP-44",
+  "lane": "gen",
+  "claim": "A generator built only from the agreed constraint set, with the Instinct round-11 mechanism reconstructed and extended with the line-final -m channel and an empirical length profile, stays below 15-feature AUC 0.65 on both pre-registered protocols.",
+  "pre_registered": "labs/instinct-two/gen/PRE_REGISTRATION.md",
+  "scope": {
+    "corpus": "data/ZL3b-n.txt",
+    "parse": "lib.ivtff default (braces=unwrap, uncertain=glyph, alt=first)",
+    "pages": "Currier B, prose, >= 40 words",
+    "n_pages": 87
+  },
+  "metrics": {
+    "A15_mean": 0.7786021931562954,
+    "A15_sd": 0.038828792569243605,
+    "A6_mean": 0.7064975558197912,
+    "B15_mean": 0.7604174924032236,
+    "B15_sd": 0.040264808453396896,
+    "B18_mean": 0.7987052450786101,
+    "metrics_mean": {
+      "tokens": 23118.2,
+      "types": 4867.4,
+      "pages": 87.0,
+      "daiin": 241.0,
+      "H1_char": 3.8795200000000003,
+      "H2_char_boundary": 2.07676,
+      "H2_char_internal": 1.7501600000000004,
+      "IoC_raw": 0.07602,
+      "IoC_digraph": 0.08075999999999998,
+      "IoC_word": 0.00434,
+      "MPD_char": 0.7867,
+      "MPD_glyph": 0.81666,
+      "BMI_within": 0.2541,
+      "BMI_sequence": 0.2125,
+      "lag1_min1_pct": 0.9628,
+      "lag1_min2_pct": 0.9349999999999999,
+      "linefill_corr": -0.08644,
+      "line_final_m_ratio": 7.730600000000001,
+      "len_mean": 4.9054,
+      "len_sd": 1.8177999999999996,
+      "ttr": 0.21056,
+      "hapax_share": 0.73054,
+      "top10_share": 0.15519999999999998,
+      "q_init_pct": 16.108,
+      "qo_init_pct": 15.616,
+      "o_init_pct": 23.486,
+      "y_final_pct": 42.658,
+      "per_page_letter_tvd": 0.11016
+    },
+    "real": {
+      "tokens": 23510,
+      "types": 4911,
+      "pages": 87,
+      "daiin": 314,
+      "H1_char": 3.8706,
+      "H2_char_boundary": 2.0082,
+      "H2_char_internal": 1.6873,
+      "IoC_raw": 0.0767,
+      "IoC_digraph": 0.0817,
+      "IoC_word": 0.0041,
+      "MPD_char": 0.7821,
+      "MPD_glyph": 0.8188,
+      "BMI_within": 0.2468,
+      "BMI_sequence": 0.2232,
+      "sandhi_within": {
+        "qo_n": 3789,
+        "o_n": 4975,
+        "qo_pct": 78.06809184481394,
+        "o_pct": 37.949748743718594,
+        "gap_pts": 40.11834310109534
+      },
+      "lag1_min1_pct": 0.841,
+      "lag1_min2_pct": 0.841,
+      "linefill_corr": -0.1965,
+      "line_final_m_ratio": 34.191,
+      "len_mean": 5.079,
+      "len_sd": 1.781,
+      "ttr": 0.2089,
+      "hapax_share": 0.6815,
+      "top10_share": 0.1458,
+      "q_init_pct": 17.83,
+      "qo_init_pct": 17.44,
+      "o_init_pct": 22.35,
+      "y_final_pct": 44.96,
+      "per_page_letter_tvd": 0.1241
+    },
+    "single_feature_A": {
+      "H2": 0.69124058660325,
+      "H1": 0.668648434403488,
+      "IoC": 0.6545118245474963,
+      "len_mean": 0.6455938697318008,
+      "len_sd": 0.6250495441934205,
+      "len_ent": 0.5904346677236094,
+      "MPD": 0.5208746201611838,
+      "hapax": 0.56156691769058,
+      "top10": 0.6138195270181002,
+      "BMI": 0.6694411414982164,
+      "adj_rep": 0.5667195138063152,
+      "linefill": 0.655502708415907,
+      "bigram_inv": 0.5847536002113886,
+      "q_init": 0.5005284713964857,
+      "y_final": 0.6191042409829568
+    }
+  },
+  "nulls": {
+    "N0_split_half": {
+      "A": {
+        "auc15_mean": 0.5209142555159201,
+        "auc15_sd": 0.009743366670885358,
+        "auc6_mean": 0.4576826529264103,
+        "auc6_sd": 0.0078069240838741245,
+        "seeds": [
+          3,
+          5,
+          11,
+          13,
+          17
+        ]
+      },
+      "B": {
+        "auc15": 0.5198837362927732,
+        "auc18": 0.5190910291980446
+      }
+    },
+    "N1_page_oracle": {
+      "A": {
+        "auc15_mean": 1.0,
+        "auc15_sd": 0.0,
+        "auc6_mean": 0.7847271766415643,
+        "auc6_sd": 0.020669709768063024,
+        "seeds": [
+          3,
+          5,
+          11,
+          13,
+          17
+        ]
+      },
+      "B": {
+        "auc15": 1.0,
+        "auc18": 0.9996036464526358
+      }
+    },
+    "N2_global_iid": {
+      "A": {
+        "auc15_mean": 0.9519883736292772,
+        "auc15_sd": 0.005706053507734742,
+        "auc6_mean": 0.7992072929052716,
+        "auc6_sd": 0.011298741321014476,
+        "seeds": [
+          3,
+          5,
+          11,
+          13,
+          17
+        ]
+      },
+      "B": {
+        "auc15": 0.8787158145065398,
+        "auc18": 0.9855991544457656
+      }
+    }
+  },
+  "ablations": {
+    "no_boundary_lift": {
+      "A15": 0.8478002378121283,
+      "BMI_within": 0.0211,
+      "linefill_corr": -0.084,
+      "types": 4886
+    },
+    "no_letter_mix": {
+      "A15": 0.9244814374421985,
+      "BMI_within": 0.2708,
+      "linefill_corr": -0.1203,
+      "types": 4898
+    },
+    "no_dominant_words": {
+      "A15": 0.7751354207953495,
+      "BMI_within": 0.2486,
+      "linefill_corr": -0.051,
+      "types": 4865
+    },
+    "no_sandhi": {
+      "A15": 0.8099352622539305,
+      "BMI_within": 0.2476,
+      "linefill_corr": -0.0841,
+      "types": 4969
+    },
+    "no_collocation": {
+      "A15": 0.6869863918615405,
+      "BMI_within": 0.2451,
+      "linefill_corr": -0.1078,
+      "types": 4922
+    },
+    "no_line_final_m": {
+      "A15": 0.7064341392522129,
+      "BMI_within": 0.2527,
+      "linefill_corr": -0.1105,
+      "types": 4889
+    },
+    "no_margin_fit": {
+      "A15": 0.7841194345356058,
+      "BMI_within": 0.2466,
+      "linefill_corr": -0.0664,
+      "types": 4920
+    }
+  },
+  "verdict": "FALSIFIED",
+  "seeds": {
+    "tuning": [
+      11,
+      12,
+      13
+    ],
+    "reported": [
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "band": [
+      3,
+      5,
+      11,
+      13,
+      17
+    ]
+  },
+  "params": {
+    "zipf": 0.92,
+    "lift_exp": 1.2,
+    "fit_exp": 10.0,
+    "fit_bonus": 2.0,
+    "last_window": 10.0,
+    "close_window": 6.0,
+    "m_final_boost": 40.0,
+    "grad": 1.0,
+    "p_rare": 0.14
+  },
+  "code_sha": "0b3fb01d037c651eb1b3466cd82a61289445739948e03ddf1ddc5d3ea7e25f7d",
+  "notes": "Reconstruction, not the original round: the round-11 code was never committed. Tuning seeds 11-13, reported seeds 21-25, per PRE_REGISTRATION.md section 4."
+}
