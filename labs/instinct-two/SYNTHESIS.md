@@ -105,6 +105,18 @@ features, and the generator's pages at 0.512, which is what a corpus with no sec
 mechanism should do. The cross-test fails because the training side carries no signal, not
 because the real side lacks one. (`EXP-61`)
 
+**The lead now has one result that clears its pre-registered bar.** E6 repeated the
+section test the right way: train on real pages from some quires, test on real pages from
+held-out quires, with the generator as the control for what 15 word-level features achieve
+without any section channel. Real accuracy 0.817 (CI 0.732 to 0.902), generator control
+0.561, gap +0.256 (CI +0.134 to +0.378), permutation null 95th percentile 0.440, majority
+baseline 0.390. All three pre-registered conditions hold. Two caveats, both stated before
+the run and both load-bearing: the control is not at chance, so a section-free corpus still
+carries section-correlated structure at 0.561, and section is not automatically meaning. The
+honest label is content in the weak sense, page-level structure the arrangement model does
+not contain. Whether that structure is scribal, register or semantic is not decided here.
+(`EXP-62`)
+
 **That lead has a named confound, and it is a big one.** In this manuscript section
 coincides almost exactly with scribe and dialect: the herbal section is Currier A in hand 1,
 the recipes are Currier B in hand 3, the balneological pages are hand 2. A classifier that
@@ -166,7 +178,7 @@ mechanism over a fixed word table.
 | Sheet = production state, no shared content | the same scribe encoded unrelated content on the two halves of one sheet while holding orthography constant | natural |
 | Shared inventory with local drift | natural: one codebook, with per-scribe or per-section variation | natural if the table is fixed; the drift is not required |
 | Labels isolated, object-bound | natural: names | natural: a separate channel |
-| Section structure at 0.878 on word features, absent from the generator | natural: sections carry different subject matter | natural only if the generator is given the section; as it stands it produces none, which is a real gap for (B) (`EXP-61`, with the section-versus-scribe confound unresolved) |
+| Section structure: 0.817 cross-quire against a 0.561 generator control | natural: sections carry different subject matter | the gap is real and the generator produces no section structure at all, which is (B)'s largest remaining gap (`EXP-62`); the scribe/register/semantic split is unresolved |
 | 0.30 bits/word residual order | this is where the meaning would be; it is small (11% of Latin) but not zero | the hardest item: a hoax generator must produce that residue as noise. Note that the topic metric built on this residue is sharing-dominated, so it cannot yet separate topic from vocabulary reuse (`EXP-59`, `EXP-60`) |
 
 After `EXP-49`, `EXP-57` and `EXP-58`, one shape survives both tests: a syllabary-like code
