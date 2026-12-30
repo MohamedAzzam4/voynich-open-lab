@@ -1,0 +1,57 @@
+{
+  "exp_id": "EXP-63",
+  "lane": "gen",
+  "claim": "E7: E6's section result re-run on a single hand (Hand 2), so no accuracy can come from scribal differences.",
+  "pre_registered": "labs/instinct-two/gen/PRE_REGISTRATION-E7.md (committed before the run)",
+  "scope": {
+    "corpus": "data/ZL3b-n.txt Currier B prose, Hand 2 only, 42 pages",
+    "sections": [
+      "astronomical",
+      "balneological",
+      "herbal"
+    ],
+    "balance": [
+      3,
+      19,
+      20
+    ],
+    "split": "5-fold grouped by quire, pooled out-of-fold",
+    "features": "15 Protocol A page features",
+    "control": "generator E3 setting seed 41, same pages and labels"
+  },
+  "metrics": {
+    "acc_real": 0.9047619047619048,
+    "real_ci": [
+      0.8095238095238095,
+      0.9761904761904762
+    ],
+    "acc_control": 0.7142857142857143,
+    "majority": 0.47619047619047616,
+    "gap": 0.19047619047619047,
+    "gap_ci": [
+      0.0714285714285714,
+      0.33333333333333326
+    ],
+    "perm_null": {
+      "mean": 0.4372619047619048,
+      "p95": 0.5726190476190471
+    }
+  },
+  "nulls": {
+    "permutation_split": {
+      "n": 200,
+      "seed": 11,
+      "mean": 0.4372619047619048,
+      "p95": 0.5726190476190471
+    },
+    "generator_control": 0.7142857142857143
+  },
+  "verdict": "CONTENT, NOT SCRIBES - the gap survives hand stratification",
+  "seeds": {
+    "bootstrap": 11,
+    "permutation": 11,
+    "generator": 41
+  },
+  "code_sha": "e6.py pipeline at the EXP-63 commit",
+  "notes": "Hand 1 has no Currier B prose pages in this page set, so the stratification was run on Hand 2, the only single hand spanning all three sections (pre-registered before the run). Real 0.905 (CI 0.810-0.976) against control 0.714, majority 0.476, permutation null mean 0.437 / p95 0.573. Gap +0.190, CI +0.071 to +0.333: excludes zero and clears +0.15, so the gap shrinks from E6's +0.256 but does not collapse. Limitations stated: 42 pages, only 3 astronomical pages, and the control at 0.714 is a strong baseline within one hand - the gap is the residual beyond what 15 word-level features achieve on a section-free corpus of the same hand."
+}

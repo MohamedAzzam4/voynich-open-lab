@@ -499,3 +499,37 @@ page-association statistic cannot be nulled by permutation because it is dominat
 between-page vocabulary sharing (E4), and the section layer is not reproducible at all
 (E6: 0.817 against 0.561). The manuscript carries page-level structure that no
 arrangement-only model on this branch has produced.
+
+## 19. E7 (EXP-63) — single-hand stratification: the gap shrinks but does not collapse
+
+`PRE_REGISTRATION-E7.md`, committed before the run. **Hand 1 has no Currier B prose pages
+in this page set**, so the stratification was run on Hand 2 (42 pages: herbal 20,
+balneological 19, astronomical 3), the only single hand spanning all three sections. That
+substitution was stated in the pre-registration, before the run.
+
+| | accuracy | 95 % CI |
+| --- | --- | --- |
+| **real, Hand 2, cross-quire** | **0.905** | 0.810 – 0.976 |
+| generator control, same pages | 0.714 | — |
+| majority baseline | 0.476 | — |
+| permutation null | mean 0.437, p95 0.573 | — |
+| **gap** | **+0.190** | **+0.071 – +0.333** |
+
+**Verdict: CONTENT, NOT SCRIBES.** The gap survives hand stratification: 0.905 against
+0.714, CI excluding zero, clearing the +0.15 threshold.
+
+Three honest limitations:
+
+1. It shrinks. E6's gap was +0.256; holding the hand fixed leaves +0.190, so about a
+   quarter of E6's gap was hand. The rest is not.
+2. The control rises to 0.714. Within one hand, 15 word-level features already separate
+   the sections well without any section channel, so the structure-free baseline is strong
+   and the gap is what is left beyond it, not the whole 0.905.
+3. The sample is small and unbalanced: 42 pages, 3 of them astronomical, and the bootstrap
+   CI is correspondingly wide (+0.071 to +0.333). A three-page class can be carried by two
+   or three pages.
+
+Read with E6, the result is that section structure in the real text is neither an artefact
+of the arrangement statistics nor of scribal hand, at the resolution these 15 features
+have. What it does not distinguish is register from meaning: the sections differ in subject
+matter, and a word-statistics classifier will see that difference whatever its cause.
