@@ -458,3 +458,44 @@ from half the quires and test on real pages from the other half, with the genera
 only as a control for what 15 word-level features can achieve without section structure.
 That is a content test on the manuscript alone, and it is the next run if the coordinator
 wants it.
+
+## 18. E6 (EXP-62) — cross-quire section classification: the branch's first content result
+
+`PRE_REGISTRATION-E6.md`, committed before the run. 82 Currier B prose pages in three
+sections, 12 quires, 5-fold grouped by quire so no page's quire appears on both sides.
+
+| | accuracy | 95 % CI |
+| --- | --- | --- |
+| **real, cross-quire** | **0.817** | 0.732 – 0.902 |
+| generator control (same pipeline, same labels) | 0.561 | — |
+| majority baseline | 0.390 | — |
+| permutation null (labels shuffled, 200 draws) | mean 0.337, p95 0.440 | — |
+| **gap, real − control** | **+0.256** | **+0.134 – +0.378** |
+
+**Verdict: CONTENT READING SUPPORTED.** All three pre-registered conditions hold: the real
+accuracy (0.817) clears the permutation null's 95th percentile (0.440) by a wide margin;
+the gap (+0.256) clears the +0.15 threshold; and the bootstrap CI of the gap excludes
+zero.
+
+Two caveats, both stated before the run and both load-bearing:
+
+1. **The control is not at chance.** The generator reaches 0.561 on the same split, well
+   above the 0.390 majority, so 15 word-level features carry section-correlated structure
+   even with no section channel. The gap is the part that channel-free structure does not
+   explain — which is why the control was pre-registered as the comparison rather than the
+   majority baseline.
+2. **Section structure is not automatically meaning.** The manuscript's sections differ in
+   hand, register and subject matter; a page-level word-statistics classifier will separate
+   them if any of those differ. What E6 establishes is that the real text carries
+   section-specific word-level structure that a section-free generator of the same
+   arrangement statistics does not, on a held-out-quire split, by 0.256 accuracy. Whether
+   that structure is scribal, register or semantic is not decided here, and the honest
+   label for it is content in the weak sense: page-level information the arrangement model
+   does not contain.
+
+With E3, E4 and E5 this makes a coherent picture: the arrangement layer is reproducible
+without meaning (E3's +0.026 bits is inside the generator's own seed spread), the
+page-association statistic cannot be nulled by permutation because it is dominated by
+between-page vocabulary sharing (E4), and the section layer is not reproducible at all
+(E6: 0.817 against 0.561). The manuscript carries page-level structure that no
+arrangement-only model on this branch has produced.

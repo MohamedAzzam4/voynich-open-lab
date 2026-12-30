@@ -1,0 +1,58 @@
+{
+  "exp_id": "EXP-62",
+  "lane": "gen",
+  "claim": "E6: cross-quire section classification on the real manuscript with the generator as a no-section-structure control, per main's instruction after E5.",
+  "pre_registered": "labs/instinct-two/gen/PRE_REGISTRATION-E6.md (committed before the run)",
+  "scope": {
+    "corpus": "data/ZL3b-n.txt Currier B prose, 82 pages in three sections",
+    "sections": [
+      "astronomical",
+      "balneological",
+      "herbal"
+    ],
+    "split": "5-fold grouped by quire (12 quires), pooled out-of-fold",
+    "features": "15 Protocol A page features",
+    "control": "generator E3 setting seed 41, same folios and labels"
+  },
+  "metrics": {
+    "acc_real": 0.8170731707317073,
+    "real_ci": [
+      0.7317073170731707,
+      0.9024390243902439
+    ],
+    "acc_control": 0.5609756097560976,
+    "majority": 0.3902439024390244,
+    "gap": 0.25609756097560965,
+    "gap_ci": [
+      0.13414634146341464,
+      0.3780487804878049
+    ],
+    "perm_null": {
+      "mean": 0.336890243902439,
+      "p95": 0.4396341463414632,
+      "n": 200,
+      "seed": 11
+    }
+  },
+  "nulls": {
+    "permutation_split": {
+      "n": 200,
+      "seed": 11,
+      "mean": 0.336890243902439,
+      "p95": 0.4396341463414632
+    },
+    "generator_control": 0.5609756097560976,
+    "e5_within_corpus": {
+      "real": 0.878,
+      "synthetic": 0.512
+    }
+  },
+  "verdict": "CONTENT READING SUPPORTED (all three pre-registered conditions met)",
+  "seeds": {
+    "bootstrap": 11,
+    "permutation": 11,
+    "generator": 41
+  },
+  "code_sha": "e6.py at the EXP-62 commit",
+  "notes": "Real cross-quire accuracy 0.817 (95% CI 0.732-0.902) against a permutation null mean 0.337 / p95 0.440 and a generator control 0.561; gap +0.256 with 95% CI +0.134 to +0.378, which excludes zero and clears the pre-registered +0.15. Condition (i) 0.817 > 0.440 holds, (ii) gap >= 0.15 holds, (iii) CI excludes 0. CAVEAT: the control at 0.561 is above the 0.390 majority, so 15 word-level features carry some section-correlated structure without a section channel; the gap is the part not explained by that. CAVEAT 2: section separation can be scribal hand or register rather than meaning - the test shows section-specific word-level structure exists in the real text and not in a section-free generator, and does not by itself decide which of those it is."
+}
