@@ -18,3 +18,7 @@ Two lanes, 30 December 2026, each with its own report, runnable script and raw J
 **A second, independent statistic points the same way.** Rare words cluster far less than in any real text: page-scale ratio 2.66 against a real minimum of 4.89, section-scale 1.60 against 1.82. It is independent of the doubleton share across the 24 real corpora, so it is a second fact. Fitted to the doubleton share, all three surviving candidate processes leave the clustering at 8.8 to 11.6; fitted to the clustering, the page-local process gives a doubleton share of 0.058 and 10,745 types. No single-parameter mechanism produces both measured properties.
 
 Nothing in this wave identifies the manuscript's language, meaning or mechanism.
+
+## Cipher-family verdict
+
+Every cipher family tested so far fails at least one manuscript statistic, under two assumptions (no line state, and a codebook not optimized against the manuscript diagnostics); the verifier broke the nomenclator lane ceiling argument, so that report ceiling claim and its "every family excluded" wording are superseded by REPORT_VERIFIER_PASS4.
