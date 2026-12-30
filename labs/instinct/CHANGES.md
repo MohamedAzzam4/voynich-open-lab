@@ -282,3 +282,109 @@ Nothing here is a decipherment.
    only because the branch keeps its correction trail) takes it to about 17,500; adding Appendix A
    (283 words) to that takes it to about 17,200. None of those should be removed from the branch, only
    from this file.
+
+---
+
+## 6. Wave 21: the two facts become one fitted grammar
+
+Base: branch `Instinct`, head `dbd2cc751b54f1e6475fc3c783e962d943626763`. The document was headed
+"after wave 20" and is now headed "after wave 21". Every entry below names the sentence by its old
+section and its content, the wave that forced the change, and what the document says now.
+Sentences are identified, not quoted verbatim, so nothing here can drift out of sync with the
+source text.
+
+Nothing here is a decipherment.
+
+---
+
+### 6.1 Structural changes
+
+| change | forced by |
+|---|---|
+| Title "after wave 20" becomes "after wave 21", and the second paragraph now says the document was updated after wave 21, which folded the branch's two remaining facts into one fitted grammar and left the open list a residual and a one-parameter test. | wave 21 |
+| New §1.18: the two remaining facts are two readings of one fitted grammar, and the form space is not exhausted. It carries the headroom regression, the manuscript's headrooms, the residual, type discovery, the eight candidates on fifteen measurements, what the pair constrains, and the nine-glyph bound. | wave 21 |
+| §1.4 gains a row: the `-m` law at a B-sized object, 0.983 on 59 tokens against the corpus-wide 0.808. | wave 21 |
+| §1.12's character-level paragraph: the order-one value stops being quoted as a conditional entropy and is given normalised. | wave 21 |
+| §1.14's opening and its "two facts, not one" paragraph are rescoped: the R² 0.645 stands and the reading goes. | wave 21 |
+| §2 gains three rows: the novel share as a property of the form space, the saturated space as an exhausted space, and a form-space process that reaches both facts while keeping the profile. | wave 21 |
+| §3.2's character-breadth row is rewritten around the headroom, and a row is added for the headroom residual. | wave 21 |
+| §4: item 4.2, what produces a saturated form space, is replaced by two items, 4.2 the headroom residual and 4.3 the fifteen-at-once test; items 4.3 to 4.13 renumber to 4.4 to 4.14; the preamble says what wave 21 replaced. | wave 21 |
+| §5 gains a fourth table, §5.4, with five rows; the section preamble now names four tables instead of three. | wave 21 |
+| §6: nineteen disagreements become twenty-three, and 6.20 to 6.23 are new. | wave 21 |
+| §8: eight items become nine. The old item 1 is removed, two items are inserted at the top, and the old items 2 to 8 become 3 to 9. | wave 21 |
+| Appendix A gains one row (wave 21). Appendix B gains two statistics: headroom and type-discovery slope. | wave 21 |
+| §0, §7, §5.1 to §5.3 and the appendices' existing rows are untouched. | none |
+
+---
+
+### 6.2 Sentences removed, corrected, narrowed or reattributed
+
+| old section | the sentence, identified | forced by | what it says now |
+|---|---|---|---|
+| §1.14 | "Wave 19 ran both through the same instrument and they are two facts, not one", and "They are not one phenomenon because across real texts they move in opposite directions ... which no monotone extension of the real relation reaches" | wave 21 lane A, §3 and §9 | Rescoped: wave 19 read them as two facts, wave 21 finds them two readings of one fitted grammar at R² 0.876 on a headroom that includes the inventory. The R² 0.645, slope −3.30 and Spearman −0.87 stand as measured and are withdrawn as the reading, and the manuscript's position is the floor of a relation rather than outside a monotone extension of it. Source: `wave21/saturation §3, §9`; `data/e02_decompose.json`. |
+| §1.12 | "B's next-glyph breadth is 1.63 bits at order four and 0.83 at order one, against 2.33 to 2.88 and 1.09 to 1.19 in every real corpus" | wave 21 lane A, §9 | Order four kept. Order one: the estimator mixes 0.2 of the probability mass, so 0.83 is not a conditional entropy; the branch quotes it normalised at 1.78 against 3.09 to 3.61, and every comparison drawn at order one stands. Source: `tables/t01_reference.csv`, columns `breadth1.heldout.breadth` and `breadth1_norm.heldout.breadth`. |
+| new §1.18 | no section | wave 21 lane A, §2 to §9 | The novel share is predicted by breadth times mean length minus log2 of the inventory at R² 0.876 across 33 objects, against 0.665 for breadth alone, 0.816 for breadth times length and 0.133 for the inventory; the manuscript's headrooms are B −2.42, S −1.98, H −1.24, T −0.73 against a real −0.87 to +5.29 with `english_prayer` and `hebrew` the only negatives; every section sits 0.07 to 0.10 of token share below the line; type discovery gives B 0.673 inside the real 0.489 to 0.953; eight candidates on fifteen measurements, two in the corner and neither usable; the pair constrains branching, the length tail and the inventory, not the space; the nine-glyph bound closes the gap at one parameter and is added to the line machine. Source: `wave21/saturation §2-§9`; `data/e0*.json`, `tables/t0*.csv`. |
+| §2 | no rows for the novel share's origin, the exhausted space or the candidate set | wave 21 lane A, §3, §5, §6, §8 | Three rows added, each with the measurement that kills the hypothesis. |
+| §3.2 | row "The manuscript's character breadth ... how a text with an ordinary word-level profile has an unordinary character-level one. Not the transcription" | wave 21 lane A, §3 to §8 | Rewritten: the description keeps the breadth and adds the order-one caveat, the headroom that predicts the novel share at R² 0.876, and the three properties the pair constrains. What is missing is the identity of the process, with the transcription and an exhausted space both excluded and the residual named. |
+| §3.2 | no row for the residual | wave 21 lane A, §3 and §5 | New row: every section 0.07 to 0.10 of token share below the line, in the direction of more saturation than the grammar's reach predicts, where the two negative real corpora sit above it; every arm that supplies it breaks something else. |
+| §4 | item 4.2, "What produces a saturated form space", with "the two numbers move in opposite directions across real texts, so no monotone extension of the real relation reaches the manuscript's pair, and the branch has no candidate mechanism" | wave 21 lane A, §3 to §8 | Replaced by 4.2, the headroom residual, 0.07 to 0.10 of token share with its direction, and 4.3, whether the nine-glyph bound holds the battery at once, which scores 11 of 15 and is now a one-parameter sweep. Source: `wave21/saturation §3, §5, §7`; `data/e06_constraint.json`, `tables/t04_sweeps.csv`, `tables/t05_verdict.csv`. |
+| §4 | items 4.3 to 4.13 | wave 21 | Renumbered 4.4 to 4.14, unchanged in content. The preamble says wave 21 replaced the largest item with two narrower ones and that items 4.1 to 4.6 are what the recent waves left. |
+| §4.5 | the breadth estimator's item, which ended at "which is what a bounded grammar predicts" | wave 21 | Extended: type discovery reads 0.673, a real text's, so the flat breadth and the open form space disagree, and which of the two instruments is measuring the grammar is open (§1.18). Source: `tables/t01_reference.csv`. |
+| §5.4 | no table | wave 21 lane A, §9 | Five rows, one per correction: wave 19's separation sentence, wave 17's order-one figure, wave 17's "outside every real corpus", wave 15's length control, and the `-m` law's denominator at B's size. |
+| §6 | "Nineteen disagreements are on the record" | wave 21 | Twenty-three. |
+| §6.20 | no entry | wave 21 lane A, §3 and §9 | The two facts: wave 19's numbers stand, its interpretation does not, and the relation it measured is confounded by inventory size. Lesson: a two-variable relation can order its objects correctly and still be the wrong relation. |
+| §6.21 | no entry | wave 21 lane A, §9 | The order-one breadth: 0.83 is not a conditional entropy and is about 2.3 bits low; the label is withdrawn and every comparison stands. Lesson: a number can be right for every comparison it was used in and still be the wrong name for what it measures. |
+| §6.22 | no entry | wave 21 lane A, §9 | "Outside every real corpus": true of breadth, false of predictability, with B and S below the real minimum of held-out cross-entropy and H and T inside it. Lesson: a narrow grammar is a claim about the model's distribution, and predictability is a different measurement. |
+| §6.23 | no entry | wave 21 lane A, §7 and §9 | The length control: `gen_len_controlled` never passes the sandhi table, so the arm is S2 minus its boundary term, at an in-line MI of 0.023 against S2's 0.238. Lesson: an arm is named for what its author changed, and the name is a hypothesis about what the code does. |
+| §8 item 1 | "Explain the saturated form space ... what kind of generator leaves a form space saturated in this way?" | wave 21 | Removed as posed: the question is answered to a residual and a one-parameter test. Replaced by two items, the fifteen-at-once test (§4.3) and the headroom residual (§4.2). |
+| §8 items 2 to 8 | the generator that holds the ratio and the onset, the stock's size, the estimator's sweep, B's head concentration, Currier A, the non-EVA witness, the language-test warning | wave 21 | Renumbered 3 to 9. The estimator item gains wave 21's second instrument, type discovery at 0.673 inside the real range. The cross-references follow the §4 renumbering: the stock to 4.4, the estimator to 4.5, B's head concentration to 4.6, Currier A to 4.12, the non-EVA witness to 4.8. |
+| Appendix A | rows to wave 20 | wave 21 | One row added. |
+| Appendix B | the statistics to lift | wave 21 | Two added: headroom, type-discovery slope. |
+
+---
+
+### 6.3 Notes for whoever pushes this
+
+1. **Three places where wave 21's prose and its own data disagree, and the document follows the
+   data**, as §0's rule requires. First, "the four most negative headrooms": section T reads
+   −0.73, which is above `english_prayer` at −0.87, so three of the four sections are below every
+   real corpus and T sits between the two negatives and the rest. Second, "B alone is outside on
+   predictability": section S reads 1.843 on held-out cross-entropy against a real minimum of
+   1.895, so two sections are below it, B and S, and H and T are inside the range. Third, the
+   lane's §11 limits call `arabic` the only negative real headroom, while `arabic` reads +0.09 and
+   the negatives are `english_prayer` and `hebrew`, as the lane's §3 says. §1.18, §5.4 and §6.22
+   give the readings the tables support.
+2. **S2's pass count is 12 of 15, not 13.** The wave summary says "S2 scores highest at thirteen
+   of fifteen", and the lane's own verdict table gives S2 12 and its length-controlled form 13.
+   The lane report is the source and the wave summary is the digest, so §1.18 and §4.3 give 12 for
+   S2 and 13 for `s2_lenctrl`. The summary's sentence also collapses the two arms.
+3. **The headroom is not a mechanism and is not presented as one.** It is a regression with an
+   intercept of 0.451 and one predictor built from three measured quantities, and the lane says so
+   in its own judgement calls. §1.18, §3.2 and Appendix B repeat the caveat, and the residual is
+   carried as the limit rather than absorbed into the claim.
+4. **One citation in the lane does not resolve.** `wave21/saturation §9` cites
+   `tables/t01_reference.csv` columns `line.m_law` and `line.m_tokens`; the second column does not
+   exist in that file. The document cites `line.m_law` and the lane's §9 for the 59 tokens and 58
+   line-final, and §5.4 records the correction.
+5. **The residual's magnitude is not unique to the manuscript.** The lane reports that every
+   section sits 0.07 to 0.10 below the line and that the two negative real corpora sit above it,
+   which is what the document says. The same regression's residuals run to −0.106 on `latin_arch`,
+   so "below the line" is not by itself a separation; the document does not claim one, and no
+   sentence in §1.18 or §4.2 says the manuscript is the furthest below.
+6. **Every number is quoted from a wave 21 lane README or its data file**, not derived here.
+   Spot-checked against the files: `data/e02_decompose.json` (R² 0.87645, slope 0.07313,
+   intercept 0.45122; 0.66528 for breadth; 0.81569 for breadth times length; 0.1326 for the
+   inventory; 0.58913 for the long-word share), `data/e06_constraint.json` (the four headrooms,
+   `real_lo` −0.86579 and `real_hi` 5.28747, the corner 0.17427 to 0.32702 and 1.60849 to
+   1.87791), `tables/t05_verdict.csv` and `data/e05_verdict.json` (the eight pass counts),
+   `tables/t04_sweeps.csv` (the bound sweep and the bounded candidates' slopes),
+   `tables/t03_arms.csv` (hapax 0.391 and 0.214, page measure 0.857, `-m` law 0.118, 865 types)
+   and `tables/t01_reference.csv` (B's row: 1,403 types, mean length 4.9966, breadth 1.6085,
+   breadth1_norm 1.7816, `xent4` 1.6874, novel 0.1743, page measure 0.7340, `heaps.beta` 0.6730,
+   `line.m_law` 0.9830).
+7. **Length.** The document is 23,405 words against 20,129. The growth is one new section of about
+   800 words, a five-row ledger, four disagreements and two open items. Nothing was cut, because
+   the length question is with the user; the options in the previous note stand if it is reopened.
+8. **§0.4 is still one null short**, carried from the wave 19 and 20 note: the sixth construction
+   (the outer words permuted inside each middle word's group) is not in the list, and §0 was
+   outside this wave's blocks again.
