@@ -1,0 +1,50 @@
+{
+ "real_ZL3b": {
+  "rep3": 110,
+  "rep3_token_share": 0.013169,
+  "distinct3_per_token": 0.781835,
+  "types": 4823,
+  "hapax_share": 0.681733,
+  "top10_share": 14.686946
+ },
+ "real_IT2a": {
+  "rep3": 93,
+  "rep3_token_share": 0.011281,
+  "distinct3_per_token": 0.779818,
+  "types": 4820,
+  "hapax_share": 0.671784,
+  "top10_share": 14.643765
+ },
+ "unigram_draw": {
+  "rep3": 17,
+  "rep3_token_share": 0.001866,
+  "distinct3_per_token": 0.786717,
+  "types": 3531,
+  "hapax_share": 0.389975,
+  "top10_share": 14.769045
+ },
+ "shuffle_within_lines": {
+  "rep3": 30,
+  "rep3_token_share": 0.003402,
+  "distinct3_per_token": 0.786069,
+  "types": 4823,
+  "hapax_share": 0.681733,
+  "top10_share": 14.686946
+ },
+ "shuffle_global": {
+  "rep3": 12,
+  "rep3_token_share": 0.001317,
+  "distinct3_per_token": 0.786933,
+  "types": 4823,
+  "hapax_share": 0.681733,
+  "top10_share": 14.686946
+ },
+ "counts_forced_M1": {
+  "rep3": 154,
+  "rep3_token_share": 0.017822,
+  "distinct3_per_token": 0.773452,
+  "types": 4796,
+  "hapax_share": 0.675771,
+  "top10_share": 14.686946
+ }
+}

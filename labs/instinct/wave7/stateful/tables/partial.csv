@@ -1,0 +1,11 @@
+scope,K,frac,types_added_pct,types,hapax_share,rep3,separated,which
+M1,none,1,0.0,4796,0.675771,154,2,"growth,type_page_breadth"
+line,2,0.1,8.423686,5200,0.684038,120,3,"growth,type_page_breadth,types"
+line,2,0.2,12.281068,5385,0.684308,104,5,"growth,hapax_token_share,top100_share,type_page_breadth,types"
+line,2,0.3,15.28357,5529,0.684391,84,6,"count_dispersion,growth,hapax_token_share,top100_share,type_page_breadth,types"
+line,2,0.5,19.474562,5730,0.684817,64,9,"count_dispersion,growth,hapax_token_share,rep3_token_share,top100_share,top10_share,type_page_breadth,types,zipf_slope"
+line,2,0.75,22.35196,5868,0.684219,63,9,"count_dispersion,growth,hapax_token_share,rep3_token_share,top100_share,top10_share,type_page_breadth,types,zipf_slope"
+line,2,1.0,23.22769,5910,0.683756,95,8,"count_dispersion,growth,hapax_token_share,top100_share,top10_share,type_page_breadth,types,zipf_slope"
+line,4,0.25,27.439533,6112,0.692572,76,7,"growth,hapax_token_share,top100_share,top10_share,type_page_breadth,types,zipf_slope"
+line,4,0.5,40.638032,6745,0.696071,38,10,"count_dispersion,growth,hapax_token_share,rep3,rep3_token_share,top100_share,top10_share,type_page_breadth,types,zipf_slope"
+slot,2,0.5,18.786489,5697,0.685273,59,8,"count_dispersion,growth,hapax_token_share,rep3_token_share,top100_share,top10_share,type_page_breadth,types"

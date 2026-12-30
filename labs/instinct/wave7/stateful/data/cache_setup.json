@@ -1,0 +1,194 @@
+{
+ "band": {
+  "types": {
+   "median": 103.591143,
+   "p90": 207.960104,
+   "half_size_median": 146.5
+  },
+  "hapax_share": {
+   "median": 0.004955,
+   "p90": 0.012815,
+   "half_size_median": 0.007008
+  },
+  "hapax_token_share": {
+   "median": 0.005551,
+   "p90": 0.013919,
+   "half_size_median": 0.00785
+  },
+  "growth": {
+   "median": 0.057755,
+   "p90": 0.122868,
+   "half_size_median": 0.081678
+  },
+  "zipf_slope": {
+   "median": 0.026593,
+   "p90": 0.046502,
+   "half_size_median": 0.037609
+  },
+  "top10_share": {
+   "median": 0.656615,
+   "p90": 1.261282,
+   "half_size_median": 0.928594
+  },
+  "top100_share": {
+   "median": 1.232678,
+   "p90": 2.885498,
+   "half_size_median": 1.74327
+  },
+  "count_dispersion": {
+   "median": 0.060418,
+   "p90": 0.175017,
+   "half_size_median": 0.085444
+  },
+  "rep3": {
+   "median": 4.596194,
+   "p90": 11.313708,
+   "half_size_median": 6.5
+  },
+  "rep3_token_share": {
+   "median": 0.00117,
+   "p90": 0.002662,
+   "half_size_median": 0.001654
+  },
+  "distinct3_per_token": {
+   "median": 0.004027,
+   "p90": 0.009968,
+   "half_size_median": 0.005695
+  },
+  "type_page_breadth": {
+   "median": 0.035645,
+   "p90": 0.099728,
+   "half_size_median": 0.05041
+  },
+  "single_page_type_share": {
+   "median": 0.004499,
+   "p90": 0.013466,
+   "half_size_median": 0.006363
+  },
+  "rep4": {
+   "median": 0.0,
+   "p90": 0.707107,
+   "half_size_median": 0.0
+  },
+  "H1": {
+   "median": 0.007853,
+   "p90": 0.015823,
+   "half_size_median": 0.011106
+  },
+  "H2": {
+   "median": 0.01483,
+   "p90": 0.036464,
+   "half_size_median": 0.020973
+  },
+  "IoC": {
+   "median": 0.000735,
+   "p90": 0.00145,
+   "half_size_median": 0.001039
+  },
+  "MPD_corpus": {
+   "median": 0.006666,
+   "p90": 0.013707,
+   "half_size_median": 0.009428
+  },
+  "boundary_MI": {
+   "median": 0.0107,
+   "p90": 0.017442,
+   "half_size_median": 0.015133
+  },
+  "lag1_repeat_pct": {
+   "median": 0.069084,
+   "p90": 0.160941,
+   "half_size_median": 0.097699
+  }
+ },
+ "real_feat": {
+  "tokens": 23143,
+  "types": 4823,
+  "hapax_share": 0.681733,
+  "hapax_token_share": 0.142073,
+  "growth": 1.216063,
+  "zipf_slope": -1.066932,
+  "top10_share": 14.686946,
+  "top100_share": 48.865748,
+  "count_dispersion": 4.391489,
+  "rep3": 110,
+  "rep3_token_share": 0.013169,
+  "distinct3_per_token": 0.781835,
+  "rep4": 1,
+  "type_page_breadth": 3.019075,
+  "single_page_type_share": 0.686295,
+  "H1": 3.8602,
+  "H2": 1.930956,
+  "IoC": 0.076713,
+  "MPD_corpus": 0.819614,
+  "boundary_MI": 0.260865,
+  "lag1_repeat_pct": 0.91894
+ },
+ "ctrl_gap": {
+  "types": -3,
+  "hapax_share": -0.009949,
+  "hapax_token_share": -0.000193,
+  "growth": -0.006386,
+  "zipf_slope": 0.014796,
+  "top10_share": -0.043182,
+  "top100_share": -1.16616,
+  "count_dispersion": -0.053691,
+  "rep3": -17,
+  "rep3_token_share": -0.001888,
+  "distinct3_per_token": -0.002017,
+  "type_page_breadth": -0.004967,
+  "single_page_type_share": -0.008909,
+  "rep4": 1,
+  "H1": -0.000743,
+  "H2": 0.016073,
+  "IoC": 1.6e-05,
+  "MPD_corpus": 0.007357,
+  "boundary_MI": -0.016071,
+  "lag1_repeat_pct": 0.004621
+ },
+ "it_feat": {
+  "tokens": 22822,
+  "types": 4820,
+  "hapax_share": 0.671784,
+  "hapax_token_share": 0.141881,
+  "growth": 1.209677,
+  "zipf_slope": -1.052137,
+  "top10_share": 14.643765,
+  "top100_share": 47.699588,
+  "count_dispersion": 4.337799,
+  "rep3": 93,
+  "rep3_token_share": 0.011281,
+  "distinct3_per_token": 0.779818,
+  "rep4": 2,
+  "type_page_breadth": 3.014108,
+  "single_page_type_share": 0.677386,
+  "H1": 3.859458,
+  "H2": 1.947029,
+  "IoC": 0.076729,
+  "MPD_corpus": 0.826971,
+  "boundary_MI": 0.244794,
+  "lag1_repeat_pct": 0.923561
+ },
+ "ctrl_sd": {
+  "types": 9.632411,
+  "hapax_share": 0.008313,
+  "hapax_token_share": 0.010438,
+  "growth": 0.023085,
+  "zipf_slope": 0.012908,
+  "top10_share": 0.662782,
+  "top100_share": 0.987638,
+  "count_dispersion": 0.05492,
+  "rep3": 0.543906,
+  "rep3_token_share": 0.001152,
+  "distinct3_per_token": 0.002345,
+  "type_page_breadth": 0.018906,
+  "single_page_type_share": 0.010146,
+  "rep4": 0.0,
+  "H1": 0.001393,
+  "H2": 0.009773,
+  "IoC": 0.000127,
+  "MPD_corpus": 0.012527,
+  "boundary_MI": 0.012965,
+  "lag1_repeat_pct": 0.111884
+ }
+}
