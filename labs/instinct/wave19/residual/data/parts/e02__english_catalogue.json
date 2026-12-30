@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 1721.66667,
+   "gen_mean_len": 4.59855,
+   "novel": 0.53501,
+   "ratio": 1.88986,
+   "real": 911,
+   "real_mean_len": 4.80671,
+   "sd": 13.42469
+  },
+  "own_held_len": {
+   "gen": 1853,
+   "gen_mean_len": 4.75895,
+   "novel": 0.57025,
+   "ratio": 2.03403,
+   "real": 911,
+   "sd": 13.14027
+  },
+  "own_held_tuned": {
+   "gen": 1895.66667,
+   "lam": [
+    0.2,
+    0.0,
+    0.2,
+    0.2,
+    0.4
+   ],
+   "loglik": -17213.21583,
+   "ratio": 2.08086,
+   "real": 911,
+   "sd": 32.70406
+  },
+  "own_in": {
+   "gen": 3375.33333,
+   "ratio": 2.24424,
+   "real": 1504,
+   "sd": 29.35227
+  },
+  "pooled": {
+   "gen": 1844.33333,
+   "ratio": 2.02452,
+   "real": 911,
+   "sd": 13.57285
+  },
+  "real_all_types": 1504,
+  "real_test_types": 911,
+  "test_pages": 9,
+  "test_tokens": 2980,
+  "train_tokens": 3279
+ },
+ "breadth": {
+  "1": {
+   "gap": -0.0018,
+   "heldout": {
+    "alphabet": 30,
+    "breadth": 1.14469,
+    "h1": 4.20263,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 31,
+    "breadth": 1.14649,
+    "h1": 4.20628,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.06069,
+   "heldout": {
+    "alphabet": 30,
+    "breadth": 2.58563,
+    "h1": 4.20263,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 31,
+    "breadth": 2.64632,
+    "h1": 4.20628,
+    "order": 4
+   }
+  }
+ },
+ "language": "English",
+ "pool_tokens": 23144,
+ "register": "bookseller catalogue",
+ "tag": "english_catalogue",
+ "tokens": 6259,
+ "types": 1504,
+ "word_level": {
+  "analytic_ttr100": 0.764,
+  "page_top10": 0.31375,
+  "page_ttr100": 0.74756,
+  "page_ttr100_range": [
+   0.6694,
+   0.7871
+  ],
+  "profile": {
+   "doubleton_share": 0.15027,
+   "hapax": 0.61237,
+   "k1": 921,
+   "k2": 226,
+   "k2_share": 0.15027,
+   "k3": 70,
+   "k3_share": 0.04654,
+   "k4": 64,
+   "mid_share": 0.17782,
+   "tokens": 6259,
+   "top10": 0.23678,
+   "top100": 0.57485,
+   "top25": 0.35916,
+   "ttr": 0.24029,
+   "types": 1504
+  }
+ }
+}

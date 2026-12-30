@@ -1,0 +1,110 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 1958.66667,
+   "gen_mean_len": 4.21092,
+   "novel": 0.50925,
+   "ratio": 1.23731,
+   "real": 1583,
+   "real_mean_len": 4.14828,
+   "sd": 8.21922
+  },
+  "own_held_len": {
+   "gen": 2015.33333,
+   "gen_mean_len": 4.1376,
+   "novel": 0.50517,
+   "ratio": 1.27311,
+   "real": 1583,
+   "sd": 25.9401
+  },
+  "own_held_tuned": {
+   "gen": 2231.66667,
+   "lam": [
+    0.2,
+    0.2,
+    0.2,
+    0.4,
+    0.0
+   ],
+   "loglik": -18601.34724,
+   "ratio": 1.40977,
+   "real": 1583,
+   "sd": 31.85732
+  },
+  "own_in": {
+   "gen": 3743.66667,
+   "ratio": 1.37282,
+   "real": 2727,
+   "sd": 53.09949
+  },
+  "real_all_types": 2727,
+  "real_test_types": 1583,
+  "test_pages": 9,
+  "test_tokens": 3028,
+  "train_tokens": 3231
+ },
+ "breadth": {
+  "1": {
+   "gap": -0.0055,
+   "heldout": {
+    "alphabet": 36,
+    "breadth": 1.18546,
+    "h1": 4.43799,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 36,
+    "breadth": 1.19097,
+    "h1": 4.44069,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.10123,
+   "heldout": {
+    "alphabet": 36,
+    "breadth": 2.77763,
+    "h1": 4.43799,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 36,
+    "breadth": 2.87886,
+    "h1": 4.44069,
+    "order": 4
+   }
+  }
+ },
+ "language": "Arabic",
+ "pool_tokens": 0,
+ "register": "scripture",
+ "tag": "arabic",
+ "tokens": 6259,
+ "types": 2727,
+ "word_level": {
+  "analytic_ttr100": 0.89531,
+  "page_top10": 0.22306,
+  "page_ttr100": 0.87264,
+  "page_ttr100_range": [
+   0.83255,
+   0.9025
+  ],
+  "profile": {
+   "doubleton_share": 0.12981,
+   "hapax": 0.71617,
+   "k1": 1953,
+   "k2": 354,
+   "k2_share": 0.12981,
+   "k3": 150,
+   "k3_share": 0.05501,
+   "k4": 70,
+   "mid_share": 0.25771,
+   "tokens": 6259,
+   "top10": 0.12382,
+   "top100": 0.36156,
+   "top25": 0.20371,
+   "ttr": 0.43569,
+   "types": 2727
+  }
+ }
+}

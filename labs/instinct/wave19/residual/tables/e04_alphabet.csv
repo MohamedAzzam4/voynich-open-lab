@@ -1,0 +1,5 @@
+corpus,k,alphabet,merged_share,types,held_ratio,held_len_ratio,breadth_o4,breadth_o1
+english_recipes,21,21,0.0261,926,3.194,3.281,2.405,1.118
+latin_nat,14,14,0.1018,3406,1.276,1.367,2.703,1.109
+latin_nat,21,21,0.0091,3442,1.281,1.371,2.746,1.14
+latin_nat,26,24,0.0,3442,1.279,1.364,2.745,1.139

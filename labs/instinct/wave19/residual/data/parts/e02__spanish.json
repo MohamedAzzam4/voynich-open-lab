@@ -1,0 +1,110 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 1604,
+   "gen_mean_len": 4.40949,
+   "novel": 0.52256,
+   "ratio": 1.53346,
+   "real": 1046,
+   "real_mean_len": 4.33581,
+   "sd": 40.6284
+  },
+  "own_held_len": {
+   "gen": 1609.33333,
+   "gen_mean_len": 4.30431,
+   "novel": 0.52132,
+   "ratio": 1.53856,
+   "real": 1046,
+   "sd": 34.98889
+  },
+  "own_held_tuned": {
+   "gen": 1945,
+   "lam": [
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2
+   ],
+   "loglik": -16822.50304,
+   "ratio": 1.85946,
+   "real": 1046,
+   "sd": 11.04536
+  },
+  "own_in": {
+   "gen": 3111,
+   "ratio": 1.71878,
+   "real": 1810,
+   "sd": 26.77063
+  },
+  "real_all_types": 1810,
+  "real_test_types": 1046,
+  "test_pages": 9,
+  "test_tokens": 2963,
+  "train_tokens": 3296
+ },
+ "breadth": {
+  "1": {
+   "gap": 0.00058,
+   "heldout": {
+    "alphabet": 30,
+    "breadth": 1.088,
+    "h1": 4.15505,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 30,
+    "breadth": 1.08743,
+    "h1": 4.16881,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.03476,
+   "heldout": {
+    "alphabet": 30,
+    "breadth": 2.53335,
+    "h1": 4.15505,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 30,
+    "breadth": 2.56811,
+    "h1": 4.16881,
+    "order": 4
+   }
+  }
+ },
+ "language": "Spanish",
+ "pool_tokens": 0,
+ "register": "novel",
+ "tag": "spanish",
+ "tokens": 6259,
+ "types": 1810,
+ "word_level": {
+  "analytic_ttr100": 0.73342,
+  "page_top10": 0.35793,
+  "page_ttr100": 0.71003,
+  "page_ttr100_range": [
+   0.6469,
+   0.75075
+  ],
+  "profile": {
+   "doubleton_share": 0.14751,
+   "hapax": 0.66961,
+   "k1": 1212,
+   "k2": 267,
+   "k2_share": 0.14751,
+   "k3": 96,
+   "k3_share": 0.05304,
+   "k4": 51,
+   "mid_share": 0.20147,
+   "tokens": 6259,
+   "top10": 0.29462,
+   "top100": 0.56734,
+   "top25": 0.40709,
+   "ttr": 0.28918,
+   "types": 1810
+  }
+ }
+}

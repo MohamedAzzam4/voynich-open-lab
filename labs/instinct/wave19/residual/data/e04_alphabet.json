@@ -1,0 +1,322 @@
+{
+ "corpora": {
+  "english_recipes": {
+   "points": {
+    "21": {
+     "arms": {
+      "own_held": {
+       "gen": 1801.66667,
+       "gen_mean_len": 4.82045,
+       "novel": 0.6139,
+       "ratio": 3.19444,
+       "real": 564,
+       "real_mean_len": 4.76339,
+       "sd": 28.54626
+      },
+      "own_held_len": {
+       "gen": 1850.66667,
+       "gen_mean_len": 4.74859,
+       "novel": 0.62023,
+       "ratio": 3.28132,
+       "real": 564,
+       "sd": 11.89771
+      },
+      "own_in": {
+       "gen": 3327.33333,
+       "ratio": 3.59323,
+       "real": 926,
+       "sd": 16.43844
+      },
+      "real_all_types": 926,
+      "real_test_types": 564,
+      "test_pages": 9,
+      "test_tokens": 2950,
+      "train_tokens": 3309
+     },
+     "breadth1": {
+      "gap": 0.00462,
+      "heldout": {
+       "alphabet": 21,
+       "breadth": 1.11813,
+       "h1": 4.12897,
+       "order": 1
+      },
+      "insample": {
+       "alphabet": 21,
+       "breadth": 1.11351,
+       "h1": 4.1399,
+       "order": 1
+      }
+     },
+     "breadth4": {
+      "gap": -0.01045,
+      "heldout": {
+       "alphabet": 21,
+       "breadth": 2.4051,
+       "h1": 4.12897,
+       "order": 4
+      },
+      "insample": {
+       "alphabet": 21,
+       "breadth": 2.41554,
+       "h1": 4.1399,
+       "order": 4
+      }
+     },
+     "info": {
+      "alphabet": 21,
+      "k": 21,
+      "merged_share": 0.02609,
+      "symbol": "#"
+     }
+    }
+   },
+   "register": "recipe collection",
+   "tag": "english_recipes"
+  },
+  "latin_nat": {
+   "points": {
+    "14": {
+     "arms": {
+      "own_held": {
+       "gen": 2303.66667,
+       "gen_mean_len": 6.18174,
+       "novel": 0.76844,
+       "ratio": 1.27556,
+       "real": 1806,
+       "real_mean_len": 6.10459,
+       "sd": 15.06283
+      },
+      "own_held_len": {
+       "gen": 2469,
+       "gen_mean_len": 6.13585,
+       "novel": 0.80342,
+       "ratio": 1.36711,
+       "real": 1806,
+       "sd": 24.53569
+      },
+      "own_in": {
+       "gen": 4540.66667,
+       "ratio": 1.33314,
+       "real": 3406,
+       "sd": 19.36205
+      },
+      "real_all_types": 3406,
+      "real_test_types": 1806,
+      "test_pages": 9,
+      "test_tokens": 2964,
+      "train_tokens": 3295
+     },
+     "breadth1": {
+      "gap": 8e-05,
+      "heldout": {
+       "alphabet": 14,
+       "breadth": 1.10857,
+       "h1": 3.70957,
+       "order": 1
+      },
+      "insample": {
+       "alphabet": 14,
+       "breadth": 1.10849,
+       "h1": 3.7076,
+       "order": 1
+      }
+     },
+     "breadth4": {
+      "gap": -0.03566,
+      "heldout": {
+       "alphabet": 14,
+       "breadth": 2.70328,
+       "h1": 3.70957,
+       "order": 4
+      },
+      "insample": {
+       "alphabet": 14,
+       "breadth": 2.73895,
+       "h1": 3.7076,
+       "order": 4
+      }
+     },
+     "info": {
+      "alphabet": 14,
+      "k": 14,
+      "merged_share": 0.10181,
+      "symbol": "#"
+     }
+    },
+    "21": {
+     "arms": {
+      "own_held": {
+       "gen": 2332.33333,
+       "gen_mean_len": 6.22762,
+       "novel": 0.77047,
+       "ratio": 1.2808,
+       "real": 1821,
+       "real_mean_len": 6.10459,
+       "sd": 16.21385
+      },
+      "own_held_len": {
+       "gen": 2496,
+       "gen_mean_len": 6.12314,
+       "novel": 0.81275,
+       "ratio": 1.37068,
+       "real": 1821,
+       "sd": 8.60233
+      },
+      "own_in": {
+       "gen": 4619.33333,
+       "ratio": 1.34205,
+       "real": 3442,
+       "sd": 8.37987
+      },
+      "real_all_types": 3442,
+      "real_test_types": 1821,
+      "test_pages": 9,
+      "test_tokens": 2964,
+      "train_tokens": 3295
+     },
+     "breadth1": {
+      "gap": 0.00078,
+      "heldout": {
+       "alphabet": 21,
+       "breadth": 1.13965,
+       "h1": 4.00105,
+       "order": 1
+      },
+      "insample": {
+       "alphabet": 21,
+       "breadth": 1.13887,
+       "h1": 4.00535,
+       "order": 1
+      }
+     },
+     "breadth4": {
+      "gap": -0.03948,
+      "heldout": {
+       "alphabet": 21,
+       "breadth": 2.74601,
+       "h1": 4.00105,
+       "order": 4
+      },
+      "insample": {
+       "alphabet": 21,
+       "breadth": 2.78549,
+       "h1": 4.00535,
+       "order": 4
+      }
+     },
+     "info": {
+      "alphabet": 21,
+      "k": 21,
+      "merged_share": 0.00909,
+      "symbol": "#"
+     }
+    },
+    "26": {
+     "arms": {
+      "own_held": {
+       "gen": 2329.33333,
+       "gen_mean_len": 6.2274,
+       "novel": 0.76957,
+       "ratio": 1.27915,
+       "real": 1821,
+       "real_mean_len": 6.10459,
+       "sd": 19.01461
+      },
+      "own_held_len": {
+       "gen": 2483,
+       "gen_mean_len": 6.11831,
+       "novel": 0.80106,
+       "ratio": 1.36354,
+       "real": 1821,
+       "sd": 10.67708
+      },
+      "own_in": {
+       "gen": 4626.66667,
+       "ratio": 1.34418,
+       "real": 3442,
+       "sd": 8.95669
+      },
+      "real_all_types": 3442,
+      "real_test_types": 1821,
+      "test_pages": 9,
+      "test_tokens": 2964,
+      "train_tokens": 3295
+     },
+     "breadth1": {
+      "gap": 0.00078,
+      "heldout": {
+       "alphabet": 24,
+       "breadth": 1.13929,
+       "h1": 4.00949,
+       "order": 1
+      },
+      "insample": {
+       "alphabet": 24,
+       "breadth": 1.13851,
+       "h1": 4.01468,
+       "order": 1
+      }
+     },
+     "breadth4": {
+      "gap": -0.03889,
+      "heldout": {
+       "alphabet": 24,
+       "breadth": 2.74498,
+       "h1": 4.00949,
+       "order": 4
+      },
+      "insample": {
+       "alphabet": 24,
+       "breadth": 2.78386,
+       "h1": 4.01468,
+       "order": 4
+      }
+     },
+     "info": {
+      "alphabet": 24,
+      "k": 26,
+      "merged_share": 0.0,
+      "symbol": "#"
+     }
+    }
+   },
+   "register": "natural history",
+   "tag": "latin_nat"
+  }
+ },
+ "protocol": {
+  "note": "the k-1 commonest glyphs keep their identity, every other glyph becomes one rare symbol; word boundaries and word lengths are untouched",
+  "reps": 3,
+  "seed": 15
+ },
+ "trend": {
+  "14": {
+   "breadth1_mean": 1.109,
+   "breadth4_mean": 2.703,
+   "n": 1,
+   "ratio_len_mean": 1.367,
+   "ratio_max": 1.276,
+   "ratio_mean": 1.276,
+   "ratio_min": 1.276
+  },
+  "21": {
+   "breadth1_mean": 1.129,
+   "breadth4_mean": 2.5755,
+   "n": 2,
+   "ratio_len_mean": 2.326,
+   "ratio_max": 3.194,
+   "ratio_mean": 2.2375,
+   "ratio_min": 1.281
+  },
+  "26": {
+   "breadth1_mean": 1.139,
+   "breadth4_mean": 2.745,
+   "n": 1,
+   "ratio_len_mean": 1.364,
+   "ratio_max": 1.279,
+   "ratio_mean": 1.279,
+   "ratio_min": 1.279
+  }
+ }
+}

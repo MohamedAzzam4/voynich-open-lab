@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 1974,
+   "gen_mean_len": 5.35261,
+   "novel": 0.66263,
+   "ratio": 1.90541,
+   "real": 1036,
+   "real_mean_len": 5.17513,
+   "sd": 12.02775
+  },
+  "own_held_len": {
+   "gen": 2064.33333,
+   "gen_mean_len": 5.17927,
+   "novel": 0.66622,
+   "ratio": 1.9926,
+   "real": 1036,
+   "sd": 23.61261
+  },
+  "own_held_tuned": {
+   "gen": 1960.66667,
+   "lam": [
+    -0.0,
+    0.2,
+    0.2,
+    0.2,
+    0.4
+   ],
+   "loglik": -17202.22331,
+   "ratio": 1.89254,
+   "real": 1036,
+   "sd": 14.52201
+  },
+  "own_in": {
+   "gen": 3740.66667,
+   "ratio": 2.09561,
+   "real": 1785,
+   "sd": 9.67241
+  },
+  "pooled": {
+   "gen": 2252.33333,
+   "ratio": 2.17407,
+   "real": 1036,
+   "sd": 35.79882
+  },
+  "real_all_types": 1785,
+  "real_test_types": 1036,
+  "test_pages": 9,
+  "test_tokens": 2975,
+  "train_tokens": 3284
+ },
+ "breadth": {
+  "1": {
+   "gap": -0.00232,
+   "heldout": {
+    "alphabet": 24,
+    "breadth": 1.10943,
+    "h1": 4.02076,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 24,
+    "breadth": 1.11176,
+    "h1": 4.02364,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.03818,
+   "heldout": {
+    "alphabet": 24,
+    "breadth": 2.49429,
+    "h1": 4.02076,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 24,
+    "breadth": 2.53246,
+    "h1": 4.02364,
+    "order": 4
+   }
+  }
+ },
+ "language": "Latin",
+ "pool_tokens": 23153,
+ "register": "confession",
+ "tag": "latin_conf",
+ "tokens": 6259,
+ "types": 1785,
+ "word_level": {
+  "analytic_ttr100": 0.81888,
+  "page_top10": 0.29689,
+  "page_ttr100": 0.75973,
+  "page_ttr100_range": [
+   0.66395,
+   0.8486
+  ],
+  "profile": {
+   "doubleton_share": 0.14006,
+   "hapax": 0.64034,
+   "k1": 1143,
+   "k2": 250,
+   "k2_share": 0.14006,
+   "k3": 96,
+   "k3_share": 0.05378,
+   "k4": 66,
+   "mid_share": 0.20003,
+   "tokens": 6259,
+   "top10": 0.18469,
+   "top100": 0.51174,
+   "top25": 0.28455,
+   "ttr": 0.28519,
+   "types": 1785
+  }
+ }
+}

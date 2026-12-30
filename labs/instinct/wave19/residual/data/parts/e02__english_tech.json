@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 1579.33333,
+   "gen_mean_len": 4.40059,
+   "novel": 0.5423,
+   "ratio": 2.02479,
+   "real": 780,
+   "real_mean_len": 4.30618,
+   "sd": 15.62761
+  },
+  "own_held_len": {
+   "gen": 1621.33333,
+   "gen_mean_len": 4.30438,
+   "novel": 0.54669,
+   "ratio": 2.07863,
+   "real": 780,
+   "sd": 14.65909
+  },
+  "own_held_tuned": {
+   "gen": 1852,
+   "lam": [
+    0.2,
+    0.0,
+    0.2,
+    0.2,
+    0.4
+   ],
+   "loglik": -14911.47254,
+   "ratio": 2.37436,
+   "real": 780,
+   "sd": 20.60744
+  },
+  "own_in": {
+   "gen": 3004.33333,
+   "ratio": 2.46055,
+   "real": 1221,
+   "sd": 47.59085
+  },
+  "pooled": {
+   "gen": 1838.66667,
+   "ratio": 2.35726,
+   "real": 780,
+   "sd": 13.47426
+  },
+  "real_all_types": 1221,
+  "real_test_types": 780,
+  "test_pages": 9,
+  "test_tokens": 2959,
+  "train_tokens": 3300
+ },
+ "breadth": {
+  "1": {
+   "gap": 0.00066,
+   "heldout": {
+    "alphabet": 26,
+    "breadth": 1.10189,
+    "h1": 4.16718,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 26,
+    "breadth": 1.10123,
+    "h1": 4.16873,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.02745,
+   "heldout": {
+    "alphabet": 26,
+    "breadth": 2.45279,
+    "h1": 4.16718,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 26,
+    "breadth": 2.48024,
+    "h1": 4.16873,
+    "order": 4
+   }
+  }
+ },
+ "language": "English",
+ "pool_tokens": 23144,
+ "register": "technical manual",
+ "tag": "english_tech",
+ "tokens": 6259,
+ "types": 1221,
+ "word_level": {
+  "analytic_ttr100": 0.69573,
+  "page_top10": 0.39592,
+  "page_ttr100": 0.65952,
+  "page_ttr100_range": [
+   0.5903,
+   0.70705
+  ],
+  "profile": {
+   "doubleton_share": 0.15889,
+   "hapax": 0.51269,
+   "k1": 626,
+   "k2": 194,
+   "k2_share": 0.15889,
+   "k3": 111,
+   "k3_share": 0.09091,
+   "k4": 65,
+   "mid_share": 0.18789,
+   "tokens": 6259,
+   "top10": 0.32769,
+   "top100": 0.61911,
+   "top25": 0.43473,
+   "ttr": 0.19508,
+   "types": 1221
+  }
+ }
+}

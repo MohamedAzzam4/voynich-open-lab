@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 2335,
+   "gen_mean_len": 5.8707,
+   "novel": 0.75839,
+   "ratio": 1.27805,
+   "real": 1827,
+   "real_mean_len": 5.92982,
+   "sd": 18.45716
+  },
+  "own_held_len": {
+   "gen": 2513,
+   "gen_mean_len": 5.93351,
+   "novel": 0.7807,
+   "ratio": 1.37548,
+   "real": 1827,
+   "sd": 5.71548
+  },
+  "own_held_tuned": {
+   "gen": 2450.33333,
+   "lam": [
+    0.2,
+    0.0,
+    0.4,
+    0.2,
+    0.2
+   ],
+   "loglik": -16592.51066,
+   "ratio": 1.34118,
+   "real": 1827,
+   "sd": 8.01388
+  },
+  "own_in": {
+   "gen": 4438.66667,
+   "ratio": 1.39757,
+   "real": 3176,
+   "sd": 6.94422
+  },
+  "pooled": {
+   "gen": 2256.33333,
+   "ratio": 1.23499,
+   "real": 1827,
+   "sd": 29.82542
+  },
+  "real_all_types": 3176,
+  "real_test_types": 1827,
+  "test_pages": 9,
+  "test_tokens": 3078,
+  "train_tokens": 3181
+ },
+ "breadth": {
+  "1": {
+   "gap": -0.00102,
+   "heldout": {
+    "alphabet": 24,
+    "breadth": 1.12921,
+    "h1": 4.00398,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 24,
+    "breadth": 1.13022,
+    "h1": 4.00243,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.05256,
+   "heldout": {
+    "alphabet": 24,
+    "breadth": 2.68136,
+    "h1": 4.00398,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 24,
+    "breadth": 2.73393,
+    "h1": 4.00243,
+    "order": 4
+   }
+  }
+ },
+ "language": "Latin",
+ "pool_tokens": 23164,
+ "register": "agricultural manual",
+ "tag": "latin_agri",
+ "tokens": 6259,
+ "types": 3176,
+ "word_level": {
+  "analytic_ttr100": 0.89721,
+  "page_top10": 0.20569,
+  "page_ttr100": 0.89343,
+  "page_ttr100_range": [
+   0.86315,
+   0.9197
+  ],
+  "profile": {
+   "doubleton_share": 0.13382,
+   "hapax": 0.75378,
+   "k1": 2394,
+   "k2": 425,
+   "k2_share": 0.13382,
+   "k3": 137,
+   "k3_share": 0.04314,
+   "k4": 66,
+   "mid_share": 0.2756,
+   "tokens": 6259,
+   "top10": 0.13421,
+   "top100": 0.32849,
+   "top25": 0.2109,
+   "ttr": 0.50743,
+   "types": 3176
+  }
+ }
+}

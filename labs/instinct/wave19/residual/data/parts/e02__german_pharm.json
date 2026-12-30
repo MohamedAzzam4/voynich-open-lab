@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 2072,
+   "gen_mean_len": 5.69164,
+   "novel": 0.66385,
+   "ratio": 1.62128,
+   "real": 1278,
+   "real_mean_len": 5.73709,
+   "sd": 10.61446
+  },
+  "own_held_len": {
+   "gen": 2114,
+   "gen_mean_len": 5.70908,
+   "novel": 0.68039,
+   "ratio": 1.65415,
+   "real": 1278,
+   "sd": 16.87207
+  },
+  "own_held_tuned": {
+   "gen": 2237.66667,
+   "lam": [
+    0.2,
+    0.0,
+    0.2,
+    0.2,
+    0.4
+   ],
+   "loglik": -18689.93425,
+   "ratio": 1.75091,
+   "real": 1278,
+   "sd": 29.60105
+  },
+  "own_in": {
+   "gen": 4078.33333,
+   "ratio": 1.8631,
+   "real": 2189,
+   "sd": 44.2292
+  },
+  "pooled": {
+   "gen": 2005.66667,
+   "ratio": 1.56938,
+   "real": 1278,
+   "sd": 14.61354
+  },
+  "real_all_types": 2189,
+  "real_test_types": 1278,
+  "test_pages": 9,
+  "test_tokens": 2963,
+  "train_tokens": 3296
+ },
+ "breadth": {
+  "1": {
+   "gap": -0.00907,
+   "heldout": {
+    "alphabet": 44,
+    "breadth": 1.13876,
+    "h1": 4.2915,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 65,
+    "breadth": 1.14783,
+    "h1": 4.27741,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.08123,
+   "heldout": {
+    "alphabet": 44,
+    "breadth": 2.58403,
+    "h1": 4.2915,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 65,
+    "breadth": 2.66526,
+    "h1": 4.27741,
+    "order": 4
+   }
+  }
+ },
+ "language": "German",
+ "pool_tokens": 18777,
+ "register": "pharmacognosy manual",
+ "tag": "german_pharm",
+ "tokens": 6259,
+ "types": 2189,
+ "word_level": {
+  "analytic_ttr100": 0.84692,
+  "page_top10": 0.2754,
+  "page_ttr100": 0.79794,
+  "page_ttr100_range": [
+   0.75515,
+   0.87995
+  ],
+  "profile": {
+   "doubleton_share": 0.15578,
+   "hapax": 0.64093,
+   "k1": 1403,
+   "k2": 341,
+   "k2_share": 0.15578,
+   "k3": 155,
+   "k3_share": 0.07081,
+   "k4": 83,
+   "mid_share": 0.28104,
+   "tokens": 6259,
+   "top10": 0.17271,
+   "top100": 0.44144,
+   "top25": 0.26506,
+   "ttr": 0.34974,
+   "types": 2189
+  }
+ }
+}

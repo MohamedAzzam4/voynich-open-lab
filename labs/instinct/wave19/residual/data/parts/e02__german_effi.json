@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 1799,
+   "gen_mean_len": 4.98737,
+   "novel": 0.59799,
+   "ratio": 1.54421,
+   "real": 1165,
+   "real_mean_len": 5.14513,
+   "sd": 27.85678
+  },
+  "own_held_len": {
+   "gen": 1860.33333,
+   "gen_mean_len": 5.13498,
+   "novel": 0.59822,
+   "ratio": 1.59685,
+   "real": 1165,
+   "sd": 6.79869
+  },
+  "own_held_tuned": {
+   "gen": 2055.33333,
+   "lam": [
+    0.2,
+    0.0,
+    0.2,
+    0.4,
+    0.2
+   ],
+   "loglik": -18630.35871,
+   "ratio": 1.76423,
+   "real": 1165,
+   "sd": 7.03957
+  },
+  "own_in": {
+   "gen": 3582,
+   "ratio": 1.89424,
+   "real": 1891,
+   "sd": 8.48528
+  },
+  "pooled": {
+   "gen": 2069,
+   "ratio": 1.77597,
+   "real": 1165,
+   "sd": 20.41241
+  },
+  "real_all_types": 1891,
+  "real_test_types": 1165,
+  "test_pages": 9,
+  "test_tokens": 2956,
+  "train_tokens": 3303
+ },
+ "breadth": {
+  "1": {
+   "gap": -0.00733,
+   "heldout": {
+    "alphabet": 28,
+    "breadth": 1.09814,
+    "h1": 4.1622,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 29,
+    "breadth": 1.10547,
+    "h1": 4.16045,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.08428,
+   "heldout": {
+    "alphabet": 28,
+    "breadth": 2.46753,
+    "h1": 4.1622,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 29,
+    "breadth": 2.55181,
+    "h1": 4.16045,
+    "order": 4
+   }
+  }
+ },
+ "language": "German",
+ "pool_tokens": 18777,
+ "register": "novel",
+ "tag": "german_effi",
+ "tokens": 6259,
+ "types": 1891,
+ "word_level": {
+  "analytic_ttr100": 0.81192,
+  "page_top10": 0.27216,
+  "page_ttr100": 0.79688,
+  "page_ttr100_range": [
+   0.73945,
+   0.8318
+  ],
+  "profile": {
+   "doubleton_share": 0.14648,
+   "hapax": 0.67266,
+   "k1": 1272,
+   "k2": 277,
+   "k2_share": 0.14648,
+   "k3": 89,
+   "k3_share": 0.04707,
+   "k4": 56,
+   "mid_share": 0.19332,
+   "tokens": 6259,
+   "top10": 0.18134,
+   "top100": 0.53203,
+   "top25": 0.31283,
+   "ttr": 0.30212,
+   "types": 1891
+  }
+ }
+}

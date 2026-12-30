@@ -1,0 +1,74 @@
+{
+ "points": {
+  "21": {
+   "arms": {
+    "own_held": {
+     "gen": 1801.66667,
+     "gen_mean_len": 4.82045,
+     "novel": 0.6139,
+     "ratio": 3.19444,
+     "real": 564,
+     "real_mean_len": 4.76339,
+     "sd": 28.54626
+    },
+    "own_held_len": {
+     "gen": 1850.66667,
+     "gen_mean_len": 4.74859,
+     "novel": 0.62023,
+     "ratio": 3.28132,
+     "real": 564,
+     "sd": 11.89771
+    },
+    "own_in": {
+     "gen": 3327.33333,
+     "ratio": 3.59323,
+     "real": 926,
+     "sd": 16.43844
+    },
+    "real_all_types": 926,
+    "real_test_types": 564,
+    "test_pages": 9,
+    "test_tokens": 2950,
+    "train_tokens": 3309
+   },
+   "breadth1": {
+    "gap": 0.00462,
+    "heldout": {
+     "alphabet": 21,
+     "breadth": 1.11813,
+     "h1": 4.12897,
+     "order": 1
+    },
+    "insample": {
+     "alphabet": 21,
+     "breadth": 1.11351,
+     "h1": 4.1399,
+     "order": 1
+    }
+   },
+   "breadth4": {
+    "gap": -0.01045,
+    "heldout": {
+     "alphabet": 21,
+     "breadth": 2.4051,
+     "h1": 4.12897,
+     "order": 4
+    },
+    "insample": {
+     "alphabet": 21,
+     "breadth": 2.41554,
+     "h1": 4.1399,
+     "order": 4
+    }
+   },
+   "info": {
+    "alphabet": 21,
+    "k": 21,
+    "merged_share": 0.02609,
+    "symbol": "#"
+   }
+  }
+ },
+ "register": "recipe collection",
+ "tag": "english_recipes"
+}

@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 1951,
+   "gen_mean_len": 5.90364,
+   "novel": 0.68419,
+   "ratio": 2.8153,
+   "real": 693,
+   "real_mean_len": 5.75674,
+   "sd": 21.92411
+  },
+  "own_held_len": {
+   "gen": 1963.33333,
+   "gen_mean_len": 5.71765,
+   "novel": 0.69486,
+   "ratio": 2.83309,
+   "real": 693,
+   "sd": 23.79542
+  },
+  "own_held_tuned": {
+   "gen": 2169.66667,
+   "lam": [
+    0.2,
+    0.0,
+    0.2,
+    0.2,
+    0.4
+   ],
+   "loglik": -15634.39677,
+   "ratio": 3.13083,
+   "real": 693,
+   "sd": 14.97405
+  },
+  "own_in": {
+   "gen": 3718.66667,
+   "ratio": 3.24208,
+   "real": 1147,
+   "sd": 27.43882
+  },
+  "pooled": {
+   "gen": 2029.66667,
+   "ratio": 2.92881,
+   "real": 693,
+   "sd": 11.44067
+  },
+  "real_all_types": 1147,
+  "real_test_types": 693,
+  "test_pages": 9,
+  "test_tokens": 2968,
+  "train_tokens": 3291
+ },
+ "breadth": {
+  "1": {
+   "gap": 0.00239,
+   "heldout": {
+    "alphabet": 24,
+    "breadth": 1.08881,
+    "h1": 4.12638,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 24,
+    "breadth": 1.08642,
+    "h1": 4.1281,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": 0.00189,
+   "heldout": {
+    "alphabet": 24,
+    "breadth": 2.3316,
+    "h1": 4.12638,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 24,
+    "breadth": 2.32971,
+    "h1": 4.1281,
+    "order": 4
+   }
+  }
+ },
+ "language": "German",
+ "pool_tokens": 18777,
+ "register": "recipe collection",
+ "tag": "german_recipes",
+ "tokens": 6259,
+ "types": 1147,
+ "word_level": {
+  "analytic_ttr100": 0.73696,
+  "page_top10": 0.32227,
+  "page_ttr100": 0.71898,
+  "page_ttr100_range": [
+   0.5708,
+   0.78295
+  ],
+  "profile": {
+   "doubleton_share": 0.15867,
+   "hapax": 0.52398,
+   "k1": 601,
+   "k2": 182,
+   "k2_share": 0.15867,
+   "k3": 80,
+   "k3_share": 0.06975,
+   "k4": 62,
+   "mid_share": 0.16328,
+   "tokens": 6259,
+   "top10": 0.24812,
+   "top100": 0.63301,
+   "top25": 0.39399,
+   "ttr": 0.18326,
+   "types": 1147
+  }
+ }
+}

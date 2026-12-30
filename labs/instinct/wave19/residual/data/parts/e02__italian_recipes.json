@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 1716,
+   "gen_mean_len": 4.78587,
+   "novel": 0.56635,
+   "ratio": 1.70746,
+   "real": 1005,
+   "real_mean_len": 4.89777,
+   "sd": 18.18424
+  },
+  "own_held_len": {
+   "gen": 1849,
+   "gen_mean_len": 4.89193,
+   "novel": 0.60256,
+   "ratio": 1.8398,
+   "real": 1005,
+   "sd": 28.08321
+  },
+  "own_held_tuned": {
+   "gen": 1721,
+   "lam": [
+    -0.0,
+    0.2,
+    0.2,
+    0.2,
+    0.4
+   ],
+   "loglik": -15348.71692,
+   "ratio": 1.71244,
+   "real": 1005,
+   "sd": 13.9523
+  },
+  "own_in": {
+   "gen": 3401,
+   "ratio": 2.25232,
+   "real": 1510,
+   "sd": 3.55903
+  },
+  "pooled": {
+   "gen": 1669,
+   "ratio": 1.6607,
+   "real": 1005,
+   "sd": 6.37704
+  },
+  "real_all_types": 1510,
+  "real_test_types": 1005,
+  "test_pages": 9,
+  "test_tokens": 2964,
+  "train_tokens": 3295
+ },
+ "breadth": {
+  "1": {
+   "gap": -0.0036,
+   "heldout": {
+    "alphabet": 27,
+    "breadth": 1.08153,
+    "h1": 4.03602,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 29,
+    "breadth": 1.08512,
+    "h1": 4.03397,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.05146,
+   "heldout": {
+    "alphabet": 27,
+    "breadth": 2.46028,
+    "h1": 4.03602,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 29,
+    "breadth": 2.51174,
+    "h1": 4.03397,
+    "order": 4
+   }
+  }
+ },
+ "language": "Italian",
+ "pool_tokens": 6259,
+ "register": "recipe collection",
+ "tag": "italian_recipes",
+ "tokens": 6259,
+ "types": 1510,
+ "word_level": {
+  "analytic_ttr100": 0.78337,
+  "page_top10": 0.29873,
+  "page_ttr100": 0.76965,
+  "page_ttr100_range": [
+   0.71125,
+   0.8103
+  ],
+  "profile": {
+   "doubleton_share": 0.16026,
+   "hapax": 0.56026,
+   "k1": 846,
+   "k2": 242,
+   "k2_share": 0.16026,
+   "k3": 113,
+   "k3_share": 0.07483,
+   "k4": 70,
+   "mid_share": 0.21377,
+   "tokens": 6259,
+   "top10": 0.22607,
+   "top100": 0.54482,
+   "top25": 0.33759,
+   "ttr": 0.24125,
+   "types": 1510
+  }
+ }
+}

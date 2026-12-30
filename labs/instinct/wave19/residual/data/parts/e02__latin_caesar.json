@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 2186.33333,
+   "gen_mean_len": 6.16402,
+   "novel": 0.75793,
+   "ratio": 1.37592,
+   "real": 1589,
+   "real_mean_len": 6.12448,
+   "sd": 6.54896
+  },
+  "own_held_len": {
+   "gen": 2317.66667,
+   "gen_mean_len": 6.12828,
+   "novel": 0.77069,
+   "ratio": 1.45857,
+   "real": 1589,
+   "sd": 5.4365
+  },
+  "own_held_tuned": {
+   "gen": 2180.33333,
+   "lam": [
+    -0.0,
+    0.2,
+    0.2,
+    0.2,
+    0.4
+   ],
+   "loglik": -15275.17089,
+   "ratio": 1.37214,
+   "real": 1589,
+   "sd": 42.12943
+  },
+  "own_in": {
+   "gen": 4368.66667,
+   "ratio": 1.58976,
+   "real": 2748,
+   "sd": 34.2961
+  },
+  "pooled": {
+   "gen": 2149,
+   "ratio": 1.35242,
+   "real": 1589,
+   "sd": 28.39014
+  },
+  "real_all_types": 2748,
+  "real_test_types": 1589,
+  "test_pages": 9,
+  "test_tokens": 2900,
+  "train_tokens": 3359
+ },
+ "breadth": {
+  "1": {
+   "gap": -0.00116,
+   "heldout": {
+    "alphabet": 22,
+    "breadth": 1.12238,
+    "h1": 3.99285,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 22,
+    "breadth": 1.12354,
+    "h1": 3.99272,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.04046,
+   "heldout": {
+    "alphabet": 22,
+    "breadth": 2.61128,
+    "h1": 3.99285,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 22,
+    "breadth": 2.65174,
+    "h1": 3.99272,
+    "order": 4
+   }
+  }
+ },
+ "language": "Latin",
+ "pool_tokens": 23153,
+ "register": "commentary",
+ "tag": "latin_caesar",
+ "tokens": 6259,
+ "types": 2748,
+ "word_level": {
+  "analytic_ttr100": 0.89824,
+  "page_top10": 0.20802,
+  "page_ttr100": 0.89003,
+  "page_ttr100_range": [
+   0.85075,
+   0.9213
+  ],
+  "profile": {
+   "doubleton_share": 0.13828,
+   "hapax": 0.69541,
+   "k1": 1911,
+   "k2": 380,
+   "k2_share": 0.13828,
+   "k3": 166,
+   "k3_share": 0.06041,
+   "k4": 89,
+   "mid_share": 0.30101,
+   "tokens": 6259,
+   "top10": 0.12957,
+   "top100": 0.34319,
+   "top25": 0.20323,
+   "ttr": 0.43905,
+   "types": 2748
+  }
+ }
+}

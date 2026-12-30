@@ -1,0 +1,731 @@
+{
+ "protocol": "sections of ZL and IT2a, own pages (wave 16) and re-paginated at 329 (wave 17); every arm wave 16 ran, plus the tuned-weight and length-controlled arms",
+ "reps": 3,
+ "sections": {
+  "ZL:B": {
+   "breadth": {
+    "1": {
+     "gap": -0.0039,
+     "heldout": {
+      "alphabet": 20,
+      "breadth": 0.82068,
+      "h1": 3.80694,
+      "order": 1
+     },
+     "insample": {
+      "alphabet": 21,
+      "breadth": 0.82458,
+      "h1": 3.80008,
+      "order": 1
+     }
+    },
+    "2": {
+     "gap": -0.00818,
+     "heldout": {
+      "alphabet": 20,
+      "breadth": 1.2172,
+      "h1": 3.80694,
+      "order": 2
+     },
+     "insample": {
+      "alphabet": 21,
+      "breadth": 1.22538,
+      "h1": 3.80008,
+      "order": 2
+     }
+    },
+    "3": {
+     "gap": -0.01952,
+     "heldout": {
+      "alphabet": 20,
+      "breadth": 1.56407,
+      "h1": 3.80694,
+      "order": 3
+     },
+     "insample": {
+      "alphabet": 21,
+      "breadth": 1.58358,
+      "h1": 3.80008,
+      "order": 3
+     }
+    },
+    "4": {
+     "gap": -0.02352,
+     "heldout": {
+      "alphabet": 20,
+      "breadth": 1.60849,
+      "h1": 3.80694,
+      "order": 4
+     },
+     "insample": {
+      "alphabet": 21,
+      "breadth": 1.63201,
+      "h1": 3.80008,
+      "order": 4
+     }
+    }
+   },
+   "common_paginator": {
+    "arms": {
+     "own_held": {
+      "gen": 954,
+      "gen_mean_len": 5.01188,
+      "novel": 0.17787,
+      "ratio": 1.09781,
+      "real": 869,
+      "real_mean_len": 5.00874,
+      "sd": 14.51436
+     },
+     "own_held_len": {
+      "gen": 915.66667,
+      "gen_mean_len": 4.98072,
+      "novel": 0.16061,
+      "ratio": 1.0537,
+      "real": 869,
+      "sd": 11.72841
+     },
+     "own_held_tuned": {
+      "gen": 954.33333,
+      "lam": [
+       -0.0,
+       0.2,
+       0.6,
+       0.2,
+       0.0
+      ],
+      "loglik": -11626.03374,
+      "ratio": 1.0982,
+      "real": 869,
+      "sd": 15.43445
+     },
+     "own_in": {
+      "gen": 1669.66667,
+      "ratio": 1.19007,
+      "real": 1403,
+      "sd": 9.74109
+     },
+     "real_all_types": 1403,
+     "real_test_types": 869,
+     "test_pages": 9,
+     "test_tokens": 2974,
+     "train_tokens": 3285
+    },
+    "n": 19
+   },
+   "own_pages": {
+    "arms": {
+     "own_held": {
+      "gen": 942.66667,
+      "gen_mean_len": 4.99966,
+      "novel": 0.17427,
+      "ratio": 1.11164,
+      "real": 848,
+      "real_mean_len": 5.01737,
+      "sd": 8.37987
+     },
+     "own_held_len": {
+      "gen": 910,
+      "gen_mean_len": 4.9908,
+      "novel": 0.15747,
+      "ratio": 1.07311,
+      "real": 848,
+      "sd": 16.87207
+     },
+     "own_held_tuned": {
+      "gen": 955.33333,
+      "lam": [
+       -0.0,
+       0.2,
+       0.6,
+       0.2,
+       0.0
+      ],
+      "loglik": -12442.1569,
+      "ratio": 1.12657,
+      "real": 848,
+      "sd": 21.51485
+     },
+     "own_in": {
+      "gen": 1667,
+      "ratio": 1.18817,
+      "real": 1403,
+      "sd": 20.46135
+     },
+     "real_all_types": 1403,
+     "real_test_types": 848,
+     "test_pages": 9,
+     "test_tokens": 2936,
+     "train_tokens": 3323
+    },
+    "n": 19
+   },
+   "section": "B",
+   "tokens": 6259,
+   "types": 1403,
+   "which": "ZL"
+  },
+  "ZL:C": {
+   "breadth": {
+    "1": {
+     "gap": -0.02389,
+     "heldout": {
+      "alphabet": 20,
+      "breadth": 0.82571,
+      "h1": 3.8229,
+      "order": 1
+     },
+     "insample": {
+      "alphabet": 20,
+      "breadth": 0.84959,
+      "h1": 3.85346,
+      "order": 1
+     }
+    },
+    "2": {
+     "gap": -0.04928,
+     "heldout": {
+      "alphabet": 20,
+      "breadth": 1.21733,
+      "h1": 3.8229,
+      "order": 2
+     },
+     "insample": {
+      "alphabet": 20,
+      "breadth": 1.26661,
+      "h1": 3.85346,
+      "order": 2
+     }
+    },
+    "3": {
+     "gap": -0.12661,
+     "heldout": {
+      "alphabet": 20,
+      "breadth": 1.50209,
+      "h1": 3.8229,
+      "order": 3
+     },
+     "insample": {
+      "alphabet": 20,
+      "breadth": 1.6287,
+      "h1": 3.85346,
+      "order": 3
+     }
+    },
+    "4": {
+     "gap": -0.14411,
+     "heldout": {
+      "alphabet": 20,
+      "breadth": 1.52681,
+      "h1": 3.8229,
+      "order": 4
+     },
+     "insample": {
+      "alphabet": 20,
+      "breadth": 1.67092,
+      "h1": 3.85346,
+      "order": 4
+     }
+    }
+   },
+   "common_paginator": {
+    "arms": null,
+    "n": 1
+   },
+   "own_pages": {
+    "arms": null,
+    "n": 3
+   },
+   "section": "C",
+   "tokens": 438,
+   "types": 281,
+   "which": "ZL"
+  },
+  "ZL:H": {
+   "breadth": {
+    "1": {
+     "gap": 0.00309,
+     "heldout": {
+      "alphabet": 20,
+      "breadth": 0.8833,
+      "h1": 3.84895,
+      "order": 1
+     },
+     "insample": {
+      "alphabet": 20,
+      "breadth": 0.8802,
+      "h1": 3.86137,
+      "order": 1
+     }
+    },
+    "2": {
+     "gap": 0.00411,
+     "heldout": {
+      "alphabet": 20,
+      "breadth": 1.33858,
+      "h1": 3.84895,
+      "order": 2
+     },
+     "insample": {
+      "alphabet": 20,
+      "breadth": 1.33447,
+      "h1": 3.86137,
+      "order": 2
+     }
+    },
+    "3": {
+     "gap": -0.00258,
+     "heldout": {
+      "alphabet": 20,
+      "breadth": 1.78601,
+      "h1": 3.84895,
+      "order": 3
+     },
+     "insample": {
+      "alphabet": 20,
+      "breadth": 1.78859,
+      "h1": 3.86137,
+      "order": 3
+     }
+    },
+    "4": {
+     "gap": -0.00306,
+     "heldout": {
+      "alphabet": 20,
+      "breadth": 1.87791,
+      "h1": 3.84895,
+      "order": 4
+     },
+     "insample": {
+      "alphabet": 20,
+      "breadth": 1.88097,
+      "h1": 3.86137,
+      "order": 4
+     }
+    }
+   },
+   "common_paginator": {
+    "arms": {
+     "own_held": {
+      "gen": 773.66667,
+      "gen_mean_len": 4.97566,
+      "novel": 0.27238,
+      "ratio": 1.07454,
+      "real": 720,
+      "real_mean_len": 4.74984,
+      "sd": 11.1455
+     },
+     "own_held_len": {
+      "gen": 715,
+      "gen_mean_len": 4.76529,
+      "novel": 0.22307,
+      "ratio": 0.99306,
+      "real": 720,
+      "sd": 10.19804
+     },
+     "own_held_tuned": {
+      "gen": 1070,
+      "lam": [
+       0.2,
+       0.2,
+       0.6,
+       0.0,
+       0.0
+      ],
+      "loglik": -8135.8329,
+      "ratio": 1.48611,
+      "real": 720,
+      "sd": 14.16569
+     },
+     "own_in": {
+      "gen": 1417.66667,
+      "ratio": 1.06832,
+      "real": 1327,
+      "sd": 44.31202
+     },
+     "real_all_types": 1327,
+     "real_test_types": 720,
+     "test_pages": 5,
+     "test_tokens": 1575,
+     "train_tokens": 1901
+    },
+    "n": 11
+   },
+   "own_pages": {
+    "arms": {
+     "own_held": {
+      "gen": 809.66667,
+      "gen_mean_len": 4.94612,
+      "novel": 0.26391,
+      "ratio": 1.05288,
+      "real": 769,
+      "real_mean_len": 4.80354,
+      "sd": 6.59966
+     },
+     "own_held_len": {
+      "gen": 803.33333,
+      "gen_mean_len": 4.84012,
+      "novel": 0.24385,
+      "ratio": 1.04465,
+      "real": 769,
+      "sd": 16.67999
+     },
+     "own_held_tuned": {
+      "gen": 1138.33333,
+      "lam": [
+       0.2,
+       0.2,
+       0.6,
+       0.0,
+       0.0
+      ],
+      "loglik": -7433.95502,
+      "ratio": 1.48028,
+      "real": 769,
+      "sd": 18.78534
+     },
+     "own_in": {
+      "gen": 1421.66667,
+      "ratio": 1.07134,
+      "real": 1327,
+      "sd": 41.61196
+     },
+     "real_all_types": 1327,
+     "real_test_types": 769,
+     "test_pages": 16,
+     "test_tokens": 1695,
+     "train_tokens": 1781
+    },
+    "n": 32
+   },
+   "section": "H",
+   "tokens": 3476,
+   "types": 1327,
+   "which": "ZL"
+  },
+  "ZL:S": {
+   "breadth": {
+    "1": {
+     "gap": 0.0015,
+     "heldout": {
+      "alphabet": 21,
+      "breadth": 0.86667,
+      "h1": 3.86166,
+      "order": 1
+     },
+     "insample": {
+      "alphabet": 22,
+      "breadth": 0.86517,
+      "h1": 3.85529,
+      "order": 1
+     }
+    },
+    "2": {
+     "gap": 0.00151,
+     "heldout": {
+      "alphabet": 21,
+      "breadth": 1.30895,
+      "h1": 3.86166,
+      "order": 2
+     },
+     "insample": {
+      "alphabet": 22,
+      "breadth": 1.30745,
+      "h1": 3.85529,
+      "order": 2
+     }
+    },
+    "3": {
+     "gap": 0.00068,
+     "heldout": {
+      "alphabet": 21,
+      "breadth": 1.74879,
+      "h1": 3.86166,
+      "order": 3
+     },
+     "insample": {
+      "alphabet": 22,
+      "breadth": 1.74811,
+      "h1": 3.85529,
+      "order": 3
+     }
+    },
+    "4": {
+     "gap": 0.0016,
+     "heldout": {
+      "alphabet": 21,
+      "breadth": 1.83851,
+      "h1": 3.86166,
+      "order": 4
+     },
+     "insample": {
+      "alphabet": 22,
+      "breadth": 1.8369,
+      "h1": 3.85529,
+      "order": 4
+     }
+    }
+   },
+   "common_paginator": {
+    "arms": {
+     "own_held": {
+      "gen": 1991.66667,
+      "gen_mean_len": 5.27439,
+      "novel": 0.22212,
+      "ratio": 1.06735,
+      "real": 1866,
+      "real_mean_len": 5.18079,
+      "sd": 17.59419
+     },
+     "own_held_len": {
+      "gen": 1907.66667,
+      "gen_mean_len": 5.155,
+      "novel": 0.19916,
+      "ratio": 1.02233,
+      "real": 1866,
+      "sd": 25.17053
+     },
+     "own_held_tuned": {
+      "gen": 1999,
+      "lam": [
+       -0.0,
+       0.2,
+       0.4,
+       0.4,
+       0.0
+      ],
+      "loglik": -18844.18126,
+      "ratio": 1.07128,
+      "real": 1866,
+      "sd": 46.0507
+     },
+     "own_in": {
+      "gen": 3478,
+      "ratio": 1.12666,
+      "real": 3087,
+      "sd": 27.43477
+     },
+     "real_all_types": 3087,
+     "real_test_types": 1866,
+     "test_pages": 16,
+     "test_tokens": 5299,
+     "train_tokens": 5590
+    },
+    "n": 33
+   },
+   "own_pages": {
+    "arms": {
+     "own_held": {
+      "gen": 1974.66667,
+      "gen_mean_len": 5.22181,
+      "novel": 0.22292,
+      "ratio": 1.12838,
+      "real": 1750,
+      "real_mean_len": 5.2334,
+      "sd": 34.1207
+     },
+     "own_held_len": {
+      "gen": 1940,
+      "gen_mean_len": 5.23215,
+      "novel": 0.21133,
+      "ratio": 1.10857,
+      "real": 1750,
+      "sd": 17.20465
+     },
+     "own_held_tuned": {
+      "gen": 1981,
+      "lam": [
+       -0.0,
+       0.2,
+       0.4,
+       0.4,
+       0.0
+      ],
+      "loglik": -18739.10521,
+      "ratio": 1.132,
+      "real": 1750,
+      "sd": 4.96655
+     },
+     "own_in": {
+      "gen": 3489.33333,
+      "ratio": 1.13033,
+      "real": 3087,
+      "sd": 27.13342
+     },
+     "real_all_types": 3087,
+     "real_test_types": 1750,
+     "test_pages": 11,
+     "test_tokens": 5090,
+     "train_tokens": 5799
+    },
+    "n": 23
+   },
+   "section": "S",
+   "tokens": 10889,
+   "types": 3087,
+   "which": "ZL"
+  },
+  "ZL:T": {
+   "breadth": {
+    "1": {
+     "gap": 0.00148,
+     "heldout": {
+      "alphabet": 21,
+      "breadth": 0.87075,
+      "h1": 3.87878,
+      "order": 1
+     },
+     "insample": {
+      "alphabet": 21,
+      "breadth": 0.86927,
+      "h1": 3.89709,
+      "order": 1
+     }
+    },
+    "2": {
+     "gap": 0.00257,
+     "heldout": {
+      "alphabet": 21,
+      "breadth": 1.314,
+      "h1": 3.87878,
+      "order": 2
+     },
+     "insample": {
+      "alphabet": 21,
+      "breadth": 1.31143,
+      "h1": 3.89709,
+      "order": 2
+     }
+    },
+    "3": {
+     "gap": -0.00092,
+     "heldout": {
+      "alphabet": 21,
+      "breadth": 1.73701,
+      "h1": 3.87878,
+      "order": 3
+     },
+     "insample": {
+      "alphabet": 21,
+      "breadth": 1.73793,
+      "h1": 3.89709,
+      "order": 3
+     }
+    },
+    "4": {
+     "gap": 0.00233,
+     "heldout": {
+      "alphabet": 21,
+      "breadth": 1.81795,
+      "h1": 3.87878,
+      "order": 4
+     },
+     "insample": {
+      "alphabet": 21,
+      "breadth": 1.81563,
+      "h1": 3.89709,
+      "order": 4
+     }
+    }
+   },
+   "common_paginator": {
+    "arms": {
+     "own_held": {
+      "gen": 566.66667,
+      "gen_mean_len": 5.15202,
+      "novel": 0.30892,
+      "ratio": 1.1781,
+      "real": 481,
+      "real_mean_len": 4.83691,
+      "sd": 16.43844
+     },
+     "own_held_len": {
+      "gen": 516.66667,
+      "gen_mean_len": 4.79492,
+      "novel": 0.25684,
+      "ratio": 1.07415,
+      "real": 481,
+      "sd": 8.95669
+     },
+     "own_held_tuned": {
+      "gen": 758.33333,
+      "lam": [
+       0.2,
+       0.2,
+       0.6,
+       0.0,
+       0.0
+      ],
+      "loglik": -4526.87062,
+      "ratio": 1.57658,
+      "real": 481,
+      "sd": 13.07245
+     },
+     "own_in": {
+      "gen": 929.33333,
+      "ratio": 1.08821,
+      "real": 854,
+      "sd": 17.74511
+     },
+     "real_all_types": 854,
+     "real_test_types": 481,
+     "test_pages": 3,
+     "test_tokens": 1024,
+     "train_tokens": 1057
+    },
+    "n": 6
+   },
+   "own_pages": {
+    "arms": {
+     "own_held": {
+      "gen": 542.66667,
+      "gen_mean_len": 5.16,
+      "novel": 0.32702,
+      "ratio": 1.25909,
+      "real": 431,
+      "real_mean_len": 4.76947,
+      "sd": 11.46977
+     },
+     "own_held_len": {
+      "gen": 487,
+      "gen_mean_len": 4.76667,
+      "novel": 0.25544,
+      "ratio": 1.12993,
+      "real": 431,
+      "sd": 14.76482
+     },
+     "own_held_tuned": {
+      "gen": 703.33333,
+      "lam": [
+       0.2,
+       0.2,
+       0.6,
+       0.0,
+       0.0
+      ],
+      "loglik": -5002.57404,
+      "ratio": 1.63186,
+      "real": 431,
+      "sd": 3.68179
+     },
+     "own_in": {
+      "gen": 929.66667,
+      "ratio": 1.0886,
+      "real": 854,
+      "sd": 10.873
+     },
+     "real_all_types": 854,
+     "real_test_types": 431,
+     "test_pages": 2,
+     "test_tokens": 950,
+     "train_tokens": 1131
+    },
+    "n": 5
+   },
+   "section": "T",
+   "tokens": 2081,
+   "types": 854,
+   "which": "ZL"
+  }
+ },
+ "seed": 15
+}

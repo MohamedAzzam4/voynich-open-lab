@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 1647,
+   "gen_mean_len": 4.57634,
+   "novel": 0.5253,
+   "ratio": 1.70497,
+   "real": 966,
+   "real_mean_len": 4.63432,
+   "sd": 24.12468
+  },
+  "own_held_len": {
+   "gen": 1731.33333,
+   "gen_mean_len": 4.64932,
+   "novel": 0.55742,
+   "ratio": 1.79227,
+   "real": 966,
+   "sd": 17.61313
+  },
+  "own_held_tuned": {
+   "gen": 1900.66667,
+   "lam": [
+    0.2,
+    0.0,
+    0.2,
+    0.2,
+    0.4
+   ],
+   "loglik": -16339.72486,
+   "ratio": 1.96756,
+   "real": 966,
+   "sd": 15.75507
+  },
+  "own_in": {
+   "gen": 3220.33333,
+   "ratio": 2.10205,
+   "real": 1532,
+   "sd": 13.59739
+  },
+  "pooled": {
+   "gen": 1845.66667,
+   "ratio": 1.91063,
+   "real": 966,
+   "sd": 4.6428
+  },
+  "real_all_types": 1532,
+  "real_test_types": 966,
+  "test_pages": 9,
+  "test_tokens": 2978,
+  "train_tokens": 3281
+ },
+ "breadth": {
+  "1": {
+   "gap": -0.00414,
+   "heldout": {
+    "alphabet": 26,
+    "breadth": 1.11458,
+    "h1": 4.16598,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 26,
+    "breadth": 1.11871,
+    "h1": 4.15548,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.0572,
+   "heldout": {
+    "alphabet": 26,
+    "breadth": 2.51007,
+    "h1": 4.16598,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 26,
+    "breadth": 2.56728,
+    "h1": 4.15548,
+    "order": 4
+   }
+  }
+ },
+ "language": "English",
+ "pool_tokens": 23144,
+ "register": "legal treatise",
+ "tag": "english_law",
+ "tokens": 6259,
+ "types": 1532,
+ "word_level": {
+  "analytic_ttr100": 0.73443,
+  "page_top10": 0.34902,
+  "page_ttr100": 0.7167,
+  "page_ttr100_range": [
+   0.67045,
+   0.758
+  ],
+  "profile": {
+   "doubleton_share": 0.16841,
+   "hapax": 0.58877,
+   "k1": 902,
+   "k2": 258,
+   "k2_share": 0.16841,
+   "k3": 113,
+   "k3_share": 0.07376,
+   "k4": 59,
+   "mid_share": 0.20546,
+   "tokens": 6259,
+   "top10": 0.2812,
+   "top100": 0.58428,
+   "top25": 0.39543,
+   "ttr": 0.24477,
+   "types": 1532
+  }
+ }
+}

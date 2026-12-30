@@ -1,0 +1,12 @@
+object,language,register,held_types,held_ratio,novel_share
+english_prayer,English,liturgy,673,1.921,0.417
+german_recipes,German,recipe collection,693,2.815,0.684
+section ZL:H,Currier B,manuscript,769,1.053,0.264
+english_tech,English,technical manual,780,2.025,0.542
+section ZL:B,Currier B,manuscript,848,1.112,0.174
+english_imitation,English,devotional treatise,859,1.865,0.538
+english_herbal,English,herbal,888,1.821,0.541
+english_med,English,medical manual,892,1.92,0.573
+english_pp,English,novel,894,1.883,0.559
+english_catalogue,English,bookseller catalogue,911,1.89,0.535
+latin_recipes,Latin,recipe collection,932,2.197,0.716

@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 1712.66667,
+   "gen_mean_len": 4.5392,
+   "novel": 0.57334,
+   "ratio": 1.92003,
+   "real": 892,
+   "real_mean_len": 4.4872,
+   "sd": 21.69997
+  },
+  "own_held_len": {
+   "gen": 1737.66667,
+   "gen_mean_len": 4.47664,
+   "novel": 0.56918,
+   "ratio": 1.94806,
+   "real": 892,
+   "sd": 25.72072
+  },
+  "own_held_tuned": {
+   "gen": 1962.66667,
+   "lam": [
+    0.2,
+    0.0,
+    0.2,
+    0.2,
+    0.4
+   ],
+   "loglik": -16061.87605,
+   "ratio": 2.2003,
+   "real": 892,
+   "sd": 12.55211
+  },
+  "own_in": {
+   "gen": 3238.66667,
+   "ratio": 2.38488,
+   "real": 1358,
+   "sd": 9.03081
+  },
+  "pooled": {
+   "gen": 1842.66667,
+   "ratio": 2.06577,
+   "real": 892,
+   "sd": 6.59966
+  },
+  "real_all_types": 1358,
+  "real_test_types": 892,
+  "test_pages": 9,
+  "test_tokens": 2968,
+  "train_tokens": 3291
+ },
+ "breadth": {
+  "1": {
+   "gap": -0.00398,
+   "heldout": {
+    "alphabet": 28,
+    "breadth": 1.11414,
+    "h1": 4.16041,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 28,
+    "breadth": 1.11812,
+    "h1": 4.16651,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.05597,
+   "heldout": {
+    "alphabet": 28,
+    "breadth": 2.50539,
+    "h1": 4.16041,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 28,
+    "breadth": 2.56136,
+    "h1": 4.16651,
+    "order": 4
+   }
+  }
+ },
+ "language": "English",
+ "pool_tokens": 23144,
+ "register": "medical manual",
+ "tag": "english_med",
+ "tokens": 6259,
+ "types": 1358,
+ "word_level": {
+  "analytic_ttr100": 0.7328,
+  "page_top10": 0.34474,
+  "page_ttr100": 0.72124,
+  "page_ttr100_range": [
+   0.6706,
+   0.75985
+  ],
+  "profile": {
+   "doubleton_share": 0.16421,
+   "hapax": 0.54345,
+   "k1": 738,
+   "k2": 223,
+   "k2_share": 0.16421,
+   "k3": 117,
+   "k3_share": 0.08616,
+   "k4": 64,
+   "mid_share": 0.20179,
+   "tokens": 6259,
+   "top10": 0.29126,
+   "top100": 0.59003,
+   "top25": 0.39287,
+   "ttr": 0.21697,
+   "types": 1358
+  }
+ }
+}

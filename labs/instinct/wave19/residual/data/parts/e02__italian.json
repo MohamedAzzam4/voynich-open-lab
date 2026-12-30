@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 1661.66667,
+   "gen_mean_len": 4.5535,
+   "novel": 0.51615,
+   "ratio": 1.54143,
+   "real": 1078,
+   "real_mean_len": 4.50639,
+   "sd": 21.79195
+  },
+  "own_held_len": {
+   "gen": 1744.33333,
+   "gen_mean_len": 4.50348,
+   "novel": 0.5378,
+   "ratio": 1.61812,
+   "real": 1078,
+   "sd": 1.69967
+  },
+  "own_held_tuned": {
+   "gen": 1661.66667,
+   "lam": [
+    0.0,
+    0.2,
+    0.2,
+    0.4,
+    0.2
+   ],
+   "loglik": -17485.25464,
+   "ratio": 1.54143,
+   "real": 1078,
+   "sd": 21.79195
+  },
+  "own_in": {
+   "gen": 3168,
+   "ratio": 1.77778,
+   "real": 1782,
+   "sd": 16.87207
+  },
+  "pooled": {
+   "gen": 1786,
+   "ratio": 1.65677,
+   "real": 1078,
+   "sd": 17.1075
+  },
+  "real_all_types": 1782,
+  "real_test_types": 1078,
+  "test_pages": 9,
+  "test_tokens": 2972,
+  "train_tokens": 3287
+ },
+ "breadth": {
+  "1": {
+   "gap": -0.00086,
+   "heldout": {
+    "alphabet": 27,
+    "breadth": 1.08889,
+    "h1": 4.07659,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 29,
+    "breadth": 1.08975,
+    "h1": 4.07583,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.03487,
+   "heldout": {
+    "alphabet": 27,
+    "breadth": 2.5579,
+    "h1": 4.07659,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 29,
+    "breadth": 2.59277,
+    "h1": 4.07583,
+    "order": 4
+   }
+  }
+ },
+ "language": "Italian",
+ "pool_tokens": 6259,
+ "register": "novel",
+ "tag": "italian",
+ "tokens": 6259,
+ "types": 1782,
+ "word_level": {
+  "analytic_ttr100": 0.79759,
+  "page_top10": 0.28832,
+  "page_ttr100": 0.77832,
+  "page_ttr100_range": [
+   0.72695,
+   0.8229
+  ],
+  "profile": {
+   "doubleton_share": 0.13412,
+   "hapax": 0.64703,
+   "k1": 1153,
+   "k2": 239,
+   "k2_share": 0.13412,
+   "k3": 111,
+   "k3_share": 0.06229,
+   "k4": 59,
+   "mid_share": 0.19923,
+   "tokens": 6259,
+   "top10": 0.21649,
+   "top100": 0.52389,
+   "top25": 0.33248,
+   "ttr": 0.28471,
+   "types": 1782
+  }
+ }
+}

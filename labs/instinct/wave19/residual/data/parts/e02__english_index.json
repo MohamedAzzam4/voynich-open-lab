@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 1805.66667,
+   "gen_mean_len": 4.75196,
+   "novel": 0.57677,
+   "ratio": 1.43763,
+   "real": 1256,
+   "real_mean_len": 4.65791,
+   "sd": 20.49932
+  },
+  "own_held_len": {
+   "gen": 1849.66667,
+   "gen_mean_len": 4.65398,
+   "novel": 0.5862,
+   "ratio": 1.47266,
+   "real": 1256,
+   "sd": 10.07748
+  },
+  "own_held_tuned": {
+   "gen": 2032,
+   "lam": [
+    0.2,
+    0.0,
+    0.4,
+    0.2,
+    0.2
+   ],
+   "loglik": -17982.62429,
+   "ratio": 1.61783,
+   "real": 1256,
+   "sd": 9.62635
+  },
+  "own_in": {
+   "gen": 3498,
+   "ratio": 1.63458,
+   "real": 2140,
+   "sd": 16.30951
+  },
+  "pooled": {
+   "gen": 1838.33333,
+   "ratio": 1.46364,
+   "real": 1256,
+   "sd": 6.79869
+  },
+  "real_all_types": 2140,
+  "real_test_types": 1256,
+  "test_pages": 9,
+  "test_tokens": 2970,
+  "train_tokens": 3289
+ },
+ "breadth": {
+  "1": {
+   "gap": -0.00246,
+   "heldout": {
+    "alphabet": 33,
+    "breadth": 1.12979,
+    "h1": 4.20543,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 35,
+    "breadth": 1.13225,
+    "h1": 4.19262,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.08373,
+   "heldout": {
+    "alphabet": 33,
+    "breadth": 2.60849,
+    "h1": 4.20543,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 35,
+    "breadth": 2.69223,
+    "h1": 4.19262,
+    "order": 4
+   }
+  }
+ },
+ "language": "English",
+ "pool_tokens": 23144,
+ "register": "dictionary / index",
+ "tag": "english_index",
+ "tokens": 6259,
+ "types": 2140,
+ "word_level": {
+  "analytic_ttr100": 0.7326,
+  "page_top10": 0.37023,
+  "page_ttr100": 0.71684,
+  "page_ttr100_range": [
+   0.67295,
+   0.756
+  ],
+  "profile": {
+   "doubleton_share": 0.15187,
+   "hapax": 0.70607,
+   "k1": 1511,
+   "k2": 325,
+   "k2_share": 0.15187,
+   "k3": 87,
+   "k3_share": 0.04065,
+   "k4": 57,
+   "mid_share": 0.20514,
+   "tokens": 6259,
+   "top10": 0.31027,
+   "top100": 0.52373,
+   "top25": 0.40038,
+   "ttr": 0.34191,
+   "types": 2140
+  }
+ }
+}

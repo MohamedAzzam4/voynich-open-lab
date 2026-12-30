@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 1601.66667,
+   "gen_mean_len": 4.4091,
+   "novel": 0.53817,
+   "ratio": 1.86457,
+   "real": 859,
+   "real_mean_len": 4.43191,
+   "sd": 23.32857
+  },
+  "own_held_len": {
+   "gen": 1671.66667,
+   "gen_mean_len": 4.44049,
+   "novel": 0.54325,
+   "ratio": 1.94606,
+   "real": 859,
+   "sd": 32.39684
+  },
+  "own_held_tuned": {
+   "gen": 1860,
+   "lam": [
+    0.2,
+    0.0,
+    0.2,
+    0.4,
+    0.2
+   ],
+   "loglik": -14488.67546,
+   "ratio": 2.16531,
+   "real": 859,
+   "sd": 27.94041
+  },
+  "own_in": {
+   "gen": 3078,
+   "ratio": 2.32653,
+   "real": 1323,
+   "sd": 12.83225
+  },
+  "pooled": {
+   "gen": 1819.66667,
+   "ratio": 2.11835,
+   "real": 859,
+   "sd": 11.08553
+  },
+  "real_all_types": 1323,
+  "real_test_types": 859,
+  "test_pages": 9,
+  "test_tokens": 2952,
+  "train_tokens": 3307
+ },
+ "breadth": {
+  "1": {
+   "gap": -0.00519,
+   "heldout": {
+    "alphabet": 26,
+    "breadth": 1.10595,
+    "h1": 4.14569,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 26,
+    "breadth": 1.11113,
+    "h1": 4.14601,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.05438,
+   "heldout": {
+    "alphabet": 26,
+    "breadth": 2.47955,
+    "h1": 4.14569,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 26,
+    "breadth": 2.53393,
+    "h1": 4.14601,
+    "order": 4
+   }
+  }
+ },
+ "language": "English",
+ "pool_tokens": 23144,
+ "register": "devotional treatise",
+ "tag": "english_imitation",
+ "tokens": 6259,
+ "types": 1323,
+ "word_level": {
+  "analytic_ttr100": 0.75636,
+  "page_top10": 0.3243,
+  "page_ttr100": 0.72875,
+  "page_ttr100_range": [
+   0.68665,
+   0.76705
+  ],
+  "profile": {
+   "doubleton_share": 0.16402,
+   "hapax": 0.54271,
+   "k1": 718,
+   "k2": 217,
+   "k2_share": 0.16402,
+   "k3": 110,
+   "k3_share": 0.08314,
+   "k4": 59,
+   "mid_share": 0.18613,
+   "tokens": 6259,
+   "top10": 0.24301,
+   "top100": 0.59738,
+   "top25": 0.36587,
+   "ttr": 0.21138,
+   "types": 1323
+  }
+ }
+}

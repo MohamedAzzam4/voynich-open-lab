@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 2228.66667,
+   "gen_mean_len": 5.99168,
+   "novel": 0.74627,
+   "ratio": 1.30714,
+   "real": 1705,
+   "real_mean_len": 5.80328,
+   "sd": 19.39645
+  },
+  "own_held_len": {
+   "gen": 2379.66667,
+   "gen_mean_len": 5.80887,
+   "novel": 0.77261,
+   "ratio": 1.3957,
+   "real": 1705,
+   "sd": 9.46338
+  },
+  "own_held_tuned": {
+   "gen": 2228.66667,
+   "lam": [
+    0.0,
+    0.2,
+    0.2,
+    0.4,
+    0.2
+   ],
+   "loglik": -16256.68096,
+   "ratio": 1.30714,
+   "real": 1705,
+   "sd": 19.39645
+  },
+  "own_in": {
+   "gen": 4382.33333,
+   "ratio": 1.39254,
+   "real": 3147,
+   "sd": 17.59419
+  },
+  "pooled": {
+   "gen": 2154,
+   "ratio": 1.26334,
+   "real": 1705,
+   "sd": 39.21734
+  },
+  "real_all_types": 3147,
+  "real_test_types": 1705,
+  "test_pages": 9,
+  "test_tokens": 2923,
+  "train_tokens": 3336
+ },
+ "breadth": {
+  "1": {
+   "gap": 0.00045,
+   "heldout": {
+    "alphabet": 23,
+    "breadth": 1.12877,
+    "h1": 3.99081,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 23,
+    "breadth": 1.12832,
+    "h1": 3.9957,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.04664,
+   "heldout": {
+    "alphabet": 23,
+    "breadth": 2.69781,
+    "h1": 3.99081,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 23,
+    "breadth": 2.74446,
+    "h1": 3.9957,
+    "order": 4
+   }
+  }
+ },
+ "language": "Latin",
+ "pool_tokens": 23164,
+ "register": "correspondence",
+ "tag": "latin_plin_ep",
+ "tokens": 6259,
+ "types": 3147,
+ "word_level": {
+  "analytic_ttr100": 0.90871,
+  "page_top10": 0.19621,
+  "page_ttr100": 0.90269,
+  "page_ttr100_range": [
+   0.86165,
+   0.93615
+  ],
+  "profile": {
+   "doubleton_share": 0.12011,
+   "hapax": 0.75945,
+   "k1": 2390,
+   "k2": 378,
+   "k2_share": 0.12011,
+   "k3": 144,
+   "k3_share": 0.04576,
+   "k4": 74,
+   "mid_share": 0.26745,
+   "tokens": 6259,
+   "top10": 0.11743,
+   "top100": 0.32833,
+   "top25": 0.19268,
+   "ttr": 0.5028,
+   "types": 3147
+  }
+ }
+}

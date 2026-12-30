@@ -1,0 +1,116 @@
+{
+ "arms": {
+  "own_held": {
+   "gen": 2022,
+   "gen_mean_len": 5.87308,
+   "novel": 0.67379,
+   "ratio": 1.40125,
+   "real": 1443,
+   "real_mean_len": 6.20775,
+   "sd": 41.21488
+  },
+  "own_held_len": {
+   "gen": 2310.66667,
+   "gen_mean_len": 6.13761,
+   "novel": 0.76609,
+   "ratio": 1.60129,
+   "real": 1443,
+   "sd": 29.57852
+  },
+  "own_held_tuned": {
+   "gen": 2252.33333,
+   "lam": [
+    0.2,
+    0.0,
+    0.2,
+    0.2,
+    0.4
+   ],
+   "loglik": -16265.73667,
+   "ratio": 1.56087,
+   "real": 1443,
+   "sd": 16.97711
+  },
+  "own_in": {
+   "gen": 4104,
+   "ratio": 1.63506,
+   "real": 2510,
+   "sd": 35.18522
+  },
+  "pooled": {
+   "gen": 2198.66667,
+   "ratio": 1.52368,
+   "real": 1443,
+   "sd": 40.01111
+  },
+  "real_all_types": 2510,
+  "real_test_types": 1443,
+  "test_pages": 9,
+  "test_tokens": 2994,
+  "train_tokens": 3265
+ },
+ "breadth": {
+  "1": {
+   "gap": -0.00293,
+   "heldout": {
+    "alphabet": 22,
+    "breadth": 1.1216,
+    "h1": 3.98719,
+    "order": 1
+   },
+   "insample": {
+    "alphabet": 23,
+    "breadth": 1.12453,
+    "h1": 3.9935,
+    "order": 1
+   }
+  },
+  "4": {
+   "gap": -0.04541,
+   "heldout": {
+    "alphabet": 22,
+    "breadth": 2.57458,
+    "h1": 3.98719,
+    "order": 4
+   },
+   "insample": {
+    "alphabet": 23,
+    "breadth": 2.61999,
+    "h1": 3.9935,
+    "order": 4
+   }
+  }
+ },
+ "language": "Latin",
+ "pool_tokens": 23164,
+ "register": "technical manual",
+ "tag": "latin_arch",
+ "tokens": 6259,
+ "types": 2510,
+ "word_level": {
+  "analytic_ttr100": 0.85374,
+  "page_top10": 0.26102,
+  "page_ttr100": 0.82676,
+  "page_ttr100_range": [
+   0.62745,
+   0.8842
+  ],
+  "profile": {
+   "doubleton_share": 0.13665,
+   "hapax": 0.70279,
+   "k1": 1764,
+   "k2": 343,
+   "k2_share": 0.13665,
+   "k3": 138,
+   "k3_share": 0.05498,
+   "k4": 79,
+   "mid_share": 0.25819,
+   "tokens": 6259,
+   "top10": 0.17399,
+   "top100": 0.41348,
+   "top25": 0.26282,
+   "ttr": 0.40102,
+   "types": 2510
+  }
+ }
+}

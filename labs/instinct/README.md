@@ -58,6 +58,7 @@ The type inventory gap resolved as an instrument artefact plus one section, and 
 Section B's repetition resolved as a pooling effect rather than a grammar deficit, and the page-scale width signal resolved as the section mixture, are in [wave16/](wave16/README.md).
 The page measure's inability to separate section B's register from its grammar, and the correction of the distributional signal from 1.68 bits to 1.13 with 0.49 surviving, are in [wave17/](wave17/README.md).
 The rule-built generator re-measured with the exact expectation, and the front document rewritten after the waves 15 to 17 withdrawals, are in [wave18/](wave18/README.md).
+The section-fitted residual resolved as the manuscript's own saturated form space rather than an instrument artefact, and the phrase stock resolved as the frequency head recombined, are in [wave19/](wave19/README.md).
 
 The transcriptions are already in this repository at `data/ZL3b-n.txt` (Zandbergen-Landini, EVA, IVTFF 2.0) and `data/IT2a-n.txt` (Takahashi). Nothing here needs to download them again.
 
