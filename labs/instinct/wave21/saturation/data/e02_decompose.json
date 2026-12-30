@@ -1,0 +1,218 @@
+{
+ "bands": {
+  "long_8_up": {
+   "manuscript": {
+    "hi": 0.12632,
+    "lo": 0.07563,
+    "mean": 0.09814,
+    "n": 5
+   },
+   "real": {
+    "hi": 0.30499,
+    "lo": 0.04535,
+    "mean": 0.17643,
+    "n": 28
+   }
+  },
+  "short_1_7": {
+   "manuscript": {
+    "hi": 0.20421,
+    "lo": 0.09674,
+    "mean": 0.13432,
+    "n": 5
+   },
+   "real": {
+    "hi": 0.49187,
+    "lo": 0.33795,
+    "mean": 0.42414,
+    "n": 28
+   }
+  }
+ },
+ "by_len": {
+  "1": {
+   "contribution_mean": 0.01516,
+   "objects": 33,
+   "share_hi": 1.0,
+   "share_lo": 0.0,
+   "share_mean": 0.34316
+  },
+  "10": {
+   "contribution_mean": 0.02369,
+   "objects": 33,
+   "share_hi": 1.0,
+   "share_lo": 0.90722,
+   "share_mean": 0.98698
+  },
+  "11": {
+   "contribution_mean": 0.01714,
+   "objects": 33,
+   "share_hi": 1.0,
+   "share_lo": 0.95833,
+   "share_mean": 0.99414
+  },
+  "12": {
+   "contribution_mean": 0.01239,
+   "objects": 33,
+   "share_hi": 1.0,
+   "share_lo": 0.94444,
+   "share_mean": 0.99441
+  },
+  "13": {
+   "contribution_mean": 0.00913,
+   "objects": 33,
+   "share_hi": 1.0,
+   "share_lo": 1.0,
+   "share_mean": 1.0
+  },
+  "14": {
+   "contribution_mean": 0.0069,
+   "objects": 33,
+   "share_hi": 1.0,
+   "share_lo": 1.0,
+   "share_mean": 1.0
+  },
+  "2": {
+   "contribution_mean": 0.02828,
+   "objects": 33,
+   "share_hi": 0.40265,
+   "share_lo": 0.01111,
+   "share_mean": 0.20228
+  },
+  "3": {
+   "contribution_mean": 0.06116,
+   "objects": 33,
+   "share_hi": 0.66106,
+   "share_lo": 0.01355,
+   "share_mean": 0.35132
+  },
+  "4": {
+   "contribution_mean": 0.07361,
+   "objects": 33,
+   "share_hi": 0.81139,
+   "share_lo": 0.06378,
+   "share_mean": 0.51339
+  },
+  "5": {
+   "contribution_mean": 0.07736,
+   "objects": 33,
+   "share_hi": 0.81424,
+   "share_lo": 0.08345,
+   "share_mean": 0.64563
+  },
+  "6": {
+   "contribution_mean": 0.06884,
+   "objects": 33,
+   "share_hi": 0.90654,
+   "share_lo": 0.14894,
+   "share_mean": 0.74934
+  },
+  "7": {
+   "contribution_mean": 0.05583,
+   "objects": 33,
+   "share_hi": 0.96757,
+   "share_lo": 0.30508,
+   "share_mean": 0.83759
+  },
+  "8": {
+   "contribution_mean": 0.04354,
+   "objects": 33,
+   "share_hi": 1.0,
+   "share_lo": 0.62409,
+   "share_mean": 0.91295
+  },
+  "9": {
+   "contribution_mean": 0.03283,
+   "objects": 33,
+   "share_hi": 1.0,
+   "share_lo": 0.8284,
+   "share_mean": 0.96529
+  }
+ },
+ "link": {
+  "breadth_on_log2_types": {
+   "intercept": -0.19062,
+   "n": 33,
+   "r2": 0.1727,
+   "slope": 0.2429
+  },
+  "headroom_manuscript": [
+   -2.417,
+   -1.977,
+   -1.236,
+   -0.731,
+   -2.394,
+   4.641,
+   2.24,
+   0.739,
+   1.611,
+   2.446,
+   0.253,
+   0.862,
+   0.089,
+   -0.783,
+   1.509,
+   0.445,
+   0.21,
+   0.959,
+   0.412,
+   1.118,
+   0.816,
+   1.417,
+   3.279,
+   3.8,
+   3.159,
+   3.108,
+   4.183,
+   4.494,
+   5.287,
+   1.673,
+   -0.866,
+   0.471,
+   4.277
+  ],
+  "novel_on_breadth": {
+   "intercept": -0.49666,
+   "n": 33,
+   "r2": 0.66528,
+   "slope": 0.43119
+  },
+  "novel_on_breadth_len": {
+   "intercept": -0.20016,
+   "n": 33,
+   "r2": 0.81569,
+   "slope": 0.06197
+  },
+  "novel_on_headroom": {
+   "intercept": 0.45122,
+   "n": 33,
+   "r2": 0.87645,
+   "slope": 0.07313
+  },
+  "novel_on_log2_types": {
+   "intercept": -0.66247,
+   "n": 33,
+   "r2": 0.1326,
+   "slope": 0.11252
+  },
+  "novel_on_long_share": {
+   "intercept": 0.24393,
+   "n": 33,
+   "r2": 0.58913,
+   "slope": 1.77526
+  },
+  "ratio_on_breadth": {
+   "intercept": 0.79857,
+   "n": 33,
+   "r2": 0.05613,
+   "slope": 0.35475
+  },
+  "ratio_on_headroom": {
+   "intercept": 1.58924,
+   "n": 33,
+   "r2": 0.05496,
+   "slope": 0.05187
+  }
+ },
+ "objects": 33
+}

@@ -1,0 +1,230 @@
+{
+ "breadth1": {
+  "gap": -0.00733,
+  "heldout": {
+   "alphabet": 28,
+   "breadth": 1.09814,
+   "h1": 4.1622,
+   "order": 1
+  },
+  "insample": {
+   "alphabet": 29,
+   "breadth": 1.10547,
+   "h1": 4.16045,
+   "order": 1
+  }
+ },
+ "breadth1_norm": {
+  "gap": -0.03639,
+  "heldout": {
+   "alphabet": 28,
+   "breadth": 3.16905,
+   "h1": 4.1622,
+   "order": 1
+  },
+  "insample": {
+   "alphabet": 29,
+   "breadth": 3.20544,
+   "h1": 4.16045,
+   "order": 1
+  }
+ },
+ "breadth4": {
+  "gap": -0.08428,
+  "heldout": {
+   "alphabet": 28,
+   "breadth": 2.46753,
+   "h1": 4.1622,
+   "order": 4
+  },
+  "insample": {
+   "alphabet": 29,
+   "breadth": 2.55181,
+   "h1": 4.16045,
+   "order": 4
+  }
+ },
+ "heaps": {
+  "beta": 0.67946,
+  "beta_full": 0.74265,
+  "types": {
+   "1000": 487,
+   "2000": 777,
+   "250": 173,
+   "4000": 1395,
+   "500": 302,
+   "6259": 1891
+  }
+ },
+ "held": {
+  "gen_sd": 27.85678,
+  "gen_types": 1799,
+  "novel": 0.59799,
+  "ratio": 1.54421,
+  "real_types": 1165
+ },
+ "language": "German",
+ "line": {
+  "char_cv": 0.5329,
+  "cls": 372,
+  "count": {
+   "doubleton": 0.14648,
+   "hapax": 0.67266,
+   "kink": -0.19447,
+   "r21": 0.21777,
+   "tokens": 6259,
+   "tripleton": 0.04707,
+   "types": 1891
+  },
+  "coverage": 0.4695,
+  "len_pos_ratio": 0.50817,
+  "lf_gallows": 0.09804,
+  "lf_m": 0.02832,
+  "li_gallows": 0.06754,
+  "lift_cross": null,
+  "lift_in": null,
+  "lines": 918,
+  "m_law": 0.11712,
+  "mi_cross": 0.33422,
+  "mi_in": 0.13298,
+  "single_m": 0.14535,
+  "tok_mean": 6.81808,
+  "tok_sd": 3.63932,
+  "tokens": 6259,
+  "types": 1891
+ },
+ "novel_len": {
+  "by_len": {
+   "1": {
+    "contribution": 0.0247,
+    "novel": 73,
+    "share": 0.67593,
+    "tokens": 108
+   },
+   "10": {
+    "contribution": 0.01962,
+    "novel": 58,
+    "share": 1.0,
+    "tokens": 58
+   },
+   "11": {
+    "contribution": 0.01556,
+    "novel": 46,
+    "share": 0.95833,
+    "tokens": 48
+   },
+   "12": {
+    "contribution": 0.0088,
+    "novel": 26,
+    "share": 1.0,
+    "tokens": 26
+   },
+   "13": {
+    "contribution": 0.00812,
+    "novel": 24,
+    "share": 1.0,
+    "tokens": 24
+   },
+   "14": {
+    "contribution": 0.00677,
+    "novel": 20,
+    "share": 1.0,
+    "tokens": 20
+   },
+   "15": {
+    "contribution": 0.00338,
+    "novel": 10,
+    "share": 1.0,
+    "tokens": 10
+   },
+   "16": {
+    "contribution": 0.01522,
+    "novel": 45,
+    "share": 1.0,
+    "tokens": 45
+   },
+   "2": {
+    "contribution": 0.04229,
+    "novel": 125,
+    "share": 0.387,
+    "tokens": 323
+   },
+   "3": {
+    "contribution": 0.06631,
+    "novel": 196,
+    "share": 0.26238,
+    "tokens": 747
+   },
+   "4": {
+    "contribution": 0.08491,
+    "novel": 251,
+    "share": 0.53747,
+    "tokens": 467
+   },
+   "5": {
+    "contribution": 0.08119,
+    "novel": 240,
+    "share": 0.64171,
+    "tokens": 374
+   },
+   "6": {
+    "contribution": 0.07679,
+    "novel": 227,
+    "share": 0.84074,
+    "tokens": 270
+   },
+   "7": {
+    "contribution": 0.06055,
+    "novel": 179,
+    "share": 0.96757,
+    "tokens": 185
+   },
+   "8": {
+    "contribution": 0.04939,
+    "novel": 146,
+    "share": 0.94805,
+    "tokens": 154
+   },
+   "9": {
+    "contribution": 0.03281,
+    "novel": 97,
+    "share": 1.0,
+    "tokens": 97
+   }
+  },
+  "long_novel_share": 0.97925,
+  "long_share": 0.16306,
+  "novel": 0.59641
+ },
+ "register": "novel",
+ "support": {
+  "H_word": 9.15653,
+  "deficit": 1.7284,
+  "doubleton": 0.14648,
+  "hapax": 0.67266,
+  "kink": -0.19447,
+  "log2_types": 10.88493,
+  "mass_ge3": 0.70826,
+  "mean_len": 5.06407,
+  "mid_share": 0.19332,
+  "r21": 0.21777,
+  "tokens": 6259,
+  "top10": 0.18134,
+  "top100": 0.53203,
+  "tripleton": 0.04707,
+  "types": 1891
+ },
+ "tag": "real:german_effi",
+ "word": {
+  "analytic_ttr100": 0.81192,
+  "page_top10": 0.27216,
+  "page_ttr100": 0.79688,
+  "page_ttr100_range": [
+   0.73945,
+   0.8318
+  ]
+ },
+ "xent1": 5.68954,
+ "xent1_norm": 3.3772,
+ "xent4": 2.62129
+}

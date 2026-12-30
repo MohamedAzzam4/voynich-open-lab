@@ -1,0 +1,230 @@
+{
+ "breadth1": {
+  "gap": 0.00058,
+  "heldout": {
+   "alphabet": 30,
+   "breadth": 1.088,
+   "h1": 4.15505,
+   "order": 1
+  },
+  "insample": {
+   "alphabet": 30,
+   "breadth": 1.08743,
+   "h1": 4.16881,
+   "order": 1
+  }
+ },
+ "breadth1_norm": {
+  "gap": 0.00288,
+  "heldout": {
+   "alphabet": 30,
+   "breadth": 3.11809,
+   "h1": 4.15505,
+   "order": 1
+  },
+  "insample": {
+   "alphabet": 30,
+   "breadth": 3.11521,
+   "h1": 4.16881,
+   "order": 1
+  }
+ },
+ "breadth4": {
+  "gap": -0.03476,
+  "heldout": {
+   "alphabet": 30,
+   "breadth": 2.53335,
+   "h1": 4.15505,
+   "order": 4
+  },
+  "insample": {
+   "alphabet": 30,
+   "breadth": 2.56811,
+   "h1": 4.16881,
+   "order": 4
+  }
+ },
+ "heaps": {
+  "beta": 0.67987,
+  "beta_full": 0.74376,
+  "types": {
+   "1000": 489,
+   "2000": 782,
+   "250": 165,
+   "4000": 1335,
+   "500": 283,
+   "6259": 1810
+  }
+ },
+ "held": {
+  "gen_sd": 40.6284,
+  "gen_types": 1604,
+  "novel": 0.52256,
+  "ratio": 1.53346,
+  "real_types": 1046
+ },
+ "language": "Spanish",
+ "line": {
+  "char_cv": 0.47415,
+  "cls": 243,
+  "count": {
+   "doubleton": 0.14751,
+   "hapax": 0.66961,
+   "kink": -0.24494,
+   "r21": 0.2203,
+   "tokens": 6259,
+   "tripleton": 0.05304,
+   "types": 1810
+  },
+  "coverage": 0.40413,
+  "len_pos_ratio": 0.58532,
+  "lf_gallows": 0.12832,
+  "lf_m": 0.0,
+  "li_gallows": 0.15634,
+  "lift_cross": null,
+  "lift_in": null,
+  "lines": 678,
+  "m_law": null,
+  "mi_cross": 0.34728,
+  "mi_in": 0.12001,
+  "single_m": null,
+  "tok_mean": 9.23156,
+  "tok_sd": 4.53675,
+  "tokens": 6259,
+  "types": 1810
+ },
+ "novel_len": {
+  "by_len": {
+   "1": {
+    "contribution": 0.01215,
+    "novel": 36,
+    "share": 0.12371,
+    "tokens": 291
+   },
+   "10": {
+    "contribution": 0.0162,
+    "novel": 48,
+    "share": 0.97959,
+    "tokens": 49
+   },
+   "11": {
+    "contribution": 0.01114,
+    "novel": 33,
+    "share": 1.0,
+    "tokens": 33
+   },
+   "12": {
+    "contribution": 0.00911,
+    "novel": 27,
+    "share": 1.0,
+    "tokens": 27
+   },
+   "13": {
+    "contribution": 0.01046,
+    "novel": 31,
+    "share": 1.0,
+    "tokens": 31
+   },
+   "14": {
+    "contribution": 0.00506,
+    "novel": 15,
+    "share": 1.0,
+    "tokens": 15
+   },
+   "15": {
+    "contribution": 0.0054,
+    "novel": 16,
+    "share": 1.0,
+    "tokens": 16
+   },
+   "16": {
+    "contribution": 0.00877,
+    "novel": 26,
+    "share": 1.0,
+    "tokens": 26
+   },
+   "2": {
+    "contribution": 0.03172,
+    "novel": 94,
+    "share": 0.13663,
+    "tokens": 688
+   },
+   "3": {
+    "contribution": 0.0648,
+    "novel": 192,
+    "share": 0.35101,
+    "tokens": 547
+   },
+   "4": {
+    "contribution": 0.07256,
+    "novel": 215,
+    "share": 0.66358,
+    "tokens": 324
+   },
+   "5": {
+    "contribution": 0.07931,
+    "novel": 235,
+    "share": 0.76797,
+    "tokens": 306
+   },
+   "6": {
+    "contribution": 0.06075,
+    "novel": 180,
+    "share": 0.83721,
+    "tokens": 215
+   },
+   "7": {
+    "contribution": 0.05805,
+    "novel": 172,
+    "share": 0.91979,
+    "tokens": 187
+   },
+   "8": {
+    "contribution": 0.03712,
+    "novel": 110,
+    "share": 0.94828,
+    "tokens": 116
+   },
+   "9": {
+    "contribution": 0.03037,
+    "novel": 90,
+    "share": 0.97826,
+    "tokens": 92
+   }
+  },
+  "long_novel_share": 0.97778,
+  "long_share": 0.13669,
+  "novel": 0.51299
+ },
+ "register": "novel",
+ "support": {
+  "H_word": 8.68199,
+  "deficit": 2.13978,
+  "doubleton": 0.14751,
+  "hapax": 0.66961,
+  "kink": -0.24494,
+  "log2_types": 10.82177,
+  "mass_ge3": 0.72104,
+  "mean_len": 4.37162,
+  "mid_share": 0.20147,
+  "r21": 0.2203,
+  "tokens": 6259,
+  "top10": 0.29462,
+  "top100": 0.56734,
+  "tripleton": 0.05304,
+  "types": 1810
+ },
+ "tag": "real:spanish",
+ "word": {
+  "analytic_ttr100": 0.73342,
+  "page_top10": 0.35793,
+  "page_ttr100": 0.71003,
+  "page_ttr100_range": [
+   0.6469,
+   0.75075
+  ]
+ },
+ "xent1": 5.54017,
+ "xent1_norm": 3.22368,
+ "xent4": 2.58262
+}

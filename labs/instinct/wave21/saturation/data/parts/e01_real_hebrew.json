@@ -1,0 +1,230 @@
+{
+ "breadth1": {
+  "gap": -0.00761,
+  "heldout": {
+   "alphabet": 35,
+   "breadth": 1.13885,
+   "h1": 4.38391,
+   "order": 1
+  },
+  "insample": {
+   "alphabet": 35,
+   "breadth": 1.14646,
+   "h1": 4.36797,
+   "order": 1
+  }
+ },
+ "breadth1_norm": {
+  "gap": -0.03805,
+  "heldout": {
+   "alphabet": 35,
+   "breadth": 3.37233,
+   "h1": 4.38391,
+   "order": 1
+  },
+  "insample": {
+   "alphabet": 35,
+   "breadth": 3.41038,
+   "h1": 4.36797,
+   "order": 1
+  }
+ },
+ "breadth4": {
+  "gap": -0.08502,
+  "heldout": {
+   "alphabet": 35,
+   "breadth": 2.67291,
+   "h1": 4.38391,
+   "order": 4
+  },
+  "insample": {
+   "alphabet": 35,
+   "breadth": 2.75793,
+   "h1": 4.36797,
+   "order": 4
+  }
+ },
+ "heaps": {
+  "beta": 0.73934,
+  "beta_full": 0.81087,
+  "types": {
+   "1000": 561,
+   "2000": 988,
+   "250": 172,
+   "4000": 1682,
+   "500": 310,
+   "6259": 2342
+  }
+ },
+ "held": {
+  "gen_sd": 6.3421,
+  "gen_types": 1746.66667,
+  "novel": 0.44903,
+  "ratio": 1.28905,
+  "real_types": 1355
+ },
+ "language": "Hebrew",
+ "line": {
+  "char_cv": 0.34107,
+  "cls": 328,
+  "count": {
+   "doubleton": 0.15756,
+   "hapax": 0.66055,
+   "kink": -0.1754,
+   "r21": 0.23853,
+   "tokens": 6259,
+   "tripleton": 0.05337,
+   "types": 2342
+  },
+  "coverage": 0.99117,
+  "len_pos_ratio": 0.13436,
+  "lf_gallows": 0.0,
+  "lf_m": 0.0,
+  "li_gallows": 0.0,
+  "lift_cross": null,
+  "lift_in": null,
+  "lines": 453,
+  "m_law": null,
+  "mi_cross": 0.00843,
+  "mi_in": 0.20125,
+  "single_m": null,
+  "tok_mean": 13.81678,
+  "tok_sd": 4.92096,
+  "tokens": 6259,
+  "types": 2342
+ },
+ "novel_len": {
+  "by_len": {
+   "1": {
+    "contribution": 0.03682,
+    "novel": 108,
+    "share": 0.97297,
+    "tokens": 111
+   },
+   "10": {
+    "contribution": 0.00546,
+    "novel": 16,
+    "share": 1.0,
+    "tokens": 16
+   },
+   "11": {
+    "contribution": 0.00375,
+    "novel": 11,
+    "share": 1.0,
+    "tokens": 11
+   },
+   "12": {
+    "contribution": 0.00273,
+    "novel": 8,
+    "share": 1.0,
+    "tokens": 8
+   },
+   "13": {
+    "contribution": 0.00068,
+    "novel": 2,
+    "share": 1.0,
+    "tokens": 2
+   },
+   "14": {
+    "contribution": 0.00034,
+    "novel": 1,
+    "share": 1.0,
+    "tokens": 1
+   },
+   "15": {
+    "contribution": 0.00034,
+    "novel": 1,
+    "share": 1.0,
+    "tokens": 1
+   },
+   "16": {
+    "contribution": 0.00034,
+    "novel": 1,
+    "share": 1.0,
+    "tokens": 1
+   },
+   "2": {
+    "contribution": 0.03614,
+    "novel": 106,
+    "share": 0.22601,
+    "tokens": 469
+   },
+   "3": {
+    "contribution": 0.06376,
+    "novel": 187,
+    "share": 0.2718,
+    "tokens": 688
+   },
+   "4": {
+    "contribution": 0.08319,
+    "novel": 244,
+    "share": 0.3427,
+    "tokens": 712
+   },
+   "5": {
+    "contribution": 0.07808,
+    "novel": 229,
+    "share": 0.52045,
+    "tokens": 440
+   },
+   "6": {
+    "contribution": 0.0583,
+    "novel": 171,
+    "share": 0.72766,
+    "tokens": 235
+   },
+   "7": {
+    "contribution": 0.04501,
+    "novel": 132,
+    "share": 0.91034,
+    "tokens": 145
+   },
+   "8": {
+    "contribution": 0.02012,
+    "novel": 59,
+    "share": 1.0,
+    "tokens": 59
+   },
+   "9": {
+    "contribution": 0.01159,
+    "novel": 34,
+    "share": 1.0,
+    "tokens": 34
+   }
+  },
+  "long_novel_share": 1.0,
+  "long_share": 0.04535,
+  "novel": 0.44664
+ },
+ "register": "scripture",
+ "support": {
+  "H_word": 9.88662,
+  "deficit": 1.30691,
+  "doubleton": 0.15756,
+  "hapax": 0.66055,
+  "kink": -0.1754,
+  "log2_types": 11.19353,
+  "mass_ge3": 0.63493,
+  "mean_len": 3.89471,
+  "mid_share": 0.26937,
+  "r21": 0.23853,
+  "tokens": 6259,
+  "top10": 0.14667,
+  "top100": 0.40374,
+  "tripleton": 0.05337,
+  "types": 2342
+ },
+ "tag": "real:hebrew",
+ "word": {
+  "analytic_ttr100": 0.87344,
+  "page_top10": 0.27426,
+  "page_ttr100": 0.80037,
+  "page_ttr100_range": [
+   0.63765,
+   0.85925
+  ]
+ },
+ "xent1": 5.89986,
+ "xent1_norm": 3.58687,
+ "xent4": 3.03109
+}

@@ -1,0 +1,21 @@
+{
+ "note": "too short for the held-out protocol",
+ "support": {
+  "H_word": 7.68947,
+  "deficit": 0.44496,
+  "doubleton": 0.13167,
+  "hapax": 0.78292,
+  "kink": 0.10939,
+  "log2_types": 8.13443,
+  "mass_ge3": 0.32877,
+  "mean_len": 5.1621,
+  "mid_share": 0.31963,
+  "r21": 0.16818,
+  "tokens": 438,
+  "top10": 0.20091,
+  "top100": 0.58676,
+  "tripleton": 0.01779,
+  "types": 281
+ },
+ "tag": "ZL:C"
+}

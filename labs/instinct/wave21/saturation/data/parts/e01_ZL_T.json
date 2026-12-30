@@ -1,0 +1,228 @@
+{
+ "breadth1": {
+  "gap": 0.00148,
+  "heldout": {
+   "alphabet": 21,
+   "breadth": 0.87075,
+   "h1": 3.87878,
+   "order": 1
+  },
+  "insample": {
+   "alphabet": 21,
+   "breadth": 0.86927,
+   "h1": 3.89709,
+   "order": 1
+  }
+ },
+ "breadth1_norm": {
+  "gap": 0.0074,
+  "heldout": {
+   "alphabet": 21,
+   "breadth": 2.03184,
+   "h1": 3.87878,
+   "order": 1
+  },
+  "insample": {
+   "alphabet": 21,
+   "breadth": 2.02444,
+   "h1": 3.89709,
+   "order": 1
+  }
+ },
+ "breadth4": {
+  "gap": 0.00233,
+  "heldout": {
+   "alphabet": 21,
+   "breadth": 1.81795,
+   "h1": 3.87878,
+   "order": 4
+  },
+  "insample": {
+   "alphabet": 21,
+   "breadth": 1.81563,
+   "h1": 3.89709,
+   "order": 4
+  }
+ },
+ "heaps": {
+  "beta": 0.79148,
+  "beta_full": 0.71504,
+  "types": {
+   "1000": 483,
+   "2000": 836,
+   "250": 189,
+   "500": 310
+  }
+ },
+ "held": {
+  "gen_sd": 11.46977,
+  "gen_types": 542.66667,
+  "novel": 0.32702,
+  "ratio": 1.25909,
+  "real_types": 431
+ },
+ "language": "voynich",
+ "line": {
+  "char_cv": 0.18077,
+  "cls": 105,
+  "count": {
+   "doubleton": 0.10422,
+   "hapax": 0.69672,
+   "kink": -0.59774,
+   "r21": 0.14958,
+   "tokens": 2081,
+   "tripleton": 0.05152,
+   "types": 854
+  },
+  "coverage": 0.62121,
+  "len_pos_ratio": 1.35097,
+  "lf_gallows": 0.05051,
+  "lf_m": 0.19697,
+  "li_gallows": 0.21212,
+  "lift_cross": 1.18565,
+  "lift_in": 1.72009,
+  "lines": 198,
+  "m_law": 0.76471,
+  "mi_cross": 0.41982,
+  "mi_in": 0.28066,
+  "single_m": 0.82927,
+  "tok_mean": 10.5101,
+  "tok_sd": 2.19904,
+  "tokens": 2081,
+  "types": 854
+ },
+ "novel_len": {
+  "by_len": {
+   "1": {
+    "contribution": 0.0,
+    "novel": 0,
+    "share": 0.0,
+    "tokens": 37
+   },
+   "10": {
+    "contribution": 0.02211,
+    "novel": 21,
+    "share": 1.0,
+    "tokens": 21
+   },
+   "11": {
+    "contribution": 0.01053,
+    "novel": 10,
+    "share": 1.0,
+    "tokens": 10
+   },
+   "12": {
+    "contribution": 0.00737,
+    "novel": 7,
+    "share": 1.0,
+    "tokens": 7
+   },
+   "13": {
+    "contribution": 0.00421,
+    "novel": 4,
+    "share": 1.0,
+    "tokens": 4
+   },
+   "14": {
+    "contribution": 0.00105,
+    "novel": 1,
+    "share": 1.0,
+    "tokens": 1
+   },
+   "15": {
+    "contribution": 0.00211,
+    "novel": 2,
+    "share": 1.0,
+    "tokens": 2
+   },
+   "16": {
+    "contribution": 0.00316,
+    "novel": 3,
+    "share": 1.0,
+    "tokens": 3
+   },
+   "2": {
+    "contribution": 0.00105,
+    "novel": 1,
+    "share": 0.01111,
+    "tokens": 90
+   },
+   "3": {
+    "contribution": 0.00947,
+    "novel": 9,
+    "share": 0.10976,
+    "tokens": 82
+   },
+   "4": {
+    "contribution": 0.03053,
+    "novel": 29,
+    "share": 0.15676,
+    "tokens": 185
+   },
+   "5": {
+    "contribution": 0.04947,
+    "novel": 47,
+    "share": 0.25543,
+    "tokens": 184
+   },
+   "6": {
+    "contribution": 0.06211,
+    "novel": 59,
+    "share": 0.38816,
+    "tokens": 152
+   },
+   "7": {
+    "contribution": 0.05158,
+    "novel": 49,
+    "share": 0.55056,
+    "tokens": 89
+   },
+   "8": {
+    "contribution": 0.03789,
+    "novel": 36,
+    "share": 0.8,
+    "tokens": 45
+   },
+   "9": {
+    "contribution": 0.03789,
+    "novel": 36,
+    "share": 0.94737,
+    "tokens": 38
+   }
+  },
+  "long_novel_share": 0.91603,
+  "long_share": 0.13789,
+  "novel": 0.33053
+ },
+ "register": "manuscript",
+ "support": {
+  "H_word": 8.78428,
+  "deficit": 0.95382,
+  "doubleton": 0.10422,
+  "hapax": 0.69672,
+  "kink": -0.59774,
+  "log2_types": 9.73809,
+  "mass_ge3": 0.62854,
+  "mean_len": 4.95435,
+  "mid_share": 0.25661,
+  "r21": 0.14958,
+  "tokens": 2081,
+  "top10": 0.16338,
+  "top100": 0.51514,
+  "tripleton": 0.05152,
+  "types": 854
+ },
+ "tag": "ZL:T",
+ "word": {
+  "analytic_ttr100": 0.82649,
+  "page_top10": 0.26223,
+  "page_ttr100": 0.81376,
+  "page_ttr100_range": [
+   0.7312,
+   0.8688
+  ]
+ },
+ "xent1": 4.48421,
+ "xent1_norm": 2.17287,
+ "xent4": 2.03827
+}

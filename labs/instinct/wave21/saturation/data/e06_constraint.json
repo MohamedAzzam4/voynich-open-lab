@@ -1,0 +1,467 @@
+{
+ "arms_in_corner": {
+  "lex_iid": {
+   "both": false,
+   "breadth": 1.60786,
+   "in_breadth": false,
+   "in_novel": true,
+   "m_law": 0.11919,
+   "mi_in": 0.02313,
+   "novel": 0.20214,
+   "page_ttr": 0.75714,
+   "types": 1032
+  },
+  "lex_pos": {
+   "both": true,
+   "breadth": 1.6219,
+   "in_breadth": true,
+   "in_novel": true,
+   "m_law": 0.97724,
+   "mi_in": 0.02651,
+   "novel": 0.1938,
+   "page_ttr": 0.75652,
+   "types": 1041.5
+  },
+  "recombine": {
+   "both": false,
+   "breadth": 1.86413,
+   "in_breadth": true,
+   "in_novel": false,
+   "m_law": 0.07143,
+   "mi_in": 0.0404,
+   "novel": 0.05737,
+   "page_ttr": 0.3591,
+   "types": 219
+  },
+  "s2_bound9": {
+   "both": false,
+   "breadth": 1.56211,
+   "in_breadth": false,
+   "in_novel": false,
+   "m_law": 0.99138,
+   "mi_in": 0.23034,
+   "novel": 0.15741,
+   "page_ttr": 0.72635,
+   "types": 1443
+  },
+  "s2_lenctrl": {
+   "both": false,
+   "breadth": 1.63215,
+   "in_breadth": true,
+   "in_novel": false,
+   "m_law": 0.99405,
+   "mi_in": 0.02279,
+   "novel": 0.16153,
+   "page_ttr": 0.76846,
+   "types": 1546.5
+  },
+  "s2_plain": {
+   "both": false,
+   "breadth": 1.59487,
+   "in_breadth": false,
+   "in_novel": true,
+   "m_law": 0.99181,
+   "mi_in": 0.23819,
+   "novel": 0.18734,
+   "page_ttr": 0.7391,
+   "types": 1599.5
+  },
+  "syl_exhaust": {
+   "both": false,
+   "breadth": 2.66265,
+   "in_breadth": false,
+   "in_novel": false,
+   "m_law": 0.27289,
+   "mi_in": 0.04675,
+   "novel": 0.07712,
+   "page_ttr": 0.78295,
+   "types": 725.5
+  },
+  "template": {
+   "both": true,
+   "breadth": 1.65382,
+   "in_breadth": true,
+   "in_novel": true,
+   "m_law": 0.11812,
+   "mi_in": 0.00145,
+   "novel": 0.22156,
+   "page_ttr": 0.8568,
+   "types": 865
+  }
+ },
+ "corner": {
+  "breadth": {
+   "manuscript": [
+    1.60849,
+    1.87791
+   ],
+   "real": [
+    2.3316,
+    2.77763
+   ]
+  },
+  "novel": {
+   "manuscript": [
+    0.17427,
+    0.32702
+   ],
+   "real": [
+    0.41664,
+    0.76957
+   ]
+  }
+ },
+ "headroom": {
+  "link": {
+   "intercept": 0.45122,
+   "n": 33,
+   "r2": 0.87645,
+   "slope": 0.07313
+  },
+  "manuscript": [
+   [
+    -2.42,
+    0.174,
+    "ZL:B"
+   ],
+   [
+    -1.98,
+    0.223,
+    "ZL:S"
+   ],
+   [
+    -1.24,
+    0.264,
+    "ZL:H"
+   ],
+   [
+    -0.73,
+    0.327,
+    "ZL:T"
+   ]
+  ],
+  "real_hi": 5.28747,
+  "real_lo": -0.86579
+ },
+ "trajectories": {
+  "recombine": [
+   {
+    "breadth": 1.66689,
+    "hapax": 0.19444,
+    "long_share": 0.0,
+    "m_law": 0.0,
+    "mi_in": 0.0237,
+    "novel": 0.04738,
+    "page_ttr": 0.26121,
+    "spec": {
+     "theta": 0.01
+    },
+    "types": 72
+   },
+   {
+    "breadth": 1.78734,
+    "hapax": 0.26531,
+    "long_share": 0.0,
+    "m_law": null,
+    "mi_in": 0.0316,
+    "novel": 0.05251,
+    "page_ttr": 0.33014,
+    "spec": {
+     "theta": 0.03
+    },
+    "types": 147
+   },
+   {
+    "breadth": 2.13279,
+    "hapax": 0.30872,
+    "long_share": 0.00034,
+    "m_law": 0.0,
+    "mi_in": 0.04881,
+    "novel": 0.05634,
+    "page_ttr": 0.44519,
+    "spec": {
+     "theta": 0.08
+    },
+    "types": 298
+   },
+   {
+    "breadth": 2.38413,
+    "hapax": 0.38889,
+    "long_share": 0.00067,
+    "m_law": 0.09756,
+    "mi_in": 0.05118,
+    "novel": 0.08786,
+    "page_ttr": 0.57374,
+    "spec": {
+     "theta": 0.15
+    },
+    "types": 522
+   }
+  ],
+  "s2_bound": [
+   {
+    "breadth": 1.52134,
+    "hapax": 0.59931,
+    "long_share": 0.04866,
+    "m_law": 1.0,
+    "mi_in": 0.19644,
+    "novel": 0.1198,
+    "page_ttr": 0.69816,
+    "spec": {
+     "bound": 7
+    },
+    "types": 1163
+   },
+   {
+    "breadth": 1.54323,
+    "hapax": 0.64433,
+    "long_share": 0.08358,
+    "m_law": 1.0,
+    "mi_in": 0.21351,
+    "novel": 0.13385,
+    "page_ttr": 0.71873,
+    "spec": {
+     "bound": 8
+    },
+    "types": 1358
+   },
+   {
+    "breadth": 1.56461,
+    "hapax": 0.66735,
+    "long_share": 0.09445,
+    "m_law": 1.0,
+    "mi_in": 0.21889,
+    "novel": 0.15877,
+    "page_ttr": 0.72827,
+    "spec": {
+     "bound": 9
+    },
+    "types": 1467
+   },
+   {
+    "breadth": 1.58868,
+    "hapax": 0.68081,
+    "long_share": 0.1059,
+    "m_law": 1.0,
+    "mi_in": 0.21975,
+    "novel": 0.16942,
+    "page_ttr": 0.73139,
+    "spec": {
+     "bound": 10
+    },
+    "types": 1532
+   },
+   {
+    "breadth": 1.58778,
+    "hapax": 0.69158,
+    "long_share": 0.11276,
+    "m_law": 1.0,
+    "mi_in": 0.22312,
+    "novel": 0.17499,
+    "page_ttr": 0.73608,
+    "spec": {
+     "bound": 12
+    },
+    "types": 1579
+   }
+  ],
+  "syl": [
+   {
+    "breadth": 2.67318,
+    "hapax": 0.33333,
+    "long_share": 0.00034,
+    "m_law": 0.2381,
+    "mi_in": 0.04932,
+    "novel": 0.08113,
+    "page_ttr": 0.78424,
+    "spec": {
+     "k": 2
+    },
+    "types": 735
+   },
+   {
+    "breadth": 2.88224,
+    "hapax": 0.70082,
+    "long_share": 0.03153,
+    "m_law": 0.11765,
+    "mi_in": 0.04595,
+    "novel": 0.38034,
+    "page_ttr": 0.88146,
+    "spec": {
+     "k": 3
+    },
+    "types": 3162
+   }
+  ],
+  "template": [
+   {
+    "breadth": 1.47455,
+    "hapax": 0.0,
+    "long_share": 0.01319,
+    "m_law": 0.11398,
+    "mi_in": 7e-05,
+    "novel": 0.18347,
+    "page_ttr": 0.81805,
+    "spec": {
+     "fillers": 3,
+     "k": 5
+    },
+    "types": 243
+   },
+   {
+    "breadth": 1.04702,
+    "hapax": 0.17838,
+    "long_share": 0.01083,
+    "m_law": 0.11408,
+    "mi_in": 9e-05,
+    "novel": 0.18933,
+    "page_ttr": 0.41006,
+    "spec": {
+     "fillers": 3,
+     "k": 5
+    },
+    "types": 185
+   },
+   {
+    "breadth": 1.35268,
+    "hapax": 0.02479,
+    "long_share": 0.01184,
+    "m_law": 0.11517,
+    "mi_in": 0.00021,
+    "novel": 0.19193,
+    "page_ttr": 0.68098,
+    "spec": {
+     "fillers": 3,
+     "k": 5
+    },
+    "types": 242
+   },
+   {
+    "breadth": 0.72347,
+    "hapax": 0.28704,
+    "long_share": 0.01455,
+    "m_law": 0.11628,
+    "mi_in": 0.0001,
+    "novel": 0.19452,
+    "page_ttr": 0.22139,
+    "spec": {
+     "fillers": 3,
+     "k": 5
+    },
+    "types": 108
+   },
+   {
+    "breadth": 0.84629,
+    "hapax": 0.42449,
+    "long_share": 0.01049,
+    "m_law": 0.11674,
+    "mi_in": 0.00177,
+    "novel": 0.20241,
+    "page_ttr": 0.29452,
+    "spec": {
+     "fillers": 5,
+     "k": 5
+    },
+    "types": 245
+   },
+   {
+    "breadth": 0.79993,
+    "hapax": 0.33514,
+    "long_share": 0.00981,
+    "m_law": 0.11675,
+    "mi_in": 0.00076,
+    "novel": 0.20501,
+    "page_ttr": 0.26676,
+    "spec": {
+     "fillers": 4,
+     "k": 5
+    },
+    "types": 185
+   },
+   {
+    "breadth": 1.21825,
+    "hapax": 0.31221,
+    "long_share": 0.01218,
+    "m_law": 0.11388,
+    "mi_in": 0.00048,
+    "novel": 0.2058,
+    "page_ttr": 0.52684,
+    "spec": {
+     "fillers": 4,
+     "k": 5
+    },
+    "types": 426
+   },
+   {
+    "breadth": 1.65608,
+    "hapax": 0.20418,
+    "long_share": 0.01387,
+    "m_law": 0.1151,
+    "mi_in": 0.00118,
+    "novel": 0.21854,
+    "page_ttr": 0.85808,
+    "spec": {
+     "fillers": 4,
+     "k": 5
+    },
+    "types": 862
+   },
+   {
+    "breadth": 1.83656,
+    "hapax": 0.01076,
+    "long_share": 0.01353,
+    "m_law": 0.11852,
+    "mi_in": 0.00086,
+    "novel": 0.2359,
+    "page_ttr": 0.95422,
+    "spec": {
+     "fillers": 4,
+     "k": 5
+    },
+    "types": 1022
+   },
+   {
+    "breadth": 1.34783,
+    "hapax": 0.44017,
+    "long_share": 0.01928,
+    "m_law": 0.11533,
+    "mi_in": 0.00222,
+    "novel": 0.24222,
+    "page_ttr": 0.59891,
+    "spec": {
+     "fillers": 5,
+     "k": 5
+    },
+    "types": 702
+   },
+   {
+    "breadth": 1.89579,
+    "hapax": 0.38671,
+    "long_share": 0.02943,
+    "m_law": 0.11795,
+    "mi_in": 0.00223,
+    "novel": 0.3366,
+    "page_ttr": 0.92815,
+    "spec": {
+     "fillers": 5,
+     "k": 5
+    },
+    "types": 1761
+   },
+   {
+    "breadth": 2.08801,
+    "hapax": 0.3206,
+    "long_share": 0.04736,
+    "m_law": 0.12062,
+    "mi_in": 0.00212,
+    "novel": 0.36761,
+    "page_ttr": 0.98424,
+    "spec": {
+     "fillers": 5,
+     "k": 5
+    },
+    "types": 2748
+   }
+  ]
+ }
+}

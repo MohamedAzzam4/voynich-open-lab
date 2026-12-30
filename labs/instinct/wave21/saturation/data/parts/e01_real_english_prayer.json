@@ -1,0 +1,230 @@
+{
+ "breadth1": {
+  "gap": -0.00571,
+  "heldout": {
+   "alphabet": 26,
+   "breadth": 1.09965,
+   "h1": 4.22418,
+   "order": 1
+  },
+  "insample": {
+   "alphabet": 26,
+   "breadth": 1.10535,
+   "h1": 4.21275,
+   "order": 1
+  }
+ },
+ "breadth1_norm": {
+  "gap": -0.02853,
+  "heldout": {
+   "alphabet": 26,
+   "breadth": 3.1763,
+   "h1": 4.22418,
+   "order": 1
+  },
+  "insample": {
+   "alphabet": 26,
+   "breadth": 3.20483,
+   "h1": 4.21275,
+   "order": 1
+  }
+ },
+ "breadth4": {
+  "gap": -0.04663,
+  "heldout": {
+   "alphabet": 26,
+   "breadth": 2.45301,
+   "h1": 4.22418,
+   "order": 4
+  },
+  "insample": {
+   "alphabet": 26,
+   "breadth": 2.49964,
+   "h1": 4.21275,
+   "order": 4
+  }
+ },
+ "heaps": {
+  "beta": 0.777,
+  "beta_full": 0.85443,
+  "types": {
+   "1000": 152,
+   "2000": 276,
+   "250": 63,
+   "4000": 697,
+   "500": 107,
+   "6259": 987
+  }
+ },
+ "held": {
+  "gen_sd": 15.74802,
+  "gen_types": 1293,
+  "novel": 0.41664,
+  "ratio": 1.92125,
+  "real_types": 673
+ },
+ "language": "English",
+ "line": {
+  "char_cv": 1.1193,
+  "cls": 233,
+  "count": {
+   "doubleton": 0.17325,
+   "hapax": 0.49949,
+   "kink": -0.24077,
+   "r21": 0.34686,
+   "tokens": 6259,
+   "tripleton": 0.09726,
+   "types": 987
+  },
+  "coverage": 0.77239,
+  "len_pos_ratio": 1.38337,
+  "lf_gallows": 0.15003,
+  "lf_m": 0.01369,
+  "li_gallows": 0.31831,
+  "lift_cross": null,
+  "lift_in": null,
+  "lines": 1753,
+  "m_law": 0.17266,
+  "mi_cross": 1.03797,
+  "mi_in": 0.5184,
+  "single_m": 0.16216,
+  "tok_mean": 3.57045,
+  "tok_sd": 3.23993,
+  "tokens": 6259,
+  "types": 987
+ },
+ "novel_len": {
+  "by_len": {
+   "1": {
+    "contribution": 0.01214,
+    "novel": 36,
+    "share": 0.0601,
+    "tokens": 599
+   },
+   "10": {
+    "contribution": 0.01214,
+    "novel": 36,
+    "share": 1.0,
+    "tokens": 36
+   },
+   "11": {
+    "contribution": 0.00809,
+    "novel": 24,
+    "share": 1.0,
+    "tokens": 24
+   },
+   "12": {
+    "contribution": 0.00438,
+    "novel": 13,
+    "share": 1.0,
+    "tokens": 13
+   },
+   "13": {
+    "contribution": 0.00337,
+    "novel": 10,
+    "share": 1.0,
+    "tokens": 10
+   },
+   "14": {
+    "contribution": 0.00304,
+    "novel": 9,
+    "share": 1.0,
+    "tokens": 9
+   },
+   "15": {
+    "contribution": 0.00236,
+    "novel": 7,
+    "share": 1.0,
+    "tokens": 7
+   },
+   "16": {
+    "contribution": 0.00607,
+    "novel": 18,
+    "share": 1.0,
+    "tokens": 18
+   },
+   "2": {
+    "contribution": 0.03069,
+    "novel": 91,
+    "share": 0.18686,
+    "tokens": 487
+   },
+   "3": {
+    "contribution": 0.06847,
+    "novel": 203,
+    "share": 0.29549,
+    "tokens": 687
+   },
+   "4": {
+    "contribution": 0.07251,
+    "novel": 215,
+    "share": 0.56136,
+    "tokens": 383
+   },
+   "5": {
+    "contribution": 0.06307,
+    "novel": 187,
+    "share": 0.79237,
+    "tokens": 236
+   },
+   "6": {
+    "contribution": 0.05599,
+    "novel": 166,
+    "share": 0.84264,
+    "tokens": 197
+   },
+   "7": {
+    "contribution": 0.03508,
+    "novel": 104,
+    "share": 0.88889,
+    "tokens": 117
+   },
+   "8": {
+    "contribution": 0.02327,
+    "novel": 69,
+    "share": 0.88462,
+    "tokens": 78
+   },
+   "9": {
+    "contribution": 0.02159,
+    "novel": 64,
+    "share": 1.0,
+    "tokens": 64
+   }
+  },
+  "long_novel_share": 0.96525,
+  "long_share": 0.08735,
+  "novel": 0.42226
+ },
+ "register": "liturgy",
+ "support": {
+  "H_word": 7.65271,
+  "deficit": 2.29419,
+  "doubleton": 0.17325,
+  "hapax": 0.49949,
+  "kink": -0.24077,
+  "log2_types": 9.94691,
+  "mass_ge3": 0.86659,
+  "mean_len": 3.70203,
+  "mid_share": 0.14571,
+  "r21": 0.34686,
+  "tokens": 6259,
+  "top10": 0.34702,
+  "top100": 0.69772,
+  "tripleton": 0.09726,
+  "types": 987
+ },
+ "tag": "real:english_prayer",
+ "word": {
+  "analytic_ttr100": 0.65785,
+  "page_top10": 0.51061,
+  "page_ttr100": 0.54746,
+  "page_ttr100_range": [
+   0.2639,
+   0.73665
+  ]
+ },
+ "xent1": 5.69577,
+ "xent1_norm": 3.38337,
+ "xent4": 2.44145
+}

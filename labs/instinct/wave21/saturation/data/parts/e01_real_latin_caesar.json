@@ -1,0 +1,230 @@
+{
+ "breadth1": {
+  "gap": -0.00116,
+  "heldout": {
+   "alphabet": 22,
+   "breadth": 1.12238,
+   "h1": 3.99285,
+   "order": 1
+  },
+  "insample": {
+   "alphabet": 22,
+   "breadth": 1.12354,
+   "h1": 3.99272,
+   "order": 1
+  }
+ },
+ "breadth1_norm": {
+  "gap": -0.00581,
+  "heldout": {
+   "alphabet": 22,
+   "breadth": 3.28997,
+   "h1": 3.99285,
+   "order": 1
+  },
+  "insample": {
+   "alphabet": 22,
+   "breadth": 3.29578,
+   "h1": 3.99272,
+   "order": 1
+  }
+ },
+ "breadth4": {
+  "gap": -0.04046,
+  "heldout": {
+   "alphabet": 22,
+   "breadth": 2.61128,
+   "h1": 3.99285,
+   "order": 4
+  },
+  "insample": {
+   "alphabet": 22,
+   "breadth": 2.65174,
+   "h1": 3.99272,
+   "order": 4
+  }
+ },
+ "heaps": {
+  "beta": 0.76047,
+  "beta_full": 0.82798,
+  "types": {
+   "1000": 627,
+   "2000": 1111,
+   "250": 191,
+   "4000": 1955,
+   "500": 339,
+   "6259": 2748
+  }
+ },
+ "held": {
+  "gen_sd": 6.54896,
+  "gen_types": 2186.33333,
+  "novel": 0.75793,
+  "ratio": 1.37592,
+  "real_types": 1589
+ },
+ "language": "Latin",
+ "line": {
+  "char_cv": 0.65862,
+  "cls": 239,
+  "count": {
+   "doubleton": 0.13828,
+   "hapax": 0.69541,
+   "kink": -0.39351,
+   "r21": 0.19885,
+   "tokens": 6259,
+   "tripleton": 0.06041,
+   "types": 2748
+  },
+  "coverage": 0.84911,
+  "len_pos_ratio": 0.14258,
+  "lf_gallows": 0.21598,
+  "lf_m": 0.0503,
+  "li_gallows": 0.10059,
+  "lift_cross": null,
+  "lift_in": null,
+  "lines": 338,
+  "m_law": 0.01824,
+  "mi_cross": 0.36349,
+  "mi_in": 0.08379,
+  "single_m": 0.01587,
+  "tok_mean": 18.51775,
+  "tok_sd": 12.18793,
+  "tokens": 6259,
+  "types": 2748
+ },
+ "novel_len": {
+  "by_len": {
+   "1": {
+    "contribution": 0.01897,
+    "novel": 55,
+    "share": 0.74324,
+    "tokens": 74
+   },
+   "10": {
+    "contribution": 0.04448,
+    "novel": 129,
+    "share": 0.98473,
+    "tokens": 131
+   },
+   "11": {
+    "contribution": 0.03241,
+    "novel": 94,
+    "share": 1.0,
+    "tokens": 94
+   },
+   "12": {
+    "contribution": 0.02207,
+    "novel": 64,
+    "share": 1.0,
+    "tokens": 64
+   },
+   "13": {
+    "contribution": 0.02069,
+    "novel": 60,
+    "share": 1.0,
+    "tokens": 60
+   },
+   "14": {
+    "contribution": 0.01172,
+    "novel": 34,
+    "share": 1.0,
+    "tokens": 34
+   },
+   "15": {
+    "contribution": 0.01207,
+    "novel": 35,
+    "share": 1.0,
+    "tokens": 35
+   },
+   "16": {
+    "contribution": 0.03414,
+    "novel": 99,
+    "share": 1.0,
+    "tokens": 99
+   },
+   "2": {
+    "contribution": 0.03241,
+    "novel": 94,
+    "share": 0.25543,
+    "tokens": 368
+   },
+   "3": {
+    "contribution": 0.0769,
+    "novel": 223,
+    "share": 0.60598,
+    "tokens": 368
+   },
+   "4": {
+    "contribution": 0.08,
+    "novel": 232,
+    "share": 0.67442,
+    "tokens": 344
+   },
+   "5": {
+    "contribution": 0.08897,
+    "novel": 258,
+    "share": 0.77711,
+    "tokens": 332
+   },
+   "6": {
+    "contribution": 0.08793,
+    "novel": 255,
+    "share": 0.84718,
+    "tokens": 301
+   },
+   "7": {
+    "contribution": 0.07862,
+    "novel": 228,
+    "share": 0.92683,
+    "tokens": 246
+   },
+   "8": {
+    "contribution": 0.06414,
+    "novel": 186,
+    "share": 0.95385,
+    "tokens": 195
+   },
+   "9": {
+    "contribution": 0.05207,
+    "novel": 151,
+    "share": 0.97419,
+    "tokens": 155
+   }
+  },
+  "long_novel_share": 0.9827,
+  "long_share": 0.29897,
+  "novel": 0.75759
+ },
+ "register": "commentary",
+ "support": {
+  "H_word": 10.30291,
+  "deficit": 1.12125,
+  "doubleton": 0.13828,
+  "hapax": 0.69541,
+  "kink": -0.39351,
+  "log2_types": 11.42417,
+  "mass_ge3": 0.57325,
+  "mean_len": 6.15226,
+  "mid_share": 0.30101,
+  "r21": 0.19885,
+  "tokens": 6259,
+  "top10": 0.12957,
+  "top100": 0.34319,
+  "tripleton": 0.06041,
+  "types": 2748
+ },
+ "tag": "real:latin_caesar",
+ "word": {
+  "analytic_ttr100": 0.89824,
+  "page_top10": 0.20802,
+  "page_ttr100": 0.89003,
+  "page_ttr100_range": [
+   0.85075,
+   0.9213
+  ]
+ },
+ "xent1": 5.67849,
+ "xent1_norm": 3.35982,
+ "xent4": 2.43025
+}

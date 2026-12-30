@@ -1,0 +1,229 @@
+{
+ "breadth1": {
+  "gap": 0.0017,
+  "heldout": {
+   "alphabet": 23,
+   "breadth": 1.09791,
+   "h1": 3.99301,
+   "order": 1
+  },
+  "insample": {
+   "alphabet": 23,
+   "breadth": 1.0962,
+   "h1": 3.99165,
+   "order": 1
+  }
+ },
+ "breadth1_norm": {
+  "gap": 0.00852,
+  "heldout": {
+   "alphabet": 23,
+   "breadth": 3.1676,
+   "h1": 3.99301,
+   "order": 1
+  },
+  "insample": {
+   "alphabet": 23,
+   "breadth": 3.15908,
+   "h1": 3.99165,
+   "order": 1
+  }
+ },
+ "breadth4": {
+  "gap": -0.02,
+  "heldout": {
+   "alphabet": 23,
+   "breadth": 2.39483,
+   "h1": 3.99301,
+   "order": 4
+  },
+  "insample": {
+   "alphabet": 23,
+   "breadth": 2.41483,
+   "h1": 3.99165,
+   "order": 4
+  }
+ },
+ "heaps": {
+  "beta": 0.51856,
+  "beta_full": 0.70475,
+  "types": {
+   "1000": 568,
+   "2000": 867,
+   "250": 176,
+   "4000": 1242,
+   "500": 327
+  }
+ },
+ "held": {
+  "gen_sd": 16.99673,
+  "gen_types": 2047.33333,
+  "novel": 0.7157,
+  "ratio": 2.19671,
+  "real_types": 932
+ },
+ "language": "Latin",
+ "line": {
+  "char_cv": 0.64667,
+  "cls": 168,
+  "count": {
+   "doubleton": 0.15874,
+   "hapax": 0.59076,
+   "kink": -0.15021,
+   "r21": 0.26871,
+   "tokens": 5864,
+   "tripleton": 0.0576,
+   "types": 1493
+  },
+  "coverage": 0.56752,
+  "len_pos_ratio": 0.222,
+  "lf_gallows": 0.2354,
+  "lf_m": 0.17518,
+  "li_gallows": 0.24818,
+  "lift_cross": null,
+  "lift_in": null,
+  "lines": 548,
+  "m_law": 0.07312,
+  "mi_cross": 0.26468,
+  "mi_in": 0.14583,
+  "single_m": 0.11029,
+  "tok_mean": 10.70073,
+  "tok_sd": 7.2604,
+  "tokens": 5864,
+  "types": 1493
+ },
+ "novel_len": {
+  "by_len": {
+   "1": {
+    "contribution": 0.02451,
+    "novel": 72,
+    "share": 0.77419,
+    "tokens": 93
+   },
+   "10": {
+    "contribution": 0.03132,
+    "novel": 92,
+    "share": 0.96842,
+    "tokens": 95
+   },
+   "11": {
+    "contribution": 0.02826,
+    "novel": 83,
+    "share": 1.0,
+    "tokens": 83
+   },
+   "12": {
+    "contribution": 0.01736,
+    "novel": 51,
+    "share": 1.0,
+    "tokens": 51
+   },
+   "13": {
+    "contribution": 0.01805,
+    "novel": 53,
+    "share": 1.0,
+    "tokens": 53
+   },
+   "14": {
+    "contribution": 0.01362,
+    "novel": 40,
+    "share": 1.0,
+    "tokens": 40
+   },
+   "15": {
+    "contribution": 0.00613,
+    "novel": 18,
+    "share": 1.0,
+    "tokens": 18
+   },
+   "16": {
+    "contribution": 0.02213,
+    "novel": 65,
+    "share": 1.0,
+    "tokens": 65
+   },
+   "2": {
+    "contribution": 0.03371,
+    "novel": 99,
+    "share": 0.25191,
+    "tokens": 393
+   },
+   "3": {
+    "contribution": 0.08342,
+    "novel": 245,
+    "share": 0.61713,
+    "tokens": 397
+   },
+   "4": {
+    "contribution": 0.07763,
+    "novel": 228,
+    "share": 0.81139,
+    "tokens": 281
+   },
+   "5": {
+    "contribution": 0.10453,
+    "novel": 307,
+    "share": 0.70575,
+    "tokens": 435
+   },
+   "6": {
+    "contribution": 0.08478,
+    "novel": 249,
+    "share": 0.75455,
+    "tokens": 330
+   },
+   "7": {
+    "contribution": 0.06912,
+    "novel": 203,
+    "share": 0.82857,
+    "tokens": 245
+   },
+   "8": {
+    "contribution": 0.06401,
+    "novel": 188,
+    "share": 0.86239,
+    "tokens": 218
+   },
+   "9": {
+    "contribution": 0.0446,
+    "novel": 131,
+    "share": 0.93571,
+    "tokens": 140
+   }
+  },
+  "long_novel_share": 0.94495,
+  "long_share": 0.25979,
+  "novel": 0.72319
+ },
+ "register": "recipe collection",
+ "support": {
+  "H_word": 8.81222,
+  "deficit": 1.73178,
+  "doubleton": 0.15874,
+  "hapax": 0.59076,
+  "kink": -0.15021,
+  "log2_types": 10.544,
+  "mass_ge3": 0.76876,
+  "mean_len": 5.72203,
+  "mid_share": 0.19884,
+  "r21": 0.26871,
+  "tokens": 5864,
+  "top10": 0.22357,
+  "top100": 0.53803,
+  "tripleton": 0.0576,
+  "types": 1493
+ },
+ "tag": "real:latin_recipes",
+ "word": {
+  "analytic_ttr100": 0.78557,
+  "page_top10": 0.31486,
+  "page_ttr100": 0.74175,
+  "page_ttr100_range": [
+   0.6468,
+   0.83525
+  ]
+ },
+ "xent1": 5.51641,
+ "xent1_norm": 3.19732,
+ "xent4": 2.0649
+}
