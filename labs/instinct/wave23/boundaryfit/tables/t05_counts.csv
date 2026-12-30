@@ -1,0 +1,9 @@
+arm,seeds,passed_s15,passed_s116,passed_s217
+plain,3,12,13,12
+table2,3,12,13,13
+lam0.90,3,13,13,12
+lam0.95,3,14,14,13
+corpusfit_lam0.95,3,13,13,13
+dirichlet,3,14,13,12
+cap9_table95,3,14,13,14
+cap10_table95,3,14,13,13

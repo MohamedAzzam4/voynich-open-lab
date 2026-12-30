@@ -1,0 +1,6 @@
+fit_on,lam_or_a,ce,model_mi_B,generated_mi_mean,seeds_over_floor
+corpus 20,676 pairs,JM 0.90,2.8702,0.1726,0.1956,0
+corpus 20,676 pairs,JM 0.95,2.8627,0.1936,0.2108,0
+B 5,514 pairs,JM 0.90,2.8312,0.2499,0.2524,0
+B 5,514 pairs,JM 0.95,2.8365,0.2812,0.2786,3
+B 5,514 pairs,Dirichlet a=35,2.8176,0.2633,0.2625,1

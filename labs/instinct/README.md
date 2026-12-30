@@ -62,6 +62,7 @@ The section-fitted residual resolved as the manuscript's own saturated form spac
 The character level cleared of the transcription confound, and the quire-scale word-length signal closed as a bound with the length-position ratio resolved, are in [wave20/](wave20/README.md).
 The branch's two remaining facts resolved as two readings of one fitted grammar, with the process constrained to a branching of about three and an early-stopping length tail, are in [wave21/](wave21/README.md).
 The nine-glyph cap shown to hold thirteen of fifteen rather than all of them with the failures attributed, and the headroom residual reduced to a level shift with section B's tilt described rather than explained, are in [wave22/](wave22/README.md).
+The in-line boundary mutual information closed at section B's own size as a smoothing effect, taking the profile to fourteen of fifteen at the cost of the type count, are in [wave23/](wave23/README.md).
 
 The transcriptions are already in this repository at `data/ZL3b-n.txt` (Zandbergen-Landini, EVA, IVTFF 2.0) and `data/IT2a-n.txt` (Takahashi). Nothing here needs to download them again.
 
