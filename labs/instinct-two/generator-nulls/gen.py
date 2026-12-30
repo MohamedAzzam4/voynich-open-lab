@@ -201,6 +201,7 @@ class VoynichGen:
         n_reserved = int(round(p["mask_frac"] * len(rare_ix))) if p["mask_rare"] else 0
         self.reserved = list(rare_ix[order[:n_reserved]][::-1])
         self.queue = list(self.reserved)
+        self.page_params = []
         self.pool_mask = np.ones(n)
         self.pool_mask[self.reserved] = 0.0
 
@@ -354,6 +355,11 @@ class VoynichGen:
                 sd_page = max(0.0, min(0.9, sd_page + (h2 - tgt_h2) * 1.5))
             out.append(best_page[1])
             self.queue = best_page[2]
+            self.page_params.append({
+                "regime": r_p, "letter_sd": best_page[4], "h2_target": tgt_h2,
+                "dom_rank": float(np.mean([self.cnt[d] for d in picks])) if p["dom_k"] else 0.0,
+                "dom_len": float(np.mean([len(self.types[d]) for d in picks])) if p["dom_k"] else 0.0,
+                "tokens": best_page[0]})
         return out
 
     def _one_page(self, pg, page_w, prof_c, scale, reserved):
