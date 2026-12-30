@@ -96,6 +96,23 @@ there is no verdict. The trend, reported as a trend: real excess topic informati
 bits against a matched generator at 0.2222, a difference of +0.026 bits, half the
 pre-registered margin and inside the generator's own seed spread of 0.051. (`EXP-59`)
 
+**Section structure exists in the real text and not in the generator, and that asymmetry is
+the branch's clearest positive lead.** The pre-registered cross-test failed: a classifier
+trained on the synthetic corpus and tested on real pages reaches 0.512 against a permutation
+band whose 95th percentile is 0.562, so no content reading by the rule. But the
+within-corpus pair is striking: real pages separate by section at 0.878 on 15 word-level
+features, and the generator's pages at 0.512, which is what a corpus with no section
+mechanism should do. The cross-test fails because the training side carries no signal, not
+because the real side lacks one. (`EXP-61`)
+
+**That lead has a named confound, and it is a big one.** In this manuscript section
+coincides almost exactly with scribe and dialect: the herbal section is Currier A in hand 1,
+the recipes are Currier B in hand 3, the balneological pages are hand 2. A classifier that
+separates sections on word-level features may be separating scribes, and the branch has
+already established that scribal and per-page orthography dominates everything else it
+measures. The 0.878 is therefore not yet evidence of topical content. The variant that can
+separate the two is a cross-quire split inside one hand and one dialect.
+
 **The topic metric is sharing-dominated, which blocks the sharper null.** E4 tried to build
 a null that keeps within-page repeats and destroys only page association, by swapping word
 classes between pages. It cannot be built that way: the swap leaves count profiles intact
@@ -149,6 +166,7 @@ mechanism over a fixed word table.
 | Sheet = production state, no shared content | the same scribe encoded unrelated content on the two halves of one sheet while holding orthography constant | natural |
 | Shared inventory with local drift | natural: one codebook, with per-scribe or per-section variation | natural if the table is fixed; the drift is not required |
 | Labels isolated, object-bound | natural: names | natural: a separate channel |
+| Section structure at 0.878 on word features, absent from the generator | natural: sections carry different subject matter | natural only if the generator is given the section; as it stands it produces none, which is a real gap for (B) (`EXP-61`, with the section-versus-scribe confound unresolved) |
 | 0.30 bits/word residual order | this is where the meaning would be; it is small (11% of Latin) but not zero | the hardest item: a hoax generator must produce that residue as noise. Note that the topic metric built on this residue is sharing-dominated, so it cannot yet separate topic from vocabulary reuse (`EXP-59`, `EXP-60`) |
 
 After `EXP-49`, `EXP-57` and `EXP-58`, one shape survives both tests: a syllabary-like code
@@ -180,7 +198,7 @@ the prediction directly.
 *Threshold:* type overlap between distant page pairs at or above 90% of the closed-codebook
 prediction supports (A); overlap tracking a per-page process supports (B).
 
-**E3. The content-residue test. RUN, `EXP-59`: no verdict, the generator cannot reach the match gates, and the trend is +0.026 bits against a 0.05 margin.** Meaning, if it exists, lives in the 0.30 bits/word that
+**E3. The content-residue test. RUN, `EXP-59`: no verdict, the generator cannot reach the match gates, and the trend is +0.026 bits against a 0.05 margin. E4 and E5 followed from it: `EXP-60` showed the sharper null cannot be built by permutation, and `EXP-61` found the section asymmetry and left the cross-quire variant as the next run.** Meaning, if it exists, lives in the 0.30 bits/word that
 survive the junction and the line position. Measure excess word-to-folio topic information
 for the real text and for the best generator, matched on boundary MI, sandhi, line fill and
 H2. If the real text carries topic structure the generator does not, there is content.
@@ -199,7 +217,10 @@ structure is a property of the mechanism.
   or (B).
 - Every content test is confounded by the production state, because the manuscript's
   variance is dominated by orthographic drift between pages and sheets. E3 is the first
-  design that tries to hold that constant.
+  design that tries to hold that constant, and it could not reach its match gates.
+- Section, scribe and dialect are nearly the same variable in this manuscript, so the 0.878
+  section separation is not yet evidence of topic. A cross-quire split inside one hand and
+  one dialect is the test that would settle it.
 - The corpus is Currier B. Currier A was never fitted, and its sandhi is much weaker
   (49.7% against 78.1%). Anything claimed here may be a Currier B statement.
 - The label results rest on 40 jar loci, 194 root labels and 299 nymph labels. They are
