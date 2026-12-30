@@ -219,3 +219,40 @@ Run order: `python3 exp45.py && python3 exp46.py && python3 exp49.py` from this 
   report that as a miss rather than rounding it in.
 - The post-hoc models (EXP-50) were chosen after seeing EXP-49. Their numbers are honest but
   their evidential weight is lower than the pre-registered block.
+
+## EXP-51: the label layer, post hoc on the coordinator's request
+
+The visual lane's locus inventory (Lz 299 = 299 zodiac nymphs, Lf 194, Lc 40) makes the label
+layer an object-bound register. Two tests, both post hoc.
+
+Prose split by whether its page carries any `L` locus:
+
+| prose | tokens | types | H2 | len | BMI | lag1 | top-10 | cells |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| pages with no label | 27,823 | 6,156 | 2.123 | 4.98 | 0.193 | 0.91 | 0.125 | 21.4 |
+| pages with labels | 7,239 | 2,148 | 2.034 | 5.03 | 0.225 | 1.03 | 0.162 | 19.2 |
+| lines adjacent to a label | 1,378 | 704 | 2.137 | 5.10 | 0.222 | 0.92 | 0.134 | 25.0 |
+
+Prose on label-bearing pages is *more* formulaic, not less: lower H2 (2.034 against 2.123),
+higher top-10 share (0.162 against 0.125), higher boundary MI, more adjacent repeats. That is
+a register difference inside the prose, in the direction the "object-bound itemised register"
+picture predicts (pharma and zodiac prose is more list-like than herbal prose).
+
+The junction across the layer boundary:
+
+| junction | n | P(next starts `qo-` \| previous ends `-dy/-ey/-ed/-y`) |
+| --- | --- | --- |
+| prose to prose, within line | 9,528 | 31.45 % |
+| prose to label | 37 | **0 %** |
+| label to prose | 20 | **0 %** |
+
+The sandhi does not cross into or out of the label layer. Caveat, and it matters: a label sits
+on its own locus, so both of those junctions are also line breaks, and the sandhi already
+collapses across line breaks to 13.7 %. Against that baseline, 0/37 gives p ≈ 0.004, so the
+layer boundary is *lower still* than an ordinary line break, but the sample is small and the
+line-break confound explains most of the drop. The label vocabulary is itemised rather than
+prose-like: 854 types in 1,179 tokens (TTR 0.72), 59.5 % of label tokens also occur in prose,
+and the top label words are `o`, `y`, `s`, `otedy`, `otaly`.
+
+I would not build on the 0/37 without more label-adjacent prose; the register difference in
+the first table is the solid half of this test.

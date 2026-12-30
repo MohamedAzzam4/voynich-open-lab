@@ -1,0 +1,170 @@
+{
+  "exp_id": "EXP-51",
+  "lane": "structure",
+  "claim": "POST HOC: does the prose around the object-bound label layer behave differently from prose with no label layer, and does the junction rule cross the layer boundary?",
+  "pre_registered": "structure/PREREGISTRATION.md",
+  "scope": "ZL3b, ParseSpec default, all prose loci split by whether the page carries any L locus, plus prose lines adjacent to an L locus; junctions taken in locus order",
+  "metrics": {
+    "prose_no_label": {
+      "tokens": 27823,
+      "types": 6156,
+      "H1": 3.8759,
+      "H2_boundary": 2.1233,
+      "len_mean": 4.976,
+      "top10_share": 0.1249,
+      "BMI_within": 0.1928,
+      "BMI_sequence": 0.1928,
+      "sandhi_within": {
+        "qo_n": 3441,
+        "o_n": 5394,
+        "qo_pct": 70.73525138041266,
+        "o_pct": 35.61364479050797,
+        "gap_pts": 35.121606589904694
+      },
+      "lag1_pct": 0.913,
+      "line_final_m_ratio": 17.329,
+      "linefill_corr": -0.1349,
+      "mi_effective_cells": 21.35,
+      "mi_cells_90pct": 22,
+      "bits_uni": 12.8185,
+      "bits_last": 13.1008,
+      "bits_prev": 12.4687,
+      "bits_prevpos": 12.2678,
+      "extra_from_prev": -0.6321
+    },
+    "prose_with_label": {
+      "tokens": 7239,
+      "types": 2148,
+      "H1": 3.835,
+      "H2_boundary": 2.0344,
+      "len_mean": 5.026,
+      "top10_share": 0.1616,
+      "BMI_within": 0.2247,
+      "BMI_sequence": 0.2247,
+      "sandhi_within": {
+        "qo_n": 1244,
+        "o_n": 1249,
+        "qo_pct": 78.21543408360128,
+        "o_pct": 34.4275420336269,
+        "gap_pts": 43.78789204997439
+      },
+      "lag1_pct": 1.032,
+      "line_final_m_ratio": 18.007,
+      "linefill_corr": -0.1325,
+      "mi_effective_cells": 19.17,
+      "mi_cells_90pct": 20,
+      "bits_uni": 12.1918,
+      "bits_last": 12.4018,
+      "bits_prev": 11.1833,
+      "bits_prevpos": 10.9938,
+      "extra_from_prev": -1.2185
+    },
+    "prose_adjacent_to_label": {
+      "tokens": 1378,
+      "types": 704,
+      "H1": 3.8537,
+      "H2_boundary": 2.1372,
+      "len_mean": 5.104,
+      "top10_share": 0.1343,
+      "BMI_within": 0.2216,
+      "BMI_sequence": 0.2216,
+      "sandhi_within": {
+        "qo_n": 158,
+        "o_n": 249,
+        "qo_pct": 72.15189873417721,
+        "o_pct": 33.734939759036145,
+        "gap_pts": 38.41695897514107
+      },
+      "lag1_pct": 0.922,
+      "line_final_m_ratio": 15.211,
+      "linefill_corr": -0.0453,
+      "mi_effective_cells": 24.97,
+      "mi_cells_90pct": 27,
+      "bits_uni": 12.3264,
+      "bits_last": 11.5618,
+      "bits_prev": 9.0614,
+      "bits_prevpos": 8.9423,
+      "extra_from_prev": -2.5004
+    },
+    "junction": {
+      "prose_to_prose": {
+        "n": 9528,
+        "p_qo": 0.3145
+      },
+      "prose_to_label": {
+        "n": 37,
+        "p_qo": 0.0
+      },
+      "label_to_prose": {
+        "n": 20,
+        "p_qo": 0.0
+      },
+      "prose_to_label_boundary_mi": 0.6666,
+      "label_to_prose_boundary_mi": 0.9611,
+      "prose_to_prose_boundary_mi": 0.2468
+    },
+    "labels": {
+      "tokens": 1179,
+      "types": 854,
+      "share_in_prose": 0.5946,
+      "top": [
+        [
+          "o",
+          14
+        ],
+        [
+          "y",
+          14
+        ],
+        [
+          "s",
+          12
+        ],
+        [
+          "otedy",
+          10
+        ],
+        [
+          "otaly",
+          9
+        ],
+        [
+          "d",
+          8
+        ],
+        [
+          "oky",
+          8
+        ],
+        [
+          "ar",
+          8
+        ],
+        [
+          "okal",
+          7
+        ],
+        [
+          "otar",
+          7
+        ]
+      ]
+    }
+  },
+  "nulls": {},
+  "verdict": "See metrics: compare prose_no_label / prose_with_label / prose_adjacent_to_label on BMI_within, sandhi gap, lag1, H2 and type count, and junction.prose_to_label against junction.prose_to_prose.",
+  "seeds": {
+    "smoke": 3,
+    "main": 11,
+    "band": [
+      3,
+      5,
+      11,
+      13,
+      17
+    ],
+    "permutations": 5000
+  },
+  "code_sha": "06ea016e58d7df7d",
+  "notes": "post hoc, added on the coordinator's request after EXP-49/50 were run"
+}
