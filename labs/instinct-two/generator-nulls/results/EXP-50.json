@@ -1,0 +1,288 @@
+{
+  "exp_id": "EXP-50",
+  "lane": "gen",
+  "claim": "Round 3 (pre-registered): H2-fitted letter mix held, letter-mix strength 0.22, lift_exp 1.10, rare-inventory rate 0.20. Target A15 and B15 below 0.65 with BMI>=0.24, linefill<=-0.18, types within 3% of 4,911.",
+  "pre_registered": "labs/instinct-two/gen/PRE_REGISTRATION-R3.md (committed before the run, c1dd22e)",
+  "scope": {
+    "corpus": "data/ZL3b-n.txt",
+    "parse": "lib.ivtff default",
+    "pages": "Currier B prose >= 40 words",
+    "n_pages": 87
+  },
+  "metrics": {
+    "A15_mean": 0.7629277315365306,
+    "A15_sd": 0.030051510975483513,
+    "A6_mean": 0.6406764433875016,
+    "B15_mean": 0.7525432685955873,
+    "B15_sd": 0.023591083891683892,
+    "B18_mean": 0.7995243757431629,
+    "types_mean": 4807.0,
+    "BMI_mean": 0.24257999999999996,
+    "linefill_mean": -0.05972000000000001,
+    "per_seed": [
+      {
+        "seed": 31,
+        "A": {
+          "auc15_mean": 0.7543664949134629,
+          "auc15_sd": 0.06789034796449465,
+          "auc6_mean": 0.658211124322896,
+          "auc6_sd": 0.06114209368308386,
+          "seeds": [
+            3,
+            5,
+            11,
+            13,
+            17
+          ]
+        },
+        "B": {
+          "auc15": 0.758488571806051,
+          "auc18": 0.7870260272162769
+        },
+        "metrics": {
+          "tokens": 23820,
+          "types": 4797,
+          "daiin": 360,
+          "H2_char_boundary": 1.9856,
+          "BMI_within": 0.2468,
+          "linefill_corr": -0.05,
+          "len_mean": 5.023,
+          "len_sd": 1.709,
+          "hapax_share": 0.7819,
+          "top10_share": 0.1667,
+          "q_init_pct": 18.64,
+          "line_final_m_ratio": 1.152,
+          "per_page_letter_tvd": 0.1128
+        }
+      },
+      {
+        "seed": 32,
+        "A": {
+          "auc15_mean": 0.7888756771039768,
+          "auc15_sd": 0.04630603392343043,
+          "auc6_mean": 0.6534813053243493,
+          "auc6_sd": 0.06134135128282688,
+          "seeds": [
+            3,
+            5,
+            11,
+            13,
+            17
+          ]
+        },
+        "B": {
+          "auc15": 0.7777777777777778,
+          "auc18": 0.8265292641035804
+        },
+        "metrics": {
+          "tokens": 23409,
+          "types": 4796,
+          "daiin": 326,
+          "H2_char_boundary": 2.0019,
+          "BMI_within": 0.2357,
+          "linefill_corr": -0.0602,
+          "len_mean": 5.036,
+          "len_sd": 1.723,
+          "hapax_share": 0.7771,
+          "top10_share": 0.1612,
+          "q_init_pct": 20.19,
+          "line_final_m_ratio": 1.118,
+          "per_page_letter_tvd": 0.1158
+        }
+      },
+      {
+        "seed": 33,
+        "A": {
+          "auc15_mean": 0.7747654908178093,
+          "auc15_sd": 0.07052051797720922,
+          "auc6_mean": 0.663258026159334,
+          "auc6_sd": 0.0657255028531192,
+          "seeds": [
+            3,
+            5,
+            11,
+            13,
+            17
+          ]
+        },
+        "B": {
+          "auc15": 0.7549213898797728,
+          "auc18": 0.8156956004756243
+        },
+        "metrics": {
+          "tokens": 23718,
+          "types": 4855,
+          "daiin": 295,
+          "H2_char_boundary": 2.0083,
+          "BMI_within": 0.2417,
+          "linefill_corr": -0.0465,
+          "len_mean": 5.121,
+          "len_sd": 1.714,
+          "hapax_share": 0.7677,
+          "top10_share": 0.1492,
+          "q_init_pct": 21.39,
+          "line_final_m_ratio": 1.035,
+          "per_page_letter_tvd": 0.1018
+        }
+      },
+      {
+        "seed": 34,
+        "A": {
+          "auc15_mean": 0.7822169375082574,
+          "auc15_sd": 0.0627841756818957,
+          "auc6_mean": 0.637125115603118,
+          "auc6_sd": 0.0656274453851307,
+          "seeds": [
+            3,
+            5,
+            11,
+            13,
+            17
+          ]
+        },
+        "B": {
+          "auc15": 0.7579601004095653,
+          "auc18": 0.8166204254194742
+        },
+        "metrics": {
+          "tokens": 23277,
+          "types": 4790,
+          "daiin": 326,
+          "H2_char_boundary": 1.9928,
+          "BMI_within": 0.2618,
+          "linefill_corr": -0.0609,
+          "len_mean": 5.026,
+          "len_sd": 1.718,
+          "hapax_share": 0.7818,
+          "top10_share": 0.1654,
+          "q_init_pct": 18.88,
+          "line_final_m_ratio": 1.021,
+          "per_page_letter_tvd": 0.1039
+        }
+      },
+      {
+        "seed": 35,
+        "A": {
+          "auc15_mean": 0.7144140573391466,
+          "auc15_sd": 0.047647730345447746,
+          "auc6_mean": 0.5913066455278108,
+          "auc6_sd": 0.051403572917784926,
+          "seeds": [
+            3,
+            5,
+            11,
+            13,
+            17
+          ]
+        },
+        "B": {
+          "auc15": 0.7135685031047695,
+          "auc18": 0.7517505615008587
+        },
+        "metrics": {
+          "tokens": 23007,
+          "types": 4797,
+          "daiin": 282,
+          "H2_char_boundary": 2.012,
+          "BMI_within": 0.2269,
+          "linefill_corr": -0.081,
+          "len_mean": 5.054,
+          "len_sd": 1.733,
+          "hapax_share": 0.778,
+          "top10_share": 0.1637,
+          "q_init_pct": 20.05,
+          "line_final_m_ratio": 1.02,
+          "per_page_letter_tvd": 0.1216
+        }
+      }
+    ]
+  },
+  "nulls": {
+    "N1_page_oracle": {
+      "A15": 1.0,
+      "B15": 1.0
+    },
+    "N2_global_iid": {
+      "A15": 0.9519883736292772,
+      "B15": 0.8787158145065398
+    },
+    "N0_split_half": {
+      "A15": 0.5209,
+      "B15": 0.5199
+    }
+  },
+  "ablations": {
+    "fit_page_h2_off": {
+      "A15": 0.8085612366230677,
+      "types": 4826,
+      "BMI": 0.2411,
+      "linefill": -0.087,
+      "H2": 2.0362
+    },
+    "no_letter_mix": {
+      "A15": 0.8173338618047298,
+      "types": 4787,
+      "BMI": 0.2411,
+      "linefill": -0.0778,
+      "H2": 1.9899
+    },
+    "no_lift": {
+      "A15": 0.8583168186021932,
+      "types": 4787,
+      "BMI": 0.018,
+      "linefill": -0.048,
+      "H2": 2.0021
+    },
+    "no_rare_inventory": {
+      "A15": 0.9836173867089443,
+      "types": 1394,
+      "BMI": 0.326,
+      "linefill": -0.1228,
+      "H2": 1.8673
+    },
+    "no_length_constraint": {
+      "A15": 0.8073193288413265,
+      "types": 4842,
+      "BMI": 0.2394,
+      "linefill": -0.0393,
+      "H2": 2.0226
+    },
+    "no_sandhi": {
+      "A15": 0.6963667591491609,
+      "types": 4791,
+      "BMI": 0.2009,
+      "linefill": -0.0554,
+      "H2": 2.0353
+    }
+  },
+  "verdict": "FALSIFIED",
+  "seeds": {
+    "reported": [
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "tuning": [
+      11
+    ]
+  },
+  "params": {
+    "zipf": 0.92,
+    "lift_exp": 1.1,
+    "fit_exp": 10,
+    "fit_bonus": 2,
+    "last_window": 10,
+    "close_window": 6,
+    "m_final_boost": 1.0,
+    "grad": 0.15,
+    "p_rare": 0.2,
+    "p_pair": 0.0,
+    "qo_line_start": 0.75,
+    "fit_page_h2": 1,
+    "letter_sd": 0.22
+  },
+  "code_sha": "gen.py at c1dd22e",
+  "notes": "Pre-registered. A15 0.763 (best of the three rounds), B15 0.753, types 4,807 (gate met), BMI 0.243 (gate met), linefill -0.060 (gate failed by 0.12)."
+}

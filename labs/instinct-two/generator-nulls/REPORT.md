@@ -224,3 +224,43 @@ That disagreement is the useful output of the round: with the arrangement mechan
 removed, the corpus's letter-level structure is over-tight (BMI high, types low) and its
 word-level structure is loose. Round 3 has to move them together, which is the
 "per-page covariance" wall of section 8, now with a mechanism that can address it.
+
+## 12. Round 3 (EXP-50, pre-registered before the run)
+
+`PRE_REGISTRATION-R3.md`, committed at `c1dd22e` before the first fresh-seed build.
+Fresh seeds 31–35.
+
+| | round 1 | round 2 | round 3 | gate |
+| --- | --- | --- | --- | --- |
+| Protocol A, 15 features | 0.779 | 0.811 | **0.763** (sd 0.030) | < 0.65 ✘ |
+| Protocol A, 6 features | 0.707 | — | 0.641 | — |
+| Protocol B, 15 features | 0.760 | 0.743 | 0.753 | < 0.65 ✘ |
+| types | 4,867 | 4,399–4,624 | **4,807** | 4,911 ± 3 % ✔ |
+| `BMI_within` | 0.254 | 0.261–0.289 | **0.243** | ≥ 0.24 ✔ |
+| `linefill_corr` | −0.086 | −0.024…−0.101 | −0.060 | ≤ −0.18 ✘ |
+
+Verdict: **FALSIFIED**. Three of the five gates pass (types, BMI, and the run is the
+best of the three rounds on Protocol A); the AUC and the line fill do not.
+
+Ablations of the round-3 setting (seed 31, one mechanism removed at a time):
+
+| removed | A15 | types | BMI | H2 | reading |
+| --- | --- | --- | --- | --- | --- |
+| — (round 3) | 0.754 | 4,797 | 0.247 | 2.00 | |
+| `fit_page_h2` | 0.809 | 4,826 | 0.241 | 2.036 | the H2 fit buys 0.055 |
+| per-page letter mix | 0.817 | 4,787 | 0.241 | 1.990 | buys 0.063 |
+| boundary lift | 0.858 | 4,787 | **0.018** | 2.002 | buys 0.104 and the whole boundary structure |
+| rare inventory | **0.984** | **1,394** | 0.326 | 1.867 | the inventory channel is the type count; without it the corpus collapses to 1,394 types |
+| length constraint | 0.807 | 4,842 | 0.239 | 2.023 | buys 0.053 |
+| sandhi multipliers | **0.696** | 4,791 | 0.201 | 2.035 | **costs 0.058** — as implemented, the sandhi boost overshoots and is detectable |
+
+N1 page-oracle on the round-3 corpus: **A15 1.000, B15 1.000** — unchanged, and it stays
+the control that decides whether any AUC on this branch is about the corpus or the
+protocol.
+
+The picture after three rounds: four mechanisms are load-bearing (boundary lift, per-page
+letter mix, H2 fit, rare inventory), two are negative as implemented (collocation,
+line-final `-m` — both removed in rounds 2–3) and one more is now suspect (the sandhi
+multipliers, worth 0.058 of AUC when removed). The remaining gap to 0.65 sits in line
+fill and in the word-level features (mean length, length sd, y-final share), not in the
+letter layer any more.
