@@ -1,0 +1,26 @@
+# Experiment registry
+
+Numbering continues at `EXP-40` so the antigravity lab's published next-round targets
+(`EXP-40` to `EXP-42` in `voynich_round12_handoff.md`) keep their numbers. One id, one
+question, one owner. A lane claims its id here before it runs the experiment.
+
+| ID | Lane | Question | Status | Artifact |
+| --- | --- | --- | --- | --- |
+| EXP-40 | content-tests | Is conjugate bifolio symmetry scribal sitting drift or shared content vocabulary? Split the similarity into top-50 function words and rare content words (df <= 10). | claimed | content-tests/results/EXP-40.json |
+| EXP-41 | content-tests | Do Herbal <-> Quire 20 pairs share real 2- and 3-gram phrases once recipe length and unigram profile are matched? | claimed | content-tests/results/EXP-41.json |
+| EXP-42 | coordinator | Cross-lab replication both ways: does every headline claim on `origin/Instinct` and `origin/gemini-neon` survive independent code? | in progress | RECONCILE.md, tests/ |
+| EXP-43 | content-tests | Predictive bifolio test: train the pairing rule on 8 quires, predict the 9th. In-sample fit or mechanism? | open | content-tests/results/EXP-43.json |
+| EXP-44 | generator-nulls | Merged generator: Instinct round-11 chassis plus the two-class boundary harmony matrix and the end-of-line term, pre-registered AUC below 0.65 on both protocols. | claimed | generator-nulls/results/EXP-44.json |
+| EXP-45 | structure-codebook | Is the sandhi wall a self-compatibility loop that also generates the 0.9% adjacent-repeat rate, and does a loop model reproduce the cross-line collapse? | claimed | structure-codebook/results/EXP-45.json |
+| EXP-46 | structure-codebook | Type inventory: the text carries ~37% more types than a stationary process. Which channel supplies them, and is it page-local? | claimed | structure-codebook/results/EXP-46.json |
+| EXP-47 | visual | Reproduce the Quire 20 red-vs-hollow star test and the f49v margin column from the page images, with the PDF handling that the earlier branch could not ship. | claimed | visual/results/EXP-47.json |
+| EXP-48 | visual | Jar labels (40 `Lc` loci): second reader, wider net over illustration labels, and the 2.1x prose-perplexity ratio on a pinned language model. | claimed | visual/results/EXP-48.json |
+| EXP-49 | any | Reserved. Claim it here before use. | open | - |
+
+Rules:
+
+- An id is never reused. A rerun with a changed method gets a new id, and the report
+  says which id it supersedes.
+- The status column moves through `open -> claimed -> done`, plus `abandoned` with a
+  one-line reason. An abandoned experiment stays in the table.
+- A result without a pre-registered threshold is reported as `INCONCLUSIVE` by default.

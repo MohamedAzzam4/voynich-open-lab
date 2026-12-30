@@ -1,0 +1,26 @@
+{
+  "english_culpeper": {
+    "bytes": 1531434,
+    "note": "Culpeper, Complete Herbal 1653, Gutenberg 49513, Early Modern English.",
+    "sha256": "1f9eb3eab5885fe69c5b31a3935e0f3c922ba64200bbd832924ce4ea769a9057",
+    "url": "https://www.gutenberg.org/cache/epub/49513/pg49513.txt"
+  },
+  "german_faust": {
+    "bytes": 218440,
+    "note": "Goethe, Faust, Gutenberg 2229, German.",
+    "sha256": "fed2a58edd6910ee96d27ada614d34bcc41f03750d86541c41246bb74c564ff7",
+    "url": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt"
+  },
+  "italian_dante": {
+    "bytes": 626095,
+    "note": "Dante, Divina Commedia, Gutenberg 1012, Italian.",
+    "sha256": "568035b4af7bda4f69f8ed5dea160f59bcf5b9371c7f2a62a97f94b826c0c1c6",
+    "url": "https://www.gutenberg.org/cache/epub/1012/pg1012.txt"
+  },
+  "latin_caesar": {
+    "bytes": 169899,
+    "note": "Caesar, De Bello Gallico, Gutenberg 218, Latin.",
+    "sha256": "84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c",
+    "url": "https://www.gutenberg.org/cache/epub/218/pg218.txt"
+  }
+}

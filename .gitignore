@@ -20,3 +20,6 @@ Thumbs.db
 tmp/
 scratch/
 *.tmp
+
+# instinct-two control corpora and manuscript scan
+labs/instinct-two/corpora/cache/
