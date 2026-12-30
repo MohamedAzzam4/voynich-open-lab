@@ -21,7 +21,12 @@ question, one owner. A lane claims its id here before it runs the experiment.
 | EXP-52 | generator-nulls | POST HOC, proposed by the generator lane: how far from the real text do the trivial nulls sit, so the AUC target has a floor? | done (post hoc) | generator-nulls/results/EXP-44.json (nulls block) |
 | EXP-53 | generator-nulls | POST HOC, round 2: fit each page's letter mix to the real per-page H2, use the ending-class sandhi and add a length constraint. | done (post hoc), FALSIFIED (0.811 A, 0.743 B) | generator-nulls/results/EXP-53.json |
 | EXP-54 | generator-nulls | PRE-REGISTERED round 3: letter mix at 0.22, boundary lift 1.10, rare inventory 0.20, per-page H2 fit, ending-class sandhi. | done, FALSIFIED (0.763 A, 0.753 B; types and BMI gates met, line fill failed) | generator-nulls/results/EXP-54.json |
-| EXP-55 | any | Reserved. Claim it here before use. | open | - |
+| EXP-55 | generator-nulls | PRE-REGISTERED round 4: boundary-table sampler, separate closing-word draw, longer close window. | done, FALSIFIED (0.768 A, 0.741 B; type count and mean length pass, boundary MI 0.148 and line fill -0.072 fail) | generator-nulls/results/EXP-55.json |
+| EXP-56 | generator-nulls | The family boundary: across four scored rounds and nine tuning rounds, can any setting move line fill toward -0.197 without pushing mean word length out of band? | done, boundary recorded (best scored A15 0.763, best tuning 0.714) | generator-nulls/REPORT.md section 13 |
+| EXP-57 | structure-codebook | E1, the line-unit test: is the sandhi wall the same in short and long lines, or does it scale with the written line? | claimed, brief at briefs/E1-line-unit.md | structure-codebook/results/EXP-57.json |
+| EXP-58 | structure-codebook | E2, the codebook-consistency test: do distant pages share types at the closed-codebook rate, or drift like a per-page table? | claimed, brief at briefs/E2-codebook-consistency.md | structure-codebook/results/EXP-58.json |
+| EXP-59 | generator-nulls | E3, the content-residue test: does the real text carry topic structure that a generator matched on boundary MI, sandhi, line fill and H2 cannot? | claimed, brief at briefs/E3-content-residue.md | generator-nulls/results/EXP-59.json |
+| EXP-60 | any | Reserved. Claim it here before use. | open | - |
 
 Rules:
 

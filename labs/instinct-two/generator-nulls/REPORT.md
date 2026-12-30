@@ -265,7 +265,7 @@ multipliers, worth 0.058 of AUC when removed). The remaining gap to 0.65 sits in
 fill and in the word-level features (mean length, length sd, y-final share), not in the
 letter layer any more.
 
-## 13. Round 4 (EXP-51, pre-registered) — the two mechanism changes, and the boundary
+## 13. Round 4 (EXP-55, pre-registered) — the two mechanism changes, and the boundary
 
 `PRE_REGISTRATION-R4.md`, committed at `e0c3f93` before any build. Fresh seeds 36–40.
 

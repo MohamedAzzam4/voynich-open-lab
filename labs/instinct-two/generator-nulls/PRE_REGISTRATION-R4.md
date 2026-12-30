@@ -1,4 +1,4 @@
-# Pre-registration — round 4 (EXP-51), generator and nulls
+# Pre-registration — round 4 (EXP-55), generator and nulls
 
 Committed **before** any round-4 build. Written 30 December 2026, 08:35 CET.
 

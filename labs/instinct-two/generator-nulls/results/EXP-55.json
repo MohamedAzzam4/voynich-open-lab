@@ -1,5 +1,5 @@
 {
-  "exp_id": "EXP-51",
+  "exp_id": "EXP-55",
   "lane": "gen",
   "claim": "Round 4 (pre-registered): boundary-table sampler replaces the sandhi multipliers; line fill becomes a separate closing-word draw from a width-matched pool. Target A15 and B15 < 0.65 with BMI >= 0.24, linefill <= -0.18, types within 3% of 4,911.",
   "pre_registered": "labs/instinct-two/gen/PRE_REGISTRATION-R4.md (committed at e0c3f93 before any build)",
