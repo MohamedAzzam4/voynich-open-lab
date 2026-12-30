@@ -44,6 +44,8 @@ DEFAULTS = {
     "fit_exp": 8.0,
     "fit_bonus": 1.0,
     "min_remaining": 2,
+    "margin_wrap": 0,
+    "wrap_min": 2,
     "last_window": 26,
     "qo_after_y": 1.15,
     "qo_line_start": 0.25,
@@ -467,6 +469,18 @@ class VoynichGen:
                     word = self.types[pick]
                     if rng.random() < p["mut_rate"] and rng.random() < p["mut_frac"]:
                         word = self._mutate(word)
+
+                    # Right-margin wrapping: the scribe stops mid-word at the written edge
+                    # (Kummervold, arXiv 2612.17262). The prefix that fits is written and the
+                    # line ends there, so the final word of a full line is short by geometry
+                    # rather than by choice.
+                    if p.get("margin_wrap"):
+                        remaining = width - used
+                        if len(word) + 1 > remaining and remaining >= p.get("wrap_min", 2):
+                            cut = int(max(p.get("wrap_min", 2), min(len(word), remaining - 1)))
+                            words.append(word[:cut])
+                            used += cut + 1
+                            break
 
                     words.append(word)
                     used += len(word) + 1
