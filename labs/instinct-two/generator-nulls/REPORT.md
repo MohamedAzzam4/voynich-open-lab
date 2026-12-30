@@ -1,6 +1,6 @@
 # gen lane — generator and nulls (EXP-44)
 
-Direction 1 of the `instinct-two` swarm. Lane directory: `labs/instinct-two/gen/`.
+Direction 1 of the `instinct-two` swarm. Lane directory: `labs/instinct-two/generator-nullserator-nulls/`.
 Nothing is pushed anywhere; the coordinator gets a patch and a bundle.
 
 ## 1. What was asked

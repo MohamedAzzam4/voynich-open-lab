@@ -1,7 +1,7 @@
 """Build a synthetic corpus from the reconstructed generator and write IVTFF.
 
 Usage (from the repository root):
-    python3 labs/instinct-two/gen/build.py --seed 11 --out labs/instinct-two/gen/corpora/SYNTH44_s11.txt
+    python3 labs/instinct-two/gen/build.py --seed 11 --out labs/instinct-two/generator-nulls/corpora/SYNTH44_s11.txt
 """
 from __future__ import annotations
 
@@ -64,7 +64,7 @@ def build(seed=11, params=None, out=None, match_counts=True):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seed", type=int, default=11)
-    ap.add_argument("--out", default="labs/instinct-two/gen/corpora/SYNTH44.txt")
+    ap.add_argument("--out", default="labs/instinct-two/generator-nulls/corpora/SYNTH44.txt")
     ap.add_argument("--params", default=None, help="JSON dict of overrides")
     args = ap.parse_args()
     params = json.loads(args.params) if args.params else None
