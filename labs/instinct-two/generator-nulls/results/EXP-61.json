@@ -1,0 +1,57 @@
+{
+  "exp_id": "EXP-61",
+  "lane": "gen",
+  "claim": "E5: section-classifier cross-test, both directions, per the coordinator's E3 brief section 4.",
+  "pre_registered": "labs/instinct-two/gen/PRE_REGISTRATION-E5.md (committed before the run)",
+  "scope": {
+    "corpus": "data/ZL3b-n.txt Currier B prose 87 pages; sections from the page comment blocks",
+    "classes": [
+      "astronomical",
+      "balneological",
+      "herbal"
+    ],
+    "n_pages": 82,
+    "features": "15 Protocol A page features (auc.feats_a)",
+    "classifier": "one-vs-rest logistic, L2 1.0, 600 steps, standardised on train"
+  },
+  "metrics": {
+    "synthetic_to_real": {
+      "acc": 0.5121951219512195,
+      "majority": 0.3902439024390244
+    },
+    "real_to_synthetic": {
+      "acc": 0.47560975609756095,
+      "majority": 0.3902439024390244
+    },
+    "real_half_to_real_half": {
+      "acc": 0.8780487804878049,
+      "majority": 0.3902439024390244
+    },
+    "synth_half_to_synth_half": {
+      "acc": 0.5121951219512195,
+      "majority": 0.3902439024390244
+    },
+    "perm_null": {
+      "mean": 0.3617073170731707,
+      "p95": 0.5615853658536584,
+      "n": 200,
+      "seed": 11
+    }
+  },
+  "nulls": {
+    "permutation": {
+      "n": 200,
+      "seed": 11,
+      "mean": 0.3617073170731707,
+      "p95": 0.5615853658536584
+    },
+    "majority_baseline": 0.3902439024390244
+  },
+  "verdict": "NO CONTENT READING by the pre-registered rule (transfer accuracy sits inside the permutation null's 95% band); the within-corpus asymmetry is the finding",
+  "seeds": {
+    "classifier": "deterministic",
+    "permutation": 11
+  },
+  "code_sha": "e5.py at the EXP-61 commit",
+  "notes": "synthetic->real 0.512 against majority 0.390 and a permutation null of mean 0.362 / p95 0.562: above the baseline, inside the null band, so no content reading. real->synthetic 0.476. The informative number is the within-corpus pair: real half->real half 0.878 against synthetic half->synthetic half 0.512. Real pages separate by section almost perfectly; the generator's pages do not separate at all, so a classifier trained on synthetic has nothing to transfer. Section structure is present in the real text and absent from this generator family, which is the direction a content signal would take, but the pre-registered transfer test cannot detect it because the training side carries no signal."
+}

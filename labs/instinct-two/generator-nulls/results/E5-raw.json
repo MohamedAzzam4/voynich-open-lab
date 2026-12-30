@@ -1,0 +1,30 @@
+{
+  "classes": [
+    "astronomical",
+    "balneological",
+    "herbal"
+  ],
+  "n_real": 82,
+  "synthetic -> real": {
+    "acc": 0.5121951219512195,
+    "majority": 0.3902439024390244
+  },
+  "real -> synthetic": {
+    "acc": 0.47560975609756095,
+    "majority": 0.3902439024390244
+  },
+  "real half -> real half": {
+    "acc": 0.8780487804878049,
+    "majority": 0.3902439024390244
+  },
+  "synth half -> synth half": {
+    "acc": 0.5121951219512195,
+    "majority": 0.3902439024390244
+  },
+  "perm_null": {
+    "mean": 0.3617073170731707,
+    "p95": 0.5615853658536584,
+    "n": 200,
+    "seed": 11
+  }
+}

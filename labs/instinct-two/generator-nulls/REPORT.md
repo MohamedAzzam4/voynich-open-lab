@@ -426,3 +426,35 @@ generator itself, which is E3's comparison — partial, for the line-fill reason
 
 The E5 section-classifier cross-test (`PRE_REGISTRATION-E5.md`, also committed) was not
 run in this session; it is the next run and does not depend on any of the above.
+
+## 17. E5 (EXP-61) — section-classifier cross-test: the asymmetry
+
+`PRE_REGISTRATION-E5.md`. Four sections recovered from the page comment blocks: herbal
+32 pages, astronomical 31, balneological 19, pharmaceutical 0 among the 87 Currier B
+prose pages (the pharma pages are labels, not prose). 82 pages in three classes.
+
+| direction | accuracy | baseline |
+| --- | --- | --- |
+| synthetic → real | **0.512** | majority 0.390; permutation null mean 0.362, p95 0.562 |
+| real → synthetic | 0.476 | majority 0.390 |
+| real half → real half | **0.878** | 0.390 |
+| synthetic half → synthetic half | 0.512 | 0.390 |
+
+**Verdict: no content reading by the pre-registered rule.** The transfer accuracy sits
+inside the permutation null's 95 % band, so the cross-test does not clear the bar the
+brief set.
+
+The informative number is the within-corpus pair. Real pages separate by section at
+**0.878** — nearly perfectly on 15 word-level features. The generator's pages separate at
+0.512, which is what a corpus with no section mechanism should do. So section structure is
+present in the real text and absent from this generator family, and a classifier trained
+on the synthetic corpus has nothing to transfer: the cross-test fails because the training
+side carries no signal, not because the real side lacks one.
+
+That asymmetry is the branch's clearest positive lead, and it is not the test the brief
+pre-registered: the transfer design assumes both corpora contain the signal and asks which
+has more. The design that would use the 0.878 is the opposite one — train on real pages
+from half the quires and test on real pages from the other half, with the generator used
+only as a control for what 15 word-level features can achieve without section structure.
+That is a content test on the manuscript alone, and it is the next run if the coordinator
+wants it.
