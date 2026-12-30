@@ -1,4 +1,4 @@
-# State of knowledge: Beinecke MS 408, branch `Instinct`, after wave 21
+# State of knowledge: Beinecke MS 408, branch `Instinct`, after wave 22
 
 Compiled 30 December 2026. This is the document to read before touching anything in
 `labs/instinct/`. It says what the branch has established, what it has falsified, which
@@ -8,10 +8,13 @@ number that shows it is open, and every claim the branch had to withdraw.
 It was rewritten in full after wave 17 and updated after wave 18, which closed the rule
 generator arm, after waves 19 and 20, which closed the section-fitted residual, the
 character-level transcription question, the quire-scale word-length item and the
-length-position ratio, and after wave 21, which folded the branch's two remaining facts into one
-fitted grammar and left the open list a residual and a one-parameter test. The earlier version
+length-position ratio, after wave 21, which folded the branch's two remaining facts into one
+fitted grammar and left the open list a residual and a one-parameter test, and after wave 22,
+which put the nine-glyph cap on all fifteen measurements at once, replaced that one-parameter test
+with an answer and a boundary term, and reduced the residual to a level shift shared by every
+manuscript object. The earlier version
 was compiled after wave 13 and stated things that
-waves 14 to 21 have since withdrawn, corrected, narrowed or reattributed.
+waves 14 to 22 have since withdrawn, corrected, narrowed or reattributed.
 Where that happened the correction is kept visible in §5 and §6 rather than tidied away, and
 the number that stands is the one in §1, §3 and §4.
 
@@ -364,7 +367,8 @@ number is a restatement of the unigram (`wave17/register §2`; `data/e01_pages.j
 The shape is outside the real range, narrowly. B's head is **1.42** times the corpus token mass
 in ranks 1 to 10 against a real maximum of **1.31** (Augustine), and its tail is **0.68** beyond
 rank 400 against a real minimum of **0.61**; no real corpus pairs a head above 1.31 with a tail
-below 0.69. Against an i.i.d. resample of the corpus unigram at B's 6,259 tokens, B has 1,403
+below 0.69. Wave 22 measured the same tilt on all five sections and on the second transcription,
+with a null at B's own size: it is B's alone (§1.20). Against an i.i.d. resample of the corpus unigram at B's 6,259 tokens, B has 1,403
 types (z −16.8) but a *higher* hapax share, 0.666 against 0.608 (z +7.4), and 145 doubletons
 against 301 (z −10.0): heavy head, thin middle, full tail. Top-100 coverage is 0.648 against S's
 0.494, and B's repeated bigrams have a median distance of 906 tokens with 0.16% inside one line,
@@ -607,7 +611,8 @@ real corpus, and T sits above those two negatives and below the rest of the set.
 every section **0.07 to 0.10** of token share below the line, in the direction of more saturation
 than its grammar's reach predicts, and the two negative real corpora above it (+0.03 and +0.06):
 B is predicted 0.274 and reads 0.174, S 0.307 and 0.223, H 0.361 and 0.264, T 0.398 and 0.327.
-That residual is what §4.2 carries.
+That residual is what §4.2 carries, and wave 22 took it apart: most of it is the relation's own
+form, and what survives is a level shift shared by all five manuscript objects (§1.20).
 
 **The space itself is not exhausted.** Type discovery, which the branch had not run on this
 question, gives section B a slope of **0.673** between 1,000 and 6,259 tokens, inside the real
@@ -658,19 +663,204 @@ restatement, and S2 still misses the type count, the in-line boundary MI and the
 3. **An inventory ordinary at its size.** 1,403 types in 6,259 tokens, page types per token
    0.734, which eleven of 28 real corpora are at or below (§1.12).
 
-**One parameter closes the gap.** Bounding S2 at nine glyphs, B's own 99.5th percentile, moves
-its types from 1,600 to 1,443 and its novel share from 0.187 to 0.157, at a cost in breadth (1.595
-to 1.562) and the doubleton share (0.113 to 0.126). The one-seed sweep at the same bound reads
+**One parameter closes the form gap, and it does not close the battery.** Bounding S2 at nine
+glyphs, B's own 99.5th percentile, moves its types from 1,600 to 1,443 and its novel share from
+0.187 to 0.157, at a cost in breadth (1.595 to 1.562) and the doubleton share (0.113 to 0.126).
+The one-seed sweep at the same bound reads
 1,467 types, 0.159 novel, 0.667 hapax, 0.728 page types per token, a type slope of 0.68 and an
 in-line MI of 0.219, against the corpus's 1,403, 0.174, 0.666, 0.734, 0.673 and 0.316. It is one
 parameter wide and it is added to the line machine rather than replacing it: the `-m` law, the
 boundary MI and the length-position ratio are not reproducible by any form mechanism in the set,
 so a process that produces the two facts is compatible with waves 10 to 14 only if it is added to
-them.
+them. Wave 22 then scored the cap on all fifteen rather than on the two it was chosen for, and
+withdrew "one parameter closes the gap" as a statement about the battery: the ceiling is thirteen,
+nine holds twelve in the implementation wave 21 ran and eleven in the one it named, the frontier
+is eleven, and the top-ten mass and the in-line boundary MI sit outside their bands at every
+bound from seven to sixteen (§1.19, §5.5).
 Source: `wave21/saturation §2-§9`; `data/e01_reference.json`, `data/e02_decompose.json`,
 `data/e03_arms.json`, `data/e04_sweeps.json`, `data/e05_verdict.json`, `data/e06_constraint.json`;
 `tables/t01_reference.csv`, `tables/t03_arms.csv`, `tables/t04_sweeps.csv`,
 `tables/t05_verdict.csv`.
+
+### 1.19 The nine-glyph cap does not hold the fifteen, and its frontier is eleven
+
+Wave 21 left one parameter and one question: whether bounding S2 at nine glyphs holds all fifteen
+of its standing measurements at once. It could not answer that, because it scored the cap on the
+two facts it was chosen for and the other thirteen on arms it was not. Wave 22 built the cap in
+the two implementations that differ by what happens to a word that is too long, ran both at wave
+19's three replications on the full battery at every bound from seven to sixteen, and answered it.
+The answer is no at every bound, and nine is not the best of them.
+
+| what the cap does | number | source |
+|---|---|---|
+| the ceiling on the fifteen | **thirteen**, reached by six arms | `wave22/combination §6, §8`; `tables/t04_counts.csv` |
+| at nine glyphs | **twelve** in the deletion, **eleven** in the redraw | `tables/t02_endpoint.csv` |
+| what nine fails, deletion | the doubleton by 0.067 of a band width, the top-ten mass by 0.135, the in-line MI by 0.538 | same |
+| what nine fails, redraw | the same three plus breadth by 0.004; the doubleton by 0.219, the top-ten mass by 0.150, the in-line MI by 0.675 | same |
+| the frontier | **bound eleven** in the deletion, **ten and eleven** in the redraw | `tables/t05_frontier.csv` |
+| what no bound reaches | the top-ten token mass and the in-line boundary MI | same |
+| the gradient, type count | **1,578** at sixteen to **1,328** at seven, monotone; B is 1,403 | `tables/t03_gradient.csv` |
+| the gradient, novel share | 0.186 to 0.141, crossing B's 0.174 between ten and eleven | same |
+| the gradient, doubleton share | 0.109 to 0.123, crossing the band's 0.116 between ten and eleven in the deletion and between nine and ten in the redraw | same |
+| the gradient, breadth | 1.585 unbound, 1.572 at nine, 1.555 at seven | same |
+| the gradient, top-ten mass | 0.262 to 0.280 against a ceiling of 0.249, outside at every bound | same |
+| the gradient, in-line MI | 0.230 to 0.245 against a floor of 0.2716, outside at every bound | same |
+
+The six arms that reach thirteen are the cap at eleven in both implementations, the redraw at ten,
+wave 15's length law as wave 21 ran it, and the cap plus wave 14's form table at eleven and
+unbounded. The pass count is a summary and not the verdict, because fifteen measurements have
+bands of different widths and B sits at one end of its own band for thirteen of them: every margin
+in this lane is signed and quoted in band widths, and a pass inside one seed range of an edge is
+called out rather than counted.
+
+**The top-ten mass is the parameter's and the in-line MI is the mechanism's.** The cap makes the
+top-ten mass worse as it tightens, 0.280 at seven to 0.262 at eleven against a ceiling of 0.249,
+and no bound comes within 0.013 of it, while wave 15's length control reads **0.230** and passes
+with a seventh of the band to spare and wave 14's table reads 0.244 to 0.246 and passes by a
+fortieth. A cap leaves the grammar's short-word mass alone and adds nothing at the head; a length
+distribution takes mass out of the head as a side effect. The in-line MI moves 0.230 to 0.245
+across the whole grid, less than one seed range, where the type count moves 250 over the same
+range: it is set by which boundary table the line machine carries and by nothing else in this
+lane. With wave 14's finer table it reads **0.196 to 0.198**, and in the length control that never
+passes the sandhi table it reads 0.0228.
+
+**Nine is the right setting for the type count and the wrong one for the profile.** At nine the
+types read 1,499 against B's 1,403 and the novel share 0.163 in the deletion and 0.166 in the
+redraw, which is more saturated than the manuscript rather than on it; at eleven the types read
+1,561, inside the band by ten, and the novel share 0.176 and 0.177, on B's 0.174. The doubleton
+and the type count pull the same way and the novel share and the doubleton pull opposite ways,
+which is why nine cannot hold both, and why the frontier is one bound wide. Wave 21 scored this
+same arm at eleven of fifteen on two seeds, with 1,443 types and breadth 1.562; wave 22's
+three-seed run of the same code reads twelve, with 1,499 and 1.5716. The two are not the same
+measurement, and each is quoted here with the run it came from.
+
+**The two implementations are not the same mechanism, and wave 21 scored the one it did not
+name.** Wave 21's prose says every word longer than nine glyphs is "rejected and redrawn"; its
+`c_s2` deletes the long word from its line and generates more lines until the token budget is met.
+The two differ at nine by one measurement of the fifteen, by 1.4 types, 0.005 of breadth, 0.002 of
+the doubleton share and 0.007 of the in-line MI, and the deletion scores higher because deleting
+long words leaves the lines short. The redraw is the mechanism the record describes and it is the
+one that is worse at nine.
+
+**The doubleton is nobody's.** The unbound line machine passes it by 0.476 of a band width and the
+cap at eleven by 0.23 to 0.30, and every length arm in the lane fails it by 0.30 to 0.36. It is
+the one measurement where the cap is better than the length law, and the only one where the two
+mechanisms pull against each other.
+
+**The length control's repair does not work as it stands.** Restoring the sandhi to wave 15's
+length control raises its in-line MI to 0.247 and collapses the length-position ratio from 1.286 to
+0.969, because an exact length target and a prefix cannot both be imposed by rejection without the
+acceptance test failing. That is a defect of the lane's implementation and it is reported as a
+limit: adding the boundary term back needs a generator that draws the length and the prefix
+jointly, which the branch does not have.
+
+**Breadth at nine is a coin flip, not a failure.** Two seeds read 1.562 against a floor of 1.5681;
+three seeds read 1.5716 with a range of 1.5595 to 1.5798 in the deletion and 1.5666 with a range of
+1.5581 to 1.5725 in the redraw, and both straddle the floor. The honest statement is that the cap
+costs 0.030 to 0.040 of a bit at nine and that the cost lands on the band's edge rather than across
+it. What nine does not do is hold the four measurements to the left of the breadth column and the
+doubleton at the same time as the type count.
+Source: `wave22/combination §2-§9`; `data/e01_bands.json`, `data/e02_profile.json`,
+`data/e03_gradient.json`, `data/e04_counts.json`, `data/e05_frontier.json`; `tables/t01_bands.csv`,
+`tables/t02_endpoint.csv`, `tables/t03_gradient.csv`, `tables/t04_counts.csv`,
+`tables/t05_frontier.csv`.
+
+### 1.20 The headroom residual is the relation's form and then a level shift, and B's tilt is B's alone
+
+Wave 21's fit reproduces exactly, to 0.000 on two objects re-measured from the corpora by its own
+battery: 33 objects, novel share = 0.4512 + 0.0731 × headroom, **R² 0.8764**, residual sd 0.0580.
+Wave 22 asked what the residual below that line is, and whether section B's head concentration is
+the same thing. Neither is a mechanism, and they are not the same thing.
+
+| form, fitted on the same 33 objects | R² | leave-one-out RMSE | the manuscript's residual | source |
+|---|---|---|---|---|
+| linear (wave 21's) | 0.8764 | 0.0613 | **−0.090** (−0.071 to −0.101) | `data/e02_form.json`; `tables/t02_forms.csv` |
+| quadratic | **0.9516** | **0.0384** | **−0.031** (−0.001 to −0.070) | same |
+| cubic | 0.9553 | 0.0377 | −0.027 | same |
+| logistic, free asymptote | 0.9475 | 0.0405 | −0.034 | same |
+| logistic, asymptote fixed at 1 | 0.8873 | 0.0581 | −0.088 | same |
+| token-weighted reach | 0.5425 | 0.1185 | −0.130 | same |
+| headroom plus the long-word share | 0.9305 | — | −0.037 | same |
+| headroom plus a manuscript indicator | 0.9711 | — | 0.000, by construction | same |
+
+**The line is the wrong form.** Inside the 28 real corpora alone the residual is a function of its
+own predictor at **Spearman −0.798** (p < 0.001), which is the signature of a curve read with a
+straight edge and is present where no manuscript object contributes; across all 33 the same
+correlation is −0.157, because the manuscript's five points sit at the low end where the line is
+already too high. A quadratic reads R² 0.9516 with a curvature of −0.0094 at t −6.8 and cuts the
+leave-one-out error from 0.0613 to 0.0384, and the free-asymptote logistic reads 0.9475 and 0.0405.
+The other half of the form problem is the reach's mean-length summary: a long-word share of 0.005
+in the manuscript against 0.019 to 0.15 in the real corpora is exactly what a mean length cannot
+carry, and adding it reads −1.358 at t −4.8 and takes the manuscript to −0.037. Two of the three
+ways the form could be wrong are ruled out: the headroom's equal and opposite weights on the reach
+and on log2 of the inventory are not rejected (0.0761 and −0.1020, a ratio of 1.34, F 1.40, p
+0.246), and a token-weighted reach that moves the mean inside the power is worse, not better.
+
+**What survives every form is one number for one text.** Fitted on the 28 real corpora alone and
+applied to the manuscript, every form over-predicts: the line by 0.14 to 0.20, the quadratic and
+cubic by 0.12 to 0.15, the free logistic by 0.12 to 0.17, the token-weighted reach by 0.19 to
+0.33. The 33-object figure is small because the manuscript's five objects carry **25.2 per cent**
+of the fit's leverage on 15 per cent of the objects, and the largest single leverage is one of them
+(0.145). The shift that is left is **0.12 to 0.15** of token share under the forms tested and
+**0.09** under the 33-object line. It is shared by all five manuscript objects, B −0.100, S
+−0.084, H −0.097, T −0.071 and IT2a's B −0.101, a within-manuscript sd of **0.013** against
+**0.045** across the 28 real corpora, whose residual range is −0.106 to +0.075, and only one of the
+28 sits below the manuscript's mean. Four sections whose inventories span 1,327 to 3,087 types and
+whose breadth spans 1.608 to 1.878 share one residual, and the second transcription reproduces it.
+A quantity shared by objects that differ in everything the relation measures is not a property of
+any of them: it is a property of the text they belong to, and the relation has no term for one
+text.
+
+**A constraint that comes with it.** A residual below the line is not by itself a separation, since
+the same regression's real residuals run to **−0.106** on `latin_arch`. No sentence in this
+document claims one, and the size of the manuscript's shift is not quotable without the form it was
+measured under, since it is 0.031 under the quadratic, 0.037 with the length tail in, 0.090 under
+the line and 0.12 to 0.20 under any form fitted on the real corpora alone.
+
+**B's head concentration is B's, and it is not the residual.** Measured on all five sections with
+one instrument, observed over expected token mass by reference-unigram rank band:
+
+| object | ranks 1-10 | 11-25 | 26-50 | 51-100 | 101-200 | 201-400 | beyond 400 | 401-800 |
+|---|---|---|---|---|---|---|---|---|
+| **ZL:B** | **1.42** | **1.17** | **1.07** | **1.13** | **0.98** | **0.89** | **0.70** | **0.68** |
+| IT:B | 1.50 | 1.15 | 1.09 | 1.09 | 0.97 | 0.89 | 0.69 | 0.69 |
+| ZL:S | 0.85 | 0.92 | 0.98 | 0.96 | 0.95 | 1.06 | 1.13 | 1.09 |
+| ZL:H | 0.81 | 0.92 | 1.00 | 0.93 | 1.07 | 1.05 | 1.11 | 1.24 |
+| ZL:T | 0.87 | 1.08 | 0.97 | 0.98 | 1.17 | 0.92 | 1.01 | 1.08 |
+| ZL:C | 0.93 | 0.84 | 0.66 | 0.90 | 1.34 | 0.97 | 1.14 | 1.14 |
+| *28 real corpora* | *0.63 - 1.31* | | | | | | *0.76 - 1.35* | |
+
+The other four sections sit inside the real corpora's range in both bands, and B is tilted in both
+directions at once. The null says the tilt is not sampling noise: 1.003 ± 0.033 on the head at
+6,259 tokens, so B's 1.42 is **z +12.8**, and 0.999 ± 0.019 on the tail, so its 0.70 is **z
+−15.5**; the real corpus with the most extreme head in the other direction, `english_prayer` at
+0.93, is z −3.3, and its tail of 0.87 is z −7.0, which is what a real text's register can do and
+how far it is from B. Wave 16 and wave 17 record B's tail as **0.68** beyond rank 400 against a
+real minimum of 0.61; this instrument reads **0.70** cumulated beyond rank 400 and 0.68 for ranks
+401 to 800, and 0.76 for the real minimum. The 0.02 between the two tail figures is not resolved
+here, and both instruments put B below every real corpus.
+
+The tilt is not the residual: over the five manuscript objects the residual's range is 0.030 and
+the head tilt's is 0.69, and across 33 objects the head tilt predicts the residual at R² 0.005 and
+the tail tilt at 0.007. Among the 28 real corpora alone the head tilt does predict it, at R² 0.167
+and slope +0.112, a heavier head going with a *higher* residual, the opposite of what the
+manuscript does. What the tilt does track is breadth: across the 28 real corpora the head band
+falls with breadth at −0.726 per bit (R² 0.217, p 0.013) and the tail band rises at +0.812 (R²
+0.395, p < 0.001), so it is the frequency-profile face of the narrow grammar rather than a second
+quantity. It does not explain B's 1.42, which sits beyond the real maximum of 1.31.
+
+**No process in the branch generates the tilt.** Six of wave 21's eight generators, one seed each
+at B's token count: S2 fitted on B reads head **1.48** and tail **0.91**, the bound at nine 1.57
+and 0.81, the length control 1.26 and 0.89, and the two closed inventories 1.41 / 0.68 and 1.44 /
+0.70. The head half is the fitted lexicon restated, since S2 carries B's position vocabularies; the
+tail half is reached only by copying B's own forms at B's own frequencies, which is what the closed
+inventories do and which wave 21 already failed on the inventory itself (1,032 and 1,041 types
+against 1,403, hapax 0.386 and 0.391 against 0.666). The two are not one lever: the bound and the
+length control move the head and the tail in opposite directions. The tilt therefore lands as
+described rather than explained.
+Source: `wave22/headroom §2-§6`; `data/e01_relation.json`, `data/e02_form.json`,
+`data/e03_tilt.json`, `data/e04_mechanism.json`; `tables/t01_relation.csv`, `tables/t02_forms.csv`,
+`tables/t03_tilt.csv`, `tables/t04_mechanism.csv`.
 
 ---
 
@@ -718,6 +908,9 @@ does the work, not the weakest one available.
 | The novel-form share is a property of the text's form space | across 33 objects it is predicted by breadth times mean length minus log2 of the inventory at **R² 0.876**, against 0.665 for breadth alone and 0.133 for the inventory alone: it is a property of the ratio between the grammar's reach and the inventory | `wave21/saturation §3`; `data/e02_decompose.json` |
 | The saturated form space is an exhausted, bounded space | type discovery gives B a slope of **0.673** inside the real 0.489 to 0.953 (mean 0.709), and every bounded-space candidate reads 0.051 to 0.466, the closed inventory included | `wave21/saturation §6`; `tables/t01_reference.csv`, `tables/t04_sweeps.csv` |
 | A form-space process reproduces both standing facts and keeps the profile | eight candidates on fifteen measurements: the two that land in the manuscript's corner on both axes break the inventory (1,041 types, hapax 0.391) or the `-m` law (0.118) and the page measure (0.857), and no independent arm reaches both | `wave21/saturation §5, §8`; `tables/t05_verdict.csv`, `tables/t03_arms.csv` |
+| The nine-glyph cap holds the fifteen standing measurements at once | the ceiling is **thirteen of fifteen at any bound**, twelve at nine in the deletion and eleven in the redraw, and two measurements are outside at every bound from seven to sixteen: the top-ten mass, which the cap makes worse as it tightens, and the in-line MI, which moves 0.230 to 0.245 across the whole grid | `wave22/combination §3-§5`; `tables/t02_endpoint.csv`, `tables/t03_gradient.csv`, `tables/t05_frontier.csv` |
+| The headroom residual is a form-space mechanism's to supply | the five manuscript objects share one residual to within **0.013** while their inventories span 1,327 to 3,087 types and their breadth 1.608 to 1.878, and the second transcription's B reads it identically at −0.101: a quantity four form spaces share is not supplied by a form-space mechanism | `wave22/headroom §3, §6`; `data/e02_form.json` |
+| The headroom residual is section B's head concentration | over the same five objects the residual's range is **0.030** and the head tilt's **0.69**, and across 33 objects the head tilt predicts the residual at **R² 0.005** | `wave22/headroom §4`; `data/e03_tilt.json` |
 
 ---
 
@@ -767,13 +960,13 @@ applied section by section measures each section's distance from the mixture
 | The phrase stock's content | 110 types from 70 words, median component rank 9 occurrence-weighted and 35.5 over the 70 distinct words, third word the modal continuation in 90 of 110, median gap 2,679 tokens, 3 of 110 types in both halves though all 70 of its words are | nothing in the content: the stock is the frequency head recombined, its glyph profile the top 70's to within 0.01, and its second-order excess the lowest of 26. What is unexplained is its smallness and its head-boundedness: 110 types from 70 words where a real corpus at this size has 107 to 1,790 from 182 to 1,010, with third-word fixity 0.382 against 0.484 to 0.746 | `wave19/phrasestock §2-§10`; `data/e02_control.json`, `data/e08_withdraw.json` |
 | The distributional residue | 0.49 bits of adjacency inside the line among the text's frequent words, last of 26, broad and weak, 82% of it on pairs of the corpus's 70 most frequent words, which are 56 of the stock's 70 | whether it is meaning, formulaic repetition, or a weak lexical habit. The branch cannot separate these, and the margin to the weakest real corpus is inside the null's standard error | `wave17/distributional §3-§6`; `wave19/phrasestock §8`; `data/e05_robust.json`, `data/e07_decomp.json` |
 | The section structure's origin | five sections, 65% of page association | curatorial, codicological, or compositional. Nothing measured | `wave10/pageclustering §8` |
-| B's head concentration | 1.42× the corpus token mass in ranks 1 to 10, 0.68× beyond rank 400, top-100 coverage 0.648, repeated bigrams at a median distance of 906 tokens and 0.16% inside one line | what makes a section concentrate its head. It is not phrase copying, not a thin vocabulary, and not data volume | `wave16/repetition §5`; `wave17/register §3` |
-| The manuscript's character breadth | next-glyph breadth 1.53 to 1.88 bits at order four across the five sections and 0.82 to 0.88 at order one on an estimator that is not a conditional entropy at that order, outside every real corpus at both orders and not section B's, since C is the extreme at 1.53. The novel share that goes with it is predicted by the headroom at **R² 0.876** across 33 objects, and the pair constrains the grammar to a branching of about three, an early-stopping length tail and an inventory ordinary at its size | the identity of the process. Not the transcription, since the merge is matched, +0.09 bits on both sides (§1.15), and not an exhausted form space, since type discovery reads 0.673 inside the real range (§1.18). What is left is the 0.07 to 0.10 residual and the mechanism that supplies it | `wave17/register §4`; `wave19/residual §5`; `wave20/transcription §2-§5`; `wave21/saturation §3-§8`; `data/e01_sections.json`, `data/e02_decompose.json` |
-| The headroom residual | every manuscript section sits **0.07 to 0.10** of token share below the line that predicts the novel share from breadth, mean length and the inventory, in the direction of more saturation than its grammar's reach predicts, where the two negative real corpora sit above it (+0.03 and +0.06) | what makes the text more saturated than its own grammar's reach. Every arm in the set that supplies it breaks the inventory, the profile, the `-m` law or type discovery | `wave21/saturation §3, §5`; `data/e06_constraint.json`, `tables/t05_verdict.csv` |
+| B's head concentration | **1.42×** the corpus token mass in ranks 1 to 10 and **0.70×** beyond rank 400, against S 0.85 / 1.13, H 0.81 / 1.11, T 0.87 / 1.01 and C 0.93 / 1.14 and the second transcription's B at 1.50 / 0.69, with a real range of 0.63 to 1.31 on the head and 0.76 to 1.35 on the tail and a resampling null at B's size of 1.003 ± 0.033 (z +12.8 and z −15.5); top-100 coverage 0.648, repeated bigrams at a median distance of 906 tokens and 0.16% inside one line | what makes a section concentrate its head. It is not phrase copying, not a thin vocabulary, not data volume, and not the branch's own generator, whose head half is the fitted lexicon restated and whose tail half is reached only by copying B's frequencies. It tracks breadth across the real corpora at −0.726 per bit on the head and +0.812 on the tail, so it is the frequency-profile face of the narrow grammar rather than a second quantity | `wave16/repetition §5`; `wave17/register §3`; `wave22/headroom §4-§5`; `data/e03_tilt.json`, `data/e04_mechanism.json` |
+| The manuscript's character breadth | next-glyph breadth 1.53 to 1.88 bits at order four across the five sections and 0.82 to 0.88 at order one on an estimator that is not a conditional entropy at that order, outside every real corpus at both orders and not section B's, since C is the extreme at 1.53. The novel share that goes with it is predicted by the headroom at **R² 0.876** across 33 objects, and the pair constrains the grammar to a branching of about three, an early-stopping length tail and an inventory ordinary at its size | the identity of the process. Not the transcription, since the merge is matched, +0.09 bits on both sides (§1.15), and not an exhausted form space, since type discovery reads 0.673 inside the real range (§1.18). What is left is the level shift under the headroom relation, 0.12 to 0.15 of token share with no covariate, which is a property of the text rather than of its form space (§1.20) | `wave17/register §4`; `wave19/residual §5`; `wave20/transcription §2-§5`; `wave21/saturation §3-§8`; `wave22/headroom §3`; `data/e01_sections.json`, `data/e02_decompose.json`, `data/e02_form.json` |
+| The headroom residual | under the line every manuscript section sits **0.07 to 0.10** of token share below it, in the direction of more saturation than its grammar's reach predicts; most of that is the relation's own form, since the quadratic takes the manuscript from −0.090 to −0.031 and the long-word share to −0.037, and what survives is a **level shift of 0.12 to 0.15** fitted on the real corpora alone or **0.09** across all 33, shared by the five manuscript objects at a within-manuscript sd of **0.013** | what makes one text sit below the relation the 28 real corpora make among themselves. No measured quantity covaries with it, and a residual below the line is not by itself a separation, since the same regression's real residuals run to **−0.106** | `wave21/saturation §3, §5`; `wave22/headroom §2-§3`; `data/e02_form.json`, `data/e06_constraint.json` |
 
 ### 3.3 Mechanisms that are not unique
 
-Four places where the data cannot choose, and the branch says so rather than picking:
+Five places where the data cannot choose, and the branch says so rather than picking:
 
 1. **Cipher state or copyist state** for the line-scoped sandhi. Both fit every measurement. The
    drawing-gap survival leans copyist (0.25 and 0.09 at a gap against 0.13 at a line break) but
@@ -790,6 +983,11 @@ Four places where the data cannot choose, and the branch says so rather than pic
    not B's at all: every section is outside every real corpus, so it is a fact about the
    manuscript's character grammar, and it does not say why either. Neither measurement alone
    identifies a cause (`wave17/register §1-§5`; `wave19/residual §5`).
+5. **A curvature in the headroom relation, or a language offset.** The 28 real corpora are
+   English, Latin, German, Italian, Spanish, Arabic and Hebrew at different headrooms, and a
+   language offset across seven groups would produce the apparent curvature a quadratic fits; with
+   28 objects the two cannot be separated, and wave 22 does not claim the curvature is a property
+   of the relation rather than of the sample (`wave22/headroom §8`).
 
 ---
 
@@ -802,38 +1000,56 @@ the exact expectation (§1.8), and wave 19 closed the residual, which left the t
 question; wave 20 closed that, the quire-scale word-length item and the length-position ratio.
 Wave 21 replaced the largest item, what produces a saturated form space, with two narrower ones:
 the residual the headroom relation leaves, and a one-parameter test that the pair and the rest of
-the battery hold at once (§1.18). Items 4.1 to 4.6 are what those waves left, plus the stock's
-size, which wave 19 narrowed and did not close. Everything from 4.7 down was already open before
-wave 14 and no later wave has closed it; it is carried here because it is still open, not because
-a later wave restated it.
+the battery hold at once (§1.18). Wave 22 answered that test, so the cap leaves this list with the
+ceiling at thirteen and the frontier at eleven, and the measurement it could not reach becomes
+§4.3; wave 22 also measured B's head concentration on the other four sections and found it is B's,
+so that item leaves the list for §3.2. Items 4.1 to 4.5 are what those waves left, plus the
+stock's size, which wave 19 narrowed and did not close. Everything from 4.6 down was already open
+before wave 14 and no later wave has closed it; it is carried here because it is still open, not
+because a later wave restated it.
 
 **4.1 A generator that holds both the length-position ratio and the onset condition.**
 The corpus's ratio is **1.664** on ZL3b and 1.524 on IT2a. Prefixing the onset costs 0.39 and
 0.47; imposing the same table by substitution at the same in-line MI of 0.21 costs 0.05 and 0.05
 but is not a mechanism that generates words. Whether one coherent generator holds both is
-untested, and wave 13's word-table machine is where to try it.
-Source: `wave20/wordlength §7`; `data/e04_ratio.json`.
+untested, and wave 13's word-table machine is where to try it. Wave 22 tried the cheapest repair
+and it fails: restoring the boundary term to the length control raises its in-line MI to 0.247 and
+collapses the ratio from 1.286 to 0.969, because an exact length target and a prefix cannot both be
+imposed by rejection. The item therefore needs a generator that draws the length and the prefix
+jointly, which the branch does not have (§1.19, §5.5).
+Source: `wave20/wordlength §7`; `wave22/combination §6`; `data/e04_ratio.json`,
+`tables/t02_endpoint.csv`.
 
-**4.2 The headroom residual.**
+**4.2 The level shift under the headroom relation.**
 The novel-form share is predicted across 33 objects by breadth times mean length minus log2 of the
-inventory at **R² 0.876**, and every manuscript section sits **0.07 to 0.10** of token share below
-that line: B predicted 0.274 and reading 0.174, S 0.307 and 0.223, H 0.361 and 0.264, T 0.398 and
-0.327, while the two negative real corpora sit above it (+0.03 and +0.06). The residual has a
-direction, which is the whole of what is open: the text is more saturated than its own grammar's
-reach predicts, and every candidate in wave 21's set that supplies the residual breaks the
-inventory, the profile, the `-m` law or type discovery (§1.18).
-Source: `wave21/saturation §3, §5`; `data/e02_decompose.json`, `data/e06_constraint.json`,
-`tables/t05_verdict.csv`.
+inventory at **R² 0.876**, and under that line every manuscript section sits **0.07 to 0.10** of
+token share below it: B predicted 0.274 and reading 0.174, S 0.307 and 0.223, H 0.361 and 0.264, T
+0.398 and 0.327, while the two negative real corpora sit above it (+0.03 and +0.06). Wave 22 showed
+that most of that shortfall is the relation's own form rather than the text's, since the quadratic
+takes the manuscript to −0.031 and the long-word share to −0.037. What survives every form is a
+level shift of **0.12 to 0.15** of token share fitted on the 28 real corpora alone, or **0.09**
+under the 33-object line, shared by all five manuscript objects at a within-manuscript sd of
+**0.013** against 0.045 across the real corpora and reproduced by the second transcription. The
+whole of what is open is that no measured quantity covaries with it: the shift is shared by objects
+whose breadth differs by 0.27 bits, whose inventory differs by 2.3 times and whose head tilt
+differs by 0.69, and the relation has no term for one text (§1.20). A residual below the line is
+also not by itself a separation, since the same regression's real residuals run to −0.106.
+Source: `wave21/saturation §3, §5`; `wave22/headroom §2-§3`; `data/e02_decompose.json`,
+`data/e02_form.json`, `data/e06_constraint.json`.
 
-**4.3 Whether the nine-glyph bound holds the battery at once.**
-Bounding S2 at nine glyphs, B's own 99.5th percentile, moves its types from 1,600 to 1,443, its
-novel share from 0.187 to 0.157 and its type-discovery slope to B's own, at a cost in breadth
-(1.595 to 1.562) and the doubleton share (0.113 to 0.126). It is one parameter, it is added to the
-line machine rather than replacing it, and it scores **11 of 15**, failing the type count, the
-breadth band, the top-ten mass and the doubleton band. Whether one parameter set holds all fifteen
-is now a sweep and not an open search, which is the smallest this item has been.
-Source: `wave21/saturation §7`; `data/e04_sweeps.json`, `tables/t04_sweeps.csv`,
-`tables/t05_verdict.csv`.
+**4.3 A boundary term fitted at B's size.**
+Wave 22 answered the question this item used to carry: the nine-glyph cap does not hold the fifteen
+at any bound, the ceiling is thirteen, the frontier is eleven, and the two measurements no bound
+reaches are the top-ten mass, which the cap makes worse as it tightens and which wave 15's length
+control passes at 0.230, and the in-line boundary MI, which no length term moves (§1.19). That
+leaves the in-line MI as the one measurement in the fifteen with no arm inside its band. At B's
+6,259 tokens wave 14's finer table reads **0.196 to 0.198** against a band floor of **0.2716** and
+B's own 0.316, which is 62 to 63 per cent where the same table reads 81 per cent on the
+corpus-sized stream, and at this size it reads below wave 12's coarser table, a reversal the lane
+does not explain. The floor is 86 per cent of B's own value, so the closure needed is larger than
+the one wave 14 measured. What is open is whether a table fitted at B's size, rather than at the
+corpus's, closes it.
+Source: `wave22/combination §6-§8`; `tables/t02_endpoint.csv`, `tables/t05_frontier.csv`.
 
 **4.4 The phrase stock's size and head-boundedness.**
 110 types from 70 words where a real corpus at this size has 107 to 1,790 types from 182 to 1,010
@@ -852,43 +1068,37 @@ disagree, and which of the two is measuring the grammar is open (§1.18). The es
 written and partly run. Source: `wave20/transcription §6`; `data/e07_estimator.json`;
 `tables/t01_reference.csv`.
 
-**4.6 B's head concentration as a fact about the five sections.**
-B's head is **1.42** times the corpus token mass in ranks 1 to 10 against a real maximum of 1.31,
-and its tail **0.68** beyond rank 400 against a real minimum of 0.61. Whether that is B's or the
-manuscript's is not measured on the other four sections.
-Source: `wave16/repetition §5`; `wave17/register §3`.
-
-**4.7 Cipher state or copyist state.** The drawing gap separates them weakly: survival 0.25
+**4.6 Cipher state or copyist state.** The drawing gap separates them weakly: survival 0.25
 (ZL3b) and 0.09 (IT2a) at a gap against 0.13 at a line break, on **224 and 217 pairs**, and the
 two transcriptions disagree on the size. Source: `wave4/mechanism §2`, §4.
 
-**4.8 Whether the line-scoping is in the writing or in the EVA conventions.** Both witnesses
+**4.7 Whether the line-scoping is in the writing or in the EVA conventions.** Both witnesses
 are EVA. A non-EVA witness (CD2a, FG2a, GC2a) would settle it and needs an alphabet mapping
 first. Source: `wave4/mechanism §4`; `DESCRIPTIVE_REFERENCE.md` §14.
 
-**4.9 A residual lexical component in the `-y` class.** chi² **805 on 588 df** after page
+**4.8 A residual lexical component in the `-y` class.** chi² **805 on 588 df** after page
 stratification: the segmental account is dominant and not the whole story. Source:
 `wave4/mechanism §4`.
 
-**4.10 The two line-final rate sets.** `-am` reads 0.72 to 0.73 in the four-file sweep and 0.796
+**4.9 The two line-final rate sets.** `-am` reads 0.72 to 0.73 in the four-file sweep and 0.796
 to 0.803 in the mechanism lane. Both are reproducible in their own scope; the difference is the
 denominator. Anyone quoting these must state it. Source: `DESCRIPTIVE_REFERENCE.md` §5.
 
-**4.11 The jar labels.** 40 loci on four pages. A real effect on a small sample. It needs a
+**4.10 The jar labels.** 40 loci on four pages. A real effect on a small sample. It needs a
 second reader and a wider net over illustration labels. Source: `wave4/labels §2`, §8.
 
-**4.12 Currier A.** Never fitted. The `-m` law is **0.517** on A against 0.808 on B (171 of 331
+**4.11 Currier A.** Never fitted. The `-m` law is **0.517** on A against 0.808 on B (171 of 331
 tokens, lift 3.76), and the sandhi strength is 49.7 against 78.1. Every generator in waves 4 to
 17 is a Currier B generator, and the one Currier A measurement since, on page width, found a
 layout property rather than a composition unit. Source: `wave11/mword §7`; `wave4/generator
 §9`; `wave16/pagewidth §7`.
 
-**4.13 Two physical questions.** The four non-EVA glyphs on f57v are unresolved because f57v is
+**4.12 Two physical questions.** The four non-EVA glyphs on f57v are unresolved because f57v is
 not in the 2014 multispectral set; and the retracing question needs the raw single bands for
 070v1 and 071r, which the composites cannot replace. Source: `DESCRIPTIVE_REFERENCE.md` §8,
 §10.
 
-**4.14 What the sections are.** The section statistic is the one that carries label-specific
+**4.13 What the sections are.** The section statistic is the one that carries label-specific
 information (1.44 against 1.10 permuted), and nothing in the branch says what a section is
 beyond its label and its size. Source: `wave13/pageprocess §6`.
 
@@ -899,7 +1109,8 @@ beyond its label and its size. Source: `wave13/pageprocess §6`.
 Kept in the open, in the branch's own style. The replacement is the number or statement to use
 instead. The first table is the record up to wave 13 and every row in it still stands as
 written. The second is what waves 14 to 17 forced. The third is what waves 19 and 20 forced, and its rows are the ones a reader is most likely to
-meet in an older quotation. The fourth is what wave 21 forced.
+meet in an older quotation. The fourth is what wave 21 forced. The fifth is what wave 22 forced,
+and it is the one a reader quoting the cap or the residual will need.
 
 ### 5.1 The record to wave 13
 
@@ -977,7 +1188,7 @@ meet in an older quotation. The fourth is what wave 21 forced.
 | Wave 19: "EVA merges `ch`, `sh`, `ct` and the rest into single glyphs, which shrinks the form space and tightens the measured bigram structure" | the character model trains on EVA **letter strings**, so the digraphs are already split and section B's inventory is 21 letters; the branch's map is `cth`, `ckh`, `cph`, `cfh`, `ch`, `sh` and has no `ct`; and the test run on both sides moves both by the same amount | withdrawn in its mechanism. The merge is worth **+0.09 bits** of breadth and −0.06 of novel share on both sides at EVA's degree, and the glyph-level reading for B is 1.70 | `wave20/transcription §1`, §7; `data/e01_degree.json` |
 | Wave 19: "If an English corpus with five digraphs merged lands at breadth 1.6 and novel share 0.2, the whole character level is a transcription measurement" | at six merges `english_pp` lands at **2.644 and 0.504**; at ten, 2.669 and 0.455; at twenty-eight, 2.771 and 0.367 | answered and it fails: the character level is not a transcription measurement | `wave20/transcription §5`, §7; `tables/e06_long.csv` |
 | Wave 19: "this lane's numbers should be quoted with that caveat until it does" | the caveat is now measured | lifted. What replaces it is the merge allowance, +0.09 bits of breadth at EVA's absorbed share | `wave20/transcription §7` |
-| Wave 19: the character-level question "is owned by open item 4.6" | 4.6 in wave 19's numbering, now §4.8, is whether the line-scoping is in the writing or in the EVA conventions, a different question about a different statistic | corrected: the character-level item was entered separately and is **closed**, not open | `wave20/transcription §7`; §1.15 |
+| Wave 19: the character-level question "is owned by open item 4.6" | 4.6 in wave 19's numbering, now §4.7, is whether the line-scoping is in the writing or in the EVA conventions, a different question about a different statistic | corrected: the character-level item was entered separately and is **closed**, not open | `wave20/transcription §7`; §1.15 |
 | Wave 16 §4: "It does not survive the quire null ... so most of it is quires differing in register rather than a page-scale process" | quires differ in level with a number: **0.397** of the page variance against 0.099 expected, F 6.01. And the nine-quire design detects a 0.2 process four times in ten | the first clause stands and now has a number; "rather than a page-scale process" is withdrawn, because the design could not have seen one | `wave20/wordlength §2-§5`, §9; `data/e01_instrument.json` |
 | Wave 16 §10: "the page-scale signal that survives within section is in mean word length, not in width" | on the wider design characters per line carries the same excess as mean word length (z 2.06 and 2.45 on ZL, 2.05 and 2.42 on IT2a) | withdrawn: the specificity was the 82-page design's limit, not a fact about the manuscript | `wave20/wordlength §9`; `data/e02_wider.json` |
 | Wave 16 open item 3 and §4.2: the page's mean word length "dies under the quire null ... a hint about quire-level register, not a result", and "it needs a quire-level test with more quires than nine" | the wider set is sixteen quires and the within-quire design exists; neither decides it, and the labelled pages read 0.020 and 0.046 | closed as a bound: quires differ in level, no page-scale serial process in mean word length is demonstrated, and one above about **0.16** is excluded at 95% | `wave20/wordlength §5`, §9; `data/e02_wider.json`, `data/e03_within.json` |
@@ -995,11 +1206,27 @@ meet in an older quotation. The fourth is what wave 21 forced.
 | Wave 15: the length-controlled arm is S2 plus a length control, and wave 19's `own_held_len` inherits the name | `gen_len_controlled` draws each word from a single vocabulary with the length imposed by rejection and never passes the sandhi table, so the arm reads an in-line boundary MI of **0.023** against S2's 0.238 and the corpus's 0.316 | it is **S2 minus its boundary term**: wave 19's type-ratio numbers from that arm are unaffected, because the arm was used for the type ratio and not for the boundary, and the arm's name in the record is | `wave21/saturation §7`, §9; `tables/t03_arms.csv`; `wave15/inventory/code/w15lib.py` line 414 |
 | The `-m` law's rate as "0.808", applied to any object at B's size | 0.808 is the corpus-wide value on **552** `-m` tokens; section B holds **59**, of which 58 are line-final | restated: a B-sized object's rate is **0.983** on 59 tokens. Both are correct and they are not the same quantity, and anyone comparing a B-sized generator to "0.808" is comparing it to a corpus-sized number | `wave21/saturation §9`; `tables/t01_reference.csv`, column `line.m_law` |
 
+### 5.5 What wave 22 forced
+
+| claim as first stated | what killed it | replacement | where |
+|---|---|---|---|
+| Wave 21: "**One parameter closes the gap**", bounding S2 at nine glyphs | the sentence is true of the type count and the novel share, which is what it was measured on; on the fifteen it is a trade. At nine the cap closes the type count and opens breadth and the doubleton, and it holds **twelve** of fifteen in the implementation the lane ran and **eleven** in the one it named. No bound holds the fifteen: the ceiling is thirteen | **the cap closes the form gap at the cost of breadth and the doubleton, its best setting is eleven rather than nine, and no setting reaches the fifteen because the top-ten mass and the in-line MI are not length measurements** | `wave22/combination §6, §8`; `tables/t04_counts.csv`, `tables/t05_frontier.csv` |
+| Wave 21: **nine glyphs** as the setting | nine is B's own 99.5th percentile and it is the setting that lands the type count; it is not the setting that lands the profile. The novel share crosses B between ten and eleven and the doubleton crosses its ceiling between ten and twelve, and eleven is the only bound both implementations hold. At nine the novel share reads 0.163 and 0.166, more saturated than B's 0.174 | **the cap's frontier is eleven glyphs, one value wide in the deletion and two in the redraw, and nine sits two measurements outside it.** Nine stands as the mechanism's own setting and not as the battery's | `wave22/combination §8`; `tables/t03_gradient.csv`, `tables/t05_frontier.csv` |
+| Wave 21: "every word longer than nine glyphs **rejected and redrawn**" | not what `w21lib.c_s2` does: it deletes the long word from its line and generates more lines until the token budget is met, so the word is not drawn again | **the arm wave 21 scored deletes and the mechanism wave 21 named redraws, they differ at nine by one measurement of the fifteen, 1.4 types, 0.005 of breadth, 0.002 of the doubleton share and 0.007 of the in-line MI, and the deletion scores higher** | `wave22/combination §8`; `tables/t02_endpoint.csv`; `wave21/saturation/code/w21lib.py`, the `bound` branch of `c_s2` |
+| Wave 21: the cap's **breadth cost at nine**, 1.562 against a floor of 1.568 | three seeds read 1.5716 with a range of 1.5595 to 1.5798 in the deletion and 1.5666 with a range of 1.5581 to 1.5725 in the redraw, and both straddle the floor, so the two-seed value was seed noise | **the cap costs 0.030 to 0.040 of a bit of breadth at nine and the cost lands on the band's edge, not across it** | `wave22/combination §3, §8`; `data/e02_profile.json`, `tables/t02_endpoint.csv` |
+| Wave 14: the finer form table closes **81 per cent** of the in-line MI | correct at 23,143 tokens and it does not carry to the 6,259-token protocol everything is now scored on, where the same table imported unchanged reads **0.196 to 0.198**, 62 to 63 per cent of B's 0.316, and reads below wave 12's coarser table at the same size | **the boundary term closes about four fifths of the in-line MI at corpus size and about three fifths at B's size, and at B's size the finer table does not beat the coarser one.** Nothing in wave 14's own numbers is withdrawn; its ratio is scoped | `wave22/combination §7-§8`; `tables/t02_endpoint.csv`; `wave14/boundary §1-§3` |
+| Wave 15's length control, carried since wave 21 as **S2 minus its boundary term** | confirmed, and the repair does not work as it stands: restoring the sandhi raises the arm's in-line MI from 0.0228 to 0.247 and collapses the length-position ratio from 1.286 to 0.969, because an exact length target and a prefix cannot both be imposed by rejection | **wave 15's length arm is S2 minus the boundary term, and adding the boundary term back needs a generator that draws the length and the prefix jointly, which the branch does not have** | `wave22/combination §6, §8`; `tables/t02_endpoint.csv`; `wave15/inventory/code/w15lib.py` line 414 |
+| Wave 21: "**That residual is what a form-space mechanism would have to supply**" | the residual is shared by five objects whose inventories span 1,327 to 3,087 types and whose breadth spans 1.608 to 1.878, and by the second transcription's B identically; a quantity four form spaces share cannot be supplied by a form-space mechanism | **the residual is a level shift of the manuscript's sections against the relation, 0.12 to 0.15 of token share fitted on the real corpora alone or 0.09 across all 33, and no measured quantity in the branch covaries with it** | `wave22/headroom §3, §6`; `data/e02_form.json`, `data/e03_tilt.json` |
+| Wave 21: "the manuscript is **at the bottom of a real continuum rather than off it**" | the headroom numbers stand (−2.42, −1.98, −1.24, −0.73 against a real −0.87 to +5.29); the sentence rests on a straight line whose residual is a function of its own predictor at **Spearman −0.798** inside the real corpora, and on a fit in which the manuscript's five objects carry 25.2 per cent of the leverage | **the manuscript is 0.12 to 0.15 of token share below the relation the 28 real corpora make among themselves, and 0.09 below the relation as fitted across all 33** | `wave22/headroom §3, §6`; `data/e02_form.json`, sections `residual_shape`, `range`, `extrapolate` |
+| Wave 21 §3: "every manuscript section sits **0.07 to 0.10 below the line**" | the number is not a property of the text alone: it is 0.031 under the quadratic, 0.037 with the length tail in, 0.090 under the line, and 0.12 to 0.20 under any form fitted on the real corpora alone | **restated as a range with its form attached: anyone quoting one of them must quote which.** The quadratic and the long-word share are the relation's own form, and what they leave is the level shift | `wave22/headroom §2, §6`; `tables/t02_forms.csv` |
+| Wave 21's open item 2: "whether the nine-glyph bound plus the line machine holds all fifteen at once" | answered: it does not, the ceiling is thirteen at eleven glyphs, and the two it cannot reach are named | **closed, and replaced by whether a boundary term fitted at B's size, rather than at the corpus's, closes the in-line MI** (§4.3) | `wave22/combination §8`; `tables/t05_frontier.csv` |
+| Wave 21's open item and §3.2 row: B's head concentration, "whether that is B's or the manuscript's is not measured on the other four sections" | measured on all five sections with one instrument and a null at B's size: B 1.42 / 0.70, S 0.85 / 1.13, H 0.81 / 1.11, T 0.87 / 1.01, C 0.93 / 1.14, and IT2a's B 1.50 / 0.69 | **closed as B's**: the item leaves §4 for §3.2 as described and not explained, with the description now five sections wide and the tilt's tracking of breadth at −0.726 and +0.812 per bit named | `wave22/headroom §4, §6`; `data/e03_tilt.json`, `tables/t03_tilt.csv` |
+
 ---
 
 ## 6. Where two waves disagree, which one stands, and why
 
-Twenty-three disagreements are on the record. Each is also a lesson about method, which is why they
+Twenty-five disagreements are on the record. Each is also a lesson about method, which is why they
 are kept rather than tidied away.
 
 **6.1 The repetition anomaly. Wave 6 against wave 7. Wave 7 stands.**
@@ -1252,6 +1479,35 @@ type-ratio numbers from that arm are unaffected, because the arm was used for th
 not for the boundary. **Lesson: an arm is named for what its author changed, and the name is a
 hypothesis about what the code does.**
 
+**6.24 The nine-glyph cap. Wave 21 against wave 22. Wave 22 stands.**
+Wave 21 closed its largest open item with one parameter: bounding S2 at nine glyphs, B's own 99.5th
+percentile, which moves its types from 1,600 to 1,443 and its novel share from 0.187 to 0.157, at a
+cost in breadth and the doubleton share. It scored that arm at 11 of 15 and read the other thirteen
+off arms the parameter was not fitted to. Wave 22 built the cap in both implementations, ran it at
+every bound from seven to sixteen at three replications on all fifteen, and finds the ceiling is
+thirteen, that nine holds twelve in the deletion and eleven in the redraw, and that the frontier is
+eleven (`wave22/combination §3-§5`). Two measurements are outside at every bound: the top-ten mass,
+which the cap makes worse as it tightens and which wave 15's length control passes at 0.230, and
+the in-line boundary MI, which no length term moves. Wave 22 also finds that wave 21's own
+description of the cap is not what its code does. Wave 22 stands. **Lesson: a parameter scored on
+the two facts it was chosen for has not been tested against the battery, and a pass count is a
+summary of margins that differ by an order of magnitude.**
+
+**6.25 The headroom residual. Wave 21 against wave 22. Wave 22 stands, and wave 21's R² stands
+with it.**
+Wave 21 fitted the novel share on the headroom at R² 0.876 across 33 objects and read the
+manuscript's 0.07 to 0.10 shortfall as the limit a form-space mechanism would have to supply. Wave
+22 finds the line is mis-specified: inside the 28 real corpora its residual is a function of its own
+predictor at Spearman −0.798, a quadratic takes the leave-one-out error from 0.0613 to 0.0384 and
+halves the manuscript's residual to −0.031, adding the long-word share does the same, and the
+headroom's equal and opposite weights are not rejected (`wave22/headroom §2`). The R² 0.876 stands
+as measured. What survives every form is a level shift of 0.12 to 0.15 fitted on the real corpora
+alone or 0.09 across all 33, shared by five objects whose form spaces differ by a factor of 2.3 in
+inventory and 0.27 bits in breadth (`wave22/headroom §3`). Wave 22 stands, and the same regression's
+real residuals run to −0.106, so the shift is a position and not a separation. **Lesson: a residual
+that is a function of its own predictor belongs to the form rather than to the text, and the way to
+tell is to fit the form without the objects whose position is in question.**
+
 ---
 
 ## 7. Method rules this branch earned the hard way
@@ -1297,16 +1553,22 @@ hypothesis about what the code does.**
 
 Each item is bounded and has a number attached. Nothing here requires a decipherment.
 
-1. **Hold all fifteen measurements at once under the nine-glyph bound** (§4.3). The bound is one
-   parameter, set to B's own 99.5th percentile, and it lands the type count, the hapax share, the
-   page measure and the type-discovery slope while costing breadth and the doubleton share; the
-   arm scores 11 of 15. A one-parameter sweep is all that is left of the branch's largest question.
-2. **Supply the headroom residual** (§4.2). The relation leaves every section 0.07 to 0.10 of
-   token share below the line, in the direction of more saturation than its grammar's reach
-   predicts, and nothing in the set supplies it without breaking the profile.
-3. **Build one generator that holds both the length-position ratio and the onset condition**
-   (§4.1). 1.664 in the corpus, 1.213 with the prefix, 1.553 with substitution at the same MI, and
-   the oracle collapses to 1.056. Wave 13's word-table machine is where to try.
+1. **Fit a boundary term at B's size** (§4.3). The in-line boundary MI is the one measurement in
+   the fifteen that no arm in wave 22 reaches and no length term moves: 0.196 to 0.198 with wave
+   14's finer table at B's 6,259 tokens against a band floor of 0.2716, where the same table reads
+   81 per cent on the corpus-sized stream and 62 to 63 per cent here. The question is whether a
+   table fitted where the protocol is scored, rather than at 23,143 tokens, closes it.
+2. **Say what the level shift is** (§4.2). The relation's own form accounts for most of the
+   manuscript's shortfall, and what survives is 0.12 to 0.15 of token share fitted on the real
+   corpora alone or 0.09 across all 33, shared by every manuscript object to within 0.013 with no
+   covariate. One number for one text is the smallest open item the branch has and the one it has
+   no instrument for.
+3. **Build one generator that holds both the length-position ratio and the onset condition, and
+   draw the length and the prefix jointly** (§4.1). 1.664 in the corpus, 1.213 with the prefix,
+   1.553 with substitution at the same MI, and the oracle collapses to 1.056. Wave 22 showed the
+   cheap repair fails: restoring the boundary term to the length control collapses the ratio to
+   0.969, because an exact length target and a prefix cannot both be imposed by rejection. Wave
+   13's word-table machine is where to try.
 4. **Attack the stock's size and head-boundedness** (§4.4). 110 types from 70 words against 107
    to 1,790 from 182 to 1,010, and third-word fixity 0.382 against 0.484 to 0.746. The content
    question is answered; the size question is not.
@@ -1314,17 +1576,15 @@ Each item is bounded and has a number attached. Nothing here requires a decipher
    bits per decade and section B is flat at 0.015 over four cut points. Wave 21 adds a second
    instrument that reads the same way: type discovery at 0.673, inside the real 0.489 to 0.953, so
    B is ordinary by one measure of an open form space and flat by another.
-6. **Measure B's head concentration on the other four sections** (§4.6). 1.42 against a real
-   maximum of 1.31 is either B's or the manuscript's, and nothing measured says which.
-7. **Measure Currier A properly** (§4.12). Every generator here is a B generator, and A's `-m`
+6. **Measure Currier A properly** (§4.11). Every generator here is a B generator, and A's `-m`
    law is half strength (0.517) with a sandhi strength of 49.7 against 78.1. A is the cheapest
    untested half of the manuscript.
-8. **Settle the EVA question with a non-EVA witness** (§4.8). The line-scoping of the sandhi and
+7. **Settle the EVA question with a non-EVA witness** (§4.7). The line-scoping of the sandhi and
    the line-final class both rest on two EVA transcriptions. CD2a, FG2a and GC2a need an
    alphabet mapping, and that mapping is a bounded piece of work. This is now a narrower question
    than it was: the character level has been tested against the merge and does not depend on it
    (§1.15).
-9. **Do not rerun the corpus-level language test to identify a language.** It cannot: every real
+8. **Do not rerun the corpus-level language test to identify a language.** It cannot: every real
    language is 11.0 to 30.1 bands away and a substitution cipher of Latin scores identically to
    Latin (`wave6/fingerprint §3`, §5). It is a test for "not one of our generators" and nothing
    more.
@@ -1356,6 +1616,7 @@ Each item is bounded and has a number attached. Nothing here requires a decipher
 | the residual, the novel-form share, the breadth, the phrase stock | `wave19/` | `residual/data/e0*.json`, `residual/tables/t04_matched.csv`, `phrasestock/data/e0*.json`, `phrasestock/data/e08_withdraw.json` |
 | the transcription merge, the quire word-length item, the length-position ratio | `wave20/` | `transcription/data/e0*.json`, `transcription/tables/e0*.csv`, `wordlength/data/e0*.json` |
 | the headroom, type discovery, the eight candidates | `wave21/` | `saturation/data/e0*.json`, `saturation/tables/t0*.csv` |
+| the cap on the fifteen, the headroom residual, the tilt | `wave22/` | `combination/data/e0*.json`, `combination/tables/t0*.csv`, `headroom/data/e0*.json`, `headroom/tables/t0*.csv` |
 
 ## Appendix B. The statistics named in this document
 
@@ -1393,7 +1654,9 @@ inside one more grouping (iid, section, page, line, the line's two ends), and th
 statistic minus that rung's own null.
 
 **Head and tail bands**: the share of a section's token mass in the top ten ranks (head) and
-beyond rank 400 (tail), divided by the same share for the corpus.
+beyond rank 400 (tail), divided by the same share for the corpus. The ratio's expectation is not
+1.00 at a finite n: resampling the reference unigram at B's 6,259 tokens gives 1.003 ± 0.033 on
+the head and 0.999 ± 0.019 on the tail, and that is the null a tilt is read against (§1.20).
 
 **Lift**: the observed count of an attested pair divided by its expectation; the profile of a
 corpus is its median, ninetieth percentile and maximum lift, and the share of the total carried

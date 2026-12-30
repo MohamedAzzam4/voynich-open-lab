@@ -388,3 +388,119 @@ Nothing here is a decipherment.
 8. **§0.4 is still one null short**, carried from the wave 19 and 20 note: the sixth construction
    (the outer words permuted inside each middle word's group) is not in the list, and §0 was
    outside this wave's blocks again.
+
+---
+
+## 7. Wave 22: the cap on the fifteen, and the residual as a level shift
+
+Base: branch `Instinct`, head `b80267e4d83a498d9a66b46885cecbe31daab2a0`. The document was headed
+"after wave 21" and is now headed "after wave 22". Every entry below names the sentence by its old
+section and its content, the wave that forced the change, and what the document says now.
+Sentences are identified, not quoted verbatim, so nothing here can drift out of sync with the
+source text.
+
+Nothing here is a decipherment.
+
+---
+
+### 7.1 Structural changes
+
+| change | forced by |
+|---|---|
+| Title "after wave 21" becomes "after wave 22", and the second paragraph now says the document was updated after wave 22, which put the nine-glyph cap on all fifteen measurements at once, replaced that one-parameter test with an answer and a boundary term, and reduced the residual to a level shift shared by every manuscript object. | wave 22 |
+| Two sections added: §1.19 (the nine-glyph cap does not hold the fifteen, and its frontier is eleven) and §1.20 (the headroom residual is the relation's form and then a level shift, and B's tilt is B's alone). | waves 22 lane A, 22 lane B |
+| §1.12's head-and-tail paragraph gains one sentence pointing at §1.20, where the same shape is measured on all five sections and on the second transcription with a null. | wave 22 lane B |
+| §1.18's "one parameter closes the gap" paragraph is corrected in place and its residual paragraph now points at §1.20. | waves 22 lane A, 22 lane B |
+| §2 gains three rows: the cap on the fifteen, the residual as a form-space mechanism's to supply, and the residual as B's head concentration. | waves 22 lane A, 22 lane B |
+| §3.2's B's-head-concentration row is rewritten five sections wide, with the null, the breadth relation and the generator result; the headroom-residual row is rewritten around the form problem and the level shift. | wave 22 lane B |
+| §3.3 gains a fifth item: a curvature in the headroom relation, or a language offset, which 28 objects in seven groups cannot separate. | wave 22 lane B |
+| §4: item 4.3 is replaced by the boundary term at B's size, item 4.2 is rewritten as the level shift, item 4.1 gains wave 22's failed repair, item 4.6 (B's head concentration) is removed as answered, items 4.7 to 4.14 renumber to 4.6 to 4.13, and the preamble says what wave 22 answered and what left the list. | wave 22 |
+| §5 gains a fifth table, §5.5, with eleven rows; the section preamble now names five tables instead of four. | wave 22 |
+| §6: twenty-three disagreements become twenty-five, and 6.24 and 6.25 are new. | wave 22 |
+| §8: nine items become eight. Items 1 and 2 are replaced, item 3 gains the joint draw, the B's-head-concentration item is removed as answered, and the remaining items renumber with their cross-references (Currier A to §4.11, the non-EVA witness to §4.7). | wave 22 |
+| Appendix A gains one row (wave 22). Appendix B's head-and-tail entry gains the resampling null the tilt is read against. | wave 22 lane B |
+| §0, §7, §5.1 to §5.4 and the appendices' other rows are untouched. | none |
+
+---
+
+### 7.2 Sentences removed, corrected, narrowed or reattributed
+
+| old section | the sentence, identified | forced by | what it says now |
+|---|---|---|---|
+| §1.18 | "**One parameter closes the gap.** Bounding S2 at nine glyphs ... moves its types from 1,600 to 1,443 and its novel share from 0.187 to 0.157" | wave 22 lane A, §8 | The numbers stand and the heading becomes "One parameter closes the form gap, and it does not close the battery": the sentence is true of the type count and the novel share, which is what it was measured on, and on the fifteen it is a trade. Added: the ceiling is thirteen, nine holds twelve in the implementation wave 21 ran and eleven in the one it named, the frontier is eleven, and the top-ten mass and the in-line MI sit outside their bands at every bound. Source: `wave22/combination §8`; `tables/t04_counts.csv`, `tables/t05_frontier.csv`. |
+| §1.18 | the paragraph ending "That residual is what §4.2 carries" | wave 22 lane B, §6 | Extended: wave 22 took the residual apart, most of it is the relation's own form, and what survives is a level shift shared by all five manuscript objects (§1.20). |
+| new §1.19 | no section | wave 22 lane A, §2 to §9 | The cap on the fifteen: the ceiling is thirteen, nine reads twelve in the deletion and eleven in the redraw, the frontier is bound eleven in the deletion and ten and eleven in the redraw, and no bound reaches the top-ten mass or the in-line MI. The gradient: types 1,578 to 1,328, novel 0.186 to 0.141 crossing B's 0.174 between ten and eleven, doubleton 0.109 to 0.123, breadth 1.585 unbound and 1.555 at seven, top-ten mass 0.262 to 0.280 against a ceiling of 0.249, in-line MI 0.230 to 0.245 against a floor of 0.2716. Attribution: the top-ten mass is the parameter's, since the cap makes it worse as it tightens where wave 15's length control reads 0.230 and passes with a seventh of the band to spare; the in-line MI is the mechanism's, since it moves less than one seed range across the whole grid and reads 0.196 to 0.198 with wave 14's finer table. The two implementations, the doubleton as the one measurement nobody holds, the failed repair of the length control, and the breadth cost at nine as a coin flip. Source: `wave22/combination §2-§9`; `data/e0*.json`, `tables/t0*.csv`. |
+| new §1.20 | no section | wave 22 lane B, §2 to §6 | The residual form by form: linear R² 0.8764 and LOO 0.0613 with the manuscript at −0.090, quadratic 0.9516 and 0.0384 at −0.031, cubic 0.9553, free logistic 0.9475 and 0.0405 at −0.034, token-weighted reach 0.5425 at −0.130, headroom plus the long-word share 0.9305 at −0.037, and a manuscript indicator 0.9711. The line's residual is a function of its own predictor at Spearman −0.798 inside the real corpora; the equal and opposite weights are not rejected (F 1.40, p 0.246). Fitted on the real corpora alone every form over-predicts by 0.12 to 0.20, the manuscript's five objects carry 25.2 per cent of the leverage, and what survives is a level shift of 0.12 to 0.15 or 0.09, shared by five objects at a within-manuscript sd of 0.013. The constraint that a residual below the line is not a separation, since real residuals run to −0.106. The tilt on five sections and the second transcription, its null (1.003 ± 0.033, z +12.8 and −15.5), its tracking of breadth at −0.726 and +0.812 per bit, its independence of the residual (R² 0.005), and six generators that do not reach it. Source: `wave22/headroom §2-§6`; `data/e0*.json`, `tables/t0*.csv`. |
+| §2 | no rows for the cap on the fifteen, the residual's supply or the residual's identity with B's tilt | waves 22 lane A, 22 lane B | Three rows added, each with the measurement that kills the hypothesis. |
+| §3.2 | row "B's head concentration ... 0.68× beyond rank 400 ... what makes a section concentrate its head. It is not phrase copying, not a thin vocabulary, and not data volume" | wave 22 lane B, §4 and §5 | Rewritten: 1.42 / 0.70 with the other four sections at 0.85 / 1.13, 0.81 / 1.11, 0.87 / 1.01 and 0.93 / 1.14 and IT2a's B at 1.50 / 0.69, the resampling null at B's size, the breadth relation at −0.726 and +0.812 per bit, and the generator result: the head half is the fitted lexicon restated and the tail half is reached only by copying B's frequencies. |
+| §3.2 | row "The headroom residual ... what makes the text more saturated than its own grammar's reach. Every arm in the set that supplies it breaks the inventory, the profile, the `-m` law or type discovery" | wave 22 lane B, §2, §3 and §6 | Rewritten: most of the shortfall is the relation's own form (quadratic −0.031, long-word share −0.037), and what survives is a level shift of 0.12 to 0.15 fitted on the real corpora alone or 0.09 across all 33, shared to within 0.013, with no covariate. What is missing is what makes one text sit below the relation, and a residual below the line is not by itself a separation since real residuals run to −0.106. |
+| §3.3 | four places where the data cannot choose | wave 22 lane B, §8 | Five. The fifth is the curvature in the headroom relation against a language offset, which 28 objects in seven language groups cannot separate. |
+| §4.3 | "**Whether the nine-glyph bound holds the battery at once** ... it scores 11 of 15, failing the type count, the breadth band, the top-ten mass and the doubleton band. Whether one parameter set holds all fifteen is now a sweep and not an open search" | wave 22 lane A, §6 to §8 | Answered and replaced by "A boundary term fitted at B's size": the cap does not hold the fifteen at any bound, and the in-line MI is the one measurement in the fifteen with no arm inside its band, at 0.196 to 0.198 against a floor of 0.2716 and B's 0.316. Source: `wave22/combination §6-§8`; `tables/t02_endpoint.csv`, `tables/t05_frontier.csv`. |
+| §4.2 | "**The headroom residual.** ... The residual has a direction, which is the whole of what is open" | wave 22 lane B, §2, §3 and §6 | Rewritten as "The level shift under the headroom relation": most of the shortfall is the relation's form, what survives is 0.12 to 0.15 or 0.09 shared by five objects, and what is open is that no measured quantity covaries with it. The constraint on quoting a residual below the line is added. |
+| §4.1 | "Whether one coherent generator holds both is untested, and wave 13's word-table machine is where to try it" | wave 22 lane A, §6 | Extended: wave 22 tried the cheapest repair and it fails, since restoring the boundary term raises the in-line MI to 0.247 and collapses the ratio from 1.286 to 0.969, so the item now needs a generator that draws the length and the prefix jointly. |
+| §4.6 | "**B's head concentration as a fact about the five sections** ... Whether that is B's or the manuscript's is not measured on the other four sections" | wave 22 lane B, §4 and §6 | Removed as answered: it is B's, measured on all five sections with a null, and the item leaves §4 for §3.2 as described and not explained. Items 4.7 to 4.14 renumber to 4.6 to 4.13, and §5.3's cross-reference follows (the non-EVA item is now §4.7). |
+| §5.5 | no table | waves 22 lane A, 22 lane B | Eleven rows, one per correction: the cap as closing the battery, nine as the setting, "rejected and redrawn", the breadth cost at nine, wave 14's 81 per cent, wave 15's length control, "what a form-space mechanism would have to supply", "at the bottom of a real continuum", "0.07 to 0.10 below the line", the cap's open item, and B's head concentration's open item. |
+| §6 | "Twenty-three disagreements are on the record" | wave 22 | Twenty-five. |
+| §6.24 | no entry | wave 22 lane A, §3 to §8 | The nine-glyph cap: wave 21 scored a parameter on the two facts it was chosen for, wave 22 scored it on the fifteen, and the ceiling is thirteen with two measurements no bound reaches. Lesson: a pass count is a summary of margins that differ by an order of magnitude. |
+| §6.25 | no entry | wave 22 lane B, §2, §3 and §6 | The headroom residual: the line's residual is a function of its own predictor, the quadratic halves the manuscript's residual, and what survives is a level shift. Wave 21's R² stands. Lesson: a residual that is a function of its own predictor belongs to the form, and the way to tell is to fit the form without the objects whose position is in question. |
+| §8 item 1 | "**Hold all fifteen measurements at once under the nine-glyph bound** ... A one-parameter sweep is all that is left of the branch's largest question" | wave 22 lane A | Replaced: fit a boundary term at B's size (§4.3), the one measurement no arm reaches and no length term moves. |
+| §8 item 2 | "**Supply the headroom residual** ... nothing in the set supplies it without breaking the profile" | wave 22 lane B | Replaced: say what the level shift is (§4.2), 0.12 to 0.15 or 0.09 with no covariate. |
+| §8 item 3 | "**Build one generator that holds both the length-position ratio and the onset condition**" | wave 22 lane A, §6 | Extended with the joint draw: wave 22's cheap repair collapses the ratio to 0.969. |
+| §8 item 6 | "**Measure B's head concentration on the other four sections** ... nothing measured says which" | wave 22 lane B, §4 | Removed as answered, and the remaining items renumber: Currier A becomes 6 (§4.11) and the non-EVA witness 7 (§4.7). |
+| Appendix A | rows to wave 21 | wave 22 | One row added. |
+| Appendix B | the head-and-tail entry, which ended at "divided by the same share for the corpus" | wave 22 lane B | Extended with the null: resampling the reference unigram at 6,259 tokens gives 1.003 ± 0.033 on the head and 0.999 ± 0.019 on the tail, and that is what a tilt is read against. |
+
+---
+
+### 7.3 Notes for whoever pushes this
+
+1. **The pass count at nine is two numbers and they are not the same run.** Wave 21 scored its
+   bounded arm at 11 of 15 on two seeds, with 1,443 types and breadth 1.562; wave 22 re-ran the
+   same code at three seeds and reads 12, with 1,499 types and 1.5716. Wave 22's prose says the
+   deletion is imported unchanged and the record's numbers reproduced, which is true of the code
+   and not of the pass count. The document quotes wave 21's 11 in §1.18's table and wave 22's 12
+   in §1.19, and §1.19 says in as many words that the two are not the same measurement. No cause is
+   asserted for the difference.
+2. **Two tail figures, left unresolved.** Wave 16 and wave 17 record B's tail as 0.68 beyond rank
+   400 against a real minimum of 0.61; wave 22's instrument reads 0.70 cumulated beyond rank 400,
+   0.68 for ranks 401 to 800, and 0.76 for the real minimum. §1.20 gives both readings and says the
+   0.02 is not resolved, because the lane does not reconcile them and both put B below every real
+   corpus. Nothing was chosen to make the two agree.
+3. **"A sixth" or "a seventh".** Wave 22 lane A's summary says the length control passes the
+   top-ten mass "with a sixth of the band to spare" and its §6 says "a seventh". The arithmetic
+   settles it: 0.230 against a ceiling of 0.249 on a band of 0.120 to 0.249 is 0.146 of the band's
+   width. The document says a seventh.
+4. **No withdrawal was softened.** "One parameter closes the gap" is withdrawn as a statement about
+   the battery and kept as a statement about the type count and the novel share, which is what the
+   lane says; "nine" is withdrawn as the setting and kept as the mechanism's own setting, which is
+   also what the lane says; wave 21's description of its own cap is withdrawn outright, because the
+   code deletes; and wave 21's "what a form-space mechanism would have to supply" is withdrawn
+   outright, because five objects with four different form spaces share the residual. The cap's
+   positive results are kept where they are measured, including the type count, the hapax share,
+   the page measure and the type-discovery slope.
+5. **The redraw arm is wave 22's code, not wave 21's.** The lane writes it because the branch had no
+   bounded model; the deletion is wave 21's `c_s2(bound=...)` imported. §1.19, §5.5 and §6.24 all
+   say which implementation the record's number came from, and that the arm wave 21 scored is not
+   the mechanism wave 21 named.
+6. **Every number is quoted from a wave 22 lane README or its data file**, not derived here.
+   Spot-checked against the files: `combination/tables/t02_endpoint.csv` (cap9 deletion 1,498.7
+   types, breadth 1.5716, in-line MI 0.2445, top-ten 0.2667; redraw 1,497.3, 1.5666, 0.2377,
+   0.2686; length control top-ten 0.2302 at margin +0.146; wave 14's table 0.196 and 0.198),
+   `tables/t03_gradient.csv` (1,578 at sixteen, 1,328 at seven, 0.280 to 0.262 on the top ten),
+   `tables/t04_counts.csv` and `tables/t05_frontier.csv` (the pass counts and the frontier),
+   `headroom/tables/t02_forms.csv` (R² and LOO for all nine forms, the manuscript's residual under
+   each), `data/e02_form.json` (`real_resid_min` −0.1061, `real_resid_max` 0.0749,
+   `man_resid_sd` 0.01298, `hat_man_share` 0.25249, `hat_max` 0.1448, Spearman −0.798 on the real
+   corpora and −0.157 on all 33), `headroom/tables/t03_tilt.csv` (B 1.41745 / 0.698843, IT:B
+   1.49511 / 0.687871, S 0.849142 / 1.12819, H 0.805064 / 1.1148, T 0.87359 / 1.01393, C 0.93 /
+   1.14) and `headroom/tables/t04_mechanism.csv` (1.47728 / 0.906998, 1.56933 / 0.812576, 1.25536 /
+   0.89148, 1.41419 / 0.67958, 1.43921 / 0.698308, 0 / 3.3492).
+7. **Length.** The document is 28,600 words against 23,405. The growth is two new sections of about
+   1,900 words, an eleven-row ledger, two disagreements and the §4 and §8 rework. Nothing was cut,
+   because the length question is with the user; the options in the earlier notes stand if it is
+   reopened.
+8. **§0.4 is still one null short**, carried from the wave 19, 20 and 21 notes: the sixth
+   construction (the outer words permuted inside each middle word's group) is not in the list, and
+   §0 was outside this wave's blocks again. Wave 22 adds a resampling null for the tilt, which is
+   also not in §0.4's list, and it is named where it is used (§1.20, Appendix B) rather than
+   counted there.
