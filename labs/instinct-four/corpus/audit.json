@@ -1,0 +1,156 @@
+{
+ "ZL3b-n.txt": {
+  "loci": 5385,
+  "paragraph_starts": 740,
+  "paragraph_ends": 740,
+  "issues": {
+   "unbalanced_bracket": [
+    1,
+    [
+     6076
+    ]
+   ]
+  }
+ },
+ "IT2a-n.txt": {
+  "loci": 5215,
+  "paragraph_starts": 772,
+  "paragraph_ends": 772,
+  "issues": {
+   "num_not_starting_at_1": [
+    2,
+    [
+     [
+      1863,
+      "f67v2",
+      2
+     ],
+     [
+      4255,
+      "f102r2",
+      2
+     ]
+    ]
+   ]
+  }
+ },
+ "VT0e-n.txt": {
+  "loci": 5207,
+  "paragraph_starts": 0,
+  "paragraph_ends": 0,
+  "issues": {
+   "num_not_starting_at_1": [
+    2,
+    [
+     [
+      1852,
+      "f67v2",
+      2
+     ],
+     [
+      4244,
+      "f102r2",
+      2
+     ]
+    ]
+   ]
+  }
+ },
+ "RF1b-e.txt": {
+  "loci": 5385,
+  "paragraph_starts": 0,
+  "paragraph_ends": 0,
+  "issues": {}
+ },
+ "GC2a-n.txt": {
+  "loci": 5367,
+  "paragraph_starts": 775,
+  "paragraph_ends": 775,
+  "issues": {
+   "num_not_starting_at_1": [
+    1,
+    [
+     [
+      3690,
+      "fRos",
+      2
+     ]
+    ]
+   ]
+  }
+ },
+ "CD2a-n.txt": {
+  "loci": 2196,
+  "paragraph_starts": 236,
+  "paragraph_ends": 236,
+  "issues": {
+   "num_not_starting_at_1": [
+    9,
+    [
+     [
+      1144,
+      "f41v",
+      2
+     ],
+     [
+      1389,
+      "f49v",
+      2
+     ],
+     [
+      1841,
+      "f77r",
+      9
+     ],
+     [
+      1884,
+      "f77v",
+      6
+     ],
+     [
+      1924,
+      "f78r",
+      3
+     ]
+    ]
+   ]
+  }
+ },
+ "FG2a-n.txt": {
+  "loci": 4060,
+  "paragraph_starts": 734,
+  "paragraph_ends": 734,
+  "issues": {
+   "num_not_starting_at_1": [
+    23,
+    [
+     [
+      1705,
+      "f67r2",
+      72
+     ],
+     [
+      1941,
+      "f77r",
+      9
+     ],
+     [
+      1982,
+      "f77v",
+      6
+     ],
+     [
+      2020,
+      "f78r",
+      3
+     ],
+     [
+      2186,
+      "f80r",
+      11
+     ]
+    ]
+   ]
+  }
+ }
+}

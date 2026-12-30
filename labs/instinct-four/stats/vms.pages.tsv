@@ -1,0 +1,226 @@
+page	currier	ill	quire	folio_section	hand
+f1r	A	T	A	a	1
+f1v	A	H	A	a	1
+f2r	A	H	A	b	1
+f2v	A	H	A	b	1
+f3r	A	H	A	c	1
+f3v	A	H	A	c	1
+f4r	A	H	A	d	1
+f4v	A	H	A	d	1
+f5r	A	H	A	w	1
+f5v	A	H	A	w	1
+f6r	A	H	A	x	1
+f6v	A	H	A	x	1
+f7r	A	H	A	y	1
+f7v	A	H	A	y	1
+f8r	A	H	A	z	1
+f8v	A	H	A	z	1
+f9r	A	H	B	a	1
+f9v	A	H	B	a	1
+f10r	A	H	B	b	1
+f10v	A	H	B	b	1
+f11r	A	H	B	c	1
+f11v	A	H	B	c	1
+f13r	A	H	B	w	1
+f13v	A	H	B	w	1
+f14r	A	H	B	x	1
+f14v	A	H	B	x	1
+f15r	A	H	B	y	1
+f15v	A	H	B	y	1
+f16r	A	H	B	z	1
+f16v	A	H	B	z	1
+f17r	A	H	C	a	1
+f17v	A	H	C	a	1
+f18r	A	H	C	b	1
+f18v	A	H	C	b	1
+f19r	A	H	C	c	1
+f19v	A	H	C	c	1
+f20r	A	H	C	d	1
+f20v	A	H	C	d	1
+f21r	A	H	C	w	1
+f21v	A	H	C	w	1
+f22r	A	H	C	x	1
+f22v	A	H	C	x	1
+f23r	A	H	C	y	1
+f23v	A	H	C	y	1
+f24r	A	H	C	z	1
+f24v	A	H	C	z	1
+f25r	A	H	D	a	1
+f25v	A	H	D	a	1
+f26r	B	H	D	b	2
+f26v	B	H	D	b	2
+f27r	A	H	D	c	1
+f27v	A	H	D	c	1
+f28r	A	H	D	d	1
+f28v	A	H	D	d	1
+f29r	A	H	D	w	1
+f29v	A	H	D	w	1
+f30r	A	H	D	x	1
+f30v	A	H	D	x	1
+f31r	B	H	D	y	2
+f31v	B	H	D	y	2
+f32r	A	H	D	z	1
+f32v	A	H	D	z	1
+f33r	B	H	E	a	2
+f33v	B	H	E	a	2
+f34r	B	H	E	b	2
+f34v	B	H	E	b	2
+f35r	A	H	E	c	1
+f35v	A	H	E	c	1
+f36r	A	H	E	d	1
+f36v	A	H	E	d	1
+f37r	A	H	E	w	1
+f37v	A	H	E	w	1
+f38r	A	H	E	x	1
+f38v	A	H	E	x	1
+f39r	B	H	E	y	2
+f39v	B	H	E	y	2
+f40r	B	H	E	z	2
+f40v	B	H	E	z	2
+f41r	B	H	F	a	5
+f41v	B	H	F	a	5
+f42r	A	H	F	b	1
+f42v	A	H	F	b	1
+f43r	B	H	F	c	2
+f43v	B	H	F	c	2
+f44r	A	H	F	d	1
+f44v	A	H	F	d	1
+f45r	A	H	F	w	1
+f45v	A	H	F	w	1
+f46r	B	H	F	x	2
+f46v	B	H	F	x	2
+f47r	A	H	F	y	1
+f47v	A	H	F	y	1
+f48r	B	H	F	z	5
+f48v	B	H	F	z	5
+f49r	A	H	G	a	1
+f49v	A	H	G	a	1
+f50r	B	H	G	b	2
+f50v	B	H	G	b	2
+f51r	A	H	G	c	1
+f51v	A	H	G	c	1
+f52r	A	H	G	d	1
+f52v	A	H	G	d	1
+f53r	A	H	G	w	1
+f53v	A	H	G	w	1
+f54r	A	H	G	x	1
+f54v	A	H	G	x	1
+f55r	B	H	G	y	2
+f55v	B	H	G	y	2
+f56r	A	H	G	z	1
+f56v	A	H	G	z	1
+f57r	B	H	H	a	5
+f57v		C	H	a	1
+f58r	A	S	H	b	3
+f58v	A	S	H	b	3
+f65r		H	H	y	3
+f65v		H	H	y	3
+f66r	B	T	H	z	5
+f66v	B	H	H	z	5
+f67r1		A	I	a	4
+f67r2		A	I	a	4
+f67v2		C	I	a	4
+f67v1		A	I	a	4
+f68r1		A	I	z	4
+f68r2		A	I	z	4
+f68r3		A	I	z	4
+f68v3		C	I	z	4
+f68v2		A	I	z	4
+f68v1		A	I	z	4
+f69r		C	J	a	4
+f69v		C	J	a	4
+f70r1		C	J	z	4
+f70r2		C	J	z	4
+f70v2		Z	J	z	4
+f70v1		Z	J	z	4
+f71r		Z	K	a	4
+f71v		Z	K	a	4
+f72r1		Z	K	z	4
+f72r2		Z	K	z	4
+f72r3		Z	K	z	4
+f72v3		Z	K	z	4
+f72v2		Z	K	z	4
+f72v1		Z	K	z	4
+f73r		Z	L	a	4
+f73v		Z	L	a	4
+f75r	B	B	M	a	2
+f75v	B	B	M	a	2
+f76r	B	T	M	b	2
+f76v	B	B	M	b	2
+f77r	B	B	M	c	2
+f77v	B	B	M	c	2
+f78r	B	B	M	d	2
+f78v	B	B	M	d	2
+f79r	B	B	M	e	2
+f79v	B	B	M	e	2
+f80r	B	B	M	v	2
+f80v	B	B	M	v	2
+f81r	B	B	M	w	2
+f81v	B	B	M	w	2
+f82r	B	B	M	x	2
+f82v	B	B	M	x	2
+f83r	B	B	M	y	2
+f83v	B	B	M	y	2
+f84r	B	B	M	z	2
+f84v	B	B	M	z	2
+f85r1	B	T	N	a	2
+f85r2	B	C	N	a	2
+f86v4	B	C	N	z	2
+f86v6	B	T	N	z	2
+f86v5	B	T	N	z	2
+f86v3	B	C	N	z	2
+f87r	A	H	O	a	1
+f87v	A	H	O	a	1
+f88r	A	P	O	b	1
+f88v	A	P	O	b	1
+f89r1	A	P	O	y	1
+f89r2	A	P	O	y	1
+f89v2	A	P	O	y	1
+f89v1	A	P	O	y	1
+f90r1	A	H	O	z	1
+f90r2	A	H	O	z	1
+f90v2	A	H	O	z	1
+f90v1	A	H	O	z	1
+f93r	A	H	Q	a	1
+f93v	A	H	Q	a	1
+f94r	B	H	Q	b	3
+f94v	B	H	Q	b	3
+f95r1	B	H	Q	y	3
+f95r2	B	H	Q	y	3
+f95v2	B	H	Q	y	3
+f95v1	B	H	Q	y	3
+f96r	A	H	Q	z	1
+f96v	A	H	Q	z	1
+f99r	A	P	S	a	1
+f99v	A	P	S	a	1
+f100r	A	P	S	b	1
+f100v	A	P	S	b	1
+f101r	A	P	S	y	1
+f101v	A	P	S	y	1
+f102r1	A	P	S	z	1
+f102r2	A	P	S	z	1
+f102v2	A	P	S	z	1
+f102v1	A	P	S	z	1
+f103r	B	S	T	a	3
+f103v	B	S	T	a	3
+f104r	B	S	T	b	3
+f104v	B	S	T	b	3
+f105r	B	S	T	c	3
+f105v	B	S	T	c	3
+f106r	B	S	T	d	3
+f106v	B	S	T	d	3
+f107r	B	S	T	e	3
+f107v	B	S	T	e	3
+f108r	B	S	T	f	3
+f108v	B	S	T	f	3
+f111r	B	S	T	u	3
+f111v	B	S	T	u	3
+f112r	B	S	T	v	3
+f112v	B	S	T	v	3
+f113r	B	S	T	w	3
+f113v	B	S	T	w	3
+f114r	B	S	T	x	3
+f114v	B	S	T	x	3
+f115r	B	S	T	y	@
+f115v	B	S	T	y	3
+f116r	B	S	T	z	3

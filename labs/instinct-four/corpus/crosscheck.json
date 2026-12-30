@@ -1,0 +1,206 @@
+{
+ "per_file": {
+  "ZL3b-n.txt": {
+   "alphabet": "Eva-",
+   "pages": 227,
+   "loci": 5385,
+   "generic": {
+    "P": 4130,
+    "L": 1029,
+    "C": 84,
+    "R": 142
+   },
+   "tokens": 39026,
+   "types": 8365,
+   "chars": 194802
+  },
+  "IT2a-n.txt": {
+   "alphabet": "EvaT",
+   "pages": 225,
+   "loci": 5215,
+   "generic": {
+    "P": 4118,
+    "L": 883,
+    "C": 72,
+    "R": 142
+   },
+   "tokens": 37919,
+   "types": 8151,
+   "chars": 191802
+  },
+  "VT0e-n.txt": {
+   "alphabet": "EvaT",
+   "pages": 225,
+   "loci": 5207,
+   "generic": {
+    "P": 4118,
+    "L": 875,
+    "C": 72,
+    "R": 142
+   },
+   "tokens": 37886,
+   "types": 8078,
+   "chars": 191545
+  },
+  "RF1b-e.txt": {
+   "alphabet": "Eva-",
+   "pages": 227,
+   "loci": 5385,
+   "generic": {
+    "P": 4130,
+    "L": 1029,
+    "C": 84,
+    "R": 142
+   },
+   "tokens": 38525,
+   "types": 9582,
+   "chars": 195225
+  },
+  "GC2a-n.txt": {
+   "alphabet": "v101",
+   "pages": 226,
+   "loci": 5367,
+   "generic": {
+    "P": 4130,
+    "L": 1011,
+    "C": 84,
+    "R": 142
+   },
+   "tokens": 40701,
+   "types": 9904,
+   "chars": 158958
+  },
+  "CD2a-n.txt": {
+   "alphabet": "Curr",
+   "pages": 131,
+   "loci": 2196,
+   "generic": {
+    "P": 2175,
+    "L": 21
+   },
+   "tokens": 16260,
+   "types": 4069,
+   "chars": 66747
+  },
+  "FG2a-n.txt": {
+   "alphabet": "FSG-",
+   "pages": 202,
+   "loci": 4060,
+   "generic": {
+    "P": 3962,
+    "L": 98
+   },
+   "tokens": 33336,
+   "types": 6737,
+   "chars": 142850
+  }
+ },
+ "agreement": {
+  "IT2a-n.txt": {
+   "common_loci": 5214,
+   "identical_text": 2478,
+   "pct_identical": 47.53,
+   "loci_only_in_ZL": 171,
+   "loci_only_in_other": 1
+  },
+  "VT0e-n.txt": {
+   "common_loci": 5206,
+   "identical_text": 2474,
+   "pct_identical": 47.52,
+   "loci_only_in_ZL": 179,
+   "loci_only_in_other": 1
+  },
+  "RF1b-e.txt": {
+   "common_loci": 5385,
+   "identical_text": 1946,
+   "pct_identical": 36.14,
+   "loci_only_in_ZL": 0,
+   "loci_only_in_other": 0
+  },
+  "GC2a-n.txt": {
+   "common_loci": 5366,
+   "identical_text": 18,
+   "pct_identical": 0.34,
+   "loci_only_in_ZL": 19,
+   "loci_only_in_other": 1
+  },
+  "CD2a-n.txt": {
+   "common_loci": 2196,
+   "identical_text": 0,
+   "pct_identical": 0.0,
+   "loci_only_in_ZL": 3189,
+   "loci_only_in_other": 0
+  },
+  "FG2a-n.txt": {
+   "common_loci": 4060,
+   "identical_text": 0,
+   "pct_identical": 0.0,
+   "loci_only_in_ZL": 1325,
+   "loci_only_in_other": 0
+  }
+ },
+ "tokencmp": {
+  "IT2a-n.txt": {
+   "-10": 1,
+   "-5": 1,
+   "-4": 5,
+   "-3": 21,
+   "-2": 130,
+   "-1": 683,
+   "0": 3932,
+   "1": 388,
+   "2": 51,
+   "3": 1,
+   "5": 1
+  },
+  "VT0e-n.txt": {
+   "-14": 1,
+   "-10": 1,
+   "-5": 2,
+   "-4": 5,
+   "-3": 21,
+   "-2": 129,
+   "-1": 685,
+   "0": 3925,
+   "1": 386,
+   "2": 49,
+   "3": 1,
+   "5": 1
+  },
+  "RF1b-e.txt": {
+   "-5": 1,
+   "-4": 7,
+   "-3": 25,
+   "-2": 125,
+   "-1": 632,
+   "0": 4168,
+   "1": 373,
+   "2": 48,
+   "3": 5,
+   "5": 1
+  }
+ },
+ "annex": {
+  "total": 255,
+  "marked_Y": 227,
+  "in_file": 227,
+  "missing": [],
+  "extra": [],
+  "missing_folios": [
+   12,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   74,
+   91,
+   92,
+   97,
+   98,
+   109,
+   110
+  ]
+ }
+}

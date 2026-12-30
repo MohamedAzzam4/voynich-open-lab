@@ -1,0 +1,228 @@
+page	order	quire	page_in_quire	folio_in_quire	bifolio	illus	section	currier	hand	currier_hand	extraneous	loci	loci_P	tokens	tokens_P	types_P	comments
+f1r	1	A	A	a	1	T	text-only	A	1	1	V	28	28	215	215	167	page 1 | text only | Currier's Language A, hand 1 | There is a key-like sequence in the right margin apparently added after | the main text was written. Unclear in Petersen copies, but seems to be | t
+f1v	2	A	B	a	1	H	herbal	A	1	1	C	10	10	92	92	70	page 2 | herbal | Currier's language A, hand 1 | Plant ID: uva lupi, aterpa belladonn[a], solatrum d[iv|w]ale, solanum nigrum=morella | Ref: Fuchs p.398, Fischer p.17 | Same plant as f102r1[3,2] (Pete
+f2r	3	A	C	b	2	H	herbal	A	1	1		15	13	101	101	80	page 3 | herbal | Currier's language A, hand 1 | Plant ID: Cyanus segelis coeruleus (Kornblume), centaurea (cf. Holm) | Two paragraphs, top one cut in many places. 1 label near plant leaf |  |  |  | 
+f2v	4	A	D	b	2	H	herbal	A	1	1	O	8	8	61	61	47	page 4 | herbal | Currier's language A, hand 1 | Plant ID: Collocasia, Egyptian lotus, Nymphoides Peltata (R. Zandbergen) | Just 8 lines, all cut by plant |  |  |  | 
+f3r	5	A	E	c	3	H	herbal	A	1	1		20	20	114	114	89	page 5 | herbal | Currier's language A, hand 1 | Plant ID: crassulatea (Cretan Dittany) | 20 normal lines of text |  |  |  |  |  | 
+f3v	6	A	F	c	3	H	herbal	A	1	1		14	14	85	85	75	page 6 | Currier's language A, hand 1 | herbal | Two paragraphs of text, left of plant picture | Same root as f100v [1,1] (Petersen |  |  |  | 
+f4r	7	A	G	d	4	H	herbal	A	1	1	C	13	13	64	64	48	page 7 | herbal | Currier's language A, hand 1 | Plant ID: Hypericum; Centaurium Erythaea (O'Neill) | Two paragraphs of text, flower cuts through top one |  |  |  | 
+f4v	8	A	H	d	4	H	herbal	A	1	1		14	14	84	84	72	page 8 | herbal | Currier's language A, hand 1 | Plant ID: Convulvula Ipomea? (climbing plant) | Two paragraphs, top one split by plant |  |  |  | 
+f5r	9	A	I	w	4	H	herbal	A	1	1		7	7	54	54	45	page 9 | herbal | Currier's language A, hand 1 | Plant ID: [Herba] Paris, Indian Cucumber? | Two paragraphs |  |  |  | 
+f5v	10	A	J	w	4	H	herbal	A	1	1		6	6	48	48	38	page 10 | herbal | Currier's language A, hand 1 | Plant ID: Paretaria Urtica (O'Neill) | Only one paragraph of text |  |  | 
+f6r	11	A	K	x	3	H	herbal	A	1	1		14	14	86	86	68	page 11 | herbal | Currier's language A, hand 1 | Plant ID: Asclepiades, but with wrong leaves (of Pediculum) | One paragraph with 14 lines, plant cutting through |  |  | 
+f6v	12	A	L	x	3	H	herbal	A	1	1		21	21	116	116	90	page 12 | herbal | Currier's language A, hand 1 | Plant ID: blackgum tree?, arctium? Bidens(sp?)kyptis (O'Neill), | (castor oil busk, ricinus?) | 21 lines in apparently two paragraphs |  |  |  | 
+f7r	13	A	M	y	2	H	herbal	A	1	1		10	10	66	66	60	page 13 | herbal | Currier's language A, hand 1 | Pland ID: Nymphaea alba | 10 lines in two paragraphs, both cut by plant |  |  |  | 
+f7v	14	A	N	y	2	H	herbal	A	1	1		9	9	78	78	59	page 14 | herbal | Currier's language A, hand 1 | Plant ID: polygonum persicaria, potentilla silvestris, oculus christi | 9 lines, two paragraphs, plant intrudes in bottom paragraph |  |  |  | 
+f8r	15	A	O	z	1	H	herbal	A	1	1		21	21	151	151	120	page 15 | herbal | Currier's language A, hand 1 | Plant ID: Praenanthes (O'Neill), Atriplex hastata (spinach?)(Voynich) | Hedera Helix (RZ) | last word(s) in each paragraph flushed to the right (signa
+f8v	16	A	P	z	1	H	herbal	A	1	1		17	17	118	118	88	page 16 | herbal | Currier's language A, hand 1 | gathering mark 1: 13mg (Primus) | end of quire I | Plant ID: Silene |  |  |  | 
+f9r	17	B	A	a	1	H	herbal	A	1	1		10	10	85	85	75	page 17 | herbal | Currier's language A, hand 1 | Plant ID: Chelidonium Majus, Sallkraut (sp?) | last 3 words in last paragraph indented (signatures?) |  |  |  | 
+f9v	18	B	B	a	1	H	herbal	A	1	1	C	12	12	86	86	67	page 18 | herbal | Currier's language A, hand 1 | Plant ID: Herba Trinitatis, Freyschamkraut(sp?) (O'Neill) | Viola Tricoloris, Jacca sive Flos Trinitatis | RZ: Viola allright but all upside down |  |
+f10r	19	B	C	b	2	H	herbal	A	1	1		12	12	92	92	72	page 19 | herbal | Currier's language A, hand 1 | Plant ID: Scabiosa |  |  |  | 
+f10v	20	B	D	b	2	H	herbal	A	1	1		7	7	57	57	41	page 20 | herbal | Currier's language A, hand 1 | Plant ID: Hellebore? orientalis |  |  |  | 
+f11r	21	B	E	c	3	H	herbal	A	1	1		7	7	59	59	43	page 21 | herbal | Currier's language A, hand 1 | Plant ID: Silene Aca[ul|nt]is (O'N) |  |  |  | 
+f11v	22	B	F	c	3	H	herbal	A	1	1		7	6	49	49	44	page 22 | herbal | Currier's language A, hand 1 | Plant ID: Leonotus or Leonarus | G. Turner's pineapple |  |  | Folio 12 is missing. Its stub is still visible. |  | 
+f13r	23	B	I	w	4	H	herbal	A	1	1		10	10	77	77	61	page 23 | herbal | Currier's language A, hand 1 | Plant ID: Tussilago petronitas, colto foot (all sp?) |  |  |  | 
+f13v	24	B	J	w	4	H	herbal	A	1	1		10	10	69	69	58	page 24 | herbal | Currier's language A, hand 1 | Plant ID: Crassulatea Fetthenne(sp?) |  |  |  | 
+f14r	25	B	K	x	3	H	herbal	A	1	1		13	13	76	76	65	page 25 | herbal | Currier's language A, hand 1 | Plant ID: Pfeilkraut - scorpion, Sagittaria |  |  |  | 
+f14v	26	B	L	x	3	H	herbal	A	1	1		9	9	75	75	59	page 26 | herbal | Currier's language A, hand 1 | Plant ID: Osmodei (fern root) |  |  | 
+f15r	27	B	M	y	2	H	herbal	A	1	1		15	15	94	94	73	page 27 | herbal | Currier's language A, hand 1 | Plant ID: Saw/Some thistle? |  |  | 
+f15v	28	B	N	y	2	H	herbal	A	1	1		12	12	72	72	50	page 28 | herbal | Currier's language A, hand 1 | Plant ID: Herba Paris (liliacesus), Herba Mortis | Leaves = Aconitum / Paris Quadrifolia (O'Neill) |  |  | 
+f16r	29	B	O	z	1	H	herbal	A	1	1		13	13	84	84	72	page 29 | herbal | Currier's language A, hand 1 | Plant ID: Canabis, Hemp, Ampfer(?) |  |  |  |  | 
+f16v	30	B	P	z	1	H	herbal	A	1	1		13	13	76	76	61	page 30 | herbal | Currier's language A, hand 1 | gathering  mark 2: 29 |  |  |  | 
+f17r	31	C	A	a	1	H	herbal	A	1	1	O	13	12	78	78	74	page 31 | herbal | Currier's language A, hand 1 | has extraneous writing on top of page | mull*av alhor lucz hev vellome o ***.... |  |  |  |  |  | 
+f17v	32	C	B	a	1	H	herbal	A	1	1		23	23	135	135	106	page 32 | herbal | Currier's language A, hand 1 | Plant ID: Tamus communis, Polygonum dumetorum(sp?), Smilax, | trachaia leaves (Dioscorides fol/25r) |  |  | 
+f18r	33	C	C	b	2	H	herbal	A	1	1		14	14	84	84	63	page 33 | herbal | Currier's language A, hand 1 |  |  |  | 
+f18v	34	C	D	b	2	H	herbal	A	1	1		10	10	69	69	60	page 34 | herbal | Currier's language A, hand 1 | Same plant as f102r2[3,1] ? (FSG, Stolfi) |  |  | 
+f19r	35	C	E	c	3	H	herbal	A	1	1		13	13	78	78	52	page 35 | herbal | Currier's language A, hand 1 | Same plant as f102v1[2,2] ? (Stolfi) |  |  | 
+f19v	36	C	F	c	3	H	herbal	A	1	1		14	14	78	78	62	page 36 | herbal | Currier's language A, hand 1 |  |  |  | 
+f20r	37	C	G	d	4	H	herbal	A	1	1	C	13	13	89	89	79	page 37 | herbal | Currier's language A, hand 1 | Plant ID: Moss Polytrichum (O'Neill), cranberry |  |  |  |  | 
+f20v	38	C	H	d	4	H	herbal	A	1	1		11	11	86	86	69	page 38 | herbal | Currier's language A, hand 1 |  |  |  | 
+f21r	39	C	I	w	4	H	herbal	A	1	1		12	12	104	104	80	page 39 | herbal | Currier's language A, hand 1 |  |  |  |  | 
+f21v	40	C	J	w	4	H	herbal	A	1	1		8	8	58	58	43	page 40 | herbal | Currier's language A, hand 1 |  |  | 
+f22r	41	C	K	x	3	H	herbal	A	1	1		13	13	111	111	80	page 41 | herbal | Currier's language A, hand 1 |  |  |  |  |  | 
+f22v	42	C	L	x	3	H	herbal	A	1	1		16	16	77	77	61	page 42 | herbal | Currier's language A, hand 1 |  |  |  | 
+f23r	43	C	M	y	2	H	herbal	A	1	1		11	11	110	110	81	page 43 | herbal | Currier's language A, hand 1 | Same plant as f102r2[3,1] (FSG, GL) |  |  |  |  | 
+f23v	44	C	N	y	2	H	herbal	A	1	1		12	12	95	95	75	page 44 | herbal | Currier's language A, hand 1 |  |  |  | 
+f24r	45	C	O	z	1	H	herbal	A	1	1		20	20	110	110	85	page 45 | herbal | Currier's language A, hand 1 |  |  | 
+f24v	46	C	P	z	1	H	herbal	A	1	1		16	16	85	85	80	page 46 | herbal | Currier's language A, hand 1 | gathering mark 3 | Plant ID: (hard to read) |  |  |  | 
+f25r	47	D	A	a	1	H	herbal	A	1	1		7	7	47	47	40	page 47 | herbal | Currier's language A, hand 1 | Plant ID: too many to list here but mostly nettle- or mint-like |  |  | 
+f25v	48	D	B	a	1	H	herbal	A	1	1		7	7	60	60	45	page 48 | herbal | Currier's language A, hand 1 | Plant ID: Leontopodium Edelweiss + unreadable |  |  | 
+f26r	49	D	C	b	2	H	herbal	B	2	2		10	10	90	90	65	page 49 | herbal | Currier's language B, hand 2 | Plant ID: Flower like artemisium absinth / wermuth but leaves are not | gnaphalium? |  |  |  | 
+f26v	50	D	D	b	2	H	herbal	B	2	2		9	9	93	93	78	page 50 | herbal | Currier's language B, hand 2 | Plant ID: Verbena foenica |  |  | 
+f27r	51	D	E	c	3	H	herbal	A	1	1		13	13	94	94	63	page 51 | herbal | Currier's language A, hand 1 | Plant ID: (small one:) Asarium Europeum (Haselwurz) |  |  |  | 
+f27v	52	D	F	c	3	H	herbal	A	1	1		8	8	61	61	55	page 52 | herbal | Currier's language A, hand 1 |  |  | 
+f28r	53	D	G	d	4	H	herbal	A	1	1		9	9	68	68	57	page 53 | herbal | Currier's language A, hand 1 | Plant ID: Arum or Arisarum (Haselwurtz) |  |  | 
+f28v	54	D	H	d	4	H	herbal	A	1	1		9	9	68	68	50	page 54 | herbal | Currier's language A, hand 1 |  |  |  |  | 
+f29r	55	D	I	w	4	H	herbal	A	1	1		9	9	65	65	57	page 55 | herbal | Currier's language A, hand 1 |  |  |  | 
+f29v	56	D	J	w	4	H	herbal	A	1	1		12	12	94	94	75	page 56 | herbal | Currier's language A, hand 1 |  |  |  |  | 
+f30r	57	D	K	x	3	H	herbal	A	1	1		13	13	99	99	84	page 57 | herbal | Currier's language A, hand 1 | Plant ID: (Holm) Dentaria(?) leaf only. Schippenwurtz? | Menanthes trifolia |  |  |  | 
+f30v	58	D	L	x	3	H	herbal	A	1	1		11	11	63	63	52	page 58 | herbal | Currier's language A, hand 1 | Plant ID: Boragine |  |  | 
+f31r	59	D	M	y	2	H	herbal	B	2	2		16	16	103	103	79	page 59 | herbal | Currier's language B, hand 2 | Plant ID: Hyrcio[unreadable] Arabum |  |  |  |  | 
+f31v	60	D	N	y	2	H	herbal	B	2	2		11	11	110	110	97	page 60 | herbal | Currier's language B, hand 2 | Plant ID: Heracleum cervofilum |  |  |  | 
+f32r	61	D	O	z	1	H	herbal	A	1	1	C	19	19	76	76	63	page 61 | herbal | Currier's language A, hand 1 | Plant ID: Mentastrum/Ros*(illegible)muentz (O'Neill), | brunella vulgaris |  |  |  | 
+f32v	62	D	P	z	1	H	herbal	A	1	1		11	11	89	89	63	page 62 | herbal | Currier's language A, hand 1 | gathering mark 4 | Plant ID: Campanula Ranunculus (Holm), Archangelica, Glockenblume, | Halskraut, Convolvulus erectus? | Same plant as f102r2[1,2] ? 
+f33r	63	E	A	a	1	H	herbal	B	2	2		7	7	74	74	60	page 63 | Currier's language B, hand 2 | herbal |  |  | 
+f33v	64	E	B	a	1	H	herbal	B	2	2		11	11	114	114	76	page 64 | Currier's language B, hand 2 | herbal | Publ: NYT 6May75, Krauss 30(top)?, Kahn plate, B@R p90 ; 'Sunflowers' | Plant ID: Scabiosa |  |  |  | 
+f34r	65	E	C	b	2	H	herbal	B	2	2		15	15	149	149	121	"page 65 | Currier's language B, hand 2 | herbal | Publ: Krauss 30(top), B@R p91; ""Sunflowers'' | Plant ID: smaller scabiosa |  | After this line the texts left and right of the rightmost plant are not"
+f34v	66	E	D	b	2	H	herbal	B	2	2		11	11	117	117	92	page 66 | Currier's language B, hand 2 | herbal | Plant ID: libanotus umbilifera |  |  |  | 
+f35r	67	E	E	c	3	H	herbal	A	1	1		15	15	94	94	71	page 67 | Currier's language A, hand 1 | herbal | Plant ID: orchid root? |  |  |  | 
+f35v	68	E	F	c	3	H	herbal	A	1	1		21	21	91	91	73	page 68 | Currier's language A, hand 1 | herbal | Plant ID: uva quercia (vitis), oak/quercus, gall apple? | grape vine?, oak tree (RZ) |  |  | 
+f36r	69	E	G	d	4	H	herbal	A	1	1		9	9	63	63	56	page 69 | Currier's language A, hand 1 | herbal | Plant ID: Geranium (SDC = [RZ]) |  |  |  | 
+f36v	70	E	H	d	4	H	herbal	A	1	1		14	14	76	76	60	page 70 | Currier's language A, hand 1 | herbal | Plant ID: Indian hemp |  |  |  | 
+f37r	71	E	I	w	4	H	herbal	A	1	1		11	11	78	78	63	page 71 | Currier's language A, hand 1 | herbal | The page seems to have been torn and stiched | Plant ID: Baldrian, Valerian, dwarf ceder(?), (+illegible) |  |  |  |  | 
+f37v	72	E	J	w	4	H	herbal	A	1	1		23	23	89	89	67	page 72 | Currier's language A, hand 1 | herbal | Same plant as f102r1[3,1] ? (Stolfi) |  |  |  |  | 
+f38r	73	E	K	x	3	H	herbal	A	1	1		6	6	44	44	39	page 73 | Currier's language A, hand 1 | herbal |  |  | 
+f38v	74	E	L	x	3	H	herbal	A	1	1		8	8	68	68	46	page 74 | Currier's language A, hand 1 | herbal | Plant ID: Cickorium?, Lactuca |  |  | 
+f39r	75	E	M	y	2	H	herbal	B	2	2		16	16	157	157	119	page 75 | Currier's language B, hand 2 | herbal | Plant ID: crocus? (RZ) | Same plant as f95r2 ? (Stolfi) |  |  |  |  | 
+f39v	76	E	N	y	2	H	herbal	B	2	2		14	14	146	146	106	page 76 | Currier's language B, hand 2 | herbal | Plant ID: Primulaceon(?) (ag arthritis) |  |  |  | 
+f40r	77	E	O	z	1	H	herbal	B	2	2		11	11	103	103	77	page 77 | Currier's language B, hand 2 | herbal | Plant ID: Primulaceon |  |  |  | 
+f40v	78	E	P	z	1	H	herbal	B	2	2		19	19	105	105	80	page 78 | Currier's language B, hand 2 | herbal | gathering mark 5 | Plant ID: Thistle, Gerneolem(?) Artichoke, Helianthus Tuberosus |  |  |  | 
+f41r	79	F	A	a	1	H	herbal	B	5	2		11	11	97	97	78	page 79 | herbal | Currier's language B, hand 2 | Plant ID: Thistle | Transcription quality seriously reduced on this page |  |  |  | 
+f41v	80	F	B	a	1	H	herbal	B	5	2		8	7	65	65	57	page 80 | herbal | Currier's language B, hand 2 | Plant ID: <unreadable>, Fern, Maidenhair fern??? Tansy? | Plain carrot or variety (RZ) |  |  | 
+f42r	81	F	C	b	2	H	herbal	A	1	1		23	23	141	141	107	page 81 | herbal | Currier's language A, hand 1 | Has two plants. | Plant ID: Tropical Arum sagittarium visicating, | crelpius(sp?) ranunculus, arum sagittarii |  |  |  |  | 
+f42v	82	F	D	b	2	H	herbal	A	1	1		16	16	116	116	96	page 82 | herbal | Currier's language A, hand 1 | Plant ID: ranunculacea helleboria(?) (Mrs Voynich) |  |  |  | 
+f43r	83	F	E	c	3	H	herbal	B	2	2		14	14	153	153	116	page 83 | herbal | Currier's language B, hand 2 | Plant ID: Antennaria Gnaphalium |  |  |  |  | 
+f43v	84	F	F	c	3	H	herbal	B	2	2		16	16	151	151	127	page 84 | herbal | Currier's language B, hand 2 | Two plants. Polygonum biatorta (sp?). Lunaria (RCAZ)? |  |  |  |  | 
+f44r	85	F	G	d	4	H	herbal	A	1	1		11	11	74	74	67	page 85 | herbal | Curriers language A, hand 1 | Plant ID: Veratrum (sp?) |  |  |  |  | 
+f44v	86	F	H	d	4	H	herbal	A	1	1		13	13	100	100	78	page 86 | herbal | Curriers language A, hand 1 |  |  |  |  | 
+f45r	87	F	I	w	4	H	herbal	A	1	1		11	11	89	89	75	page 87 | herbal | Curriers language A, hand 1 |  |  |  |  | 
+f45v	88	F	J	w	4	H	herbal	A	1	1		11	11	85	85	76	page 88 | herbal | Curriers language A, hand 1 | Plant ID: Sentellaria, Veronica? carnedris(sp), Ehrenpreis?, | beatrum phula inal(sp) |  |  |  | 
+f46r	89	F	K	x	3	H	herbal	B	2	2		15	15	163	163	125	page 89 | herbal | Curriers language B, hand 2 | Plant (root) ID: Asclepias, (+unreadable) |  |  |  |  |  |  | 
+f46v	90	F	L	x	3	H	herbal	B	2	2		13	13	111	111	89	page 90 | herbal | Curriers language B, hand 2 | Plant ID: Boragine, Anchusa (has red mark along top of roots) |  |  | 
+f47r	91	F	M	y	2	H	herbal	A	1	1		11	11	76	76	55	page 91 | herbal | Curriers language A, hand 1 | Plant ID: Indian cucumber? |  |  |  | 
+f47v	92	F	N	y	2	H	herbal	A	1	1		14	14	85	85	67	page 92 | herbal | Curriers language A, hand 1 | Plant ID: Toronicum Pardalianchus (Holm) [Gemswurtz] | Same plant as f102r2[1,1] (Petersen) |  |  |  | 
+f48r	93	F	O	z	1	H	herbal	B	5	2		9	9	89	89	87	page 93 | herbal | Curriers language B, hand 2 | Same plant as f89v2[3,4] ? (Stolfi) |  |  | 
+f48v	94	F	P	z	1	H	herbal	B	5	2		11	11	128	128	105	page 94 | herbal | Curriers language B, hand 2 | gathering mark 6 | Same plant as f89v[1,4] ? (Stolfi) |  |  |  | 
+f49r	95	G	A	a	1	H	herbal	A	1	1		21	21	114	114	86	herbal | page 95 | Curriers language A, hand 1 | Brumbaugh p4, Harper's 'potato' | Plant ID: Tamus communis (Holm), Scamonia |  |  |  |  | 
+f49v	96	G	B	a	1	H	herbal	A	1	1	S	52	26	143	143	103	page 96 | herbal | Currier's language A,  hand 1 | has a 'key-like' sequence | Plant ID: Lunaria. Cyclamen (Holm) | In the left margin there is a vertical sequence 1 2 3 4 5 aligned with | the 1st par
+f50r	97	G	C	b	2	H	herbal	B	2	2		10	10	93	93	78	page 97 | herbal | Currier's language B,  hand 2 | Plant ID: Artichoke, (species of sunflower?) |  |  | 
+f50v	98	G	D	b	2	H	herbal	B	2	2		11	11	100	100	85	page 98 | herbal | Currier's language B,  hand 2 | Plant ID: Umbellifera? (O'Neill), (coxcomb?) |  |  | 
+f51r	99	G	E	c	3	H	herbal	A	1	1		15	15	89	89	79	page 99 | herbal | Currier's language A,  hand 1 | Plant ID: Mandrake (Manley) |  |  | 
+f51v	100	G	F	c	3	H	herbal	A	1	1		13	13	82	82	70	page 100 | herbal | Currier's language A,  hand 1 | Plant ID: Cow's tongue, Licopsis, Sedum Majus (Hauswurtz) |  |  | 
+f52r	101	G	G	d	4	H	herbal	A	1	1		8	8	69	69	58	page 101 | herbal | Currier's language A,  hand 1 | Plant ID: (unreadable) |  |  | 
+f52v	102	G	H	d	4	H	herbal	A	1	1		14	14	78	78	69	page 102 | herbal | Currier's language A,  hand 1 |  |  |  | 
+f53r	103	G	I	w	4	H	herbal	A	1	1		9	9	61	61	57	page 103 | herbal | Currier's language A,  hand 1 | Plant ID: Elecampane |  |  | 
+f53v	104	G	J	w	4	H	herbal	A	1	1		13	13	73	73	67	page 104 | herbal | Currier's language A,  hand 1 |  |  | 
+f54r	105	G	K	x	3	H	herbal	A	1	1		12	12	110	110	75	page 105 | herbal | Currier's language A,  hand 1 | Plant ID: Thistle, leaves of boneset |  |  |  | 
+f54v	106	G	L	x	3	H	herbal	A	1	1		16	16	93	93	75	page 106 | herbal | Currier's language A,  hand 1 | not found in FSG item 1609 |  |  | 
+f55r	107	G	M	y	2	H	herbal	B	2	2		13	13	124	124	92	page 107 | herbal | Currier's language B,  hand 2 |  |  |  | 
+f55v	108	G	N	y	2	H	herbal	B	2	2		12	12	105	105	74	page 108 | herbal | Currier's language B,  hand 2 | Plant ID: Elephant's ear? |  |  | Next line badly legible |  | 
+f56r	109	G	O	z	1	H	herbal	A	1	1		19	19	103	103	80	page 109 | herbal | Currier's language A,  hand 1 | Plant ID: Boragine echium, Dianthus flower (convolvulus?) | Kraus p45, Zimansky; 'fern' |  |  |  | 
+f56v	110	G	P	z	1	H	herbal	A	1	1		16	16	91	91	67	page 110 | herbal | Currier's language A,  hand 1 | gathering mark 7 |  |  |  | 
+f57r	111	H	A	a	1	H	herbal	B	5	2		11	11	87	87	77	page 111 | herbal | Currier's language B,  hand 2 |  |  |  | 
+f57v	112	H	B	a	1	C	cosmological	?	1			13	0	0	0	0	page 112 | cosmological | Currier's language B,  hand 2 (???) | has `key-like' sequences | has extraneous writing ==> Saturn symbol in lower right corner | General description of page: | Four bands of
+f58r	113	H	C	b	2	S	marginal-stars	A	3			41	41	378	378	288	page 113 | text only | Currier's language A | has one star near each paragraph | I suspect a key-like sequence in the last paragraph |  | Six-pointed star at start of this paragraph |  |  | Seven-poin
+f58v	114	H	D	b	2	S	marginal-stars	A	3			39	39	375	375	236	page 114 | text only | Currier's language A |  | General description of page: | Plain text in four(?) paragraphs |  | Six-pointed star with tail at start of this paragraph | The last three words of ab
+f65r	115	H	E	y	2	H	herbal	?	3			1	0	0	0	0	page 115 | herbal | Plant with only two or three words next to it, | treated as a label. |  |  | 
+f65v	116	H	F	y	2	H	herbal	?	3			6	6	45	45	44	page 116 | herbal | appears as Plate II in Newbold facing p44. | It features a plant with many roots, branches and flowers; the main stem | separates the lines of text into two columns, which are well
+f66r	117	H	G	z	1	T	text-only	B	5		O	82	32	294	294	220	page 117 | text only | Currier's language B | has 'key-like' sequence | has non-Voynich writing | Brumbaugh Yale Lib Gaz p352 | Roe, 3 Sept 93 | Normal text in paragraphs with, to the left, single cha
+f66v	118	H	H	z	1	H	herbal	B	5			13	13	114	114	94	page 118 | herbal | Currier's language B | gathering mark 8 | Plant ID: Primula? | Has extraneous writing | Petersen had some problems with this page, and FSG also on locus 7 |  |  |  |  | 
+f67r1	119	I	B	a	1	A	astronomical	?	4			19	4	41	41	33	"page 119, 120 | astronomical | ""moon @ circles"" | Has gathering mark 9 | Has 'a' in upper right corner | Newbold plate III, Brumbaugh p66, both of whom call it f67r |  |  | There is a noticeable gap i"
+f67r2	120	I	C	a	1	A	astronomical	?	4			74	35	126	126	106	page 121, 124 | astronomical | General description of page: | Circular diagram with 12 sectors and 12 moon or planet faces. | One outer circle in red ink, with 12 pieces of scattered writing in red in
+f67v2	121	I	E	a	1	C	cosmological	?	4			22	8	34	34	33	page 122 | cosmological | Roe, 6th September 1993 | Machine-translated from transcription in Bennett notation dated April 1990 | This is plate XX in Newbold, and plate IV in Manly31. Newbold's folio n
+f67v1	122	I	F	a	1	A	astronomical	?	4			29	0	0	0	0	page 123 | astronomical | General description of page: | Large outer circle, divided into 12 sectors, here identified as | L0 loci. There may have been more than 12 but any | additional ones are outsi
+f68r1	123	I	H	z	1	A	astronomical	?	4			37	7	31	31	31	page 125 | astronomical | Has star names | Has 'a' in upper left corner | Krauss plate 31(top) |  |  | Blocked text near top Sun/Moon |  | Labeled stars. Numbers one less than Petersen's | Moon circle
+f68r2	124	I	I	z	1	A	astronomical	?	4			31	5	37	37	36	page 126 | astronomical | General description of page: | A large circle filled with stars, with each with a label | At the top, within the large circle, is a smaller circle with a moon in | the middle
+f68r3	125	I	J	z	1	A	astronomical	?	4			22	0	0	0	0	page 127 | astronomical | General description of page: | Moon face in centre, 8 segments around it, four containing | labeled stars, one of which probably the Pleiades. | Has 'c' in upper left corner.
+f68v3	126	I	L	z	1	C	cosmological	?	4			19	7	55	55	48	page 128 | cosmological | The 'Spiral Nebula' | Way p140 | Newbold XIII, XXI, XXII, who calls it f.68r |  |  | Outer Circle, starting at the marker |  | Spiralling lines, transcribed as radiating. Clo
+f68v2	127	I	M	z	1	A	astronomical	?	4			18	5	44	44	43	page 129 | astronomical | Brumbaugh p41, called f.68r by him. |  |  | Circumference |  | Radiating text, clockwise, starting at 00:30 |  | 
+f68v1	128	I	N	z	1	A	astronomical	?	4			10	0	0	0	0	page 130 | astronomical | General description of page: | Two rings of text, counted outside inwards. | Plus radial short texts |  |  |  | Radiating texts, starting point cf. ThP |  | 
+f69r	129	J	A	a	1	C	cosmological	?	4			49	4	36	36	33	page 131 | cosmological | 'organ pipes' radiating out from a small circle with a star in the middle. |  | One normal paragraph: |  | Large circle divided into 16 segments, using L loci |  | Radiating 
+f69v	130	J	B	a	1	C	cosmological	?	4			31	0	0	0	0	page 132 | cosmological | Three bands of circular text. Text assumed to start | in each case after wide gap near 11:00 hours. | 28 words along radiating segments |  |  | 
+f70r1	131	J	D	z	1	C	cosmological	?	4			19	0	0	0	0	page 133 | cosmological | Two bands of circular text. | ThP's starting points are questionable in this case. | Radial texts, then one more circular, and more radial words. | Petersen saw some Voynich 
+f70r2	132	J	E	z	1	C	cosmological	?	4			19	14	101	101	75	page 134 | cosmological | Face in centre, with 8 lozenges around it. Four large | circles of text (C1 to C4 outer to inner) and one small | around face. A paragraph of text is written in the upper | r
+f70v2	133	J	G	z	1	Z	zodiac	?	4		M	33	0	0	0	0	page 135 | Pisces |  | General description of page: | Three concentric rings of text. In the centre are two fish (the astrological | symbol for Pisces), two stars, a ``word'' of Voynich text and the w
+f70v1	134	J	H	z	1	Z	zodiac	?	4		M	17	0	0	0	0	"page 136 | Aries (dark) | Gathering mark 10 | Two concentric circles of text. In the centre is the astrological | symbol for Aries (dark) eating a plant, word ""Abril"" in the Roman | alphabet. Abril is"
+f71r	135	K	A	a	1	Z	zodiac	?	4		M	18	0	0	0	0	page 137 | Aries (light) |  | Three rings of circular text, locus indications C1 to C3 (outer | to inner) and fifteen labled nymphs. Two outer rings have clear | start markers. |  | Nymph labels, oute
+f71v	136	K	B	a	1	Z	zodiac	?	4		M	18	0	0	0	0	page 138 | Taurus (light) |  | General description of page: | Three concentric rings of text, locus indications C1 to C3 (outer | to inner). In the centre is a Taurus feeding from a manger. Below | th
+f72r1	137	K	D	z	1	Z	zodiac	?	4		M	18	0	0	0	0	page 139 | Taurus (dark) | Three rings of circular text, locus indications C1 to C3 (outer | to inner) and fifteen labled nymphs. Inner ring has nymphs in | barrels, outer ring has standing nymphs, wi
+f72r2	138	K	E	z	1	Z	zodiac	?	4		M	32	0	0	0	0	page 140 | Gemini | Three rings of circular text, locus indications C1 to C3 (outer | to inner) and thirty labled nymphs. Inside inner ring the | emblem of Gemini: two persons holding each other's han
+f72r3	139	K	F	z	1	Z	zodiac	?	4		M	34	0	0	0	0	page 141 | Cancer | Four circular bands, locus indications C1 to C4 (outer | to inner). Three rings of labelled nymphs, 30 in total | counting inner to outer (cf. Petersen). Clock position | for label
+f72v3	140	K	H	z	1	Z	zodiac	?	4		M	33	0	0	0	0	page 142 | Leo | Three circular bands, locus indications C1 to C3 (outer | to inner). Two rings of labelled nymphs, 30 in total | counting inner to outer (cf. Petersen). Clock position | for labels is
+f72v2	141	K	I	z	1	Z	zodiac	?	4		M	33	0	0	0	0	page 143 | Virgo | Three circular bands, locus indications C1 to C3 (outer | to inner). Two rings of labelled nymphs, 30 in total | counting inner to outer (cf. Petersen). Clock position | for labels 
+f72v1	142	K	J	z	1	Z	zodiac	?	4		M	33	0	0	0	0	page 144 | Libra | Three circular bands, locus indications C1 to C3 (outer | to inner). C2 start point suggested by ThP ignored and vertical | stripe used instead. | Two rings of labelled nymphs, 30 i
+f73r	143	L	A	a	1	Z	zodiac	?	4		M	33	0	0	0	0	page 145 | Scorpius | Three circular bands, locus indications C1 to C3 (outer | to inner). Two full rings of labelled nymphs and one short | third section, 30 in total counting inner to outer (cf. | P
+f73v	144	L	B	a	1	Z	zodiac	?	4		M	33	0	0	0	0	page 146 | Sagittarius | Three circular bands, locus indications C1 to C3 (outer | to inner). Two full rings of labelled nymphs and one short | third section, 30 in total counting inner to outer (cf. 
+f75r	145	M	A	a	1	B	biological	B	2	2		53	53	418	418	203	page 147 | biological | Currier's language B, hand 2 | 2 lakes and 14 nymphs |  |  |  |  | Text inside loop near top of page transcribed as block |  | 
+f75v	146	M	B	a	1	B	biological	B	2	2		70	37	324	324	173	page 148 | biological | Currier's language B, hand 2 | Oesophagus @ dissected stomach (GL) or water stream @ lake. | last character in first 5 lines aligned vertically reading slors |  |  | Text near 
+f76r	147	M	C	b	2	T	text-only	B	2	2	S	56	47	561	561	257	page 149 | text only | reversed in Brumbaugh p114 | Currier's language B, hand 2 | has 'key-like' sequence, here transcribed as L0 labels | at approximately the right place reading: sdqsolkrs |  |  | 
+f76v	148	M	D	b	2	B	biological	B	2	2		41	41	400	400	227	page 150 | biological | Currier's language B, hand 2 |  |  |  |  |  |  |  | 
+f77r	149	M	E	c	3	B	biological	B	2	2		50	40	321	321	167	page 151 | biological | Large blood vessels (GL) | Currier's language B, hand 2 | Labels 1-10 cf. Petersen but put in order of page |  |  |  |  |  | 
+f77v	150	M	F	c	3	B	biological	B	2	2		45	37	321	321	164	page 152 | biological | Currier's  language B, hand 2 | Kahn p865, Kraus XXIX | ladies in tubes | Uterus @ ovaries (top)? Intestines (right)? (GL) | First label numbers equal to Petersen's minus 7 bec
+f78r	151	M	G	d	4	B	biological	B	2	2		47	41	290	290	161	"page 153 | biological | Newbold plate V, Kraus XXIX, Kraus Autobiog p220 | Currier's language B, hand 2 | Two ""ponds"" with ladies and tube sections carrying something (GL) | Petersen's ID numbers in c"
+f78v	152	M	H	d	4	B	biological	B	2	2		32	32	295	295	160	page 154 | biological | Currier's language B, hand 2 | 9 ladies in an odd-shaped bathtub | B@R p88 |  |  |  | 
+f79r	153	M	I	e	5	B	biological	B	2	2		44	44	383	383	214	page 155 | biological | Currier's  language B, hand 2 | 7 ladies in various pipe systems | B@R p88 |  |  |  |  |  |  |  |  |  | 
+f79v	154	M	J	e	5	B	biological	B	2	2		42	42	356	356	201	page 156 | biological | Guy p212, Bennett p188 (he calls it f 80), Poundstone p193, Zimansky; | Mermaid or lady being eaten or coming out of a fish. | Lady with parasol holding a cross. | One lady hol
+f80r	155	M	K	v	5	B	biological	B	2	2		53	43	436	436	230	page 157 | biological | Guy p213 (who calls it f80v), Bennett p189 | Currier's language B, hand  2 | queens on top |  |  |  | Stream of blue liquid |  |  |  | 
+f80v	156	M	L	v	5	B	biological	B	2	2		44	44	376	376	199	page 158 | biological | Currier's language B, hand 2 | Strange object in one nymph's hand (same in f82r) |  |  |  |  |  |  |  |  |  | 
+f81r	157	M	M	w	4	B	biological	B	2	2		31	31	210	210	128	"page 159 | biological | Brumbaugh p9, Harper's; ""hot tubs'' | Currier's  language  B, hand 2 | Right margin of text is irregular; missing picture? |  |  |  | "
+f81v	158	M	N	w	4	B	biological	B	2	2		28	27	253	253	157	page 160 | biological | Currier's language B, hand 2 | 16 ladies in an odd-shaped bathtub |  |  |  |  | 
+f82r	159	M	O	x	3	B	biological	B	2	2		45	32	278	278	161	page 161 | biological | Currier's language B, hand 2 | Strange object in one nynmph's hand, same as in f80v | Label nrs on this page same as Petersen |  |  |  |  |  |  | 
+f82v	160	M	P	x	3	B	biological	B	2	2		48	34	306	306	178	page 162 | biological | Brumbaugh p104; B's allegorical reproduction | Currier's language B, hand 2 |  |  |  |  |  |  |  |  |  | 
+f83r	161	M	Q	y	2	B	biological	B	2	2		55	51	341	341	196	page 163 | biological | Currier's  language B, hand 2 |  |  |  |  |  |  | Writing below tubes |  |  |  |  | 
+f83v	162	M	R	y	2	B	biological	B	2	2		35	31	257	257	144	page 164 | biological | Currier's  language B, hand 2 |  |  |  |  | 
+f84r	163	M	S	z	1	B	biological	B	2	2		47	34	354	354	183	page 165 | biological | Newbold VI, Zimansky; Public baths | Currier's language B, hand 2 |  | For nymph labels: Petersen ID in comments |  |  |  |  |  |  |  | 
+f84v	164	M	T	z	1	B	biological	B	2	2		51	51	341	341	165	page 166 | biological | Currier's language B,  hand 2 | gathering mark 13 |  |  |  |  |  | Two small blocks |  |  | 
+f85r1	165	N	B	a	1	T	text-only	B	2	3		35	35	347	347	239	page 167 | text only | Currier's language B, hand 3 | folio mark 85 | Note from RCAZ: this page is in a mess. I can't believe that | it was written line by line. |  |  |  |  |  |  |  |  |  |  | 
+f85r2	166	N	C	a	1	C	cosmological	B	2	3		24	22	108	108	85	page 171 | cosmological | Currier's language B, hand 3 | sun @ circle divided in 4, 4 human figures. | 'Four seasons'. Outer and inner circle of text and four | blocks. Lines in blocks are loci .B1 to
+fRos	167	N	D		1	C	cosmological	B	4	3		160	11	39	39	37	 | Part of 6-page 9-circle         85v2 86r4 86r6     1 4 7 | composite. Page and circle      85v1 86r3 86r5     2 5 8 | numbers as indicated to the                        3 6 9 | right. | Petersen lo
+f86v4	168	N	N	z	1	C	cosmological	B	2	3		9	5	49	49	37	page 168 | cosmological | Currier's language B, hand 3 | moon, 5 frothy rings, 4 torsos hiding in bubble bath |  | Transcription of circles (C1 to C4 outside inwards). | Text partly interrupted by cre
+f86v6	169	N	O	z	1	T	text-only	B	2	3		45	45	490	490	287	page 169 | text only | Currier's language B, hand 3 |  |  |  |  |  | 
+f86v5	170	N	P	z	1	T	text-only	B	2	3		39	39	390	390	231	page 172 | text only | Currier's language B, hand 3 | folio mark 86 |  |  |  |  |  |  | 
+f86v3	171	N	Q	z	1	C	cosmological	B	2	3		36	36	281	281	198	page 173,174 | cosmological | Currier's language  B, hand  3 | Normal paragraph in centre. | Additionally, four blocks counted clockwise (N, S, E, W) | Has a circle divided in 3 and some extraneous wr
+f87r	172	O	A	a	1	H	herbal	A	1	4		16	16	102	102	91	page 175 | herbal | Currier's language A, hand 4 |  |  |  | 
+f87v	173	O	B	a	1	H	herbal	A	1	4		16	16	92	92	88	page 180 | herbal | Currier's language A, hand 4 | Petersen has omitted the right-hand part of paragraph 2 |  |  |  | 
+f88r	174	O	C	b	2	P	pharmaceutical	A	1	4		31	16	134	134	95	page 181 | pharmaceutical | Washington Post, 5 Aug 62 (Sunday) | Currier's  language A, hand 4 | 3 rows of labelled roots, with paragraphs under each... |  | top row of plants |  |  | middle row of pl
+f88v	175	O	D	b	2	P	pharmaceutical	A	1	4		30	17	131	131	105	page 182 | pharmaceutical | Currier's language A, hand 4 | L This is another recipes page. Three rows of recipes with two paras between them |  |  |  |  |  |  |  | 
+f89r1	176	O	F	y	2	P	pharmaceutical	A	1			27	14	126	126	95	page 183 | pharmaceutical | Currier's  language A |  |  |  |  |  |  |  | 
+f89r2	177	O	G	y	2	P	pharmaceutical	A	1			34	14	212	212	135	page 184 | pharmaceutical | Currier's language A | this is a page-and-a-half (one fold over which the text continues). | It has 4 rows of small, complete plants and 3 paras |  |  |  |  |  |  | the fol
+f89v2	178	O	I	y	2	P	pharmaceutical	A	1			27	12	165	165	121	page 185 | pharmaceutical | Currier's language A | This is a page-and-a-half (one fold over which the text continues). | It has 3 rows of small, complete plants and 3 paras of text |  |  |  |  |  |  |
+f89v1	179	O	J	y	2	P	pharmaceutical	A	1			24	16	145	145	117	page 186 | pharmaceutical | Currier's language A | two rows of plants, at top and bottom of page. 2 paras in between |  |  |  |  |  | 
+f90r1	180	O	L	z	1	H	herbal	A	1			9	9	69	69	66	page 187 | herbal | Currier's language A |  |  | 
+f90r2	181	O	M	z	1	H	herbal	A	1			6	6	47	47	40	page 188 | herbal | Currier's language A |  |  | 
+f90v2	182	O	O	z	1	H	herbal	A	1			8	8	68	68	60	page 189 | herbal | Currier's language A | Plant ID: Xerantrium? Leaves of Osmuda regalis | Same plant as f100r[1,3] ? (Stolfi) |  |  |  | 
+f90v1	183	O	P	z	1	H	herbal	A	1			11	11	96	96	84	page 190 | herbal | Currier's language A | Same plant as f100r[1,3] ? (Stolfi) | gathering  mark 15 |  |  |  |  | folios  91-92 missing |  | 
+f93r	184	Q	A	a	1	H	herbal	A	1	4		32	32	152	152	117	"page 191 | herbal | Brumbaugh p80; O'Neill's ""American Sunflower"" | Currier's language A, hand 4 |  |  | "
+f93v	185	Q	B	a	1	H	herbal	A	1	4		10	10	89	89	75	page 192 | herbal | Currier's language A, hand 4 |  |  | 
+f94r	186	Q	C	b	2	H	herbal	B	3	5		9	9	79	79	74	page 193 | herbal | Currier's language B, hand 5 | Plant ID: Botriculum (Lunaria? Mondform?} |  |  | 
+f94v	187	Q	D	b	2	H	herbal	B	3	5		12	12	97	97	85	page 194 | herbal | Currier's language B, hand 5 |  |  |  |  | 
+f95r1	188	Q	F	y	2	H	herbal	B	3	5		11	11	102	102	80	page 195 | herbal | Currier's language B, hand 5 |  |  |  | 
+f95r2	189	Q	G	y	2	H	herbal	B	3	5		9	9	79	79	62	page 196 | herbal | Currier's language B, hand 5 |  |  |  | 
+f95v2	190	Q	I	y	2	H	herbal	B	3	5		7	7	60	60	55	page 197 | herbal | Currier's language B, hand 5 | Plant ID: Banberry? Actaea Waxberry |  |  | 
+f95v1	191	Q	J	y	2	H	herbal	B	3	5		13	13	118	118	104	page 198 | herbal | Currier's language B, hand 5 | Plant ID: Wermut, Artemisium Absynthum |  |  |  |  |  | 
+f96r	192	Q	K	z	1	H	herbal	A	1	4		13	13	84	84	75	page 199 | herbal | Currier's language A, hand 4 | Plant ID: dipsaxus, calendula (O'Neill) |  |  | 
+f96v	193	Q	L	z	1	H	herbal	A	1	4		13	13	56	56	56	page 200 | herbal | Currier's language A, hand 4 | gathering mark 17 | Plant ID:  Smilax tracheia, or Chenopodium | Same plant as f99r[4,1] ? (GL) |  |  |  | folios 97-98 missing |  | 
+f99r	194	S	A	a	1	P	pharmaceutical	A	1			52	18	158	158	114	page 201 | pharmaceutical | Kraus plate XXXI labeled jars | Currier's language A, hand 4? |  | Top row of labels. Petersen ID in curly brackets. |  |  | Second row of labels. Petersen ID in curly brac
+f99v	195	S	B	a	1	P	pharmaceutical	A	1			44	19	148	148	117	"page 202 | phamaceutical | B@R p88; faces ""capsicum"" | Currier's language A, hand 4? |  | Top row of labels. Petersen ID in curly brackets. |  |  | Second row of labels. Petersen ID in curly brackets."
+f100r	196	S	C	b	2	P	pharmaceutical	A	1			27	10	91	91	75	page 203 | pharmaceutical | B@R p88, Brum Spec. p547, Brum p96, Way p138, Brumbaugh's s-=called | pepper is on locus 5. | Currier's language A, hand 4? | two rows of plants, with (mostly) one word cap
+f100v	197	S	D	b	2	P	pharmaceutical	A	1			22	9	79	79	67	"page 204 | pharmaceutical | Brumbaugh p86; ""medicinal herbs'' | Currier's language A, hand 4? |  | First rows of labels, Petersen nr. in curly brackets |  | Second rows of labels |  | Third rows of la"
+f101r	198	S	E	y	2	P	pharmaceutical	A	1			10	10	227	227	145	"page 205 | pharmaceutical | 101r1 and 101r2 form a single ""logical"" page. The text loci are all collected | on this page, and there are no labels so page f101r2 is empty | Currier's language A, hand 4"
+f101v	199	S	H	y	2	P	pharmaceutical	A	1			28	10	197	197	149	page 206 | pharmaceutical | Currier's language A, hand 4? | Forms one logical page with f101v1, as can be seen from the | subdivision into paragraphs, and the last line which is | centered. All normal
+f102r1	200	S	L	z	1	P	pharmaceutical	A	1			17	13	103	103	89	page 208 | pharmaceutical | Currier's language A |  |  |  |  | 
+f102r2	201	S	M	z	1	P	pharmaceutical	A	1			22	15	137	137	106	page 209 | pharmaceutical | Currier's language A |  |  |  | Bottom jar has three words above each other |  |  | 
+f102v2	202	S	O	z	1	P	pharmaceutical	A	1			39	17	168	168	127	page 210 | pharmaceutical | Currier's language A |  | Top rows of labels. Petersen ID in curly brackets. |  |  | Second row of labels. Petersen ID in curly brackets. |  |  | 
+f102v1	203	S	P	z	1	P	pharmaceutical	A	1			24	14	118	118	96	page 211 | pharmaceutical | Currier's language A | gathering number 19 | Look at folio 19r from Petersen photocopy |  | Top rows of labels. Petersen ID in curly brackets. |  |  | Second row of labels.
+f103r	204	T	A	a	1	S	marginal-stars	B	3	X		54	54	532	532	290	page 212 | text only / stars | Currier's language B, hand X | gathering mark 20 |  | Dark star, 7 points |  | Light star, 8 points |  | Light star, 8 points | Dark star, 6 points |  | Light star, 8 po
+f103v	205	T	B	a	1	S	marginal-stars	B	3	X		46	46	454	454	239	page 213 | text only / stars | Currier's language B, hand X |  | Light star, dotted, 7 points |  | Lightish star, 7 points |  | Light star, dotted, 7 points |  | Light star, 7 points |  | Light star, 
+f104r	206	T	C	b	2	S	marginal-stars	B	3	X		45	45	448	448	313	page 214 | text only / stars | Currier's language B, hand X |  | Dark star, 7 points, tail |  | Light star, 7 points, tail |  | Darkish star, 8 points, tail? |  | Lightish star, 7 points, tail |  | Li
+f104v	207	T	D	b	2	S	marginal-stars	B	3	X		44	44	477	477	312	page 215 | text only / stars | Currier's language B, hand X |  | Light star, dotted, 8 points, tail |  | Light star, 8 points, tail |  | Light star, dotted, 7? points, tail | Light star, 7 points, tai
+f105r	208	T	E	c	3	S	marginal-stars	B	3	Y		37	37	379	379	274	page 216 | text only / stars | Currier's language B, hand Y |  | Light star, dotted, 8 points, tail |  | Light star, dotted, 7 points, tail | Light star, 7 points, tail |  |  | Light star, dotted, 7 p
+f105v	209	T	F	c	3	S	marginal-stars	B	3	Y		38	38	399	399	284	page 217 | text only / stars | Currier's language B, hand Y |  | Light star, dotted, 7 points, tail | Light star, 7 points, tail |  |  | Light star, dotted, 7 points, tail | Light star, 7 points, tail
+f106r	210	T	G	d	4	S	marginal-stars	B	3	X		47	47	432	432	306	page 218 | text only / stars | Currier's language B, hand X |  | Light star, dotted, 7 points, tail |  | Light star, 8 points, tail |  | Light star, dotted, 7 points, tail + small light companion with
+f106v	211	T	H	d	4	S	marginal-stars	B	3	X		47	47	444	444	313	page 219 | text only  / stars | Currier's language B, hand X |  | Light star, 7 points, tail |  | Light star, dotted, 8 points, tail |  | Light star, 8 points, tail |  | Light star, dotted, 8 points, 
+f107r	212	T	I	e	5	S	marginal-stars	B	3			51	51	487	487	318	page 220 | text only / stars | Currier's language B |  | Light star, dotted, 7 points, tail |  | Light star, 7 points, tail |  | Light star, dotted, 7 points, tail |  | Light star, 7 points, tail | Li
+f107v	213	T	J	e	5	S	marginal-stars	B	3			49	49	462	462	260	page 221 | text only / stars | Currier's language B |  | Light star, dotted, 6 points, tail, small dots |  | Light star, 7 points, tail |  | Light star, dotted, 8 points, tail |  | Light star, 8 point
+f108r	214	T	K	f	6	S	marginal-stars	B	3			50	50	494	494	279	page 222 | text only / stars | Currier's language B |  | Light star, 7 points, tail |  | Light star, 7 points, tail |  | Dark star, 7 points, tail | Light star, 7 points, tail |  | Light star, 7 point
+f108v	215	T	L	f	6	S	marginal-stars	B	3			53	53	581	581	299	page 223 | text only/ stars | Currier's language B |  | Light star, dotted, 7 points, long tail |  | Light star, 7 points, tail |  | Light star, dotted, 8 points, tail |  | Light star, 8 points, tail 
+f111r	216	T	M	u	6	S	marginal-stars	B	3			54	54	624	624	356	page 224 | text only / stars | Currier's language B |  | Light star, dotted, 7 points, tail |  | Light star, 8 points, tail | Light star, dotted, 8 points, tail | Light star, 8 points, tail | Light st
+f111v	217	T	N	u	6	S	marginal-stars	B	3			51	51	568	568	305	page 225 | text only / stars | Currier's language B |  | Light star, dotted, 8 points, tail | Light star, 7 points | Light star, dotted, 7 points, tail | Light star, 7 points, tail | Light star, dotte
+f112r	218	T	O	v	5	S	marginal-stars	B	3			45	45	401	401	257	page 226 | text only / stars | Currier's language B |  | Light star, dotted, 7 points, tail | Light star, 7 points, tail |  | Light star, dotted, 7 points, tail |  | Light star, 7 points, tail |  | Li
+f112v	219	T	P	v	5	S	marginal-stars	B	3			47	47	420	420	261	page 227 | text only / stars | Currier's language B | First ten lines are indented by about one cm, probably because in this area | the vellum was wet when it was written onto |  | Light star, dotted?
+f113r	220	T	Q	w	4	S	marginal-stars	B	3			51	51	529	529	370	page 228 | text only / stars | Currier's language B |  | Light star, 7 points, tail |  | Light star, dotted, 7 points, tail |  | Light star, 7 points, tail |  | Light star, dotted, 7 points, tail |  |
+f113v	221	T	R	w	4	S	marginal-stars	B	3			49	49	502	502	318	page 229 | text only / stars | Currier's language B |  | Light star, dotted, 7 points, tail |  | Light star, 8 points, tail |  | Light star, dotted, 7 points, tail |  | Light star, 7 points, tail |  |
+f114r	222	T	S	x	3	S	marginal-stars	B	3			45	45	460	460	320	page 230 | text only / stars | Currier's language B |  | Light star, dotted, 7 points, tail |  | Light star, 6/7 points, tail |  | Light star, dotted, 7 points, tail |  | Light star, 8 points, tail | 
+f114v	223	T	T	x	3	S	marginal-stars	B	3			41	41	376	376	265	page 231 | text only / stars | Currier's language B |  | Light star, 7 points, tail |  | Light star, dotted, 7 points, tail |  | Light star, 7 points, tail |  | Light star, dotted, 7 points, tail |  |
+f115r	224	T	U	y	2	S	marginal-stars	B	@			45	45	461	461	310	page 232 | text only / stars | Currier's language B |  | Light star, dotted, 7 points, tail |  | Light star, 8 points, tail |  | Light star, dotted, 7 points, tail |  | Light star, 7/8 points, tail | 
+f115v	225	T	V	y	2	S	marginal-stars	B	3			45	45	410	410	317	page 233 | text only / stars | Currier's language B |  | Light star, dotted, 8 points, tail |  | Light star, 8 points, tail |  | Light star, dotted, 8 points, tail |  | Light star, 8 points, tail |  |
+f116r	226	T	W	z	1	S	marginal-stars	B	3			50	50	553	553	273	page 234 | Currier's language B | text only / stars |  | Light star, 7 points |  | Light star, dotted, 7 points |  | Light star, 7 points |  | Light star, dotted, 6/7 points | Light star, 7? points | 
+f116v	227	T	X	z	1	T	text-only	?	3		V	1	0	0	0	0	"page 235 | has ""key-like"" sequence | has extraneous writing mixed with voynich script | eva in < >, approximately: | p*clabc* nomon nucor*v |  | + nuchicon oladab<yd> + multo<d> + tc + c<h>vc + porta<"

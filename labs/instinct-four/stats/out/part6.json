@@ -1,0 +1,88 @@
+{
+ "positional_concentration": {
+  "VMS glyphs": {
+   "weighted_H": 0.7321111679820879,
+   "n_syms": 26,
+   "final_share_of_total": 0.21186115780471262
+  },
+  "VMS EVA chars": {
+   "weighted_H": 0.6705840599460366,
+   "n_syms": 20,
+   "final_share_of_total": 0.18993716674329258
+  },
+  "Latin": {
+   "weighted_H": 1.0655640266685937,
+   "n_syms": 26,
+   "final_share_of_total": 0.15972961636498564
+  },
+  "Old Occitan": {
+   "weighted_H": 1.2301994974498984,
+   "n_syms": 29,
+   "final_share_of_total": 0.22865663615141107
+  },
+  "Hebrew": {
+   "weighted_H": 1.1571980050176527,
+   "n_syms": 27,
+   "final_share_of_total": 0.22546558643599032
+  },
+  "Arabic": {
+   "weighted_H": 1.121311464167055,
+   "n_syms": 36,
+   "final_share_of_total": 0.23715044709565714
+  },
+  "Italian": {
+   "weighted_H": 1.0482864657146005,
+   "n_syms": 28,
+   "final_share_of_total": 0.17257873595560128
+  },
+  "Old Norse": {
+   "weighted_H": 1.1596834498356756,
+   "n_syms": 39,
+   "final_share_of_total": 0.2376460237548267
+  },
+  "Middle English": {
+   "weighted_H": 1.166062278557077,
+   "n_syms": 27,
+   "final_share_of_total": 0.23392051944928757
+  },
+  "Old Spanish": {
+   "weighted_H": 1.1321030088330044,
+   "n_syms": 30,
+   "final_share_of_total": 0.18140499558395937
+  }
+ },
+ "word_bigram_bits": {
+  "VMS all": {
+   "0": 10.017731659687865,
+   "1": 10.928925948667025
+  },
+  "VMS Currier A": {
+   "0": 10.88083555826678,
+   "1": 11.535889379153115
+  },
+  "VMS Currier B": {
+   "0": 10.345519933156526,
+   "1": 11.161551179778282
+  },
+  "Latin": {
+   "0": 11.163145101449222,
+   "1": 11.508048416164975
+  },
+  "Old Occitan": {
+   "0": 10.699953993641783,
+   "1": 11.445404611242308
+  },
+  "Hebrew": {
+   "0": 12.15487621086156,
+   "1": 11.817477555134271
+  },
+  "Arabic": {
+   "0": 11.01900097312457,
+   "1": 11.161936469519448
+  },
+  "Italian": {
+   "0": 9.847892585224942,
+   "1": 10.474264335499507
+  }
+ }
+}

@@ -1,0 +1,200 @@
+[
+ {
+  "stat": "TTR @10k tokens",
+  "vms": 0.32668,
+  "lo": 0.16406,
+  "hi": 0.40679999999999994,
+  "med": 0.32109999999999994,
+  "outside": false,
+  "note": ""
+ },
+ {
+  "stat": "hapax share of types @10k",
+  "vms": 0.7320511367237966,
+  "lo": 0.5468033336111491,
+  "hi": 0.7504109973596034,
+  "med": 0.6811218506538633,
+  "outside": false,
+  "note": ""
+ },
+ {
+  "stat": "mean word length (EVA chars)",
+  "vms": 5.08062,
+  "lo": 4.0305599999999995,
+  "hi": 6.134539999999999,
+  "med": 4.42064,
+  "outside": false,
+  "note": "script-dependent"
+ },
+ {
+  "stat": "word-length CV (EVA chars)",
+  "vms": 0.38841206644927384,
+  "lo": 0.30952248964650597,
+  "hi": 0.7952836145468404,
+  "med": 0.5272619965674403,
+  "outside": false,
+  "note": "script-dependent"
+ },
+ {
+  "stat": "Zipf slope (ranks 1-1000)",
+  "vms": -1.0110690575708525,
+  "lo": -1.129533673260865,
+  "hi": -0.7777202814451513,
+  "med": -0.896668733104206,
+  "outside": false,
+  "note": ""
+ },
+ {
+  "stat": "Heaps beta",
+  "vms": 0.7566506566027188,
+  "lo": 0.6927422476978446,
+  "hi": 0.855706150474646,
+  "med": 0.7947537741579381,
+  "outside": false,
+  "note": ""
+ },
+ {
+  "stat": "H0 unigram (bits/symbol)",
+  "vms": 3.8470778374508114,
+  "lo": 4.007393025022983,
+  "hi": 4.525949787218686,
+  "med": 4.134636824341728,
+  "outside": true,
+  "note": "EVA characters"
+ },
+ {
+  "stat": "H1 conditional (plug-in)",
+  "vms": 2.3714410994846267,
+  "lo": 3.2921080404513035,
+  "hi": 3.966005524538177,
+  "med": 3.5299461101393477,
+  "outside": true,
+  "note": "EVA characters"
+ },
+ {
+  "stat": "H2 conditional (plug-in)",
+  "vms": 2.1041923752443745,
+  "lo": 2.6695754224069814,
+  "hi": 3.1310214642415235,
+  "med": 2.965948543782477,
+  "outside": true,
+  "note": "EVA characters"
+ },
+ {
+  "stat": "held-out bits, order 1 (EVA chars)",
+  "vms": 2.3355005083439893,
+  "lo": 3.34069710311472,
+  "hi": 4.038185737075797,
+  "med": 3.6485966046512814,
+  "outside": true,
+  "note": ""
+ },
+ {
+  "stat": "held-out bits, order 2 (EVA chars)",
+  "vms": 2.1337579619542866,
+  "lo": 2.903557069991108,
+  "hi": 3.6650672265026714,
+  "med": 3.3236961009504404,
+  "outside": true,
+  "note": ""
+ },
+ {
+  "stat": "held-out bits, order 1 (glyphs)",
+  "vms": 2.549523913142071,
+  "lo": 3.34069710311472,
+  "hi": 4.038185737075797,
+  "med": 3.6485966046512814,
+  "outside": true,
+  "note": "VMS glyphs vs letters"
+ },
+ {
+  "stat": "held-out bits, order 2 (glyphs)",
+  "vms": 2.4116460492388803,
+  "lo": 2.903557069991108,
+  "hi": 3.6650672265026714,
+  "med": 3.3236961009504404,
+  "outside": true,
+  "note": "VMS glyphs vs letters"
+ },
+ {
+  "stat": "next-symbol accuracy, order 1",
+  "vms": 0.35444904507437686,
+  "lo": 0.17822984860883798,
+  "hi": 0.2262887573769682,
+  "med": 0.21110078775173116,
+  "outside": true,
+  "note": ""
+ },
+ {
+  "stat": "next-symbol accuracy, order 2",
+  "vms": 0.4222155374279664,
+  "lo": 0.26135157598619013,
+  "hi": 0.32839394408643136,
+  "med": 0.2921871365276523,
+  "outside": true,
+  "note": ""
+ },
+ {
+  "stat": "adjacent-repeat excess over iid",
+  "vms": 2.6283185840707963,
+  "lo": 0.0,
+  "hi": 0.6206896551724138,
+  "med": 0.03424657534246575,
+  "outside": true,
+  "note": ""
+ },
+ {
+  "stat": "repeated bigram coverage",
+  "vms": 0.19867169563791406,
+  "lo": 0.20359349317009579,
+  "hi": 0.42054735157838596,
+  "med": 0.2985840539770028,
+  "outside": true,
+  "note": ""
+ },
+ {
+  "stat": "repeated trigram coverage",
+  "vms": 0.007762319949708913,
+  "lo": 0.03706234454861016,
+  "hi": 0.19416732719271873,
+  "med": 0.06462240243284338,
+  "outside": true,
+  "note": ""
+ },
+ {
+  "stat": "top-20 prefix share of tokens",
+  "vms": 0.7894175845199377,
+  "lo": 0.43111317609117494,
+  "hi": 0.501844816748203,
+  "med": 0.4817568121566591,
+  "outside": true,
+  "note": ""
+ },
+ {
+  "stat": "mean types per 2-symbol prefix",
+  "vms": 38.414746543778804,
+  "lo": 14.320388349514563,
+  "hi": 47.56930693069307,
+  "med": 27.130872483221477,
+  "outside": false,
+  "note": ""
+ },
+ {
+  "stat": "symbol positional concentration",
+  "vms": 0.7321111679820879,
+  "lo": 1.0482864657146005,
+  "hi": 1.2301994974498984,
+  "med": 1.1571980050176527,
+  "outside": true,
+  "note": ""
+ },
+ {
+  "stat": "word bigram held-out bits",
+  "vms": 10.928925948667025,
+  "lo": 10.474264335499507,
+  "hi": 11.817477555134271,
+  "med": 11.445404611242308,
+  "outside": false,
+  "note": ""
+ }
+]

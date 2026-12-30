@@ -1,0 +1,211 @@
+{
+ "agreement": {
+  "IT2a-n.txt": {
+   "common": 5214,
+   "identical_raw": 2478,
+   "pct_raw": 47.53,
+   "identical_chars_only": 3183,
+   "pct_chars": 61.05,
+   "identical_tokens_norm": 2480,
+   "pct_tokens": 47.56,
+   "edit_dist_hist": {
+    "1": 1165,
+    "2": 470,
+    "3": 205,
+    "4": 73,
+    "5": 30,
+    "6": 26,
+    "7": 13,
+    "8": 11,
+    "9": 9,
+    "10": 29
+   },
+   "examples": [
+    [
+     "f80r.29",
+     "okcheyqokychedyqokainshedyqolsheeyqokald",
+     "okcheyqokychedyqokainshedyqolcseeyqokald",
+     2
+    ],
+    [
+     "f108r.41",
+     "sheedainqokeedychokeedyqoteodykeeshodaii",
+     "sheedainqokeedychokeedyqoteodykeeshodaii",
+     1
+    ],
+    [
+     "f4v.9",
+     "qookoiiincheogchcthyshokydaiin",
+     "qookoiiincheomchcthyshokydaiin",
+     1
+    ],
+    [
+     "f79r.42",
+     "sainokaiochedylkchedyaiinokainolycheedy",
+     "sainokainchedylkchedyaiinokainolycheedy",
+     1
+    ],
+    [
+     "f78r.33",
+     "ytedydaiinykedyyolsheeyqokeeyokalolkeedy",
+     "ytedydaiinykedyyolsheeyqokchyokalolkeedy",
+     2
+    ],
+    [
+     "f66r.64",
+     "dalcheeekysheoldairodychekchyshedykeshol",
+     "dalcheeekysheoldairodychekchyshedykesheo",
+     2
+    ]
+   ]
+  },
+  "VT0e-n.txt": {
+   "common": 5206,
+   "identical_raw": 2474,
+   "pct_raw": 47.52,
+   "identical_chars_only": 3180,
+   "pct_chars": 61.08,
+   "identical_tokens_norm": 2477,
+   "pct_tokens": 47.58,
+   "edit_dist_hist": {
+    "1": 1162,
+    "2": 468,
+    "3": 206,
+    "4": 71,
+    "5": 33,
+    "6": 23,
+    "7": 12,
+    "8": 10,
+    "9": 11,
+    "10": 30
+   },
+   "examples": [
+    [
+     "f80r.29",
+     "okcheyqokychedyqokainshedyqolsheeyqokald",
+     "okcheyqokychedyqokainshedyqolcseeyqokald",
+     2
+    ],
+    [
+     "f108r.41",
+     "sheedainqokeedychokeedyqoteodykeeshodaii",
+     "sheedainqokeedychokeedyqoteodykeeshodaii",
+     1
+    ],
+    [
+     "f4v.9",
+     "qookoiiincheogchcthyshokydaiin",
+     "qookoiiincheomchcthyshokydaiin",
+     1
+    ],
+    [
+     "f79r.42",
+     "sainokaiochedylkchedyaiinokainolycheedy",
+     "sainokainchedylkchedyaiinokainolycheedy",
+     1
+    ],
+    [
+     "f78r.33",
+     "ytedydaiinykedyyolsheeyqokeeyokalolkeedy",
+     "ytedydaiinykedyyolsheeyqokchyokalolkeedy",
+     2
+    ],
+    [
+     "f66r.64",
+     "dalcheeekysheoldairodychekchyshedykeshol",
+     "dalcheeekysheoldairodychekchyshedykesheo",
+     2
+    ]
+   ]
+  },
+  "RF1b-e.txt": {
+   "common": 5385,
+   "identical_raw": 1946,
+   "pct_raw": 36.14,
+   "identical_chars_only": 2362,
+   "pct_chars": 43.86,
+   "identical_tokens_norm": 1955,
+   "pct_tokens": 36.3,
+   "edit_dist_hist": {
+    "1": 1328,
+    "2": 787,
+    "3": 418,
+    "4": 220,
+    "5": 125,
+    "6": 57,
+    "7": 36,
+    "8": 21,
+    "9": 4,
+    "10": 27
+   },
+   "examples": [
+    [
+     "f80r.29",
+     "okcheyqokychedyqokainshedyqolsheeyqokald",
+     "okcheyqokychedyqokainsheyqolch'eeyqokald",
+     3
+    ],
+    [
+     "f105v.1",
+     "polairyoairolpcheeyykaiinolpchedyopcheda",
+     "polairyoairolpcheeyyaiinolpchedyopchedai",
+     1
+    ],
+    [
+     "f108r.41",
+     "sheedainqokeedychokeedyqoteodykeeshodaii",
+     "sheedainqokeedychokeedyqoteodykeeshodaii",
+     1
+    ],
+    [
+     "f79r.42",
+     "sainokaiochedylkchedyaiinokainolycheedy",
+     "sainokainchedylkchedyaiinokainolycheey",
+     2
+    ],
+    [
+     "f108v.21",
+     "daiinshololkeeeylkychedarcheykecheyqoted",
+     "daiinshololkeeeylkychearcheykecheyqoteyo",
+     3
+    ],
+    [
+     "f107r.47",
+     "okaincheeylolloeeyoiinal",
+     "okaincheeylolloeeyaiinal",
+     1
+    ]
+   ]
+  }
+ },
+ "char_inventory": {
+  "f": 503,
+  "a": 14829,
+  "c": 13379,
+  "h": 18012,
+  "y": 17919,
+  "s": 7359,
+  "k": 11095,
+  "l": 10659,
+  "r": 7599,
+  "t": 7007,
+  "i": 11969,
+  "n": 6186,
+  "o": 25661,
+  "e": 20430,
+  "d": 13215,
+  "p": 1676,
+  "'": 98,
+  "?": 209,
+  "m": 1071,
+  "q": 5436,
+  "g": 154,
+  "v": 15,
+  "b": 15,
+  "j": 14,
+  "u": 9,
+  "z": 9,
+  "x": 41,
+  "I": 1
+ }
+}

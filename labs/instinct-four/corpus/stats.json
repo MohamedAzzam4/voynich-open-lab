@@ -1,0 +1,1389 @@
+{
+ "source": "/workspace/voynich/raw/ZL3b-n.txt",
+ "header": {
+  "alphabet": "Eva-",
+  "version": "2.0",
+  "type": "M",
+  "vnum": "5"
+ },
+ "pages_in_file": 227,
+ "loci": 5385,
+ "locators": {
+  "@": 1001,
+  "+": 3913,
+  "=": 78,
+  "*": 57,
+  "&": 325,
+  "~": 10,
+  "/": 1
+ },
+ "types": {
+  "P0": 3885,
+  "Pt": 10,
+  "Lp": 3,
+  "L0": 297,
+  "Pc": 17,
+  "Lx": 3,
+  "Pr": 12,
+  "P1": 72,
+  "Cc": 83,
+  "Ro": 67,
+  "Ri": 75,
+  "Pb": 134,
+  "Ls": 76,
+  "La": 7,
+  "Lz": 299,
+  "Ln": 63,
+  "Lt": 47,
+  "Ca": 1,
+  "Lc": 40,
+  "Lf": 194
+ },
+ "generic": {
+  "P": 4130,
+  "L": 1029,
+  "C": 84,
+  "R": 142
+ },
+ "all_text": {
+  "label": "all loci",
+  "tokens": 39026,
+  "types": 8365,
+  "chars": 194802,
+  "ttr": 0.2143,
+  "mean_word_len": 4.992,
+  "hapax": 5865,
+  "top": [
+   [
+    "daiin",
+    848
+   ],
+   [
+    "ol",
+    560
+   ],
+   [
+    "chedy",
+    506
+   ],
+   [
+    "aiin",
+    504
+   ],
+   [
+    "shedy",
+    434
+   ],
+   [
+    "ar",
+    403
+   ],
+   [
+    "chol",
+    395
+   ],
+   [
+    "or",
+    390
+   ],
+   [
+    "chey",
+    351
+   ],
+   [
+    "s",
+    350
+   ]
+  ]
+ },
+ "p_text": {
+  "label": "P loci only",
+  "tokens": 35075,
+  "types": 7262,
+  "chars": 175207,
+  "ttr": 0.207,
+  "mean_word_len": 4.995,
+  "hapax": 5011,
+  "top": [
+   [
+    "daiin",
+    816
+   ],
+   [
+    "ol",
+    530
+   ],
+   [
+    "chedy",
+    493
+   ],
+   [
+    "aiin",
+    459
+   ],
+   [
+    "shedy",
+    424
+   ],
+   [
+    "chol",
+    378
+   ],
+   [
+    "or",
+    366
+   ],
+   [
+    "chey",
+    336
+   ],
+   [
+    "ar",
+    331
+   ],
+   [
+    "s",
+    310
+   ]
+  ]
+ },
+ "p_text_strict_uspace_merged": {
+  "label": "P loci, uncertain spaces merged",
+  "tokens": 32612,
+  "types": 8219,
+  "chars": 175207,
+  "ttr": 0.252,
+  "mean_word_len": 5.372,
+  "hapax": 5938,
+  "top": [
+   [
+    "daiin",
+    763
+   ],
+   [
+    "chedy",
+    437
+   ],
+   [
+    "shedy",
+    372
+   ],
+   [
+    "ol",
+    363
+   ],
+   [
+    "chol",
+    321
+   ],
+   [
+    "qokeedy",
+    304
+   ],
+   [
+    "qokeey",
+    298
+   ],
+   [
+    "aiin",
+    285
+   ],
+   [
+    "chey",
+    283
+   ],
+   [
+    "qokain",
+    278
+   ]
+  ]
+ },
+ "currier": {
+  "A": {
+   "pages": 114,
+   "loci": 1821,
+   "profile": {
+    "label": "Currier A",
+    "tokens": 11620,
+    "types": 3500,
+    "chars": 55980,
+    "ttr": 0.3012,
+    "mean_word_len": 4.818,
+    "hapax": 2471,
+    "top": [
+     [
+      "daiin",
+      498
+     ],
+     [
+      "chol",
+      276
+     ],
+     [
+      "s",
+      200
+     ],
+     [
+      "chor",
+      179
+     ],
+     [
+      "dy",
+      125
+     ],
+     [
+      "shol",
+      118
+     ],
+     [
+      "chy",
+      111
+     ],
+     [
+      "ol",
+      106
+     ],
+     [
+      "or",
+      104
+     ],
+     [
+      "sho",
+      103
+     ]
+    ]
+   },
+   "profile_P": {
+    "label": "Currier A, P only",
+    "tokens": 11337,
+    "types": 3336,
+    "chars": 54461,
+    "ttr": 0.2943,
+    "mean_word_len": 4.804,
+    "hapax": 2335,
+    "top": [
+     [
+      "daiin",
+      498
+     ],
+     [
+      "chol",
+      275
+     ],
+     [
+      "s",
+      199
+     ],
+     [
+      "chor",
+      177
+     ],
+     [
+      "dy",
+      124
+     ],
+     [
+      "shol",
+      117
+     ],
+     [
+      "chy",
+      110
+     ],
+     [
+      "ol",
+      106
+     ],
+     [
+      "or",
+      104
+     ],
+     [
+      "sho",
+      103
+     ]
+    ]
+   }
+  },
+  "B": {
+   "pages": 83,
+   "loci": 2809,
+   "profile": {
+    "label": "Currier B",
+    "tokens": 24070,
+    "types": 5151,
+    "chars": 122308,
+    "ttr": 0.214,
+    "mean_word_len": 5.081,
+    "hapax": 3553,
+    "top": [
+     [
+      "chedy",
+      496
+     ],
+     [
+      "ol",
+      438
+     ],
+     [
+      "shedy",
+      424
+     ],
+     [
+      "aiin",
+      375
+     ],
+     [
+      "daiin",
+      313
+     ],
+     [
+      "qokeedy",
+      307
+     ],
+     [
+      "ar",
+      282
+     ],
+     [
+      "or",
+      277
+     ],
+     [
+      "qokedy",
+      275
+     ],
+     [
+      "qokain",
+      275
+     ]
+    ]
+   },
+   "profile_P": {
+    "label": "Currier B, P only",
+    "tokens": 23188,
+    "types": 4904,
+    "chars": 118088,
+    "ttr": 0.2115,
+    "mean_word_len": 5.093,
+    "hapax": 3365,
+    "top": [
+     [
+      "chedy",
+      491
+     ],
+     [
+      "ol",
+      422
+     ],
+     [
+      "shedy",
+      421
+     ],
+     [
+      "aiin",
+      367
+     ],
+     [
+      "qokeedy",
+      307
+     ],
+     [
+      "daiin",
+      306
+     ],
+     [
+      "qokedy",
+      275
+     ],
+     [
+      "qokain",
+      275
+     ],
+     [
+      "ar",
+      265
+     ],
+     [
+      "qokeey",
+      262
+     ]
+    ]
+   }
+  },
+  "?": {
+   "pages": 30,
+   "loci": 755,
+   "profile": {
+    "label": "Currier ?",
+    "tokens": 3336,
+    "types": 1640,
+    "chars": 16514,
+    "ttr": 0.4916,
+    "mean_word_len": 4.95,
+    "hapax": 1253,
+    "top": [
+     [
+      "ar",
+      68
+     ],
+     [
+      "aiin",
+      45
+     ],
+     [
+      "al",
+      43
+     ],
+     [
+      "s",
+      39
+     ],
+     [
+      "y",
+      38
+     ],
+     [
+      "o",
+      37
+     ],
+     [
+      "daiin",
+      37
+     ],
+     [
+      "dy",
+      36
+     ],
+     [
+      "oteey",
+      34
+     ],
+     [
+      "dar",
+      33
+     ]
+    ]
+   },
+   "profile_P": {
+    "label": "Currier ?, P only",
+    "tokens": 550,
+    "types": 394,
+    "chars": 2658,
+    "ttr": 0.7164,
+    "mean_word_len": 4.833,
+    "hapax": 329,
+    "top": [
+     [
+      "ar",
+      13
+     ],
+     [
+      "daiin",
+      12
+     ],
+     [
+      "shey",
+      9
+     ],
+     [
+      "s",
+      9
+     ],
+     [
+      "dy",
+      8
+     ],
+     [
+      "aiin",
+      8
+     ],
+     [
+      "dal",
+      6
+     ],
+     [
+      "y",
+      5
+     ],
+     [
+      "dam",
+      5
+     ],
+     [
+      "shol",
+      5
+     ]
+    ]
+   }
+  }
+ },
+ "hand": {
+  "1": {
+   "pages": 113,
+   "loci": 1754,
+   "profile": {
+    "label": "hand 1",
+    "tokens": 11065,
+    "types": 3313,
+    "chars": 52733,
+    "ttr": 0.2994,
+    "mean_word_len": 4.766,
+    "hapax": 2328,
+    "top": [
+     [
+      "daiin",
+      491
+     ],
+     [
+      "chol",
+      268
+     ],
+     [
+      "s",
+      198
+     ],
+     [
+      "chor",
+      176
+     ],
+     [
+      "dy",
+      122
+     ],
+     [
+      "shol",
+      113
+     ],
+     [
+      "chy",
+      108
+     ],
+     [
+      "sho",
+      102
+     ],
+     [
+      "ol",
+      102
+     ],
+     [
+      "dain",
+      99
+     ]
+    ]
+   }
+  },
+  "2": {
+   "pages": 46,
+   "loci": 1360,
+   "profile": {
+    "label": "hand 2",
+    "tokens": 11184,
+    "types": 2598,
+    "chars": 55283,
+    "ttr": 0.2323,
+    "mean_word_len": 4.943,
+    "hapax": 1777,
+    "top": [
+     [
+      "shedy",
+      293
+     ],
+     [
+      "ol",
+      290
+     ],
+     [
+      "chedy",
+      275
+     ],
+     [
+      "qokedy",
+      200
+     ],
+     [
+      "or",
+      175
+     ],
+     [
+      "qokain",
+      172
+     ],
+     [
+      "qokeedy",
+      165
+     ],
+     [
+      "daiin",
+      164
+     ],
+     [
+      "aiin",
+      151
+     ],
+     [
+      "dar",
+      134
+     ]
+    ]
+   }
+  },
+  "3": {
+   "pages": 33,
+   "loci": 1189,
+   "profile": {
+    "label": "hand 3",
+    "tokens": 11779,
+    "types": 3371,
+    "chars": 61322,
+    "ttr": 0.2862,
+    "mean_word_len": 5.206,
+    "hapax": 2348,
+    "top": [
+     [
+      "aiin",
+      217
+     ],
+     [
+      "chedy",
+      196
+     ],
+     [
+      "qokeey",
+      167
+     ],
+     [
+      "ar",
+      164
+     ],
+     [
+      "al",
+      141
+     ],
+     [
+      "daiin",
+      133
+     ],
+     [
+      "qokeedy",
+      133
+     ],
+     [
+      "qokaiin",
+      131
+     ],
+     [
+      "ol",
+      126
+     ],
+     [
+      "chey",
+      125
+     ]
+    ]
+   }
+  },
+  "4": {
+   "pages": 27,
+   "loci": 894,
+   "profile": {
+    "label": "hand 4",
+    "tokens": 3628,
+    "types": 1806,
+    "chars": 18432,
+    "ttr": 0.4978,
+    "mean_word_len": 5.08,
+    "hapax": 1401,
+    "top": [
+     [
+      "ar",
+      78
+     ],
+     [
+      "aiin",
+      49
+     ],
+     [
+      "al",
+      48
+     ],
+     [
+      "oteey",
+      37
+     ],
+     [
+      "daiin",
+      37
+     ],
+     [
+      "s",
+      35
+     ],
+     [
+      "dy",
+      34
+     ],
+     [
+      "o",
+      33
+     ],
+     [
+      "dar",
+      33
+     ],
+     [
+      "ol",
+      31
+     ]
+    ]
+   }
+  },
+  "5": {
+   "pages": 7,
+   "loci": 145,
+   "profile": {
+    "label": "hand 5",
+    "tokens": 929,
+    "types": 562,
+    "chars": 4717,
+    "ttr": 0.605,
+    "mean_word_len": 5.078,
+    "hapax": 435,
+    "top": [
+     [
+      "daiin",
+      17
+     ],
+     [
+      "chedy",
+      14
+     ],
+     [
+      "dal",
+      12
+     ],
+     [
+      "qokedy",
+      11
+     ],
+     [
+      "shedy",
+      11
+     ],
+     [
+      "okedy",
+      11
+     ],
+     [
+      "y",
+      10
+     ],
+     [
+      "ol",
+      9
+     ],
+     [
+      "cheky",
+      8
+     ],
+     [
+      "sheody",
+      8
+     ]
+    ]
+   }
+  },
+  "?": {
+   "pages": 0,
+   "loci": 43,
+   "profile": {
+    "label": "hand ?",
+    "tokens": 441,
+    "types": 294,
+    "chars": 2315,
+    "ttr": 0.6667,
+    "mean_word_len": 5.249,
+    "hapax": 238,
+    "top": [
+     [
+      "chedy",
+      11
+     ],
+     [
+      "ar",
+      9
+     ],
+     [
+      "cheey",
+      9
+     ],
+     [
+      "qotchedy",
+      7
+     ],
+     [
+      "dar",
+      6
+     ],
+     [
+      "daiin",
+      6
+     ],
+     [
+      "chol",
+      6
+     ],
+     [
+      "cheody",
+      5
+     ],
+     [
+      "cheol",
+      5
+     ],
+     [
+      "chey",
+      5
+     ]
+    ]
+   }
+  }
+ },
+ "section": {
+  "astronomical": {
+   "pages": 8,
+   "loci": 240,
+   "profile": {
+    "label": "astronomical",
+    "tokens": 883,
+    "types": 616,
+    "chars": 4609,
+    "ttr": 0.6976,
+    "mean_word_len": 5.22,
+    "hapax": 510,
+    "top": [
+     [
+      "s",
+      14
+     ],
+     [
+      "ar",
+      13
+     ],
+     [
+      "aiin",
+      12
+     ],
+     [
+      "daiin",
+      11
+     ],
+     [
+      "dar",
+      10
+     ],
+     [
+      "dy",
+      10
+     ],
+     [
+      "o",
+      9
+     ],
+     [
+      "dair",
+      9
+     ],
+     [
+      "oteey",
+      7
+     ],
+     [
+      "shey",
+      6
+     ]
+    ]
+   }
+  },
+  "biological/balneological": {
+   "pages": 19,
+   "loci": 861,
+   "profile": {
+    "label": "biological/balneological",
+    "tokens": 6387,
+    "types": 1481,
+    "chars": 31965,
+    "ttr": 0.2319,
+    "mean_word_len": 5.005,
+    "hapax": 1001,
+    "top": [
+     [
+      "ol",
+      220
+     ],
+     [
+      "shedy",
+      219
+     ],
+     [
+      "chedy",
+      183
+     ],
+     [
+      "qokain",
+      160
+     ],
+     [
+      "qokedy",
+      158
+     ],
+     [
+      "qokeedy",
+      148
+     ],
+     [
+      "qol",
+      104
+     ],
+     [
+      "qokal",
+      103
+     ],
+     [
+      "shey",
+      86
+     ],
+     [
+      "daiin",
+      81
+     ]
+    ]
+   }
+  },
+  "cosmological": {
+   "pages": 11,
+   "loci": 401,
+   "profile": {
+    "label": "cosmological",
+    "tokens": 2255,
+    "types": 1124,
+    "chars": 10548,
+    "ttr": 0.4984,
+    "mean_word_len": 4.678,
+    "hapax": 848,
+    "top": [
+     [
+      "ar",
+      51
+     ],
+     [
+      "ol",
+      38
+     ],
+     [
+      "or",
+      34
+     ],
+     [
+      "aiin",
+      33
+     ],
+     [
+      "y",
+      29
+     ],
+     [
+      "daiin",
+      28
+     ],
+     [
+      "o",
+      27
+     ],
+     [
+      "dar",
+      27
+     ],
+     [
+      "al",
+      22
+     ],
+     [
+      "dal",
+      21
+     ]
+    ]
+   }
+  },
+  "herbal": {
+   "pages": 129,
+   "loci": 1640,
+   "profile": {
+    "label": "herbal",
+    "tokens": 11588,
+    "types": 3427,
+    "chars": 55357,
+    "ttr": 0.2957,
+    "mean_word_len": 4.777,
+    "hapax": 2384,
+    "top": [
+     [
+      "daiin",
+      460
+     ],
+     [
+      "chol",
+      227
+     ],
+     [
+      "s",
+      187
+     ],
+     [
+      "chor",
+      155
+     ],
+     [
+      "dy",
+      146
+     ],
+     [
+      "or",
+      127
+     ],
+     [
+      "dar",
+      117
+     ],
+     [
+      "shol",
+      115
+     ],
+     [
+      "chy",
+      111
+     ],
+     [
+      "y",
+      109
+     ]
+    ]
+   }
+  },
+  "marginal-stars": {
+   "pages": 25,
+   "loci": 1164,
+   "profile": {
+    "label": "marginal-stars",
+    "tokens": 11646,
+    "types": 3339,
+    "chars": 60760,
+    "ttr": 0.2867,
+    "mean_word_len": 5.217,
+    "hapax": 2324,
+    "top": [
+     [
+      "aiin",
+      216
+     ],
+     [
+      "chedy",
+      198
+     ],
+     [
+      "ar",
+      170
+     ],
+     [
+      "qokeey",
+      165
+     ],
+     [
+      "al",
+      145
+     ],
+     [
+      "qokeedy",
+      136
+     ],
+     [
+      "daiin",
+      129
+     ],
+     [
+      "chey",
+      127
+     ],
+     [
+      "qokaiin",
+      125
+     ],
+     [
+      "ol",
+      117
+     ]
+    ]
+   }
+  },
+  "pharmaceutical": {
+   "pages": 16,
+   "loci": 458,
+   "profile": {
+    "label": "pharmaceutical",
+    "tokens": 2589,
+    "types": 1160,
+    "chars": 13089,
+    "ttr": 0.448,
+    "mean_word_len": 5.056,
+    "hapax": 876,
+    "top": [
+     [
+      "daiin",
+      96
+     ],
+     [
+      "s",
+      45
+     ],
+     [
+      "chol",
+      44
+     ],
+     [
+      "ol",
+      42
+     ],
+     [
+      "cheol",
+      37
+     ],
+     [
+      "aiin",
+      35
+     ],
+     [
+      "or",
+      35
+     ],
+     [
+      "okeol",
+      31
+     ],
+     [
+      "qokeol",
+      25
+     ],
+     [
+      "chor",
+      25
+     ]
+    ]
+   }
+  },
+  "text-only": {
+   "pages": 7,
+   "loci": 286,
+   "profile": {
+    "label": "text-only",
+    "tokens": 2362,
+    "types": 993,
+    "chars": 11466,
+    "ttr": 0.4204,
+    "mean_word_len": 4.854,
+    "hapax": 708,
+    "top": [
+     [
+      "or",
+      44
+     ],
+     [
+      "shedy",
+      43
+     ],
+     [
+      "ol",
+      42
+     ],
+     [
+      "chedy",
+      40
+     ],
+     [
+      "aiin",
+      39
+     ],
+     [
+      "ar",
+      38
+     ],
+     [
+      "dar",
+      32
+     ],
+     [
+      "daiin",
+      31
+     ],
+     [
+      "chey",
+      27
+     ],
+     [
+      "shey",
+      26
+     ]
+    ]
+   }
+  },
+  "zodiac": {
+   "pages": 12,
+   "loci": 335,
+   "profile": {
+    "label": "zodiac",
+    "tokens": 1316,
+    "types": 784,
+    "chars": 7008,
+    "ttr": 0.5957,
+    "mean_word_len": 5.325,
+    "hapax": 618,
+    "top": [
+     [
+      "ar",
+      28
+     ],
+     [
+      "aiin",
+      25
+     ],
+     [
+      "al",
+      25
+     ],
+     [
+      "oteey",
+      21
+     ],
+     [
+      "oteody",
+      15
+     ],
+     [
+      "otar",
+      13
+     ],
+     [
+      "otaiin",
+      13
+     ],
+     [
+      "oteos",
+      13
+     ],
+     [
+      "otey",
+      12
+     ],
+     [
+      "daiin",
+      12
+     ]
+    ]
+   }
+  }
+ },
+ "generic_by_currier": {
+  "A|herbal": {
+   "tokens": 8063,
+   "types": 2525,
+   "loci": 1255
+  },
+  "A|marginal-stars": {
+   "tokens": 753,
+   "types": 459,
+   "loci": 80
+  },
+  "A|pharmaceutical": {
+   "tokens": 2589,
+   "types": 1160,
+   "loci": 458
+  },
+  "A|text-only": {
+   "tokens": 215,
+   "types": 167,
+   "loci": 28
+  },
+  "B|biological/balneological": {
+   "tokens": 6387,
+   "types": 1481,
+   "loci": 861
+  },
+  "B|cosmological": {
+   "tokens": 1168,
+   "types": 671,
+   "loci": 229
+  },
+  "B|herbal": {
+   "tokens": 3477,
+   "types": 1338,
+   "loci": 378
+  },
+  "B|marginal-stars": {
+   "tokens": 10893,
+   "types": 3115,
+   "loci": 1084
+  },
+  "B|text-only": {
+   "tokens": 2145,
+   "types": 882,
+   "loci": 257
+  }
+ },
+ "uncertainty": {
+  "loci_with_alternatives": 728,
+  "loci_with_unreadable": 82,
+  "loci_with_ligature": 371,
+  "loci_with_high_ascii": 85,
+  "loci_with_uncertain_space": 1833,
+  "loci_with_drawing_intrusion": 627,
+  "total_alternatives": 817,
+  "total_unreadable_marks": 101,
+  "total_ligatures": 402,
+  "total_high_ascii": 110,
+  "total_uncertain_spaces": 2748,
+  "paragraphs_started": 740
+ },
+ "pages_without_text": [],
+ "pages_without_currier": [
+  "f57v",
+  "f65r",
+  "f65v",
+  "f67r1",
+  "f67r2",
+  "f67v2",
+  "f67v1",
+  "f68r1",
+  "f68r2",
+  "f68r3",
+  "f68v3",
+  "f68v2",
+  "f68v1",
+  "f69r",
+  "f69v",
+  "f70r1",
+  "f70r2",
+  "f70v2",
+  "f70v1",
+  "f71r",
+  "f71v",
+  "f72r1",
+  "f72r2",
+  "f72r3",
+  "f72v3",
+  "f72v2",
+  "f72v1",
+  "f73r",
+  "f73v",
+  "f116v"
+ ]
+}
