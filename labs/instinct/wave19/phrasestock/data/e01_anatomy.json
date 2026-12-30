@@ -1,0 +1,1780 @@
+{
+ "corpus": {
+  "lines": 2467,
+  "n": 23143,
+  "types": 4823
+ },
+ "glyphs": {
+  "families": 34,
+  "family_tokens": [
+   [
+    "qok",
+    1522
+   ],
+   [
+    "ch",
+    1023
+   ],
+   [
+    "d",
+    842
+   ],
+   [
+    "o",
+    761
+   ],
+   [
+    "sh",
+    704
+   ],
+   [
+    "ot",
+    681
+   ],
+   [
+    "ok",
+    604
+   ],
+   [
+    "a",
+    451
+   ],
+   [
+    "aii",
+    371
+   ],
+   [
+    "qot",
+    283
+   ],
+   [
+    "qoke",
+    262
+   ],
+   [
+    "s",
+    239
+   ]
+  ],
+  "family_types": [
+   [
+    "qok",
+    7
+   ],
+   [
+    "ot",
+    7
+   ],
+   [
+    "ch",
+    5
+   ],
+   [
+    "d",
+    5
+   ],
+   [
+    "ok",
+    5
+   ],
+   [
+    "qot",
+    4
+   ],
+   [
+    "o",
+    3
+   ],
+   [
+    "s",
+    3
+   ],
+   [
+    "sh",
+    3
+   ],
+   [
+    "l",
+    2
+   ],
+   [
+    "a",
+    2
+   ],
+   [
+    "lk",
+    2
+   ]
+  ],
+  "tokens": {
+   "final": {
+    "e": 0.0011,
+    "l": 0.1568,
+    "m": 0.0039,
+    "n": 0.221,
+    "o": 0.0082,
+    "r": 0.1277,
+    "s": 0.0109,
+    "y": 0.4704
+   },
+   "initial": {
+    "C": 0.1494,
+    "S": 0.0897,
+    "a": 0.1018,
+    "d": 0.0894,
+    "k": 0.0029,
+    "l": 0.0339,
+    "o": 0.2452,
+    "q": 0.2361,
+    "r": 0.0088,
+    "s": 0.0254,
+    "y": 0.0174
+   },
+   "mean_len": 4.10033977489913,
+   "onset": {
+    "C": 0.1494,
+    "G": 0.0029,
+    "Q": 0.2361,
+    "S": 0.0897,
+    "a": 0.1018,
+    "d": 0.0894,
+    "o": 0.2452,
+    "x": 0.0855
+   }
+  },
+  "types": {
+   "final": {
+    "e": 0.0143,
+    "l": 0.1286,
+    "m": 0.0143,
+    "n": 0.1857,
+    "o": 0.0143,
+    "r": 0.1429,
+    "s": 0.0143,
+    "y": 0.4857
+   },
+   "initial": {
+    "C": 0.1429,
+    "S": 0.0857,
+    "a": 0.0714,
+    "d": 0.0714,
+    "k": 0.0143,
+    "l": 0.0714,
+    "o": 0.2714,
+    "q": 0.2,
+    "r": 0.0143,
+    "s": 0.0429,
+    "y": 0.0143
+   },
+   "mean_len": 4.128571428571429,
+   "onset": {
+    "C": 0.1429,
+    "G": 0.0143,
+    "Q": 0.2,
+    "S": 0.0857,
+    "a": 0.0714,
+    "d": 0.0714,
+    "o": 0.2714,
+    "x": 0.1429
+   }
+  }
+ },
+ "head": {
+  "head_mass_share": 0.4301948753402757,
+  "head_overlap": 0.8,
+  "mass_ratio": 0.9459622338288469,
+  "mass_share": 0.4069481052586095,
+  "max_rank": 313,
+  "mean_rank": 55.24285714285714,
+  "median_rank": 35.5,
+  "top10_types": 0.14285714285714285,
+  "top70_types": 0.8,
+  "words": 70
+ },
+ "letters": {
+  "first_H": 2.756303349799871,
+  "first_H_corpus": 3.196591867618492,
+  "first_ratio": 0.8622631427306225,
+  "last_H": 1.9613097229767509,
+  "last_H_corpus": 2.344071169652003,
+  "last_ratio": 0.8367108253235859,
+  "mean_len": 4.409853472074751,
+  "mean_len_corpus": 5.085987123536275
+ },
+ "placement": {
+  "all_slots": 18224,
+  "from_end": {
+   "0": 0.09583333333333334,
+   "1": 0.15833333333333333,
+   "2": 0.15416666666666667,
+   "3": 0.15833333333333333,
+   "4": 0.10833333333333334,
+   "5": 0.325
+  },
+  "from_end_all": {
+   "0": 0.13383450395083407,
+   "1": 0.1321334503950834,
+   "2": 0.12790825285338014,
+   "3": 0.12115891132572432,
+   "4": 0.11342186128182616,
+   "5": 0.3715430201931519
+  },
+  "from_start": {
+   "0": 0.075,
+   "1": 0.19583333333333333,
+   "2": 0.09166666666666666,
+   "3": 0.12916666666666668,
+   "4": 0.10416666666666667,
+   "5": 0.4041666666666667
+  },
+  "from_start_all": {
+   "0": 0.13383450395083407,
+   "1": 0.1321334503950834,
+   "2": 0.12790825285338014,
+   "3": 0.12115891132572432,
+   "4": 0.11342186128182616,
+   "5": 0.3715430201931519
+  },
+  "slots": 240
+ },
+ "position": {
+  "corpus": {
+   "fin": 0.10652906123153985,
+   "ini": 0.10652906123153985,
+   "int": 0.7869418775369202,
+   "tokens": 23158
+  },
+  "stock": {
+   "fin": 0.06763644085793162,
+   "ini": 0.0653004884264175,
+   "int": 0.8670630707156509,
+   "tokens": 9418
+  }
+ },
+ "shape": {
+  "distinct_w1": 44,
+  "distinct_w2": 39,
+  "distinct_w3": 38,
+  "max_count": 5,
+  "mean_count": 2.1818181818181817,
+  "self_repeat": 22,
+  "types": 110
+ },
+ "slot_rank": {
+  "median_slot_rank": 9.0,
+  "slots": 330,
+  "top10_slots": 0.5484848484848485
+ },
+ "stock": {
+  "excess": 130,
+  "occ": 240,
+  "rep": 110,
+  "words": 70
+ },
+ "structure": {
+  "modal": 90,
+  "n": 110
+ },
+ "top70": {
+  "in_stock_not_top70": [
+   "sar",
+   "chody",
+   "aiiin",
+   "otam",
+   "olchedy",
+   "sheckhy",
+   "lkar",
+   "checthy",
+   "keey",
+   "lkedy",
+   "qotchdy",
+   "olshey",
+   "shee",
+   "lr"
+  ],
+  "in_top70_not_stock": [
+   "okar",
+   "cheol",
+   "qokey",
+   "qotaiin",
+   "sheol",
+   "keedy",
+   "kaiin",
+   "oty",
+   "raiin",
+   "shol",
+   "qoty",
+   "sain",
+   "am",
+   "shckhy"
+  ],
+  "n": 70,
+  "overlap": 56,
+  "stock_words": [
+   "chedy",
+   "ol",
+   "shedy",
+   "aiin",
+   "qokeedy",
+   "daiin",
+   "qokain",
+   "qokedy",
+   "ar",
+   "qokeey",
+   "or",
+   "chey",
+   "qokaiin",
+   "shey",
+   "al",
+   "dar",
+   "qokal",
+   "okaiin",
+   "y",
+   "qokar",
+   "otedy",
+   "l",
+   "qol",
+   "cheey",
+   "chdy",
+   "dal",
+   "okain",
+   "okeey",
+   "chckhy",
+   "otar",
+   "lchedy",
+   "dy",
+   "qoky",
+   "dain",
+   "okedy",
+   "otaiin",
+   "s",
+   "okeedy",
+   "otal",
+   "chol",
+   "sheey",
+   "ain",
+   "okal",
+   "oteey",
+   "otain",
+   "oteedy",
+   "qotedy",
+   "saiin",
+   "r",
+   "sheedy",
+   "o",
+   "qoteedy",
+   "qotar",
+   "qotain",
+   "chcthy",
+   "cheedy",
+   "sar",
+   "chody",
+   "aiiin",
+   "otam",
+   "olchedy",
+   "sheckhy",
+   "lkar",
+   "checthy",
+   "keey",
+   "lkedy",
+   "qotchdy",
+   "olshey",
+   "shee",
+   "lr"
+  ]
+ },
+ "types_table": [
+  {
+   "chain": 1.605484516067053,
+   "count": 5,
+   "t": "ol s aiin"
+  },
+  {
+   "chain": 0.9404639155729276,
+   "count": 5,
+   "t": "ol shedy qokedy"
+  },
+  {
+   "chain": 0.6079592101283325,
+   "count": 4,
+   "t": "chey qol chedy"
+  },
+  {
+   "chain": 0.9328276701046005,
+   "count": 4,
+   "t": "or or aiin"
+  },
+  {
+   "chain": 0.7428791785934703,
+   "count": 4,
+   "t": "s aiin chey"
+  },
+  {
+   "chain": 0.6852635110017933,
+   "count": 3,
+   "t": "chedy qokeey qokeey"
+  },
+  {
+   "chain": 1.8730652687448952,
+   "count": 3,
+   "t": "l s aiin"
+  },
+  {
+   "chain": 0.45681795493386695,
+   "count": 3,
+   "t": "ol chedy qol"
+  },
+  {
+   "chain": 0.7471242024711473,
+   "count": 3,
+   "t": "or aiin ol"
+  },
+  {
+   "chain": 0.6466302339216886,
+   "count": 3,
+   "t": "qokedy qokedy qokedy"
+  },
+  {
+   "chain": 0.9052823274903637,
+   "count": 3,
+   "t": "shedy qokedy qokeedy"
+  },
+  {
+   "chain": 0.1580651682919683,
+   "count": 3,
+   "t": "sheedy qokedy chedy"
+  },
+  {
+   "chain": 0.6328250050083866,
+   "count": 3,
+   "t": "shey qokain chedy"
+  },
+  {
+   "chain": 0.09174197234668874,
+   "count": 2,
+   "t": "aiin okeedy qokain"
+  },
+  {
+   "chain": 0.2665221914584573,
+   "count": 2,
+   "t": "aiin or aiin"
+  },
+  {
+   "chain": 0.05080335027800506,
+   "count": 2,
+   "t": "aiin oteey qokaiin"
+  },
+  {
+   "chain": 0.5683863549900116,
+   "count": 2,
+   "t": "al ar aiin"
+  },
+  {
+   "chain": 0.10188057306424733,
+   "count": 2,
+   "t": "ar aiin ar"
+  },
+  {
+   "chain": 0.35658200572486565,
+   "count": 2,
+   "t": "ar aiin okaiin"
+  },
+  {
+   "chain": 0.25470143266061834,
+   "count": 2,
+   "t": "ar aiin okeey"
+  },
+  {
+   "chain": 0.47672765450063115,
+   "count": 2,
+   "t": "ar al ar"
+  },
+  {
+   "chain": 0.8027422580335266,
+   "count": 2,
+   "t": "chckhy s aiin"
+  },
+  {
+   "chain": 0.07087067363781704,
+   "count": 2,
+   "t": "chedy chol chedy"
+  },
+  {
+   "chain": 0.0738236183727261,
+   "count": 2,
+   "t": "chedy okain chey"
+  },
+  {
+   "chain": 0.22286375357804103,
+   "count": 2,
+   "t": "chedy ol shedy"
+  },
+  {
+   "chain": 0.12962171675869602,
+   "count": 2,
+   "t": "chedy qokaiin otaiin"
+  },
+  {
+   "chain": 0.5669653891025365,
+   "count": 2,
+   "t": "chedy qokain chckhy"
+  },
+  {
+   "chain": 0.20616923240092233,
+   "count": 2,
+   "t": "chedy qokain checthy"
+  },
+  {
+   "chain": 0.030779879972993283,
+   "count": 2,
+   "t": "cheedy qokeedy otedy"
+  },
+  {
+   "chain": 0.06694935431372731,
+   "count": 2,
+   "t": "cheey chey qokeey"
+  },
+  {
+   "chain": 0.08261790733734593,
+   "count": 2,
+   "t": "cheey daiin shey"
+  },
+  {
+   "chain": 0.10214588705660216,
+   "count": 2,
+   "t": "chey ol aiin"
+  },
+  {
+   "chain": 0.09163076995596549,
+   "count": 2,
+   "t": "chey qokain o"
+  },
+  {
+   "chain": 0.18467927983795973,
+   "count": 2,
+   "t": "chey qokeedy qokedy"
+  },
+  {
+   "chain": 0.14727154403108716,
+   "count": 2,
+   "t": "chey qokeey okeey"
+  },
+  {
+   "chain": 0.1275225796451949,
+   "count": 2,
+   "t": "daiin chey lchedy"
+  },
+  {
+   "chain": 0.04144483838468833,
+   "count": 2,
+   "t": "dain dy daiin"
+  },
+  {
+   "chain": 0.08987223106244914,
+   "count": 2,
+   "t": "dal dar ol"
+  },
+  {
+   "chain": 0.3315587070775066,
+   "count": 2,
+   "t": "dar ar al"
+  },
+  {
+   "chain": 0.10262999078672821,
+   "count": 2,
+   "t": "dar shedy qokain"
+  },
+  {
+   "chain": 0.31625858418498487,
+   "count": 2,
+   "t": "l chedy qokain"
+  },
+  {
+   "chain": 0.6124626116848387,
+   "count": 2,
+   "t": "l keey qokain"
+  },
+  {
+   "chain": 0.17498931762423964,
+   "count": 2,
+   "t": "l sheedy qokeedy"
+  },
+  {
+   "chain": 0.08288967676937666,
+   "count": 2,
+   "t": "lkar ar al"
+  },
+  {
+   "chain": 0.7642915784470466,
+   "count": 2,
+   "t": "o l chedy"
+  },
+  {
+   "chain": 0.20844315775828545,
+   "count": 2,
+   "t": "o l r"
+  },
+  {
+   "chain": 0.07986327883459211,
+   "count": 2,
+   "t": "okaiin chedy qokeedy"
+  },
+  {
+   "chain": 0.024607872790908696,
+   "count": 2,
+   "t": "okal dal olchedy"
+  },
+  {
+   "chain": 0.17338391104053105,
+   "count": 2,
+   "t": "okedy okedy qokedy"
+  },
+  {
+   "chain": 0.3149807717236314,
+   "count": 2,
+   "t": "okeey lr ain"
+  },
+  {
+   "chain": 0.07004289398167005,
+   "count": 2,
+   "t": "ol aiin chedy"
+  },
+  {
+   "chain": 0.6325171683699696,
+   "count": 2,
+   "t": "ol chedy qokain"
+  },
+  {
+   "chain": 0.3499786352484792,
+   "count": 2,
+   "t": "ol cheedy qokeedy"
+  },
+  {
+   "chain": 0.23506027740569505,
+   "count": 2,
+   "t": "ol cheey daiin"
+  },
+  {
+   "chain": 0.1300038562538573,
+   "count": 2,
+   "t": "ol ol sheey"
+  },
+  {
+   "chain": 0.19989164359384298,
+   "count": 2,
+   "t": "ol or ain"
+  },
+  {
+   "chain": 0.5821919477356219,
+   "count": 2,
+   "t": "ol shedy qokeey"
+  },
+  {
+   "chain": 0.5315300522836279,
+   "count": 2,
+   "t": "or aiiin qokaiin"
+  },
+  {
+   "chain": 0.18678105061778683,
+   "count": 2,
+   "t": "or aiin chody"
+  },
+  {
+   "chain": 0.6537336771622538,
+   "count": 2,
+   "t": "or aiin okaiin"
+  },
+  {
+   "chain": 0.46695262654446706,
+   "count": 2,
+   "t": "or aiin otaiin"
+  },
+  {
+   "chain": 0.8405147277800407,
+   "count": 2,
+   "t": "or aiin otar"
+  },
+  {
+   "chain": 0.25865209356867536,
+   "count": 2,
+   "t": "otedy qokedy qokedy"
+  },
+  {
+   "chain": 0.11195998994915805,
+   "count": 2,
+   "t": "otedy shedy qokeedy"
+  },
+  {
+   "chain": 0.08669195552026551,
+   "count": 2,
+   "t": "oteedy okedy chedy"
+  },
+  {
+   "chain": 0.14375390190226583,
+   "count": 2,
+   "t": "qokaiin chedy qokeedy"
+  },
+  {
+   "chain": 0.5311586126943312,
+   "count": 2,
+   "t": "qokain ol chedy"
+  },
+  {
+   "chain": 0.3937259646545392,
+   "count": 2,
+   "t": "qokain olshey qokain"
+  },
+  {
+   "chain": 0.16577935353875328,
+   "count": 2,
+   "t": "qokal chcthy qokain"
+  },
+  {
+   "chain": 0.04632070172406342,
+   "count": 2,
+   "t": "qokal otal otam"
+  },
+  {
+   "chain": 0.5094179542686692,
+   "count": 2,
+   "t": "qokal shedy qokedy"
+  },
+  {
+   "chain": 0.11167500088383292,
+   "count": 2,
+   "t": "qokar qokain chedy"
+  },
+  {
+   "chain": 0.22578597973080206,
+   "count": 2,
+   "t": "qokar shedy qokain"
+  },
+  {
+   "chain": 0.1847339834161108,
+   "count": 2,
+   "t": "qokar shedy shedy"
+  },
+  {
+   "chain": 0.06162667272853657,
+   "count": 2,
+   "t": "qokedy lchedy qokedy"
+  },
+  {
+   "chain": 0.23331909016565283,
+   "count": 2,
+   "t": "qokedy lkedy chdy"
+  },
+  {
+   "chain": 0.4616981995948994,
+   "count": 2,
+   "t": "qokedy qokeedy qokedy"
+  },
+  {
+   "chain": 0.6925472993923492,
+   "count": 2,
+   "t": "qokedy qokeedy qokeedy"
+  },
+  {
+   "chain": 0.1675429636827826,
+   "count": 2,
+   "t": "qokeedy qokar ol"
+  },
+  {
+   "chain": 0.32318873971642953,
+   "count": 2,
+   "t": "qokeedy qokeedy chedy"
+  },
+  {
+   "chain": 0.20776418981770473,
+   "count": 2,
+   "t": "qokeey qokeedy qokeey"
+  },
+  {
+   "chain": 0.144266002316167,
+   "count": 2,
+   "t": "qokeey qokeey lchedy"
+  },
+  {
+   "chain": 0.09516599145678435,
+   "count": 2,
+   "t": "qoky shedy qokaiin"
+  },
+  {
+   "chain": 0.45522068935717513,
+   "count": 2,
+   "t": "qol chedy qokeey"
+  },
+  {
+   "chain": 0.3114667874549093,
+   "count": 2,
+   "t": "qol chedy qol"
+  },
+  {
+   "chain": 0.07051808322170851,
+   "count": 2,
+   "t": "qol cheey chey"
+  },
+  {
+   "chain": 0.11195998994915805,
+   "count": 2,
+   "t": "qol shedy ol"
+  },
+  {
+   "chain": 0.15241005083401515,
+   "count": 2,
+   "t": "qotchdy qotar shedy"
+  },
+  {
+   "chain": 0.05832977254141321,
+   "count": 2,
+   "t": "qoteedy qokaiin shedy"
+  },
+  {
+   "chain": 0.305641719192742,
+   "count": 2,
+   "t": "r aiin ol"
+  },
+  {
+   "chain": 0.05200154250154291,
+   "count": 2,
+   "t": "r ol dain"
+  },
+  {
+   "chain": 0.14857583571869407,
+   "count": 2,
+   "t": "s aiin shee"
+  },
+  {
+   "chain": 0.5330443829169146,
+   "count": 2,
+   "t": "saiin or aiin"
+  },
+  {
+   "chain": 0.029855997319775486,
+   "count": 2,
+   "t": "sar shedy qol"
+  },
+  {
+   "chain": 0.12932604678433768,
+   "count": 2,
+   "t": "sheckhy qokedy qokedy"
+  },
+  {
+   "chain": 0.4958030666020123,
+   "count": 2,
+   "t": "shedy qokaiin chedy"
+  },
+  {
+   "chain": 0.15749038586181566,
+   "count": 2,
+   "t": "shedy qokain dar"
+  },
+  {
+   "chain": 0.18898846303417882,
+   "count": 2,
+   "t": "shedy qokain shey"
+  },
+  {
+   "chain": 0.3621129309961455,
+   "count": 2,
+   "t": "shedy qokedy qokain"
+  },
+  {
+   "chain": 0.5431693964942182,
+   "count": 2,
+   "t": "shedy qokedy shedy"
+  },
+  {
+   "chain": 0.07694969993248323,
+   "count": 2,
+   "t": "shedy qokeedy dal"
+  },
+  {
+   "chain": 0.46169819959489933,
+   "count": 2,
+   "t": "shedy qokeedy qokedy"
+  },
+  {
+   "chain": 0.23084909979744966,
+   "count": 2,
+   "t": "shedy qokeedy qotedy"
+  },
+  {
+   "chain": 0.09264140344812688,
+   "count": 2,
+   "t": "shedy qol otain"
+  },
+  {
+   "chain": 0.4632070172406344,
+   "count": 2,
+   "t": "shedy qol shedy"
+  },
+  {
+   "chain": 0.16292108882256792,
+   "count": 2,
+   "t": "shedy qotain oteedy"
+  },
+  {
+   "chain": 0.07268787039776108,
+   "count": 2,
+   "t": "sheey or ar"
+  },
+  {
+   "chain": 0.24572968006808116,
+   "count": 2,
+   "t": "shey qokar shedy"
+  },
+  {
+   "chain": 0.16454219418398652,
+   "count": 2,
+   "t": "y cheey qokeey"
+  },
+  {
+   "chain": 0.05597999497457903,
+   "count": 2,
+   "t": "y shedy otedy"
+  }
+ ],
+ "words_table": [
+  {
+   "count": 493,
+   "family": "ch",
+   "fin": 34,
+   "final": "y",
+   "glyphs": 4,
+   "ini": 7,
+   "onset": "C",
+   "rank": 1,
+   "types_in": 24,
+   "w": "chedy"
+  },
+  {
+   "count": 424,
+   "family": "o",
+   "fin": 37,
+   "final": "l",
+   "glyphs": 2,
+   "ini": 19,
+   "onset": "o",
+   "rank": 2,
+   "types_in": 19,
+   "w": "ol"
+  },
+  {
+   "count": 422,
+   "family": "sh",
+   "fin": 20,
+   "final": "y",
+   "glyphs": 4,
+   "ini": 7,
+   "onset": "S",
+   "rank": 3,
+   "types_in": 27,
+   "w": "shedy"
+  },
+  {
+   "count": 371,
+   "family": "aii",
+   "fin": 20,
+   "final": "n",
+   "glyphs": 4,
+   "ini": 1,
+   "onset": "a",
+   "rank": 4,
+   "types_in": 22,
+   "w": "aiin"
+  },
+  {
+   "count": 307,
+   "family": "qok",
+   "fin": 4,
+   "final": "y",
+   "glyphs": 7,
+   "ini": 32,
+   "onset": "Q",
+   "rank": 5,
+   "types_in": 16,
+   "w": "qokeedy"
+  },
+  {
+   "count": 305,
+   "family": "d",
+   "fin": 25,
+   "final": "n",
+   "glyphs": 5,
+   "ini": 91,
+   "onset": "d",
+   "rank": 6,
+   "types_in": 4,
+   "w": "daiin"
+  },
+  {
+   "count": 275,
+   "family": "qok",
+   "fin": 9,
+   "final": "n",
+   "glyphs": 6,
+   "ini": 25,
+   "onset": "Q",
+   "rank": 7,
+   "types_in": 17,
+   "w": "qokain"
+  },
+  {
+   "count": 274,
+   "family": "qok",
+   "fin": 9,
+   "final": "y",
+   "glyphs": 6,
+   "ini": 20,
+   "onset": "Q",
+   "rank": 8,
+   "types_in": 16,
+   "w": "qokedy"
+  },
+  {
+   "count": 266,
+   "family": "a",
+   "fin": 14,
+   "final": "r",
+   "glyphs": 2,
+   "ini": 3,
+   "onset": "a",
+   "rank": 9,
+   "types_in": 8,
+   "w": "ar"
+  },
+  {
+   "count": 262,
+   "family": "qoke",
+   "fin": 10,
+   "final": "y",
+   "glyphs": 6,
+   "ini": 26,
+   "onset": "Q",
+   "rank": 10,
+   "types_in": 8,
+   "w": "qokeey"
+  },
+  {
+   "count": 260,
+   "family": "o",
+   "fin": 11,
+   "final": "r",
+   "glyphs": 2,
+   "ini": 13,
+   "onset": "o",
+   "rank": 11,
+   "types_in": 11,
+   "w": "or"
+  },
+  {
+   "count": 247,
+   "family": "ch",
+   "fin": 15,
+   "final": "y",
+   "glyphs": 3,
+   "ini": 5,
+   "onset": "C",
+   "rank": 12,
+   "types_in": 10,
+   "w": "chey"
+  },
+  {
+   "count": 243,
+   "family": "qok",
+   "fin": 10,
+   "final": "n",
+   "glyphs": 7,
+   "ini": 25,
+   "onset": "Q",
+   "rank": 13,
+   "types_in": 7,
+   "w": "qokaiin"
+  },
+  {
+   "count": 201,
+   "family": "sh",
+   "fin": 9,
+   "final": "y",
+   "glyphs": 3,
+   "ini": 5,
+   "onset": "S",
+   "rank": 14,
+   "types_in": 4,
+   "w": "shey"
+  },
+  {
+   "count": 185,
+   "family": "a",
+   "fin": 22,
+   "final": "l",
+   "glyphs": 2,
+   "ini": 0,
+   "onset": "a",
+   "rank": 15,
+   "types_in": 4,
+   "w": "al"
+  },
+  {
+   "count": 184,
+   "family": "d",
+   "fin": 15,
+   "final": "r",
+   "glyphs": 3,
+   "ini": 23,
+   "onset": "d",
+   "rank": 16,
+   "types_in": 4,
+   "w": "dar"
+  },
+  {
+   "count": 170,
+   "family": "qok",
+   "fin": 11,
+   "final": "l",
+   "glyphs": 5,
+   "ini": 12,
+   "onset": "Q",
+   "rank": 17,
+   "types_in": 3,
+   "w": "qokal"
+  },
+  {
+   "count": 168,
+   "family": "ok",
+   "fin": 9,
+   "final": "n",
+   "glyphs": 6,
+   "ini": 9,
+   "onset": "o",
+   "rank": 18,
+   "types_in": 3,
+   "w": "okaiin"
+  },
+  {
+   "count": 164,
+   "family": "y",
+   "fin": 21,
+   "final": "y",
+   "glyphs": 1,
+   "ini": 50,
+   "onset": "x",
+   "rank": 19,
+   "types_in": 2,
+   "w": "y"
+  },
+  {
+   "count": 141,
+   "family": "qok",
+   "fin": 3,
+   "final": "r",
+   "glyphs": 5,
+   "ini": 4,
+   "onset": "Q",
+   "rank": 20,
+   "types_in": 5,
+   "w": "qokar"
+  },
+  {
+   "count": 139,
+   "family": "ot",
+   "fin": 6,
+   "final": "y",
+   "glyphs": 5,
+   "ini": 3,
+   "onset": "o",
+   "rank": 21,
+   "types_in": 4,
+   "w": "otedy"
+  },
+  {
+   "count": 136,
+   "family": "l",
+   "fin": 2,
+   "final": "l",
+   "glyphs": 1,
+   "ini": 1,
+   "onset": "x",
+   "rank": 22,
+   "types_in": 6,
+   "w": "l"
+  },
+  {
+   "count": 136,
+   "family": "q",
+   "fin": 9,
+   "final": "l",
+   "glyphs": 3,
+   "ini": 17,
+   "onset": "Q",
+   "rank": 23,
+   "types_in": 9,
+   "w": "qol"
+  },
+  {
+   "count": 134,
+   "family": "che",
+   "fin": 6,
+   "final": "y",
+   "glyphs": 4,
+   "ini": 2,
+   "onset": "C",
+   "rank": 24,
+   "types_in": 5,
+   "w": "cheey"
+  },
+  {
+   "count": 129,
+   "family": "ch",
+   "fin": 13,
+   "final": "y",
+   "glyphs": 3,
+   "ini": 0,
+   "onset": "C",
+   "rank": 25,
+   "types_in": 1,
+   "w": "chdy"
+  },
+  {
+   "count": 128,
+   "family": "d",
+   "fin": 22,
+   "final": "l",
+   "glyphs": 3,
+   "ini": 5,
+   "onset": "d",
+   "rank": 26,
+   "types_in": 3,
+   "w": "dal"
+  },
+  {
+   "count": 128,
+   "family": "ok",
+   "fin": 9,
+   "final": "n",
+   "glyphs": 5,
+   "ini": 6,
+   "onset": "o",
+   "rank": 27,
+   "types_in": 1,
+   "w": "okain"
+  },
+  {
+   "count": 123,
+   "family": "oke",
+   "fin": 4,
+   "final": "y",
+   "glyphs": 5,
+   "ini": 8,
+   "onset": "o",
+   "rank": 28,
+   "types_in": 3,
+   "w": "okeey"
+  },
+  {
+   "count": 121,
+   "family": "chckh",
+   "fin": 8,
+   "final": "y",
+   "glyphs": 3,
+   "ini": 1,
+   "onset": "C",
+   "rank": 29,
+   "types_in": 2,
+   "w": "chckhy"
+  },
+  {
+   "count": 115,
+   "family": "ot",
+   "fin": 4,
+   "final": "r",
+   "glyphs": 4,
+   "ini": 2,
+   "onset": "o",
+   "rank": 30,
+   "types_in": 1,
+   "w": "otar"
+  },
+  {
+   "count": 115,
+   "family": "lch",
+   "fin": 17,
+   "final": "y",
+   "glyphs": 5,
+   "ini": 6,
+   "onset": "x",
+   "rank": 31,
+   "types_in": 3,
+   "w": "lchedy"
+  },
+  {
+   "count": 114,
+   "family": "d",
+   "fin": 33,
+   "final": "y",
+   "glyphs": 2,
+   "ini": 0,
+   "onset": "d",
+   "rank": 32,
+   "types_in": 1,
+   "w": "dy"
+  },
+  {
+   "count": 112,
+   "family": "qok",
+   "fin": 24,
+   "final": "y",
+   "glyphs": 4,
+   "ini": 1,
+   "onset": "Q",
+   "rank": 33,
+   "types_in": 1,
+   "w": "qoky"
+  },
+  {
+   "count": 111,
+   "family": "d",
+   "fin": 7,
+   "final": "n",
+   "glyphs": 4,
+   "ini": 35,
+   "onset": "d",
+   "rank": 34,
+   "types_in": 2,
+   "w": "dain"
+  },
+  {
+   "count": 109,
+   "family": "ok",
+   "fin": 6,
+   "final": "y",
+   "glyphs": 5,
+   "ini": 1,
+   "onset": "o",
+   "rank": 35,
+   "types_in": 2,
+   "w": "okedy"
+  },
+  {
+   "count": 109,
+   "family": "ot",
+   "fin": 7,
+   "final": "n",
+   "glyphs": 6,
+   "ini": 2,
+   "onset": "o",
+   "rank": 36,
+   "types_in": 2,
+   "w": "otaiin"
+  },
+  {
+   "count": 103,
+   "family": "s",
+   "fin": 7,
+   "final": "s",
+   "glyphs": 1,
+   "ini": 12,
+   "onset": "x",
+   "rank": 38,
+   "types_in": 5,
+   "w": "s"
+  },
+  {
+   "count": 103,
+   "family": "ok",
+   "fin": 10,
+   "final": "y",
+   "glyphs": 6,
+   "ini": 4,
+   "onset": "o",
+   "rank": 39,
+   "types_in": 1,
+   "w": "okeedy"
+  },
+  {
+   "count": 102,
+   "family": "ot",
+   "fin": 6,
+   "final": "l",
+   "glyphs": 4,
+   "ini": 1,
+   "onset": "o",
+   "rank": 40,
+   "types_in": 1,
+   "w": "otal"
+  },
+  {
+   "count": 100,
+   "family": "ch",
+   "fin": 3,
+   "final": "l",
+   "glyphs": 3,
+   "ini": 6,
+   "onset": "C",
+   "rank": 41,
+   "types_in": 1,
+   "w": "chol"
+  },
+  {
+   "count": 98,
+   "family": "she",
+   "fin": 2,
+   "final": "y",
+   "glyphs": 4,
+   "ini": 3,
+   "onset": "S",
+   "rank": 43,
+   "types_in": 2,
+   "w": "sheey"
+  },
+  {
+   "count": 97,
+   "family": "ai",
+   "fin": 8,
+   "final": "n",
+   "glyphs": 3,
+   "ini": 0,
+   "onset": "a",
+   "rank": 44,
+   "types_in": 2,
+   "w": "ain"
+  },
+  {
+   "count": 96,
+   "family": "ok",
+   "fin": 9,
+   "final": "l",
+   "glyphs": 4,
+   "ini": 1,
+   "onset": "o",
+   "rank": 45,
+   "types_in": 1,
+   "w": "okal"
+  },
+  {
+   "count": 93,
+   "family": "ote",
+   "fin": 3,
+   "final": "y",
+   "glyphs": 5,
+   "ini": 8,
+   "onset": "o",
+   "rank": 46,
+   "types_in": 1,
+   "w": "oteey"
+  },
+  {
+   "count": 91,
+   "family": "ot",
+   "fin": 8,
+   "final": "n",
+   "glyphs": 5,
+   "ini": 0,
+   "onset": "o",
+   "rank": 47,
+   "types_in": 1,
+   "w": "otain"
+  },
+  {
+   "count": 88,
+   "family": "ot",
+   "fin": 4,
+   "final": "y",
+   "glyphs": 6,
+   "ini": 3,
+   "onset": "o",
+   "rank": 49,
+   "types_in": 2,
+   "w": "oteedy"
+  },
+  {
+   "count": 87,
+   "family": "qot",
+   "fin": 4,
+   "final": "y",
+   "glyphs": 6,
+   "ini": 2,
+   "onset": "Q",
+   "rank": 50,
+   "types_in": 1,
+   "w": "qotedy"
+  },
+  {
+   "count": 85,
+   "family": "s",
+   "fin": 4,
+   "final": "n",
+   "glyphs": 5,
+   "ini": 48,
+   "onset": "x",
+   "rank": 51,
+   "types_in": 1,
+   "w": "saiin"
+  },
+  {
+   "count": 83,
+   "family": "r",
+   "fin": 4,
+   "final": "r",
+   "glyphs": 1,
+   "ini": 1,
+   "onset": "x",
+   "rank": 52,
+   "types_in": 3,
+   "w": "r"
+  },
+  {
+   "count": 81,
+   "family": "sh",
+   "fin": 0,
+   "final": "y",
+   "glyphs": 5,
+   "ini": 3,
+   "onset": "S",
+   "rank": 53,
+   "types_in": 2,
+   "w": "sheedy"
+  },
+  {
+   "count": 77,
+   "family": "o",
+   "fin": 0,
+   "final": "o",
+   "glyphs": 1,
+   "ini": 11,
+   "onset": "o",
+   "rank": 54,
+   "types_in": 3,
+   "w": "o"
+  },
+  {
+   "count": 76,
+   "family": "qot",
+   "fin": 4,
+   "final": "y",
+   "glyphs": 7,
+   "ini": 10,
+   "onset": "Q",
+   "rank": 55,
+   "types_in": 1,
+   "w": "qoteedy"
+  },
+  {
+   "count": 62,
+   "family": "qot",
+   "fin": 6,
+   "final": "r",
+   "glyphs": 5,
+   "ini": 2,
+   "onset": "Q",
+   "rank": 58,
+   "types_in": 1,
+   "w": "qotar"
+  },
+  {
+   "count": 58,
+   "family": "qot",
+   "fin": 4,
+   "final": "n",
+   "glyphs": 6,
+   "ini": 2,
+   "onset": "Q",
+   "rank": 63,
+   "types_in": 1,
+   "w": "qotain"
+  },
+  {
+   "count": 57,
+   "family": "chcth",
+   "fin": 5,
+   "final": "y",
+   "glyphs": 3,
+   "ini": 0,
+   "onset": "C",
+   "rank": 65,
+   "types_in": 1,
+   "w": "chcthy"
+  },
+  {
+   "count": 54,
+   "family": "ch",
+   "fin": 3,
+   "final": "y",
+   "glyphs": 5,
+   "ini": 0,
+   "onset": "C",
+   "rank": 69,
+   "types_in": 2,
+   "w": "cheedy"
+  },
+  {
+   "count": 51,
+   "family": "s",
+   "fin": 7,
+   "final": "r",
+   "glyphs": 3,
+   "ini": 26,
+   "onset": "x",
+   "rank": 73,
+   "types_in": 1,
+   "w": "sar"
+  },
+  {
+   "count": 43,
+   "family": "cho",
+   "fin": 1,
+   "final": "y",
+   "glyphs": 4,
+   "ini": 0,
+   "onset": "C",
+   "rank": 88,
+   "types_in": 1,
+   "w": "chody"
+  },
+  {
+   "count": 40,
+   "family": "aiii",
+   "fin": 2,
+   "final": "n",
+   "glyphs": 5,
+   "ini": 0,
+   "onset": "a",
+   "rank": 95,
+   "types_in": 1,
+   "w": "aiiin"
+  },
+  {
+   "count": 37,
+   "family": "ot",
+   "fin": 24,
+   "final": "m",
+   "glyphs": 4,
+   "ini": 0,
+   "onset": "o",
+   "rank": 101,
+   "types_in": 1,
+   "w": "otam"
+  },
+  {
+   "count": 35,
+   "family": "olch",
+   "fin": 8,
+   "final": "y",
+   "glyphs": 6,
+   "ini": 1,
+   "onset": "o",
+   "rank": 108,
+   "types_in": 1,
+   "w": "olchedy"
+  },
+  {
+   "count": 33,
+   "family": "sheckh",
+   "fin": 1,
+   "final": "y",
+   "glyphs": 4,
+   "ini": 0,
+   "onset": "S",
+   "rank": 117,
+   "types_in": 1,
+   "w": "sheckhy"
+  },
+  {
+   "count": 31,
+   "family": "lk",
+   "fin": 2,
+   "final": "r",
+   "glyphs": 4,
+   "ini": 0,
+   "onset": "x",
+   "rank": 125,
+   "types_in": 1,
+   "w": "lkar"
+  },
+  {
+   "count": 29,
+   "family": "checth",
+   "fin": 3,
+   "final": "y",
+   "glyphs": 4,
+   "ini": 0,
+   "onset": "C",
+   "rank": 131,
+   "types_in": 1,
+   "w": "checthy"
+  },
+  {
+   "count": 27,
+   "family": "ke",
+   "fin": 1,
+   "final": "y",
+   "glyphs": 4,
+   "ini": 0,
+   "onset": "G",
+   "rank": 143,
+   "types_in": 1,
+   "w": "keey"
+  },
+  {
+   "count": 27,
+   "family": "lk",
+   "fin": 2,
+   "final": "y",
+   "glyphs": 5,
+   "ini": 1,
+   "onset": "x",
+   "rank": 144,
+   "types_in": 1,
+   "w": "lkedy"
+  },
+  {
+   "count": 21,
+   "family": "qotch",
+   "fin": 2,
+   "final": "y",
+   "glyphs": 6,
+   "ini": 0,
+   "onset": "Q",
+   "rank": 182,
+   "types_in": 1,
+   "w": "qotchdy"
+  },
+  {
+   "count": 12,
+   "family": "olsh",
+   "fin": 2,
+   "final": "y",
+   "glyphs": 5,
+   "ini": 3,
+   "onset": "o",
+   "rank": 273,
+   "types_in": 1,
+   "w": "olshey"
+  },
+  {
+   "count": 10,
+   "family": "shee",
+   "fin": 0,
+   "final": "e",
+   "glyphs": 3,
+   "ini": 0,
+   "onset": "S",
+   "rank": 306,
+   "types_in": 1,
+   "w": "shee"
+  },
+  {
+   "count": 10,
+   "family": "l",
+   "fin": 3,
+   "final": "r",
+   "glyphs": 2,
+   "ini": 0,
+   "onset": "x",
+   "rank": 313,
+   "types_in": 1,
+   "w": "lr"
+  }
+ ]
+}

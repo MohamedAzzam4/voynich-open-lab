@@ -1,0 +1,109 @@
+{
+ "real": {
+  "occ": 240,
+  "rep": 110,
+  "words": 70
+ },
+ "seeds": [
+  {
+   "chain_ratio": 19.777656205287045,
+   "head_overlap": 0.6785714285714286,
+   "mass_ratio": 0.8444513715710723,
+   "median_rank": 16.0,
+   "modal": 1.0,
+   "occ": 28,
+   "overlap_real": 0.3,
+   "position": {
+    "fin": 0.10623386204352638,
+    "ini": 0.11434894872740686,
+    "int": 0.7794171892290668,
+    "tokens": 5422
+   },
+   "rep": 14,
+   "rep_overlap_real": 0.0,
+   "seed": 1,
+   "share_mean": 0.7166666666666667,
+   "words": 28
+  },
+  {
+   "chain_ratio": 16.93996965298267,
+   "head_overlap": 0.6,
+   "mass_ratio": 0.7880081678113978,
+   "median_rank": 15.5,
+   "modal": 1.0,
+   "occ": 22,
+   "overlap_real": 0.22857142857142856,
+   "position": {
+    "fin": 0.11095406360424029,
+    "ini": 0.10082449941107186,
+    "int": 0.7882214369846878,
+    "tokens": 4245
+   },
+   "rep": 11,
+   "rep_overlap_real": 0.0,
+   "seed": 2,
+   "share_mean": 0.5850649350649351,
+   "words": 20
+  },
+  {
+   "chain_ratio": 27.328548073064734,
+   "head_overlap": 0.5555555555555556,
+   "mass_ratio": 0.7884241245136187,
+   "median_rank": 22,
+   "modal": 1.0,
+   "occ": 28,
+   "overlap_real": 0.3142857142857143,
+   "position": {
+    "fin": 0.09930098684210527,
+    "ini": 0.1079358552631579,
+    "int": 0.7927631578947368,
+    "tokens": 4864
+   },
+   "rep": 14,
+   "rep_overlap_real": 0.0,
+   "seed": 3,
+   "share_mean": 0.6396825396825396,
+   "words": 27
+  },
+  {
+   "chain_ratio": 27.61216005684244,
+   "head_overlap": 0.6666666666666666,
+   "mass_ratio": 0.8686916627115963,
+   "median_rank": 18,
+   "modal": 1.0,
+   "occ": 36,
+   "overlap_real": 0.34285714285714286,
+   "position": {
+    "fin": 0.10627843494085533,
+    "ini": 0.10391264786169245,
+    "int": 0.7898089171974523,
+    "tokens": 5495
+   },
+   "rep": 18,
+   "rep_overlap_real": 0.0,
+   "seed": 4,
+   "share_mean": 0.5427248677248677,
+   "words": 27
+  },
+  {
+   "chain_ratio": 33.14685343704219,
+   "head_overlap": 0.7333333333333333,
+   "mass_ratio": 0.8855567805953694,
+   "median_rank": 10,
+   "modal": 1.0,
+   "occ": 14,
+   "overlap_real": 0.2,
+   "position": {
+    "fin": 0.10607569721115538,
+    "ini": 0.1100597609561753,
+    "int": 0.7838645418326693,
+    "tokens": 4016
+   },
+   "rep": 7,
+   "rep_overlap_real": 0.00909090909090909,
+   "seed": 5,
+   "share_mean": 0.5666666666666667,
+   "words": 15
+  }
+ ]
+}

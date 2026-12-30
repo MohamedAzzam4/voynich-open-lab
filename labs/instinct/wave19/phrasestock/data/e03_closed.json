@@ -1,0 +1,2082 @@
+{
+ "arabic": {
+  "half_split": {
+   "rep_both": 519,
+   "rep_both_share": 0.4188861985472155,
+   "rep_types": 1239,
+   "stock_both": 737,
+   "stock_both_share": 0.7297029702970297,
+   "stock_words": 1010,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.2143700206550605
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 317,
+     "tokens": 2317,
+     "types": 1085
+    },
+    {
+     "decile": 2,
+     "stock_words": 474,
+     "tokens": 4636,
+     "types": 1924
+    },
+    {
+     "decile": 3,
+     "stock_words": 597,
+     "tokens": 6956,
+     "types": 2680
+    },
+    {
+     "decile": 4,
+     "stock_words": 696,
+     "tokens": 9258,
+     "types": 3352
+    },
+    {
+     "decile": 5,
+     "stock_words": 784,
+     "tokens": 11578,
+     "types": 4078
+    },
+    {
+     "decile": 6,
+     "stock_words": 869,
+     "tokens": 13887,
+     "types": 4766
+    },
+    {
+     "decile": 7,
+     "stock_words": 918,
+     "tokens": 16200,
+     "types": 5353
+    },
+    {
+     "decile": 8,
+     "stock_words": 958,
+     "tokens": 18520,
+     "types": 5882
+    },
+    {
+     "decile": 9,
+     "stock_words": 986,
+     "tokens": 20826,
+     "types": 6329
+    },
+    {
+     "decile": 10,
+     "stock_words": 1010,
+     "tokens": 23143,
+     "types": 6778
+    }
+   ],
+   "stock_at_half": 784,
+   "total_types": 6778,
+   "total_words": 1010,
+   "types_at_half": 4078
+  }
+ },
+ "english_herbal": {
+  "half_split": {
+   "rep_both": 342,
+   "rep_both_share": 0.2585034013605442,
+   "rep_types": 1323,
+   "stock_both": 447,
+   "stock_both_share": 0.7028301886792453,
+   "stock_words": 636,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.2939906441165887
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 261,
+     "tokens": 2317,
+     "types": 686
+    },
+    {
+     "decile": 2,
+     "stock_words": 349,
+     "tokens": 4628,
+     "types": 1065
+    },
+    {
+     "decile": 3,
+     "stock_words": 415,
+     "tokens": 6943,
+     "types": 1322
+    },
+    {
+     "decile": 4,
+     "stock_words": 456,
+     "tokens": 9257,
+     "types": 1515
+    },
+    {
+     "decile": 5,
+     "stock_words": 473,
+     "tokens": 11577,
+     "types": 1709
+    },
+    {
+     "decile": 6,
+     "stock_words": 504,
+     "tokens": 13891,
+     "types": 1976
+    },
+    {
+     "decile": 7,
+     "stock_words": 542,
+     "tokens": 16207,
+     "types": 2283
+    },
+    {
+     "decile": 8,
+     "stock_words": 584,
+     "tokens": 18519,
+     "types": 2471
+    },
+    {
+     "decile": 9,
+     "stock_words": 624,
+     "tokens": 20827,
+     "types": 2621
+    },
+    {
+     "decile": 10,
+     "stock_words": 636,
+     "tokens": 23143,
+     "types": 2779
+    }
+   ],
+   "stock_at_half": 473,
+   "total_types": 2779,
+   "total_words": 636,
+   "types_at_half": 1709
+  }
+ },
+ "english_index": {
+  "half_split": {
+   "rep_both": 295,
+   "rep_both_share": 0.47351524879614765,
+   "rep_types": 623,
+   "stock_both": 364,
+   "stock_both_share": 0.8387096774193549,
+   "stock_words": 434,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.2420237870492732
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 128,
+     "tokens": 2315,
+     "types": 968
+    },
+    {
+     "decile": 2,
+     "stock_words": 199,
+     "tokens": 4633,
+     "types": 1706
+    },
+    {
+     "decile": 3,
+     "stock_words": 265,
+     "tokens": 6948,
+     "types": 2327
+    },
+    {
+     "decile": 4,
+     "stock_words": 312,
+     "tokens": 9256,
+     "types": 2869
+    },
+    {
+     "decile": 5,
+     "stock_words": 345,
+     "tokens": 11575,
+     "types": 3353
+    },
+    {
+     "decile": 6,
+     "stock_words": 380,
+     "tokens": 13886,
+     "types": 3813
+    },
+    {
+     "decile": 7,
+     "stock_words": 395,
+     "tokens": 16200,
+     "types": 4252
+    },
+    {
+     "decile": 8,
+     "stock_words": 412,
+     "tokens": 18514,
+     "types": 4627
+    },
+    {
+     "decile": 9,
+     "stock_words": 425,
+     "tokens": 20832,
+     "types": 4988
+    },
+    {
+     "decile": 10,
+     "stock_words": 434,
+     "tokens": 23143,
+     "types": 5297
+    }
+   ],
+   "stock_at_half": 345,
+   "total_types": 5297,
+   "total_words": 434,
+   "types_at_half": 3353
+  }
+ },
+ "english_law": {
+  "half_split": {
+   "rep_both": 399,
+   "rep_both_share": 0.4164926931106472,
+   "rep_types": 958,
+   "stock_both": 405,
+   "stock_both_share": 0.7848837209302325,
+   "stock_words": 516,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.29523547232167446
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 164,
+     "tokens": 2318,
+     "types": 742
+    },
+    {
+     "decile": 2,
+     "stock_words": 253,
+     "tokens": 4640,
+     "types": 1303
+    },
+    {
+     "decile": 3,
+     "stock_words": 310,
+     "tokens": 6946,
+     "types": 1648
+    },
+    {
+     "decile": 4,
+     "stock_words": 359,
+     "tokens": 9262,
+     "types": 2051
+    },
+    {
+     "decile": 5,
+     "stock_words": 404,
+     "tokens": 11578,
+     "types": 2362
+    },
+    {
+     "decile": 6,
+     "stock_words": 427,
+     "tokens": 13884,
+     "types": 2644
+    },
+    {
+     "decile": 7,
+     "stock_words": 457,
+     "tokens": 16206,
+     "types": 2948
+    },
+    {
+     "decile": 8,
+     "stock_words": 482,
+     "tokens": 18520,
+     "types": 3234
+    },
+    {
+     "decile": 9,
+     "stock_words": 498,
+     "tokens": 20836,
+     "types": 3416
+    },
+    {
+     "decile": 10,
+     "stock_words": 516,
+     "tokens": 23143,
+     "types": 3631
+    }
+   ],
+   "stock_at_half": 404,
+   "total_types": 3631,
+   "total_words": 516,
+   "types_at_half": 2362
+  }
+ },
+ "english_med": {
+  "half_split": {
+   "rep_both": 830,
+   "rep_both_share": 0.5485789821546596,
+   "rep_types": 1513,
+   "stock_both": 619,
+   "stock_both_share": 0.8645251396648045,
+   "stock_words": 716,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.4104129263913824
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 277,
+     "tokens": 2323,
+     "types": 746
+    },
+    {
+     "decile": 2,
+     "stock_words": 397,
+     "tokens": 4630,
+     "types": 1177
+    },
+    {
+     "decile": 3,
+     "stock_words": 499,
+     "tokens": 6946,
+     "types": 1493
+    },
+    {
+     "decile": 4,
+     "stock_words": 567,
+     "tokens": 9266,
+     "types": 1738
+    },
+    {
+     "decile": 5,
+     "stock_words": 609,
+     "tokens": 11574,
+     "types": 1937
+    },
+    {
+     "decile": 6,
+     "stock_words": 648,
+     "tokens": 13889,
+     "types": 2138
+    },
+    {
+     "decile": 7,
+     "stock_words": 678,
+     "tokens": 16205,
+     "types": 2304
+    },
+    {
+     "decile": 8,
+     "stock_words": 700,
+     "tokens": 18523,
+     "types": 2455
+    },
+    {
+     "decile": 9,
+     "stock_words": 708,
+     "tokens": 20835,
+     "types": 2633
+    },
+    {
+     "decile": 10,
+     "stock_words": 716,
+     "tokens": 23143,
+     "types": 2785
+    }
+   ],
+   "stock_at_half": 609,
+   "total_types": 2785,
+   "total_words": 716,
+   "types_at_half": 1937
+  }
+ },
+ "english_pp": {
+  "half_split": {
+   "rep_both": 354,
+   "rep_both_share": 0.427536231884058,
+   "rep_types": 828,
+   "stock_both": 412,
+   "stock_both_share": 0.8728813559322034,
+   "stock_words": 472,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.36024844720496896
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 178,
+     "tokens": 2316,
+     "types": 823
+    },
+    {
+     "decile": 2,
+     "stock_words": 251,
+     "tokens": 4635,
+     "types": 1223
+    },
+    {
+     "decile": 3,
+     "stock_words": 321,
+     "tokens": 6942,
+     "types": 1515
+    },
+    {
+     "decile": 4,
+     "stock_words": 360,
+     "tokens": 9262,
+     "types": 1753
+    },
+    {
+     "decile": 5,
+     "stock_words": 389,
+     "tokens": 11578,
+     "types": 1985
+    },
+    {
+     "decile": 6,
+     "stock_words": 418,
+     "tokens": 13885,
+     "types": 2265
+    },
+    {
+     "decile": 7,
+     "stock_words": 436,
+     "tokens": 16200,
+     "types": 2496
+    },
+    {
+     "decile": 8,
+     "stock_words": 453,
+     "tokens": 18515,
+     "types": 2723
+    },
+    {
+     "decile": 9,
+     "stock_words": 465,
+     "tokens": 20837,
+     "types": 2876
+    },
+    {
+     "decile": 10,
+     "stock_words": 472,
+     "tokens": 23143,
+     "types": 3059
+    }
+   ],
+   "stock_at_half": 389,
+   "total_types": 3059,
+   "total_words": 472,
+   "types_at_half": 1985
+  }
+ },
+ "english_recipes": {
+  "half_split": {
+   "rep_both": 745,
+   "rep_both_share": 0.41620111731843573,
+   "rep_types": 1790,
+   "stock_both": 524,
+   "stock_both_share": 0.7903469079939668,
+   "stock_words": 663,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.4174057649667406
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 229,
+     "tokens": 2316,
+     "types": 419
+    },
+    {
+     "decile": 2,
+     "stock_words": 336,
+     "tokens": 4630,
+     "types": 881
+    },
+    {
+     "decile": 3,
+     "stock_words": 427,
+     "tokens": 6948,
+     "types": 1092
+    },
+    {
+     "decile": 4,
+     "stock_words": 497,
+     "tokens": 9259,
+     "types": 1242
+    },
+    {
+     "decile": 5,
+     "stock_words": 547,
+     "tokens": 11577,
+     "types": 1383
+    },
+    {
+     "decile": 6,
+     "stock_words": 568,
+     "tokens": 13885,
+     "types": 1472
+    },
+    {
+     "decile": 7,
+     "stock_words": 603,
+     "tokens": 16200,
+     "types": 1555
+    },
+    {
+     "decile": 8,
+     "stock_words": 631,
+     "tokens": 18513,
+     "types": 1634
+    },
+    {
+     "decile": 9,
+     "stock_words": 647,
+     "tokens": 20834,
+     "types": 1737
+    },
+    {
+     "decile": 10,
+     "stock_words": 663,
+     "tokens": 23143,
+     "types": 1804
+    }
+   ],
+   "stock_at_half": 547,
+   "total_types": 1804,
+   "total_words": 663,
+   "types_at_half": 1383
+  }
+ },
+ "english_recipes2": {
+  "half_split": {
+   "rep_both": 501,
+   "rep_both_share": 0.4103194103194103,
+   "rep_types": 1221,
+   "stock_both": 479,
+   "stock_both_share": 0.7738287560581584,
+   "stock_words": 619,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.28989284679988414
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 120,
+     "tokens": 2324,
+     "types": 845
+    },
+    {
+     "decile": 2,
+     "stock_words": 325,
+     "tokens": 4634,
+     "types": 1336
+    },
+    {
+     "decile": 3,
+     "stock_words": 416,
+     "tokens": 6949,
+     "types": 1628
+    },
+    {
+     "decile": 4,
+     "stock_words": 460,
+     "tokens": 9263,
+     "types": 1827
+    },
+    {
+     "decile": 5,
+     "stock_words": 492,
+     "tokens": 11570,
+     "types": 2096
+    },
+    {
+     "decile": 6,
+     "stock_words": 516,
+     "tokens": 13892,
+     "types": 2417
+    },
+    {
+     "decile": 7,
+     "stock_words": 544,
+     "tokens": 16201,
+     "types": 2706
+    },
+    {
+     "decile": 8,
+     "stock_words": 574,
+     "tokens": 18519,
+     "types": 3094
+    },
+    {
+     "decile": 9,
+     "stock_words": 601,
+     "tokens": 20831,
+     "types": 3301
+    },
+    {
+     "decile": 10,
+     "stock_words": 619,
+     "tokens": 23143,
+     "types": 3453
+    }
+   ],
+   "stock_at_half": 492,
+   "total_types": 3453,
+   "total_words": 619,
+   "types_at_half": 2096
+  }
+ },
+ "english_tech": {
+  "half_split": {
+   "rep_both": 583,
+   "rep_both_share": 0.3795572916666667,
+   "rep_types": 1536,
+   "stock_both": 505,
+   "stock_both_share": 0.7866043613707165,
+   "stock_words": 642,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.37753833402403647
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 198,
+     "tokens": 2317,
+     "types": 611
+    },
+    {
+     "decile": 2,
+     "stock_words": 290,
+     "tokens": 4639,
+     "types": 957
+    },
+    {
+     "decile": 3,
+     "stock_words": 358,
+     "tokens": 6951,
+     "types": 1230
+    },
+    {
+     "decile": 4,
+     "stock_words": 434,
+     "tokens": 9258,
+     "types": 1473
+    },
+    {
+     "decile": 5,
+     "stock_words": 500,
+     "tokens": 11581,
+     "types": 1709
+    },
+    {
+     "decile": 6,
+     "stock_words": 544,
+     "tokens": 13884,
+     "types": 1905
+    },
+    {
+     "decile": 7,
+     "stock_words": 574,
+     "tokens": 16210,
+     "types": 2059
+    },
+    {
+     "decile": 8,
+     "stock_words": 602,
+     "tokens": 18512,
+     "types": 2191
+    },
+    {
+     "decile": 9,
+     "stock_words": 629,
+     "tokens": 20835,
+     "types": 2303
+    },
+    {
+     "decile": 10,
+     "stock_words": 642,
+     "tokens": 23143,
+     "types": 2413
+    }
+   ],
+   "stock_at_half": 500,
+   "total_types": 2413,
+   "total_words": 642,
+   "types_at_half": 1709
+  }
+ },
+ "german_effi": {
+  "half_split": {
+   "rep_both": 223,
+   "rep_both_share": 0.5247058823529411,
+   "rep_types": 425,
+   "stock_both": 279,
+   "stock_both_share": 0.9087947882736156,
+   "stock_words": 307,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.25363636363636366
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 109,
+     "tokens": 2319,
+     "types": 894
+    },
+    {
+     "decile": 2,
+     "stock_words": 148,
+     "tokens": 4639,
+     "types": 1479
+    },
+    {
+     "decile": 3,
+     "stock_words": 192,
+     "tokens": 6947,
+     "types": 1941
+    },
+    {
+     "decile": 4,
+     "stock_words": 229,
+     "tokens": 9260,
+     "types": 2401
+    },
+    {
+     "decile": 5,
+     "stock_words": 250,
+     "tokens": 11571,
+     "types": 2795
+    },
+    {
+     "decile": 6,
+     "stock_words": 265,
+     "tokens": 13889,
+     "types": 3238
+    },
+    {
+     "decile": 7,
+     "stock_words": 279,
+     "tokens": 16198,
+     "types": 3580
+    },
+    {
+     "decile": 8,
+     "stock_words": 293,
+     "tokens": 18513,
+     "types": 3918
+    },
+    {
+     "decile": 9,
+     "stock_words": 300,
+     "tokens": 20832,
+     "types": 4168
+    },
+    {
+     "decile": 10,
+     "stock_words": 307,
+     "tokens": 23143,
+     "types": 4400
+    }
+   ],
+   "stock_at_half": 250,
+   "total_types": 4400,
+   "total_words": 307,
+   "types_at_half": 2795
+  }
+ },
+ "german_pharm": {
+  "half_split": {
+   "rep_both": 69,
+   "rep_both_share": 0.23958333333333334,
+   "rep_types": 288,
+   "stock_both": 222,
+   "stock_both_share": 0.6646706586826348,
+   "stock_words": 334,
+   "top70_both_share": 0.9857142857142858,
+   "vocab_both_share": 0.18671339812012108
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 73,
+     "tokens": 2314,
+     "types": 1060
+    },
+    {
+     "decile": 2,
+     "stock_words": 123,
+     "tokens": 4630,
+     "types": 1859
+    },
+    {
+     "decile": 3,
+     "stock_words": 155,
+     "tokens": 6942,
+     "types": 2595
+    },
+    {
+     "decile": 4,
+     "stock_words": 210,
+     "tokens": 9259,
+     "types": 3239
+    },
+    {
+     "decile": 5,
+     "stock_words": 248,
+     "tokens": 11576,
+     "types": 3689
+    },
+    {
+     "decile": 6,
+     "stock_words": 262,
+     "tokens": 13884,
+     "types": 4203
+    },
+    {
+     "decile": 7,
+     "stock_words": 277,
+     "tokens": 16198,
+     "types": 4808
+    },
+    {
+     "decile": 8,
+     "stock_words": 300,
+     "tokens": 18519,
+     "types": 5349
+    },
+    {
+     "decile": 9,
+     "stock_words": 310,
+     "tokens": 20826,
+     "types": 5827
+    },
+    {
+     "decile": 10,
+     "stock_words": 334,
+     "tokens": 23143,
+     "types": 6277
+    }
+   ],
+   "stock_at_half": 248,
+   "total_types": 6277,
+   "total_words": 334,
+   "types_at_half": 3689
+  }
+ },
+ "german_prozess": {
+  "half_split": {
+   "rep_both": 152,
+   "rep_both_share": 0.36363636363636365,
+   "rep_types": 418,
+   "stock_both": 260,
+   "stock_both_share": 0.8637873754152824,
+   "stock_words": 301,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.27559832223044656
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 81,
+     "tokens": 2318,
+     "types": 831
+    },
+    {
+     "decile": 2,
+     "stock_words": 153,
+     "tokens": 4631,
+     "types": 1361
+    },
+    {
+     "decile": 3,
+     "stock_words": 184,
+     "tokens": 6949,
+     "types": 1806
+    },
+    {
+     "decile": 4,
+     "stock_words": 218,
+     "tokens": 9262,
+     "types": 2182
+    },
+    {
+     "decile": 5,
+     "stock_words": 239,
+     "tokens": 11571,
+     "types": 2626
+    },
+    {
+     "decile": 6,
+     "stock_words": 254,
+     "tokens": 13894,
+     "types": 2964
+    },
+    {
+     "decile": 7,
+     "stock_words": 266,
+     "tokens": 16202,
+     "types": 3291
+    },
+    {
+     "decile": 8,
+     "stock_words": 278,
+     "tokens": 18517,
+     "types": 3551
+    },
+    {
+     "decile": 9,
+     "stock_words": 292,
+     "tokens": 20827,
+     "types": 3819
+    },
+    {
+     "decile": 10,
+     "stock_words": 301,
+     "tokens": 23143,
+     "types": 4053
+    }
+   ],
+   "stock_at_half": 239,
+   "total_types": 4053,
+   "total_words": 301,
+   "types_at_half": 2626
+  }
+ },
+ "german_recipes": {
+  "half_split": {
+   "rep_both": 438,
+   "rep_both_share": 0.4625131995776135,
+   "rep_types": 947,
+   "stock_both": 360,
+   "stock_both_share": 0.8108108108108109,
+   "stock_words": 444,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.28861256544502617
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 163,
+     "tokens": 2316,
+     "types": 715
+    },
+    {
+     "decile": 2,
+     "stock_words": 227,
+     "tokens": 4633,
+     "types": 1055
+    },
+    {
+     "decile": 3,
+     "stock_words": 282,
+     "tokens": 6946,
+     "types": 1374
+    },
+    {
+     "decile": 4,
+     "stock_words": 324,
+     "tokens": 9263,
+     "types": 1651
+    },
+    {
+     "decile": 5,
+     "stock_words": 354,
+     "tokens": 11573,
+     "types": 1872
+    },
+    {
+     "decile": 6,
+     "stock_words": 385,
+     "tokens": 13890,
+     "types": 2035
+    },
+    {
+     "decile": 7,
+     "stock_words": 398,
+     "tokens": 16201,
+     "types": 2242
+    },
+    {
+     "decile": 8,
+     "stock_words": 420,
+     "tokens": 18513,
+     "types": 2509
+    },
+    {
+     "decile": 9,
+     "stock_words": 435,
+     "tokens": 20827,
+     "types": 2706
+    },
+    {
+     "decile": 10,
+     "stock_words": 444,
+     "tokens": 23143,
+     "types": 3056
+    }
+   ],
+   "stock_at_half": 354,
+   "total_types": 3056,
+   "total_words": 444,
+   "types_at_half": 1872
+  }
+ },
+ "hebrew": {
+  "half_split": {
+   "rep_both": 117,
+   "rep_both_share": 0.1421628189550425,
+   "rep_types": 823,
+   "stock_both": 423,
+   "stock_both_share": 0.611271676300578,
+   "stock_words": 692,
+   "top70_both_share": 0.9714285714285714,
+   "vocab_both_share": 0.19278732726659925
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 163,
+     "tokens": 2317,
+     "types": 1022
+    },
+    {
+     "decile": 2,
+     "stock_words": 270,
+     "tokens": 4643,
+     "types": 1764
+    },
+    {
+     "decile": 3,
+     "stock_words": 349,
+     "tokens": 6951,
+     "types": 2383
+    },
+    {
+     "decile": 4,
+     "stock_words": 403,
+     "tokens": 9259,
+     "types": 2945
+    },
+    {
+     "decile": 5,
+     "stock_words": 448,
+     "tokens": 11583,
+     "types": 3497
+    },
+    {
+     "decile": 6,
+     "stock_words": 514,
+     "tokens": 13884,
+     "types": 4062
+    },
+    {
+     "decile": 7,
+     "stock_words": 570,
+     "tokens": 16201,
+     "types": 4568
+    },
+    {
+     "decile": 8,
+     "stock_words": 588,
+     "tokens": 18523,
+     "types": 5074
+    },
+    {
+     "decile": 9,
+     "stock_words": 659,
+     "tokens": 20833,
+     "types": 5522
+    },
+    {
+     "decile": 10,
+     "stock_words": 692,
+     "tokens": 23143,
+     "types": 5934
+    }
+   ],
+   "stock_at_half": 448,
+   "total_types": 5934,
+   "total_words": 692,
+   "types_at_half": 3497
+  }
+ },
+ "it2a": {
+  "half_split": {
+   "rep_both": 25,
+   "rep_both_share": 0.26881720430107525,
+   "rep_types": 93,
+   "stock_both": 64,
+   "stock_both_share": 1.0,
+   "stock_words": 64,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.22219917012448132
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 12,
+     "tokens": 2286,
+     "types": 989
+    },
+    {
+     "decile": 2,
+     "stock_words": 37,
+     "tokens": 4565,
+     "types": 1553
+    },
+    {
+     "decile": 3,
+     "stock_words": 47,
+     "tokens": 6854,
+     "types": 1918
+    },
+    {
+     "decile": 4,
+     "stock_words": 55,
+     "tokens": 9135,
+     "types": 2257
+    },
+    {
+     "decile": 5,
+     "stock_words": 56,
+     "tokens": 11418,
+     "types": 2668
+    },
+    {
+     "decile": 6,
+     "stock_words": 59,
+     "tokens": 13695,
+     "types": 3111
+    },
+    {
+     "decile": 7,
+     "stock_words": 63,
+     "tokens": 15978,
+     "types": 3654
+    },
+    {
+     "decile": 8,
+     "stock_words": 63,
+     "tokens": 18260,
+     "types": 4004
+    },
+    {
+     "decile": 9,
+     "stock_words": 63,
+     "tokens": 20538,
+     "types": 4392
+    },
+    {
+     "decile": 10,
+     "stock_words": 64,
+     "tokens": 22822,
+     "types": 4820
+    }
+   ],
+   "stock_at_half": 56,
+   "total_types": 4820,
+   "total_words": 64,
+   "types_at_half": 2668
+  }
+ },
+ "italian": {
+  "half_split": {
+   "rep_both": 180,
+   "rep_both_share": 0.3854389721627409,
+   "rep_types": 467,
+   "stock_both": 321,
+   "stock_both_share": 0.8537234042553191,
+   "stock_words": 376,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.2554632867132867
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 124,
+     "tokens": 2320,
+     "types": 872
+    },
+    {
+     "decile": 2,
+     "stock_words": 190,
+     "tokens": 4630,
+     "types": 1503
+    },
+    {
+     "decile": 3,
+     "stock_words": 230,
+     "tokens": 6943,
+     "types": 2039
+    },
+    {
+     "decile": 4,
+     "stock_words": 256,
+     "tokens": 9265,
+     "types": 2512
+    },
+    {
+     "decile": 5,
+     "stock_words": 285,
+     "tokens": 11572,
+     "types": 2865
+    },
+    {
+     "decile": 6,
+     "stock_words": 316,
+     "tokens": 13887,
+     "types": 3202
+    },
+    {
+     "decile": 7,
+     "stock_words": 330,
+     "tokens": 16199,
+     "types": 3497
+    },
+    {
+     "decile": 8,
+     "stock_words": 347,
+     "tokens": 18514,
+     "types": 3875
+    },
+    {
+     "decile": 9,
+     "stock_words": 358,
+     "tokens": 20829,
+     "types": 4262
+    },
+    {
+     "decile": 10,
+     "stock_words": 376,
+     "tokens": 23143,
+     "types": 4576
+    }
+   ],
+   "stock_at_half": 285,
+   "total_types": 4576,
+   "total_words": 376,
+   "types_at_half": 2865
+  }
+ },
+ "italian_recipes": {
+  "half_split": {
+   "rep_both": 663,
+   "rep_both_share": 0.533816425120773,
+   "rep_types": 1242,
+   "stock_both": 564,
+   "stock_both_share": 0.8610687022900764,
+   "stock_words": 655,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.3198223209328151
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 254,
+     "tokens": 2320,
+     "types": 820
+    },
+    {
+     "decile": 2,
+     "stock_words": 352,
+     "tokens": 4631,
+     "types": 1330
+    },
+    {
+     "decile": 3,
+     "stock_words": 437,
+     "tokens": 6951,
+     "types": 1671
+    },
+    {
+     "decile": 4,
+     "stock_words": 511,
+     "tokens": 9259,
+     "types": 2018
+    },
+    {
+     "decile": 5,
+     "stock_words": 544,
+     "tokens": 11574,
+     "types": 2286
+    },
+    {
+     "decile": 6,
+     "stock_words": 579,
+     "tokens": 13890,
+     "types": 2524
+    },
+    {
+     "decile": 7,
+     "stock_words": 602,
+     "tokens": 16204,
+     "types": 2753
+    },
+    {
+     "decile": 8,
+     "stock_words": 627,
+     "tokens": 18516,
+     "types": 3022
+    },
+    {
+     "decile": 9,
+     "stock_words": 647,
+     "tokens": 20827,
+     "types": 3306
+    },
+    {
+     "decile": 10,
+     "stock_words": 655,
+     "tokens": 23143,
+     "types": 3602
+    }
+   ],
+   "stock_at_half": 544,
+   "total_types": 3602,
+   "total_words": 655,
+   "types_at_half": 2286
+  }
+ },
+ "latin_agri": {
+  "half_split": {
+   "rep_both": 46,
+   "rep_both_share": 0.35658914728682173,
+   "rep_types": 129,
+   "stock_both": 163,
+   "stock_both_share": 0.8274111675126904,
+   "stock_words": 197,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.18187274909963985
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 28,
+     "tokens": 2316,
+     "types": 1258
+    },
+    {
+     "decile": 2,
+     "stock_words": 62,
+     "tokens": 4637,
+     "types": 2292
+    },
+    {
+     "decile": 3,
+     "stock_words": 104,
+     "tokens": 6951,
+     "types": 3219
+    },
+    {
+     "decile": 4,
+     "stock_words": 129,
+     "tokens": 9257,
+     "types": 4056
+    },
+    {
+     "decile": 5,
+     "stock_words": 143,
+     "tokens": 11574,
+     "types": 4846
+    },
+    {
+     "decile": 6,
+     "stock_words": 165,
+     "tokens": 13926,
+     "types": 5663
+    },
+    {
+     "decile": 7,
+     "stock_words": 186,
+     "tokens": 16221,
+     "types": 6366
+    },
+    {
+     "decile": 8,
+     "stock_words": 190,
+     "tokens": 18515,
+     "types": 7027
+    },
+    {
+     "decile": 9,
+     "stock_words": 194,
+     "tokens": 20835,
+     "types": 7738
+    },
+    {
+     "decile": 10,
+     "stock_words": 197,
+     "tokens": 23143,
+     "types": 8330
+    }
+   ],
+   "stock_at_half": 143,
+   "total_types": 8330,
+   "total_words": 197,
+   "types_at_half": 4846
+  }
+ },
+ "latin_arch": {
+  "half_split": {
+   "rep_both": 101,
+   "rep_both_share": 0.3754646840148699,
+   "rep_types": 269,
+   "stock_both": 230,
+   "stock_both_share": 0.756578947368421,
+   "stock_words": 304,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.1870689655172414
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 120,
+     "tokens": 2319,
+     "types": 1037
+    },
+    {
+     "decile": 2,
+     "stock_words": 161,
+     "tokens": 4632,
+     "types": 1795
+    },
+    {
+     "decile": 3,
+     "stock_words": 207,
+     "tokens": 6970,
+     "types": 2487
+    },
+    {
+     "decile": 4,
+     "stock_words": 238,
+     "tokens": 9258,
+     "types": 3175
+    },
+    {
+     "decile": 5,
+     "stock_words": 251,
+     "tokens": 11575,
+     "types": 3899
+    },
+    {
+     "decile": 6,
+     "stock_words": 263,
+     "tokens": 13905,
+     "types": 4429
+    },
+    {
+     "decile": 7,
+     "stock_words": 267,
+     "tokens": 16202,
+     "types": 5116
+    },
+    {
+     "decile": 8,
+     "stock_words": 282,
+     "tokens": 18516,
+     "types": 5727
+    },
+    {
+     "decile": 9,
+     "stock_words": 297,
+     "tokens": 20867,
+     "types": 6365
+    },
+    {
+     "decile": 10,
+     "stock_words": 304,
+     "tokens": 23143,
+     "types": 6960
+    }
+   ],
+   "stock_at_half": 251,
+   "total_types": 6960,
+   "total_words": 304,
+   "types_at_half": 3899
+  }
+ },
+ "latin_caesar": {
+  "half_split": {
+   "rep_both": 99,
+   "rep_both_share": 0.4090909090909091,
+   "rep_types": 242,
+   "stock_both": 267,
+   "stock_both_share": 0.853035143769968,
+   "stock_words": 313,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.25070758230299417
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 88,
+     "tokens": 2319,
+     "types": 1177
+    },
+    {
+     "decile": 2,
+     "stock_words": 160,
+     "tokens": 4638,
+     "types": 2024
+    },
+    {
+     "decile": 3,
+     "stock_words": 202,
+     "tokens": 6944,
+     "types": 2780
+    },
+    {
+     "decile": 4,
+     "stock_words": 234,
+     "tokens": 9266,
+     "types": 3392
+    },
+    {
+     "decile": 5,
+     "stock_words": 251,
+     "tokens": 11580,
+     "types": 4027
+    },
+    {
+     "decile": 6,
+     "stock_words": 271,
+     "tokens": 13924,
+     "types": 4671
+    },
+    {
+     "decile": 7,
+     "stock_words": 286,
+     "tokens": 16206,
+     "types": 5178
+    },
+    {
+     "decile": 8,
+     "stock_words": 299,
+     "tokens": 18512,
+     "types": 5704
+    },
+    {
+     "decile": 9,
+     "stock_words": 307,
+     "tokens": 20854,
+     "types": 6246
+    },
+    {
+     "decile": 10,
+     "stock_words": 313,
+     "tokens": 23143,
+     "types": 6713
+    }
+   ],
+   "stock_at_half": 251,
+   "total_types": 6713,
+   "total_words": 313,
+   "types_at_half": 4027
+  }
+ },
+ "latin_conf": {
+  "half_split": {
+   "rep_both": 67,
+   "rep_both_share": 0.15654205607476634,
+   "rep_types": 428,
+   "stock_both": 258,
+   "stock_both_share": 0.6898395721925134,
+   "stock_words": 374,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.19639904464449753
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 73,
+     "tokens": 2316,
+     "types": 1105
+    },
+    {
+     "decile": 2,
+     "stock_words": 102,
+     "tokens": 4634,
+     "types": 1929
+    },
+    {
+     "decile": 3,
+     "stock_words": 140,
+     "tokens": 6942,
+     "types": 2616
+    },
+    {
+     "decile": 4,
+     "stock_words": 171,
+     "tokens": 9261,
+     "types": 3064
+    },
+    {
+     "decile": 5,
+     "stock_words": 205,
+     "tokens": 11570,
+     "types": 3466
+    },
+    {
+     "decile": 6,
+     "stock_words": 229,
+     "tokens": 13889,
+     "types": 3929
+    },
+    {
+     "decile": 7,
+     "stock_words": 281,
+     "tokens": 16203,
+     "types": 4297
+    },
+    {
+     "decile": 8,
+     "stock_words": 323,
+     "tokens": 18522,
+     "types": 4672
+    },
+    {
+     "decile": 9,
+     "stock_words": 339,
+     "tokens": 20833,
+     "types": 5090
+    },
+    {
+     "decile": 10,
+     "stock_words": 374,
+     "tokens": 23143,
+     "types": 5443
+    }
+   ],
+   "stock_at_half": 205,
+   "total_types": 5443,
+   "total_words": 374,
+   "types_at_half": 3466
+  }
+ },
+ "latin_law": {
+  "half_split": {
+   "rep_both": 254,
+   "rep_both_share": 0.2702127659574468,
+   "rep_types": 940,
+   "stock_both": 500,
+   "stock_both_share": 0.6896551724137931,
+   "stock_words": 725,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.27095877721167205
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 180,
+     "tokens": 2325,
+     "types": 936
+    },
+    {
+     "decile": 2,
+     "stock_words": 302,
+     "tokens": 4657,
+     "types": 1535
+    },
+    {
+     "decile": 3,
+     "stock_words": 401,
+     "tokens": 6997,
+     "types": 1970
+    },
+    {
+     "decile": 4,
+     "stock_words": 479,
+     "tokens": 9268,
+     "types": 2313
+    },
+    {
+     "decile": 5,
+     "stock_words": 522,
+     "tokens": 11570,
+     "types": 2594
+    },
+    {
+     "decile": 6,
+     "stock_words": 569,
+     "tokens": 13886,
+     "types": 2912
+    },
+    {
+     "decile": 7,
+     "stock_words": 625,
+     "tokens": 16201,
+     "types": 3245
+    },
+    {
+     "decile": 8,
+     "stock_words": 673,
+     "tokens": 18517,
+     "types": 3595
+    },
+    {
+     "decile": 9,
+     "stock_words": 703,
+     "tokens": 20853,
+     "types": 3956
+    },
+    {
+     "decile": 10,
+     "stock_words": 725,
+     "tokens": 23143,
+     "types": 4318
+    }
+   ],
+   "stock_at_half": 522,
+   "total_types": 4318,
+   "total_words": 725,
+   "types_at_half": 2594
+  }
+ },
+ "latin_nat": {
+  "half_split": {
+   "rep_both": 35,
+   "rep_both_share": 0.32710280373831774,
+   "rep_types": 107,
+   "stock_both": 147,
+   "stock_both_share": 0.8076923076923077,
+   "stock_words": 182,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.1352386869628249
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 22,
+     "tokens": 2322,
+     "types": 1382
+    },
+    {
+     "decile": 2,
+     "stock_words": 43,
+     "tokens": 4643,
+     "types": 2440
+    },
+    {
+     "decile": 3,
+     "stock_words": 58,
+     "tokens": 6950,
+     "types": 3429
+    },
+    {
+     "decile": 4,
+     "stock_words": 92,
+     "tokens": 9260,
+     "types": 4462
+    },
+    {
+     "decile": 5,
+     "stock_words": 116,
+     "tokens": 11574,
+     "types": 5458
+    },
+    {
+     "decile": 6,
+     "stock_words": 130,
+     "tokens": 13899,
+     "types": 6378
+    },
+    {
+     "decile": 7,
+     "stock_words": 146,
+     "tokens": 16215,
+     "types": 7296
+    },
+    {
+     "decile": 8,
+     "stock_words": 161,
+     "tokens": 18523,
+     "types": 8194
+    },
+    {
+     "decile": 9,
+     "stock_words": 179,
+     "tokens": 20834,
+     "types": 8948
+    },
+    {
+     "decile": 10,
+     "stock_words": 182,
+     "tokens": 23143,
+     "types": 9657
+    }
+   ],
+   "stock_at_half": 116,
+   "total_types": 9657,
+   "total_words": 182,
+   "types_at_half": 5458
+  }
+ },
+ "latin_recipes": {
+  "half_split": {
+   "rep_both": 88,
+   "rep_both_share": 0.22506393861892582,
+   "rep_types": 391,
+   "stock_both": 173,
+   "stock_both_share": 0.6528301886792452,
+   "stock_words": 265,
+   "top70_both_share": 0.9428571428571428,
+   "vocab_both_share": 0.21969189551239116
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 17,
+     "tokens": 628,
+     "types": 386
+    },
+    {
+     "decile": 2,
+     "stock_words": 75,
+     "tokens": 1183,
+     "types": 641
+    },
+    {
+     "decile": 3,
+     "stock_words": 95,
+     "tokens": 1765,
+     "types": 834
+    },
+    {
+     "decile": 4,
+     "stock_words": 130,
+     "tokens": 2353,
+     "types": 961
+    },
+    {
+     "decile": 5,
+     "stock_words": 148,
+     "tokens": 2936,
+     "types": 1096
+    },
+    {
+     "decile": 6,
+     "stock_words": 170,
+     "tokens": 3517,
+     "types": 1180
+    },
+    {
+     "decile": 7,
+     "stock_words": 195,
+     "tokens": 4110,
+     "types": 1255
+    },
+    {
+     "decile": 8,
+     "stock_words": 255,
+     "tokens": 4689,
+     "types": 1366
+    },
+    {
+     "decile": 9,
+     "stock_words": 261,
+     "tokens": 5274,
+     "types": 1437
+    },
+    {
+     "decile": 10,
+     "stock_words": 265,
+     "tokens": 5864,
+     "types": 1493
+    }
+   ],
+   "stock_at_half": 148,
+   "total_types": 1493,
+   "total_words": 265,
+   "types_at_half": 1096
+  }
+ },
+ "spanish": {
+  "half_split": {
+   "rep_both": 290,
+   "rep_both_share": 0.4184704184704185,
+   "rep_types": 693,
+   "stock_both": 317,
+   "stock_both_share": 0.8025316455696202,
+   "stock_words": 395,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.23117338003502627
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 106,
+     "tokens": 2315,
+     "types": 860
+    },
+    {
+     "decile": 2,
+     "stock_words": 172,
+     "tokens": 4638,
+     "types": 1460
+    },
+    {
+     "decile": 3,
+     "stock_words": 208,
+     "tokens": 6949,
+     "types": 1931
+    },
+    {
+     "decile": 4,
+     "stock_words": 271,
+     "tokens": 9257,
+     "types": 2520
+    },
+    {
+     "decile": 5,
+     "stock_words": 305,
+     "tokens": 11574,
+     "types": 2949
+    },
+    {
+     "decile": 6,
+     "stock_words": 337,
+     "tokens": 13891,
+     "types": 3281
+    },
+    {
+     "decile": 7,
+     "stock_words": 361,
+     "tokens": 16204,
+     "types": 3645
+    },
+    {
+     "decile": 8,
+     "stock_words": 380,
+     "tokens": 18517,
+     "types": 3948
+    },
+    {
+     "decile": 9,
+     "stock_words": 393,
+     "tokens": 20829,
+     "types": 4265
+    },
+    {
+     "decile": 10,
+     "stock_words": 395,
+     "tokens": 23143,
+     "types": 4568
+    }
+   ],
+   "stock_at_half": 305,
+   "total_types": 4568,
+   "total_words": 395,
+   "types_at_half": 2949
+  }
+ },
+ "voynich": {
+  "half_split": {
+   "rep_both": 32,
+   "rep_both_share": 0.2909090909090909,
+   "rep_types": 110,
+   "stock_both": 70,
+   "stock_both_share": 1.0,
+   "stock_words": 70,
+   "top70_both_share": 1.0,
+   "vocab_both_share": 0.21874352063031308
+  },
+  "saturation": {
+   "rows": [
+    {
+     "decile": 1,
+     "stock_words": 15,
+     "tokens": 2318,
+     "types": 966
+    },
+    {
+     "decile": 2,
+     "stock_words": 38,
+     "tokens": 4629,
+     "types": 1524
+    },
+    {
+     "decile": 3,
+     "stock_words": 50,
+     "tokens": 6948,
+     "types": 1908
+    },
+    {
+     "decile": 4,
+     "stock_words": 58,
+     "tokens": 9258,
+     "types": 2243
+    },
+    {
+     "decile": 5,
+     "stock_words": 61,
+     "tokens": 11575,
+     "types": 2654
+    },
+    {
+     "decile": 6,
+     "stock_words": 63,
+     "tokens": 13894,
+     "types": 3121
+    },
+    {
+     "decile": 7,
+     "stock_words": 67,
+     "tokens": 16199,
+     "types": 3667
+    },
+    {
+     "decile": 8,
+     "stock_words": 67,
+     "tokens": 18522,
+     "types": 4030
+    },
+    {
+     "decile": 9,
+     "stock_words": 69,
+     "tokens": 20827,
+     "types": 4413
+    },
+    {
+     "decile": 10,
+     "stock_words": 70,
+     "tokens": 23143,
+     "types": 4823
+    }
+   ],
+   "stock_at_half": 61,
+   "total_types": 4823,
+   "total_words": 70,
+   "types_at_half": 2654
+  }
+ }
+}
