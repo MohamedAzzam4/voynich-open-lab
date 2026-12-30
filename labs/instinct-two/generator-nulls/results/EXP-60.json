@@ -1,0 +1,60 @@
+{
+  "exp_id": "EXP-60",
+  "lane": "gen",
+  "claim": "E4: a null that preserves within-page repeat structure and destroys only the page association, to decide whether E3's ExMI residue is an artefact of repeat structure.",
+  "pre_registered": "labs/instinct-two/gen/PRE_REGISTRATION-E4.md (committed before the run)",
+  "scope": {
+    "corpus": "data/ZL3b-n.txt Currier B prose 87 pages",
+    "null": "frequency-profile-preserving label swap, 30 random page pairs, seeds 1-3",
+    "statistic": "ExMI = MI(words;pages) - mean of 5,000 shuffles, seed 11"
+  },
+  "metrics": {
+    "real_ExMI": 0.24833508332852228,
+    "null_ExMI": [
+      0.4083066235800388,
+      0.4102864590478972,
+      0.3875615376954844
+    ],
+    "null_linefill": [
+      -0.1153,
+      -0.1159,
+      -0.0899
+    ],
+    "null_BMI": [
+      0.0678,
+      0.0772,
+      0.0784
+    ],
+    "generator_ExMI": [
+      0.1818,
+      0.2055,
+      0.2794
+    ]
+  },
+  "nulls": {
+    "permutation": {
+      "n": 5000,
+      "seed": 11
+    },
+    "label_swap_seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "verdict": "INCONCLUSIVE - the null as constructed is invalid",
+  "seeds": {
+    "nulls": [
+      1,
+      2,
+      3
+    ],
+    "generator": [
+      41,
+      42,
+      43
+    ]
+  },
+  "code_sha": "label_swap inline at the EXP-60 commit",
+  "notes": "The label-swap null gives ExMI 0.388/0.410/0.388, ABOVE the real 0.248, and collapses boundary MI to 0.07-0.08. Swapping whole word classes between pages preserves each page's count profile but makes page vocabularies disjoint, which raises the very statistic it was meant to null out; it also destroys adjacency, so it is not repeat-preserving in the sense required. A null that preserves repeat structure, boundary structure and destroys only page association is not constructible by relabelling; the only topic-free model available is the generator, which is E3. The pre-registered rule would read 'repeat structure explains the residue' mechanically; that reading is rejected because the null overshoots rather than matches, and the report says so."
+}

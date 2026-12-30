@@ -388,3 +388,41 @@ section 14 identifies as outside this family.
 Not run in this round: the brief's secondary check (train a section classifier on the
 synthetic corpus, test it on the real one, and the reverse). It is the right second route
 and it does not depend on the line-fill gate; it needs about one run of its own.
+
+## 16. E4 (EXP-60) — the sharper null, and why permutation cannot build it
+
+`PRE_REGISTRATION-E4.md`. The N1 result called for a null that keeps within-page repeat
+structure and destroys only the page association. The construction tried was a
+frequency-profile-preserving label swap: for a random pair of pages, permute whole word
+labels between them within each within-page count class, so every page's count profile is
+unchanged.
+
+| corpus | ExMI | BMI | line fill |
+| --- | --- | --- | --- |
+| real | 0.2483 | 0.2468 | −0.197 |
+| null, swap seed 1 | **0.4083** | 0.0678 | −0.115 |
+| null, swap seed 2 | **0.4103** | 0.0772 | −0.116 |
+| null, swap seed 3 | **0.3876** | 0.0784 | −0.090 |
+| generator (E3) | 0.222 (sd 0.051) | 0.240 | −0.082 |
+
+**Verdict: INCONCLUSIVE — the null is invalid, and the reason is the result.** Swapping
+whole word classes between pages preserves each page's count profile but makes the two
+pages' vocabularies disjoint, and ExMI is a measure of exactly that disjointness, so the
+null overshoots the real value by 0.14 bits instead of matching it. It also destroys
+adjacency, so boundary MI collapses to 0.07: it is not repeat-preserving in the sense the
+test needs.
+
+The pre-registered rule, read mechanically, would say "repeat structure explains the
+residue" because `ExMI(null) ≥ ExMI(real) − 0.02`. That reading is rejected here and the
+report says why: a null that lands 0.14 bits *above* the observation has not matched the
+structure it was supposed to hold fixed.
+
+What this establishes is narrower but real: **ExMI is dominated by between-page vocabulary
+sharing.** The real manuscript shares more vocabulary across pages than a random
+reassignment does, which is why its ExMI is lower than the swap null's. Any future test of
+page association has to hold the sharing fixed, and permutation cannot do that while also
+holding adjacency fixed. The only topic-free model on this branch that holds both is the
+generator itself, which is E3's comparison — partial, for the line-fill reason.
+
+The E5 section-classifier cross-test (`PRE_REGISTRATION-E5.md`, also committed) was not
+run in this session; it is the next run and does not depend on any of the above.
