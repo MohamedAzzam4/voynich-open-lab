@@ -1,0 +1,119 @@
+{
+ "real": {
+  "tokens": 23120,
+  "types": 4810,
+  "H1": 3.8602,
+  "H2": 1.9304,
+  "IoC": 0.0767,
+  "MPD_corpus": 0.7815,
+  "MPD_page": 0.5411,
+  "boundary_MI": 0.2489,
+  "y_before_qo_pct": 78.08,
+  "y_before_o_pct": 38.04,
+  "crossline_y_before_qo_pct": 45.28,
+  "crossline_y_before_o_pct": 39.11,
+  "lag1_repeat_pct": 0.925,
+  "linefill_corr": -0.2043,
+  "lines": 2478,
+  "mean_words_per_line": 9.33,
+  "mean_word_len": 5.09,
+  "daiin": 305,
+  "rep3": 110,
+  "rep4": 1,
+  "distinct3": 18179
+ },
+ "synthetic": {
+  "tokens": 23463,
+  "types": 4068,
+  "H1": 3.8647,
+  "H2": 1.9926,
+  "IoC": 0.0768,
+  "MPD_corpus": 0.8269,
+  "MPD_page": 0.5023,
+  "boundary_MI": 0.2446,
+  "y_before_qo_pct": 79.63,
+  "y_before_o_pct": 39.74,
+  "crossline_y_before_qo_pct": 46.58,
+  "crossline_y_before_o_pct": 40.4,
+  "lag1_repeat_pct": 0.92,
+  "linefill_corr": -0.1401,
+  "lines": 2478,
+  "mean_words_per_line": 9.47,
+  "mean_word_len": 4.933,
+  "daiin": 301,
+  "rep3": 103,
+  "rep4": 4,
+  "distinct3": 18525
+ },
+ "rep": {
+  "real": {
+   "2": {
+    "types_with_repeats": 1588,
+    "extra": 3477,
+    "distinct": 17165
+   },
+   "3": {
+    "types_with_repeats": 110,
+    "extra": 130,
+    "distinct": 18049
+   },
+   "4": {
+    "types_with_repeats": 1,
+    "extra": 1,
+    "distinct": 15729
+   }
+  },
+  "synthetic": {
+   "2": {
+    "types_with_repeats": 1432,
+    "extra": 3320,
+    "distinct": 17665
+   },
+   "3": {
+    "types_with_repeats": 103,
+    "extra": 123,
+    "distinct": 18402
+   },
+   "4": {
+    "types_with_repeats": 4,
+    "extra": 4,
+    "distinct": 16080
+   }
+  }
+ },
+ "label_qo_pct": {
+  "real": [
+   2.36,
+   339
+  ],
+  "synthetic": [
+   0.0,
+   334
+  ]
+ },
+ "section_jsd": {
+  "real": 0.4397,
+  "synthetic": 0.4828
+ },
+ "params": {
+  "jitter": 0.2,
+  "q_family": 0.02,
+  "lift_exp": 0.95,
+  "fit_exp": 5.0,
+  "fit_bonus": 1.0,
+  "min_remaining": 2,
+  "last_window": 26,
+  "qo_after_y": 0.62,
+  "qo_line_start": 0.3,
+  "qo_elsewhere": 0.6,
+  "width_scale": 1.02,
+  "zipf": 1.0,
+  "repeat_keep": 0.75,
+  "eps_novel": 0.07,
+  "repeat_mult": 1.0,
+  "p_pair": 0.16,
+  "pair_alpha": 3.0,
+  "close_zone": 0,
+  "width_noise": 0.0
+ }
+}

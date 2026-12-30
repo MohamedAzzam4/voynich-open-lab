@@ -43,6 +43,8 @@ labs/instinct/
     └── 06-verifier-batch2-3/   # verifier's generator, HMM, section and line tests
 ```
 
+The 13-round generator arc and its final report are in [generator/](generator/README.md).
+
 The transcriptions are already in this repository at `data/ZL3b-n.txt` (Zandbergen-Landini, EVA, IVTFF 2.0) and `data/IT2a-n.txt` (Takahashi). Nothing here needs to download them again.
 
 ```bash
