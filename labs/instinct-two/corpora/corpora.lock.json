@@ -22,5 +22,17 @@
     "note": "Caesar, De Bello Gallico, Gutenberg 218, Latin.",
     "sha256": "84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c",
     "url": "https://www.gutenberg.org/cache/epub/218/pg218.txt"
+  },
+  "manuscript_manifest": {
+    "bytes": 403033,
+    "note": "IIIF Presentation 3 manifest for MS 408: 213 canvases, each labelled with its folio (1r, 1v, ...). This is the authoritative folio -> image map; the PDF has 214 pages because of duplicate scans.",
+    "sha256": "317d58fd9ea90392a83d9858a91eada3d0b41416a3c835857dc0154bd123a309",
+    "url": "https://collections.library.yale.edu/manifests/2002046"
+  },
+  "manuscript_pdf": {
+    "bytes": 118428581,
+    "note": "Beinecke MS 408, Yale 'Download as PDF' rendering of oid 2002046. 214 pages, 113 MB. Page order is the PDF's own; it contains duplicate scans (the earlier lab found pp. 179-180, 181-182 and p. 195 duplicating f106r), so map folios through the manifest, not by offset.",
+    "sha256": "b048d09835c66522cc7a6d93e3edf4693edacc403aa79f738c47a421d840f761",
+    "url": "https://collections.library.yale.edu/pdfs/2002046.pdf"
   }
 }

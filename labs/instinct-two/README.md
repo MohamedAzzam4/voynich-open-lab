@@ -18,11 +18,11 @@ labs/instinct-two/
 │   ├── metrics.py       the 15-metric scorecard, both variants of every contested metric
 │   ├── stats.py         seeds, permutation nulls, held-out-quire AUC, result envelope
 │   └── corpora.py       pinned control corpora (sha256 lock)
-├── corpora/             corpora.lock.json (committed) and cache/ (gitignored)
+├── corpora/             corpora.lock.json and folio_map.csv (committed), cache/ (gitignored)
 ├── tests/               golden tests against the published numbers
 ├── experiments/         REGISTRY.md: which EXP id belongs to which lane
 ├── RECONCILE.md         published number -> regenerated number -> verdict
-├── tools/               fetch_corpora.py
+├── tools/               fetch_corpora.py, manuscript.py
 ├── generator-nulls/     lane: generator and null models
 ├── content-tests/       lane: bifolio cause, parallel passages, clusters
 ├── structure-codebook/  lane: sandhi mechanism, type inventory, codebook structure
@@ -91,6 +91,30 @@ python3 -m unittest discover -s labs/instinct-two/tests -v
 Dependencies: `numpy` (present in the sandbox). Nothing else is imported by `lib/`.
 Lanes may add `scipy`, `pandas`, `pillow` in their own scripts and must say so in
 their report.
+
+## The manuscript scan
+
+The Beinecke scan is pinned but never committed. `tools/fetch_corpora.py` downloads it
+into the gitignored cache and records its sha256:
+
+- `manuscript_pdf`: `https://collections.library.yale.edu/pdfs/2002046.pdf`, 214 pages,
+  113 MB, sha256 `b048d098...`. It is the Yale "Download as PDF" rendering. It carries
+  duplicate scans (the antigravity lab found pp. 179-180, 181-182 and p. 195 repeating
+  f106r), so **never compute a PDF page from a folio by offset**.
+- `manuscript_manifest`: the IIIF Presentation 3 manifest, 213 canvases, each labelled
+  with its folio. This is the authoritative folio map, and it is what the visual lane
+  should use.
+
+```bash
+python3 labs/instinct-two/tools/manuscript.py list                 # every canvas and its label
+python3 labs/instinct-two/tools/manuscript.py url 88v --width 3000 # IIIF URL at 3000 px wide
+python3 labs/instinct-two/tools/manuscript.py crop 88v --width 3000 --out /tmp/f88v.jpg
+python3 labs/instinct-two/tools/manuscript.py pdf                  # cached PDF path
+```
+
+`corpora/folio_map.csv` records the resolved mapping for all 202 folios in ZL3b, with
+the canvas label, the canvas index and whether the match was exact, compound (foldout
+labels such as `94v and 95r`) or a `(part)` scan. All 202 resolve; none are missing.
 
 ## What a lane hands back
 

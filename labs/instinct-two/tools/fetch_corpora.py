@@ -28,7 +28,8 @@ def main() -> int:
     args = ap.parse_args()
     lock = corpora._read_lock()
     changed = False
-    for name, meta in corpora.SOURCES.items():
+    all_sources = {**corpora.SOURCES, **corpora.MANUSCRIPT}
+    for name, meta in all_sources.items():
         path = corpora.ensure(name)
         digest = sha256_of(path)
         size = os.path.getsize(path)

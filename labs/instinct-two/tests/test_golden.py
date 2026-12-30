@@ -111,6 +111,28 @@ class TestCorpora(unittest.TestCase):
         self.assertTrue(all(w.isalpha() for w in ws))
 
 
+class TestManuscript(unittest.TestCase):
+    def test_pinned(self):
+        lock = corpora._read_lock()
+        self.assertIn("manuscript_pdf", lock)
+        self.assertIn("manuscript_manifest", lock)
+
+    def test_every_transcription_folio_resolves(self):
+        import re
+        with open(ZL3B, encoding="utf-8", errors="replace") as fh:
+            text = fh.read()
+        folios = sorted(set(re.findall(r"^<f(\d+[rv])", text, re.M)))
+        self.assertGreater(len(folios), 190)
+        for f in folios:
+            entry = corpora.find(f)
+            self.assertIn("image_url", entry)
+            self.assertTrue(str(entry["image_url"]).startswith("https://"))
+
+    def test_image_url_is_iiif(self):
+        url = corpora.image_url("88v", 1200)
+        self.assertIn("/full/1200,/0/default.jpg", url)
+
+
 class TestGlyphs(unittest.TestCase):
     def test_digraphs_merge(self):
         self.assertEqual(glyphs("cthaiin"), ["cth", "a", "i", "i", "n"])
