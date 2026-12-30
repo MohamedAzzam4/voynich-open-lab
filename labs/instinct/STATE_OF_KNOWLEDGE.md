@@ -1,4 +1,4 @@
-# State of knowledge: Beinecke MS 408, branch `Instinct`, after wave 23
+# State of knowledge: Beinecke MS 408, branch `Instinct`, after wave 24
 
 Compiled 30 December 2026. This is the document to read before touching anything in
 `labs/instinct/`. It says what the branch has established, what it has falsified, which
@@ -13,10 +13,13 @@ fitted grammar and left the open list a residual and a one-parameter test, and a
 which put the nine-glyph cap on all fifteen measurements at once, replaced that one-parameter test
 with an answer and a boundary term, and reduced the residual to a level shift shared by every
 manuscript object, and after wave 23, which fitted the boundary term at section B's own size,
-closed the in-line boundary mutual information at fourteen of fifteen, and found the closing to be
-a smoothing effect rather than a structural fact about the text. The earlier version
+closed the in-line boundary mutual information at fourteen of fifteen on a per-seed count, and found the closing to be
+a smoothing effect rather than a structural fact about the text, and after wave 24, which put the
+table's weight and the cap's bound on one surface of ninety-nine arms, found that no single arm
+holds the fifteen, that the ceiling is thirteen once a measurement has to hold on all three seeds,
+and that the doubleton share is the one measurement no arm holds. The earlier version
 was compiled after wave 13 and stated things that
-waves 14 to 23 have since withdrawn, corrected, narrowed or reattributed.
+waves 14 to 24 have since withdrawn, corrected, narrowed or reattributed.
 Where that happened the correction is kept visible in §5 and §6 rather than tidied away, and
 the number that stands is the one in §1, §3 and §4.
 
@@ -161,8 +164,9 @@ particle and a syntactic class selection. The dependency is a property of how th
 produced. Wave 14 removed the last competing explanation: the collocation rule that wave 10
 put in charge moves the cross-line gap from 0.337 only to 0.304, and a rule that reads the
 pair count cannot reach 0.054. Wave 23 then fitted the same table at B's own size, closed the
-in-line MI at fourteen of fifteen, and found that the last 0.02 to 0.04 bits at that size are the
-estimator's and not the text's; §1.21 carries it.
+in-line MI at fourteen of fifteen on a per-seed count, and found that the last 0.02 to 0.04 bits at
+that size are the estimator's and not the text's; §1.21 carries it, and §1.22 reads the same arms as
+thirteen on the rule that a measurement must hold on all three seeds.
 
 ### 1.4 The line layer
 
@@ -695,8 +699,9 @@ thirteen,
 nine holds twelve in the implementation wave 21 ran and eleven in the one it named, the frontier
 is eleven, and the top-ten mass and the in-line boundary MI sit outside their bands at every
 bound from seven to sixteen (§1.19, §5.5). Wave 23 then put a boundary term fitted at B's own size
-beside the cap, closed the in-line MI and raised the ceiling to fourteen at the cost of the type
-count (§1.21, §5.6).
+beside the cap and closed the in-line MI at the cost of the type count, which it read as a ceiling
+of fourteen; wave 24 runs the two together and reads thirteen on the rule that a measurement must
+hold on all three seeds (§1.21, §1.22, §5.6, §5.7).
 Source: `wave21/saturation §2-§9`; `data/e01_reference.json`, `data/e02_decompose.json`,
 `data/e03_arms.json`, `data/e04_sweeps.json`, `data/e05_verdict.json`, `data/e06_constraint.json`;
 `tables/t01_reference.csv`, `tables/t03_arms.csv`, `tables/t04_sweeps.csv`,
@@ -713,7 +718,7 @@ The answer is no at every bound, and nine is not the best of them.
 
 | what the cap does | number | source |
 |---|---|---|
-| the ceiling on the fifteen | **thirteen** for the cap alone, reached by six arms; **fourteen** once a boundary term fitted at B's size is added (§1.21) | `wave22/combination §6, §8`; `wave23/boundaryfit §7`; `tables/t04_counts.csv`, `tables/t05_counts.csv` |
+| the ceiling on the fifteen | **thirteen** for the cap alone, reached by six arms, and **thirteen** for the cap and the boundary table together on the rule that a measurement must hold on all three seeds; fourteen is a per-seed reading of the same arms (§1.21, §1.22) | `wave22/combination §6, §8`; `wave23/boundaryfit §7`; `wave24/armone §2, §5`; `tables/t04_counts.csv`, `tables/t05_counts.csv`, `tables/t01_grid.csv` |
 | at nine glyphs | **twelve** in the deletion, **eleven** in the redraw | `tables/t02_endpoint.csv` |
 | what nine fails, deletion | the doubleton by 0.067 of a band width, the top-ten mass by 0.135, the in-line MI by 0.538 | same |
 | what nine fails, redraw | the same three plus breadth by 0.004; the doubleton by 0.219, the top-ten mass by 0.150, the in-line MI by 0.675 | same |
@@ -728,8 +733,9 @@ The answer is no at every bound, and nine is not the best of them.
 
 The six arms that reach thirteen are the cap at eleven in both implementations, the redraw at ten,
 wave 15's length law as wave 21 ran it, and the cap plus wave 14's form table at eleven and
-unbounded. Wave 23 raises the ceiling to fourteen with a boundary term beside the line machine
-rather than inside the cap, and none of the six arms here is that arm (§1.21). The pass count is a summary and not the verdict, because fifteen measurements have
+unbounded. Wave 23 added a boundary term beside the line machine rather than inside the cap and
+read fourteen; wave 24 puts the two mechanisms on one surface, holds no cell at fourteen, and
+leaves the ceiling at thirteen with wave 23's count scoped to a single seed (§1.21, §1.22). The pass count is a summary and not the verdict, because fifteen measurements have
 bands of different widths and B sits at one end of its own band for thirteen of them: every margin
 in this lane is signed and quoted in band widths, and a pass inside one seed range of an edge is
 called out rather than counted.
@@ -903,7 +909,7 @@ machine at the same protocol.
 | generated MI at k = 1 / 2 / 3 | 0.1963 / **0.2385** / 0.2332 | `data/e04_arms.json` |
 | a corpus-fitted table read at B's size, 0.90 / 0.95 | **0.1956 / 0.2108**, on four times the data | `data/e06_size.json`; `tables/t06_size.csv` |
 | a Dirichlet prior toward the marginal, a = 35 | held-out cross-entropy **2.8176** against 2.8312, asserted MI **0.2633** against 0.2499, generated 0.2719 / 0.2537 / 0.2619 | same |
-| on the fifteen at weight 0.95 | **fourteen**, fourteen and thirteen on the three seeds; types 1,633 against a ceiling of 1,571 | `tables/t05_counts.csv`, `tables/t04_profile.csv` |
+| on the fifteen at weight 0.95 | **fourteen**, fourteen and thirteen on the three seeds, which is **thirteen** on the rule that a measurement must hold on all three (§1.22); types 1,633 against a ceiling of 1,571 | `tables/t05_counts.csv`, `tables/t04_profile.csv` |
 
 **It closes, and what closes it is smoothing.** At weight 0.95 the three streams read 0.2748,
 0.2873 and 0.2737 against a floor of 0.2716, at a cost of 0.0053 bits per pair of held-out
@@ -959,8 +965,10 @@ by 62 types, 0.10 to 0.25 of a band width. Constraining the first glyph makes it
 from nothing but its own marginal, so more distinct words are drawn, and the type count is what
 pays. The nine-glyph cap buys the types back, at 1,520 to 1,577 with the table, and spends the
 doubleton, which rises to 0.1048 to 0.1309 against a ceiling of 0.116. The two mechanisms want
-opposite things, and no arm in the lane holds fifteen: **the ceiling is fourteen**, up from wave
-22's thirteen.
+opposite things, and no arm in the lane holds fifteen. The lane reads that as a ceiling of
+**fourteen**, up from wave 22's thirteen, on a count that lets a measurement pass on two seeds of
+three; wave 24 ran the two mechanisms together and reads **thirteen** on the all-three-seeds rule,
+with fourteen reached on a single seed (§1.22, §5.7).
 
 **The generated MI tracks the assertion, not the held-out information.** At 0.95 the table asserts
 0.2812 at B's contexts and the streams read 0.2748 to 0.2873; at 0.90 it asserts 0.2499 and the
@@ -980,6 +988,90 @@ Source: `wave23/boundaryfit §2-§8`; `data/e00_check.json`, `data/e01_bdiag.jso
 `data/e07_caps.json`; `tables/t01_ladder_B.csv`, `tables/t02_smoothing_B.csv`,
 `tables/t02b_width_B.csv`, `tables/t03_arms.csv`, `tables/t04_profile.csv`,
 `tables/t05_counts.csv`, `tables/t06_size.csv`.
+
+### 1.22 No single arm holds the fifteen, and the doubleton share is the measurement that binds
+
+Wave 23 measured the two mechanisms apart: the boundary table closes the in-line MI and the top-ten
+mass and costs the type count, the cap buys the type count back and opens the doubleton. Wave 24 ran
+them together. The table's weight is one axis at four values, 0.85, 0.90, 0.95 and 1.00; the cap's
+bound is the other at six, 8, 9, 10, 11, 12 and 14; every cell is three replications on wave 21's
+battery at wave 19's protocol. A Dirichlet strip of two concentrations across three bounds and
+three cells of the cap's other implementation sit beside the grid: **thirty-three cells, ninety-nine
+arm-seeds**, and the bands are wave 21's, unchanged and one-sided.
+
+| what the surface shows | number | source |
+|---|---|---|
+| the cells that hold thirteen on all three seeds | (0.95, 9), (0.95, 14) and every bound from eight to fourteen at weight 1.00; the lane's summary counts **nine** cells over the whole surface | `wave24/armone §2`; `tables/t01_grid.csv` |
+| the cells that hold fourteen | **none** | same |
+| the single seeds that reach fifteen | `jm095_b8` seed 217, `jm100_b8` seed 15 and `dir12_b9` seed 15, each in a different cell, and no cell twice | `wave24/armone §5`; `data/e05_surface.json` |
+| cells holding the doubleton / the type count / the in-line MI / the top-ten mass | **1 / 4 / 16 / 27** of thirty-three | `wave24/armone §3`; `tables/t03_per_measure.csv` |
+| the doubleton's worst margin over the surface | **−1.47** band widths, against −0.28 for the type count and −0.05 for the top-ten mass | same |
+| the doubleton's seed range inside one cell | 0.0062 to 0.0261, **0.44 to 1.82 band widths** on a band 0.0143 wide | `tables/t01_grid.csv` |
+| the two transcriptions of the same pages | B reads 0.10335 in ZL and 0.11286 in IT2a, **0.0095 apart, 0.66 of the band** | `data/e00_instrument.json` |
+| at the type count's own ceiling | the fitted relation puts the doubleton at 0.1146, a **tenth of a band width** inside its ceiling | `wave24/armone §4`; `tables/t05_relation.csv` |
+| weight 1.00 | the maximum-likelihood table, held-out information **−0.0309**, holding **thirteen** at every bound with an in-line MI of 0.307 to 0.316 | `wave24/armone §2`; `data/e00_instrument.json` |
+
+**No cell holds all fifteen, and the ceiling is thirteen on the branch's own rule.** On the reading
+this lane adopts, a measurement is held when all three replications are inside its band, and the
+plateau is thirteen: (0.95, 9), (0.95, 14) and the whole weight-1.00 row. Wave 23's fourteen is the
+per-seed reading of the same arms, and fifteen is reached on a single seed in three different cells
+and never twice in one. Both counts are reported, so a reader who prefers wave 23's reading gets
+fourteen back from the grid table. What decides the document's number is the branch's own rule,
+stated in wave 22 §9 and wave 23 §9 and applied here literally: a pass within one seed range of an
+edge is called out rather than counted.
+
+**The hole is the doubleton share, and it is the only measurement the surface never holds.** One
+cell of thirty-three, against four for the type count, sixteen for the in-line MI and twenty-seven
+for the top-ten mass. Its worst margin is 1.47 band widths, which is not a near miss. Eight of the
+fifteen are held in every cell: mean length, top-100 coverage, breadth, the novel share, the page
+measure, the `-m` law, the length-position ratio and the type-discovery slope. Three more miss on a
+single seed on one row: the hapax share at the tightest cap, the line-initial gallows rate at (0.85,
+9), and the cross-break MI in the weight-0.90 row.
+
+**The two requirements do not conflict in their means; they conflict inside the noise.** At bound
+eight with weight 0.95 and 1.00 both the type count's and the doubleton's means sit inside their
+bands, 0.1128 and 0.1168 against a ceiling of 0.116, and one seed in three is outside. What decides
+the cell is which of three marginal measurements a seed lands inside. The doubleton's seed range
+inside a single cell is 0.44 to 1.82 band widths, against 0.03 to 0.63 for the in-line MI and 0.02
+to 0.09 for the top-ten mass, so it is the only one of the three whose range crosses its own band.
+Where a requirement's band is narrower than its own replication error, one seed in three will
+satisfy it.
+
+**The recommendation is to stop scoring the doubleton share, and it is a recommendation rather than
+a result.** Four reasons, in the lane's order. No arm holds it with the type count, and one arm in
+thirty-three holds it at all, so a requirement no cell of a two-parameter surface meets is outside
+the surface rather than hidden in it. Its band of 0.0143 is narrower than the arm's own replication
+error, whose residual about the type-count relation is 0.0082, 0.57 of a band width. It is narrower
+than the disagreement between the branch's own two transcriptions of the same pages, 0.66 of a band.
+And at the type count's own ceiling the fitted relation leaves it a tenth of a band width inside its
+ceiling, so an arm that uses the whole of the type-count band has nothing left. The measurement
+stays a description of B, where it reads 0.103, and of every arm; what the lane recommends is that
+it stops being one of the fifteen a generator must satisfy. That is a decision about the record and
+not about the text, and it is recorded as open rather than taken (§4.3).
+
+**The type count stays.** It is held in four cells, all at bound eight, which is where the table's
+smoothing and the cap agree; the hapax share, the page measure and the type-discovery slope follow
+it, so dropping it would move three others; and it is the only band in the fifteen built on a
+different rule from the rest, B plus or minus 12 per cent rather than the sections' range widened 15
+per cent, which makes it the one band a later wave can re-derive without touching the other
+fourteen.
+
+**What the surface confirms.** The cap does not touch the in-line MI at any bound: held in no cell
+at weight 0.85 or 0.90, in four of six at 0.95 and in six of six at 1.00, and moving less than one
+seed range between bound eight and fourteen at a fixed weight. That is wave 22's result confirmed
+from a fourth direction. Wave 23's weight-0.95 closure and its likelihood-optimum caveat both stand,
+since the closure is available only above the held-out optimum. And eight of the fifteen held in
+every cell is waves 10 to 16 standing on the whole surface.
+
+**And the observation worth keeping.** Weight 1.00 is the maximum-likelihood table, with a held-out
+information of −0.0309 because an unsmoothed table asserts what it memorised, and it holds thirteen
+at every bound from eight to fourteen, failing only the type count and the doubleton, with the
+highest in-line MI in the lane, 0.307 to 0.316 against a floor of 0.272. **The branch's fifteen are
+within two measurements of being held by the one estimator its own criterion rejects.**
+Source: `wave24/armone §2-§9`; `data/e00_instrument.json`, `data/e01_repro.json`,
+`data/e02_grid.json`, `data/e03_dir.json`, `data/e04_drop.json`, `data/e05_surface.json`;
+`tables/t01_grid.csv`, `tables/t02_holds.csv`, `tables/t03_per_measure.csv`,
+`tables/t05_relation.csv`, `tables/t06_repro.csv`, `tables/t07_objects.csv`.
 
 ---
 
@@ -1034,7 +1126,10 @@ does the work, not the weakest one available.
 | The shortfall at B's size is the stream's size | a table fitted on the whole 23,143-token stream and generated at B's size reads **0.1956 to 0.2108**, worse than the table fitted on B at 0.2524 to 0.2786, and its held-out cross-entropy on B is 2.8702 against 2.8312 | `wave23/boundaryfit §6`; `data/e06_size.json`, `tables/t06_size.csv` |
 | Wave 14's smoothing family was adequate, and only its weight was at issue | a Dirichlet prior toward the marginal at a = 35 reaches a held-out cross-entropy of **2.8176** against the best Jelinek-Mercer weight's 2.8312 and asserts **0.2633** of MI against 0.2499, so the family was costing information | `wave23/boundaryfit §4, §5`; `data/e06_size.json`, `tables/t02_smoothing_B.csv` |
 | At B's size context width does not pay | two glyphs of context read **0.2385** generated against one glyph's 0.1963 and **0.2470** held-out against 0.2310, above the sandhi's 0.2316 | `wave23/boundaryfit §3, §5`; `tables/t02b_width_B.csv`, `data/e04_arms.json` |
-| The ceiling on the fifteen is thirteen | a boundary term fitted at B's size holds **fourteen**, fourteen and thirteen on three seeds, and the cap at nine with the table holds fourteen, thirteen and fourteen: the ceiling is **fourteen**, at the cost of the type count | `wave23/boundaryfit §7, §8`; `tables/t05_counts.csv`, `tables/t04_profile.csv` |
+| The ceiling on the fifteen is thirteen | a boundary term fitted at B's size holds fourteen, fourteen and thirteen on three seeds, and the cap at nine with the table holds fourteen, thirteen and fourteen, so the per-seed ceiling is **fourteen**; on the rule that a measurement must hold on all three seeds it is **thirteen**, and wave 24's surface of ninety-nine arms reaches fourteen in no cell | `wave23/boundaryfit §7, §8`; `wave24/armone §2, §5`; `tables/t05_counts.csv`, `tables/t01_grid.csv` |
+| A single arm holds the fifteen standing measurements | on a surface of the table's weight against the cap's bound, thirty-three cells and ninety-nine arm-seeds, **no cell holds fourteen** and the plateau is thirteen; fifteen is reached on one seed in three cells and never twice in the same cell | `wave24/armone §2, §5`; `tables/t01_grid.csv`, `tables/t02_holds.csv` |
+| The doubleton share is a requirement no arm can meet, or one that no arm has ever met | it is held in **one cell of thirty-three**, `jm090_b12`, and that cell fails the type count by 0.26 of a band width, so no arm holds both. Its band, 0.0143 wide, is narrower than the 0.0095 that separates the two transcriptions of the same pages | `wave24/armone §3, §6`; `tables/t03_per_measure.csv`, `data/e00_instrument.json` |
+| The two mechanisms want opposite things and each fixes what the other breaks | the opposition is real in the means, since the cap moves the doubleton's mean by half a band width between bound eight and fourteen and the type count by 0.4 of a band width the other way, and it is smaller than the arm's own seed range, 0.44 to 1.82 band widths: at bound eight with weight 0.95 or 1.00 both means are inside their bands | `wave24/armone §4, §7`; `tables/t01_grid.csv`, `tables/t05_relation.csv` |
 | The closure at weight 0.95 is identified by the branch's own fitting criterion | the criterion picks 0.90, where the same table reads a mean of **0.2524** and fails; two defensible estimators on the same data differ by **0.027** against a 0.02 gap, so the measurement at B's size is not identified and is recorded with the weight that carries it | `wave23/boundaryfit §4, §9`; `tables/t02_smoothing_B.csv`, `data/e05_lamarms.json` |
 
 ---
@@ -1081,7 +1176,7 @@ applied section by section measures each section's distance from the mixture
 | The `-m` word's identity | any `-m` word can end any line: swapping two of the 446 line-final `-m` tokens between their lines changes the line's association with its neighbours by 0.004 bits (z 0.54), against 0.42 bits for interior words | what selects a particular one. Not its context, not its line, not its frequency | `wave11/mword §4`; `wave12/semantics §5` |
 | Which words are frequent | the top 50 words are the most rigidly placed in the text (swap cost 3.177 against 0.512 for mid-frequency words) | a frequency-generating process. The inventory is a parameter in every model here, not an output | `wave12/semantics §5` |
 | The 65/35 section-to-page split | 0.158 of 0.242 bits is section, 0.085 page-within-section | what makes a section a section, beyond its label and its sizes | `wave10/pageclustering §2`; `wave13/pageprocess §6` |
-| The doubleton deficit | one bin, 57 types, r21 0.160 against a real minimum of 0.163, kink −0.550 (rank 1 of 25), 17 within-page repeats against a real median of 72; confirmed at B's size, where 0.103 is below every real corpus's minimum of 0.106 | a process that thins the rare end without destroying the clustering. The model side of this item closed in wave 15, where the length control moves the generated doubleton share from 0.103 to 0.109, exactly the corpus's; what is left is the manuscript's own deficit against real texts | `wave9/doubleton §1-§5`; `wave15/inventory §4`; `wave17/register §5` |
+| The doubleton deficit | one bin, 57 types, r21 0.160 against a real minimum of 0.163, kink −0.550 (rank 1 of 25), 17 within-page repeats against a real median of 72; confirmed at B's size, where 0.103 is below every real corpus's minimum of 0.106; and on wave 24's surface the one measurement no arm of thirty-three holds, with a band 0.0143 wide against a 0.0095 disagreement between the two transcriptions of the same pages | a process that thins the rare end without destroying the clustering. The model side of this item closed in wave 15, where the length control moves the generated doubleton share from 0.103 to 0.109, exactly the corpus's; what is left is the manuscript's own deficit against real texts, and, since wave 24, whether a band that narrow survives re-derivation from the branch's own objects, since a band narrower than the instrument is measuring the instrument (§1.22, §4.3) | `wave9/doubleton §1-§5`; `wave15/inventory §4`; `wave17/register §5`; `wave24/armone §3, §6`; `tables/t03_per_measure.csv` |
 | The phrase stock's content | 110 types from 70 words, median component rank 9 occurrence-weighted and 35.5 over the 70 distinct words, third word the modal continuation in 90 of 110, median gap 2,679 tokens, 3 of 110 types in both halves though all 70 of its words are | nothing in the content: the stock is the frequency head recombined, its glyph profile the top 70's to within 0.01, and its second-order excess the lowest of 26. What is unexplained is its smallness and its head-boundedness: 110 types from 70 words where a real corpus at this size has 107 to 1,790 from 182 to 1,010, with third-word fixity 0.382 against 0.484 to 0.746 | `wave19/phrasestock §2-§10`; `data/e02_control.json`, `data/e08_withdraw.json` |
 | The distributional residue | 0.49 bits of adjacency inside the line among the text's frequent words, last of 26, broad and weak, 82% of it on pairs of the corpus's 70 most frequent words, which are 56 of the stock's 70 | whether it is meaning, formulaic repetition, or a weak lexical habit. The branch cannot separate these, and the margin to the weakest real corpus is inside the null's standard error | `wave17/distributional §3-§6`; `wave19/phrasestock §8`; `data/e05_robust.json`, `data/e07_decomp.json` |
 | The section structure's origin | five sections, 65% of page association | curatorial, codicological, or compositional. Nothing measured | `wave10/pageclustering §8` |
@@ -1142,6 +1237,9 @@ stock's size, which wave 19 narrowed and did not close. Wave 23 answered §4.3, 
 leaves this list with the ceiling at fourteen, and the item it leaves in its place is which of the
 two measurements the table cannot hold at once, the type count and the doubleton, the record should
 keep; wave 23 also moved §4.5 from a statement about the stream to a statement about the smoothing.
+Wave 24 answered §4.3 in turn: no arm of a two-parameter surface holds the fifteen, the ceiling is
+thirteen on the all-three-seeds rule, and the doubleton share is the one measurement that stops it,
+so the item it leaves is the doubleton's band and whether the record keeps scoring it.
 Everything from 4.6 down was already open
 before wave 14 and no later wave has closed it; it is carried here because it is still open, not
 because a later wave restated it.
@@ -1157,9 +1255,12 @@ imposed by rejection. The item therefore needs a generator that draws the length
 jointly, which the branch does not have (§1.19, §5.5). Wave 23's boundary arms pay the same price
 from the other side: the table at weight 0.95 reads a ratio of 1.533 and the cap at nine with the
 table 1.651, against B's 2.140 and inside the band, so a generator that holds the onset and the
-ratio is still the branch's missing piece and no arm in either wave is one.
+ratio is still the branch's missing piece and no arm in either wave is one. Wave 24's thirty-three
+cells are not candidates either: the table arms are wave 14's mechanism with a weight and the cap is
+wave 21's parameter, so no cell on the surface is a process the branch would defend as a generator
+of Voynichese (§1.22).
 Source: `wave20/wordlength §7`; `wave22/combination §6`; `wave23/boundaryfit §7`;
-`data/e04_ratio.json`, `tables/t02_endpoint.csv`, `tables/t04_profile.csv`.
+`wave24/armone §9`; `data/e04_ratio.json`, `tables/t02_endpoint.csv`, `tables/t04_profile.csv`.
 
 **4.2 The level shift under the headroom relation.**
 The novel-form share is predicted across 33 objects by breadth times mean length minus log2 of the
@@ -1178,19 +1279,21 @@ also not by itself a separation, since the same regression's real residuals run 
 Source: `wave21/saturation §3, §5`; `wave22/headroom §2-§3`; `data/e02_decompose.json`,
 `data/e02_form.json`, `data/e06_constraint.json`.
 
-**4.3 An arm that holds all fifteen at once.**
-Wave 23 answered the question this item used to carry: a boundary term fitted at B's own size closes
-the in-line boundary MI, and the arm at weight 0.95 holds **fourteen** of fifteen on two seeds and
-thirteen on the third, where wave 22's ceiling was thirteen (§1.21). What the closure costs is the
-type count, 1,633 against a band ceiling of 1,571, and the nine-glyph cap buys the types back at
-1,520 to 1,577 and pushes the doubleton to 0.1048 to 0.1309 against a ceiling of 0.116. The two
-mechanisms move one of the two measurements the table cannot hold at once and open the other, and
-no arm in either wave holds fifteen. What is open is which of the two, the type count or the
-doubleton, the record should keep, and whether one arm can be built that holds both. The closure is
-not settled either: it sits at a weight the branch's own criterion does not pick, and the same data
-at the criterion's weight fails at 0.2524 (§3.3, §4.5).
-Source: `wave23/boundaryfit §7, §8`; `tables/t04_profile.csv`, `tables/t05_counts.csv`,
-`data/e07_caps.json`.
+**4.3 The doubleton's band, and whether the record keeps scoring it.**
+Wave 24 answered the question this item used to carry: no arm of a surface of thirty-three cells and
+ninety-nine arm-seeds holds the fifteen, the ceiling is thirteen on the rule that a measurement must
+hold on all three seeds, and the measurement that stops it is the doubleton share, held in one cell
+of thirty-three against four for the type count, sixteen for the in-line MI and twenty-seven for the
+top-ten mass (§1.22). Two questions are left and both are about the bands rather than the text. The
+first: whether the doubleton's band survives re-derivation from the branch's own objects, since it
+is the only band whose width, 0.0143, is smaller than the 0.0095 that separates two transcriptions
+of the same pages, and a lane that re-cuts a band would be answering its own question, so it was not
+done in wave 24. The second: whether the record keeps scoring the doubleton at all, which the lane
+recommends against for four sourced reasons and records as a recommendation, not a result (§1.22,
+§5.7). Neither question can be settled by generating anything, and until they are, the fifteen stay
+fifteen and the ceiling stays thirteen.
+Source: `wave24/armone §3, §6, §7, §9`; `tables/t03_per_measure.csv`, `tables/t05_relation.csv`,
+`data/e00_instrument.json`.
 
 **4.4 The phrase stock's size and head-boundedness.**
 110 types from 70 words where a real corpus at this size has 107 to 1,790 types from 182 to 1,010
@@ -1256,7 +1359,9 @@ instead. The first table is the record up to wave 13 and every row in it still s
 written. The second is what waves 14 to 17 forced. The third is what waves 19 and 20 forced, and its rows are the ones a reader is most likely to
 meet in an older quotation. The fourth is what wave 21 forced. The fifth is what wave 22 forced,
 and it is the one a reader quoting the cap or the residual will need. The sixth is what wave 23
-forced, seven sentences, and it is the one a reader quoting the boundary closure will need.
+forced, seven sentences, and it is the one a reader quoting the boundary closure will need. The
+seventh is what wave 24 forced, four scopings, and it is the one a reader quoting the ceiling or
+the doubleton will need.
 
 ### 5.1 The record to wave 13
 
@@ -1372,7 +1477,7 @@ forced, seven sentences, and it is the one a reader quoting the boundary closure
 
 | claim as first stated | what killed it | replacement | where |
 |---|---|---|---|
-| Wave 22: **the ceiling on the fifteen is thirteen** | a boundary term fitted at B's own size holds **fourteen** on two seeds and thirteen on the third, and the cap at nine with the table holds fourteen, thirteen and fourteen; no arm in either wave holds fifteen | **the boundary term is a second mechanism beside the cap, it holds the in-line MI and the top-ten mass, and the type count is what it costs. The ceiling is fourteen** | `wave23/boundaryfit §7, §8`; `tables/t05_counts.csv`, `tables/t04_profile.csv` |
+| Wave 22: **the ceiling on the fifteen is thirteen** | a boundary term fitted at B's own size holds **fourteen** on two seeds and thirteen on the third, and the cap at nine with the table holds fourteen, thirteen and fourteen; no arm in either wave holds fifteen | **the boundary term is a second mechanism beside the cap, it holds the in-line MI and the top-ten mass, and the type count is what it costs. The ceiling is fourteen** on a per-seed count, which wave 24 scopes to a single seed and re-reads as thirteen (§5.7) | `wave23/boundaryfit §7, §8`; `tables/t05_counts.csv`, `tables/t04_profile.csv` |
 | Wave 22's open item 1: whether a boundary term fitted at B's size closes the in-line MI | answered: it closes at **0.2748, 0.2873 and 0.2737** at weight 0.95, and the same table at the criterion's own weight 0.90 reads a mean of **0.2524** and fails. Two defensible estimators on the same data differ by 0.027 against the 0.02 gap being closed | **the measurement at B's size is not identified by the branch's fitting criterion: two estimators chosen by it land at 0.252 and 0.262, and a third, 0.0053 bits per pair worse on held-out cross-entropy, lands at 0.279. The closure is quoted with the weight that carries it, and a later wave should overrule this if it can** | `wave23/boundaryfit §4, §5, §9`; `tables/t02_smoothing_B.csv`, `data/e05_lamarms.json` |
 | Wave 22: **at B's size the finer table reads below the coarser one**, and the size is why | two glyphs of context fitted at B's size read **0.2385** generated against the sandhi's 0.2316, and the held-out information rises 0.231 to 0.247 with the second glyph | **at B's size context width pays. Wave 22's sentence is true of the one-glyph table it imported, and wave 14's corpus-size finding that width does not pay is a property of 23,143 tokens and not of the boundary term** | `wave23/boundaryfit §3, §8`; `tables/t02b_width_B.csv`, `data/e04_arms.json` |
 | Wave 22: the imported finer table closes **62 per cent** at B's size, so the shortfall is about the fit at that size | 62 per cent is a correct measurement of a table fitted at corpus size and weighted at the likelihood optimum; the same table fitted on B and weighted at 0.95 reads **88 per cent** of B's 0.3161 | **the boundary term closes about four fifths of the in-line MI at the branch's criterion and about nine tenths at a weight that costs 0.005 bits per pair of held-out cross-entropy, at B's size as at corpus size** | `wave23/boundaryfit §6, §8`; `data/e06_size.json`, `tables/t06_size.csv`; `wave14/boundary §5` for the corpus-size figure, which stands |
@@ -1385,12 +1490,25 @@ ratio pass in every arm of wave 23's lane, the `-m` law reads exactly 1.000 in t
 length-position ratio stays between 1.42 and 1.80. Wave 14's corpus-size numbers are untouched;
 what wave 23 scopes is their transport to a 6,259-token protocol.
 
+### 5.7 What wave 24 forced
+
+| claim as first stated | what killed it | replacement | where |
+|---|---|---|---|
+| Wave 23: **the ceiling on the fifteen is fourteen** | on the rule that a measurement must hold on all three seeds, no cell of a thirty-three-cell surface holds fourteen and the plateau is thirteen; fourteen is reached on a single seed in one cell, and fifteen on a single seed in three cells, never twice in the same one | **the ceiling is thirteen on the all-three-seeds rule and fourteen on a per-seed count of the same arms, and the difference between the two readings is the doubleton's replication error. Both counts are reported** | `wave24/armone §2, §5`; `tables/t01_grid.csv`, `tables/t02_holds.csv` |
+| Wave 22: "the doubleton is nobody's, and it is the measurement the record has never had an arm hold" | one arm holds it, `jm090_b12`, at 0.1087 / 0.1090 / 0.1151 on three seeds, bound twelve and weight 0.90 | **an arm holds the doubleton, and no arm holds it with the type count, which misses by 0.26 of a band width in the same cell** | `wave24/armone §7`; `tables/t02_holds.csv`, `tables/t01_grid.csv` |
+| Wave 23: "the two mechanisms want opposite things and each fixes what the other breaks" | the opposition is real in the means and smaller than the noise: at bound eight with weight 0.95 or 1.00 both means are inside their bands, and the doubleton's seed range inside one cell is 0.44 to 1.82 band widths | **the two requirements conflict inside the noise rather than in their means, and what decides a cell is which of three marginal measurements a seed lands inside** | `wave24/armone §4, §7`; `tables/t01_grid.csv`, `tables/t05_relation.csv` |
+| Wave 23 §7: "the two measurements pull in opposite directions in every arm of this lane" | false at bound eight, true from bound nine up | **the pull is a property of the cap from bound nine, not of the two mechanisms in every arm** | `wave24/armone §7`; `tables/t01_grid.csv` |
+
+Nothing in waves 4 to 16 is withdrawn. Eight of the fifteen are held in every cell of the surface,
+and the three that miss are single-seed misses on one row each, so the line layer, the character
+model, the page measure and the discovery curve stand across the whole surface.
+
 ---
 
 ## 6. Where two waves disagree, which one stands, and why
 
-Twenty-seven disagreements are on the record. Each is also a lesson about method, which is why they
-are kept rather than tidied away.
+Thirty disagreements are on the record. Each is also a lesson about method, which is why they are
+kept rather than tidied away.
 
 **6.1 The repetition anomaly. Wave 6 against wave 7. Wave 7 stands.**
 Wave 6 put the manuscript's 110 repeated trigram types outside every real corpus it had
@@ -1707,6 +1825,42 @@ what costs the information. **Lesson: an import carries the fitted table and not
 distribution, so a table fitted on a larger stream is a different model of the smaller object and
 not a better-estimated one.**
 
+**6.28 The pass count. Wave 23 against wave 24. Both numbers stand, and wave 24's rule decides
+which is the ceiling.**
+Wave 23 read fourteen of fifteen at a boundary weight of 0.95, taking a measurement as held when it
+passed on a seed: its three replications read 14, 14 and 13. Wave 24 ran the same arms inside a
+surface of the table's weight against the cap's bound and adopted the rule that a measurement is
+held when all three replications are inside its band, which gives thirteen, and found no cell at
+fourteen (`wave24/armone §2, §5`). Neither count is withdrawn: the per-seed reading is recoverable
+from the grid, and fifteen is reached on a single seed in three different cells and never twice in
+one. What decides the document's number is the branch's own method rule, stated in wave 22 §9 and
+wave 23 §9, that a pass within one seed range of an edge is called out rather than counted, applied
+literally. **Lesson: a pass count is a count under a rule, so the rule travels with the number, and
+a count that lets a measurement pass on one seed of three measures the seed.**
+
+**6.29 The doubleton. Wave 22 and wave 23 against wave 24. Wave 24 stands, and the claim narrows
+rather than falls.**
+Wave 22 wrote the doubleton as "nobody's", and wave 23 carried it as the measurement no arm holds.
+Wave 24's surface holds it in one cell of thirty-three, `jm090_b12`, at 0.1087 / 0.1090 / 0.1151 on
+three seeds (`wave24/armone §7`). The claim that it is nobody's is therefore false as stated and
+true as narrowed: no arm holds it together with the type count, which misses by 0.26 of a band
+width in the same cell, and its worst margin over the surface is 1.47 band widths. Wave 24 stands.
+**Lesson: "no arm holds it" is a claim about a surface, and it needs the surface's cells rather than
+one lane's arms to support it.**
+
+**6.30 The opposition of the two mechanisms. Wave 23 against wave 24. Wave 24 stands on the means
+and keeps wave 23's finding as a bound.**
+Wave 23 wrote that the boundary table and the cap want opposite things and that each fixes what the
+other breaks, from arms measured apart: the table's 1,633 types against a ceiling of 1,571 and the
+cap's doubleton at 0.121 against a ceiling of 0.116. Wave 24 ran them together and finds the
+opposition real in the means, where the cap moves the doubleton's mean by half a band width and the
+type count by 0.4 of one in the other direction, and smaller than the arm's own replication error:
+at bound eight with weight 0.95 or 1.00 both means are inside their bands, and the doubleton's seed
+range inside one cell is 0.44 to 1.82 band widths (`wave24/armone §4`). Wave 24 stands, and wave
+23's sentence survives as a statement about the means. **Lesson: two mechanisms measured apart
+cannot be said to conflict until they are run in the same cell, and a conflict smaller than the
+replication error is a conflict the instrument cannot see.**
+
 ---
 
 ## 7. Method rules this branch earned the hard way
@@ -1751,6 +1905,12 @@ not a better-estimated one.**
     weight of 0.95 and 0.2524 at the weight the branch's own criterion picks (§6.26). A number
     that moves with the fit's form or with an estimator's setting is not a measurement until
     both are named beside it.
+14. **Name the rule a pass count is counted under, and hold a band against the instrument's own
+    replication error before calling a miss a finding.** The same arms read fourteen of fifteen on
+    a per-seed count and thirteen when a measurement must hold on all three (§6.28). The
+    doubleton's band is 0.0143 wide where its own seed range inside one cell is 0.44 to 1.82 band
+    widths and the two transcriptions of the same pages differ by 0.66 of it, so a miss there is
+    the instrument speaking (§6.29).
 
 ---
 
@@ -1758,20 +1918,25 @@ not a better-estimated one.**
 
 Each item is bounded and has a number attached. Nothing here requires a decipherment.
 
-1. **Hold all fifteen at once, or say which of the two measurements the record keeps** (§4.3).
-   Wave 23 closed the in-line boundary MI with a table fitted at B's size and weighted at 0.95,
-   which holds fourteen of fifteen on two seeds and thirteen on the third, at the cost of the type
-   count, 1,633 against a band ceiling of 1,571. The nine-glyph cap buys the types back at 1,520 to
-   1,577 and pushes the doubleton to 0.1048 to 0.1309 against a ceiling of 0.116. The two
-   mechanisms want opposite things and no arm in either wave holds both, so the next move is either
-   an arm that moves one without opening the other, or a decision about which of the two the record
-   keeps.
+1. **Re-derive the doubleton's band, and decide whether the record keeps scoring it** (§4.3).
+   Wave 24 ran the boundary table and the cap together over thirty-three cells and ninety-nine
+   arm-seeds: no cell holds fourteen, the ceiling is thirteen on the rule that a measurement must
+   hold on all three seeds, and the doubleton share is the measurement that stops it, held in one
+   cell against four for the type count, sixteen for the in-line MI and twenty-seven for the
+   top-ten mass. Its band is 0.0143 wide, against a 0.0095 difference between the two
+   transcriptions of the same pages and a seed range of 0.44 to 1.82 band widths inside a cell, so
+   the band is finer than both the transcriber and the instrument. Re-deriving it from the branch's
+   own objects is a bounded piece of work with no generation in it, and dropping it from the scored
+   profile is a decision about the record that the lane recommends and does not take.
 2. **Overrule the weight the in-line closure sits at** (§6.26, §3.3). The closure is at a
    Jelinek-Mercer weight of 0.95 and the branch's own criterion picks 0.90, where the same table
    reads 0.2524 and the measurement fails. Two defensible estimators differ by 0.027 against a 0.02
    gap. The Dirichlet arm crosses the floor at a better held-out likelihood, so the family is not
    the limit; an estimator whose criterion and whose assertion agree at B's size is what would
-   settle it, and until one exists the closure is quoted with its weight.
+   settle it, and until one exists the closure is quoted with its weight. Wave 24 adds the size of
+   what is at stake: the maximum-likelihood table, weight 1.00 with a held-out information of
+   −0.0309, holds thirteen at every bound from eight to fourteen, so the fifteen are within two of
+   being held by the estimator the criterion rejects.
 3. **Say what the level shift is** (§4.2). The relation's own form accounts for most of the
    manuscript's shortfall, and what survives is 0.12 to 0.15 of token share fitted on the real
    corpora alone or 0.09 across all 33, shared by every manuscript object to within 0.013 with no
@@ -1836,6 +2001,7 @@ Each item is bounded and has a number attached. Nothing here requires a decipher
 | the headroom, type discovery, the eight candidates | `wave21/` | `saturation/data/e0*.json`, `saturation/tables/t0*.csv` |
 | the cap on the fifteen, the headroom residual, the tilt | `wave22/` | `combination/data/e0*.json`, `combination/tables/t0*.csv`, `headroom/data/e0*.json`, `headroom/tables/t0*.csv` |
 | the boundary term at B's own size, the smoothing family, the cap with the table | `wave23/` | `boundaryfit/data/e0*.json`, `boundaryfit/tables/t0*.csv` |
+| the weight against the bound on one surface, the doubleton's band, the pass-count rule | `wave24/` | `armone/data/e0*.json`, `armone/tables/t0*.csv` |
 
 ## Appendix B. The statistics named in this document
 

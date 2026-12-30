@@ -7,7 +7,7 @@
 
 ## What wave 24 changes
 
-**No single arm holds all fifteen, and the ceiling is thirteen rather than fourteen.** The surface is the boundary table's weight, 0.85 to 1.00, against the cap's bound, 8 to 14: twenty-four cells at three seeds each, plus a six-cell Dirichlet strip and three deletion cells. A measurement counts as held when all three seeds are inside its band. Nine cells hold thirteen and nothing holds fourteen, so the plateau is real and flat above weight 0.95.
+**No single arm holds all fifteen, and the ceiling is thirteen rather than fourteen.** The surface is the boundary table's weight, 0.85 to 1.00, against the cap's bound, 8 to 14: twenty-four cells at three seeds each, plus a six-cell Dirichlet strip and three deletion cells. A measurement counts as held when all three seeds are inside its band. Eight cells hold thirteen and nothing holds fourteen, so the plateau is real and flat above weight 0.95. The lane's prose says nine and names only eight; the grid shows eight, and that discrepancy is recorded in the front document rather than resolved here.
 
 **Fifteen is reached on one seed, in three different cells, and never twice in the same cell.** That gap is the whole distance between wave 23's fourteen and this wave's thirteen: fourteen is a per-seed reading, thirteen is the all-three-seeds reading, and the branch's own rule that a pass within one seed range of an edge is called out rather than counted gives thirteen. Both counts are reported, so a reader who prefers wave 23's reading gets fourteen back from the grid table.
 

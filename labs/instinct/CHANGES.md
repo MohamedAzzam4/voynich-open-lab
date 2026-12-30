@@ -646,3 +646,108 @@ Nothing here is a decipherment.
     other gap, is closed: `wave18/rulegen/` is on the branch with `data/e01_reproduce.json` to
     `e06_withdraw.json` and `tables/t01_reproduce.csv` to `t05_controls.csv`, and its second lane,
     the front-document rewrite, has no folder, which the row says rather than inventing a path.
+
+---
+
+## 9. Wave 24: the surface, the ceiling of thirteen, and the doubleton
+
+Base: branch `Instinct`, head `000ca568`. The document was headed "after wave 23" and is now headed
+"after wave 24". Every entry below names the sentence by its old section and its content, the wave
+that forced the change, and what the document says now. Sentences are identified, not quoted
+verbatim, so nothing here can drift out of sync with the source text.
+
+Nothing here is a decipherment.
+
+---
+
+### 9.1 Structural changes
+
+| change | forced by |
+|---|---|
+| Title "after wave 23" becomes "after wave 24", and the second paragraph now says the document was updated after wave 24, which put the table's weight and the cap's bound on one surface of ninety-nine arms, found that no single arm holds the fifteen, that the ceiling is thirteen once a measurement has to hold on all three seeds, and that the doubleton share is the one measurement no arm holds. | wave 24 |
+| New §1.22 (no single arm holds the fifteen, and the doubleton share is the measurement that binds), with a nine-row table and paragraphs on the plateau, the hole, the conflict inside the noise, the recommendation, the type count, what the surface confirms and the weight-1.00 observation. | wave 24 lane A, §2-§9 |
+| §1.18's closing sentence no longer says wave 23 raised the ceiling to fourteen; it says wave 23 read fourteen and wave 24 reads thirteen on the all-three-seeds rule, pointing at §1.21, §1.22, §5.6 and §5.7. | wave 24 lane A, §2, §5 |
+| §1.19's ceiling row reads thirteen for the cap alone and thirteen for the cap and the table together on the all-three-seeds rule, with fourteen as a per-seed reading; its paragraph on the six arms says wave 24 holds no cell at fourteen. | wave 24 lane A, §2, §5 |
+| §1.21's table row for the fifteen names thirteen on the all-three-seeds rule beside the 14 / 14 / 13 seeds, and its closing sentence says the lane's fourteen is a per-seed count that wave 24 re-reads as thirteen. | wave 24 lane A, §2, §5 |
+| §2: three rows added (a single arm holds the fifteen, the doubleton is a requirement no arm can meet or has ever met, the two mechanisms want opposite things in every arm) and the ceiling row rewritten to carry both counts and the rule that separates them. | wave 24 lane A, §2-§7 |
+| §3.2's doubleton-deficit row gains the surface result, the band's width against the transcription difference, and the re-derivation question as what is missing. | wave 24 lane A, §3, §6 |
+| §4: the preamble says what wave 24 answered; §4.3 is replaced by the doubleton's band and whether the record keeps scoring it; §4.1 gains the sentence that no cell of the surface is a generator the branch would defend. | wave 24 |
+| §5 gains a seventh table, §5.7, with four rows and a closing sentence that nothing in waves 4 to 16 is withdrawn; the section preamble names seven tables, and §5.6's first row gains a pointer to §5.7. | wave 24 lane A, §7 |
+| §6: twenty-seven disagreements become thirty, and 6.28, 6.29 and 6.30 are new. | wave 24 |
+| §7 gains rule 14: name the rule a pass count is counted under, and hold a band against the instrument's own replication error before calling a miss a finding. | waves 24 lane A, 22, 23 |
+| §8: item 1 is replaced by the doubleton's band and the scoring decision, item 2 gains the weight-1.00 plateau, and items 3 to 9 are unchanged. | wave 24 |
+| Appendix A gains the wave 24 row, naming `wave24/` with `armone/data/e0*.json` and `armone/tables/t0*.csv`. | wave 24 lane A, §2-§9 |
+| §0, §5.1 to §5.5 and Appendix B are untouched. | none |
+
+---
+
+### 9.2 Sentences removed, corrected, narrowed or reattributed
+
+| old section | the sentence, identified | forced by | what it says now |
+|---|---|---|---|
+| §1.18 | the sentence added at wave 23, that the boundary term "closed the in-line MI and raised the ceiling to fourteen" | wave 24 lane A, §2, §5 | Wave 23 read fourteen and wave 24 reads thirteen on the rule that a measurement must hold on all three seeds, with the four cross-references. |
+| §1.19 | table row "the ceiling on the fifteen: thirteen for the cap alone ... fourteen once a boundary term fitted at B's size is added" | wave 24 lane A, §2, §5 | Thirteen for the cap alone, thirteen for the cap and the table together on the all-three-seeds rule, and fourteen named as a per-seed reading of the same arms. Source: `wave24/armone §2, §5`; `tables/t01_grid.csv`. |
+| §1.19 | the paragraph ending "none of the six arms here is that arm" | wave 24 lane A, §2 | Rewritten: wave 23 added the boundary term beside the line machine and read fourteen, wave 24 holds no cell at fourteen, and the ceiling stays thirteen with wave 23's count scoped to a single seed. |
+| §1.21 | table row "on the fifteen at weight 0.95: fourteen, fourteen and thirteen on the three seeds" | wave 24 lane A, §5 | The same three numbers, with thirteen named as the all-three-seeds reading and a pointer to §1.22. |
+| §1.21 | the closing sentence "the ceiling is fourteen, up from wave 22's thirteen" | wave 24 lane A, §2, §5 | Kept as wave 23's reading, scoped: it is a count that lets a measurement pass on two seeds of three, wave 24 reads thirteen on the all-three-seeds rule, and fourteen is reached on a single seed. |
+| §2 | row "The ceiling on the fifteen is thirteen" | wave 24 lane A, §2, §5 | Rewritten: the per-seed ceiling is fourteen and the all-three-seeds ceiling is thirteen, and wave 24's surface of ninety-nine arms reaches fourteen in no cell. |
+| §3.2 | row "The doubleton deficit ... confirmed at B's size, where 0.103 is below every real corpus's minimum of 0.106" | wave 24 lane A, §3, §6 | Extended: on wave 24's surface it is the one measurement no arm of thirty-three holds, its band of 0.0143 is narrower than the 0.0095 that separates the two transcriptions of the same pages, and what is missing now includes whether that band survives re-derivation from the branch's own objects. |
+| §4 | the preamble ending "the item it leaves in its place is which of the two measurements ... the record should keep" | wave 24 | Extended: wave 24 answered §4.3 in turn, no arm holds the fifteen, the ceiling is thirteen on the all-three-seeds rule, and the doubleton is what stops it, so the item left is the doubleton's band and whether the record keeps scoring it. |
+| §4.1 | the paragraph ending "no cell on the surface is a process the branch would defend as a generator" (added at this wave to the generator item) | wave 24 lane A, §9 | New sentence in an existing item: the thirty-three cells are not candidates either, since the table arms are wave 14's mechanism with a weight and the cap is wave 21's parameter. |
+| §4.3 | "**An arm that holds all fifteen at once.** ... the closure is not settled either: it sits at a weight the branch's own criterion does not pick" | wave 24 lane A, §3, §6, §7, §9 | Answered and replaced by "**The doubleton's band, and whether the record keeps scoring it**": no cell holds the fifteen, the ceiling is thirteen, the doubleton is held in one cell of thirty-three, and the two questions left are whether its band survives re-derivation and whether the record keeps scoring it. |
+| §5.6 | row 1's replacement, "the ceiling is fourteen" | wave 24 lane A, §7 | Kept as wave 23's record, with a pointer: on a per-seed count, which wave 24 scopes to a single seed and re-reads as thirteen (§5.7). |
+| §6 | "Twenty-seven disagreements are on the record" | wave 24 | Thirty. |
+| new §1.22 | no section | wave 24 lane A, §2-§9 | The surface: thirty-three cells and ninety-nine arm-seeds on two axes; the plateau at thirteen, the eight grid cells that reach it and the summary's count of nine; fifteen reached on one seed in three cells and never twice in one; the doubleton held in one cell against four, sixteen and twenty-seven; the conflict inside the noise with its seed ranges; the recommendation to stop scoring the doubleton with its four reasons; the type count kept and why; the cap's flatness in the bound on the in-line MI; and weight 1.00 holding thirteen at every bound with a held-out information of −0.0309. |
+| new §5.7 | no table | wave 24 lane A, §7 | Four rows: wave 23's ceiling scoped to a seed, wave 22's "the doubleton is nobody's" withdrawn as stated and narrowed, wave 23's "opposite things" scoped to the means, and wave 23's "in every arm" withdrawn for bound eight. Closing sentence: nothing in waves 4 to 16 is withdrawn. |
+| §6.28 | no entry | wave 24 lane A, §2, §5 | The pass count: fourteen per seed against thirteen on all three, both numbers kept, and the branch's own near-edge rule deciding. Lesson: a pass count is a count under a rule, and a count that lets a measurement pass on one seed of three measures the seed. |
+| §6.29 | no entry | wave 24 lane A, §7 | The doubleton: wave 22 and wave 23 said nobody holds it, wave 24 holds it in one cell, so the claim is false as stated and true as narrowed. Lesson: "no arm holds it" is a claim about a surface. |
+| §6.30 | no entry | wave 24 lane A, §4, §7 | The opposition: real in the means, smaller than the replication error, and wave 23's sentence survives as a statement about the means. Lesson: two mechanisms measured apart cannot be said to conflict until they share a cell. |
+| §7 | the rule list ended at thirteen | waves 24 lane A, 22, 23 | Rule 14 added, on naming the rule a pass count is counted under and holding a band against the instrument's own replication error. |
+| §8 item 1 | "**Hold all fifteen at once, or say which of the two measurements the record keeps**" | wave 24 lane A, §6, §7, §9 | Replaced by "**Re-derive the doubleton's band, and decide whether the record keeps scoring it**", with the surface's counts, the band's width against the transcriber and the instrument, and the recommendation recorded as a recommendation. |
+| §8 item 2 | the item on overruling the closure's weight | wave 24 lane A, §2 | Extended: the maximum-likelihood table, weight 1.00 with a held-out information of −0.0309, holds thirteen at every bound, so the fifteen are within two of being held by the estimator the criterion rejects. |
+| Appendix A | rows to wave 23 | wave 24 | One row added. |
+
+---
+
+### 9.3 Notes for whoever pushes this
+
+1. **The lane's own count of the plateau is nine cells and its enumeration names eight.** Wave 24's
+   summary and its §1 both say nine cells hold thirteen on all three seeds, and the list that
+   follows is (0.95, 9), (0.95, 14) and every bound from eight to fourteen at weight 1.00, which is
+   eight cells of the grid, and `tables/t01_grid.csv` shows `holds` at thirteen in those eight and
+   in no others. The ninth is not named. The document names the eight, records that the lane's
+   summary counts nine, and asserts no cause for the difference.
+2. **Both pass counts are in the document and neither is withdrawn.** Thirteen is the
+   all-three-seeds reading, fourteen the per-seed one, and the document says which rule gives which
+   wherever the number appears: §1.18, §1.19, §1.21, §2, §4.3, §5.6, §5.7 and §6.28. §5.6's "the
+   ceiling is fourteen" is kept as wave 23's record with a pointer, because the withdrawal is of the
+   property, not of the reading.
+3. **The recommendation to stop scoring the doubleton is recorded as a recommendation.** §1.22 gives
+   it with its four reasons and says the measurement stays a description of B; §4.3 makes the
+   decision open; §8 item 1 asks for the band to be re-derived before anything is dropped. No
+   sentence says the doubleton has been dropped or that the fifteen have become fourteen.
+4. **The lane's section 7 is where the four scopings are.** The brief named sections 8 and 9, which
+   are the judgement calls and the limits; the withdrawals are §7 and all of §7 was read. The
+   judgement calls include the two that matter for the record: the all-three-seeds rule is the
+   lane's own, and weight 1.00 is carried as an edge row and not as a candidate.
+5. **Every number is quoted from a wave 24 lane README or its data file.** Spot-checked:
+   `armone/tables/t01_grid.csv` (0.95 at 9 holds 13 with types −0.02 and doubleton −1.04; 0.95 at 14
+   holds 13 with 14/14/13; 1.00 at 8 to 14 all hold 13; `jm100_b8` per-seed 15/13/14),
+   `t03_per_measure.csv` (types 4, doubleton 1, in-line MI 16, top-10 27, eight at 33),
+   `t02_holds.csv` (the single cell holding the doubleton), `t05_relation.csv` (0.0082 residual,
+   0.1146 at the type count's ceiling), `data/e00_instrument.json` (weights' held-out information
+   0.2340, 0.2341, 0.2288, 0.2183, −0.0309; B in ZL 0.10335 and in IT2a 0.11286),
+   `data/e05_surface.json` (the three single-seed fifteens).
+6. **Length.** The document is 36,014 words against 33,002. The growth is §1.22 of about 1,000
+   words, three falsified rows, the four-row ledger, three disagreements, rule 14, the §4.3 rewrite
+   and the scoping sentences in §1.18, §1.19, §1.21 and §2. Nothing was cut.
+7. **Wave 24's open list has five items and the document carries four of them.** The doubleton
+   decision is §4.3; the joint generator is §4.1; the level shift is §4.2; B's head concentration
+   stays in §3.2 as described and not explained, where wave 22 put it. The fifth, whether any arm
+   on the surface is a generator the branch would defend, is answered in the negative by the lane's
+   own limits and is recorded in §4.1 rather than opened as an item, since no measurement would
+   close it.
+8. **§0 and Appendix B were not touched this wave.** §0.4's count of null kinds was corrected at
+   wave 23's second pass and no new construction appears in wave 24; the surface uses the same
+   nulls and the same bands. Appendix B's entries are unchanged, since the surface introduces no
+   statistic that is not already named there.
