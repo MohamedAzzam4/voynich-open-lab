@@ -1,0 +1,126 @@
+{
+ "hazard_theta": [
+  -5.683,
+  0.4846
+ ],
+ "lambdas": [
+  0.0,
+  0.2,
+  0.2,
+  0.4,
+  0.2
+ ],
+ "n_cells": {
+  "all": 8086,
+  "fin": 3264,
+  "ini": 2702,
+  "int": 6119
+ },
+ "rows": [
+  {
+   "estimated": [
+    "unigram (4,823 cells)"
+   ],
+   "fitted": 0,
+   "model": "C0 copy",
+   "predicts": [
+    "tok_sd",
+    "char_cv"
+   ],
+   "restates": [
+    "types",
+    "hapax",
+    "doubleton"
+   ],
+   "structural": 1,
+   "width": "2 params (MLE on widths)"
+  },
+  {
+   "estimated": [
+    "unigram, split -m / not"
+   ],
+   "fitted": 0,
+   "model": "S1 categorical split",
+   "predicts": [
+    "tok_sd",
+    "coverage"
+   ],
+   "restates": [
+    "lf_m",
+    "end_am",
+    "m share of tokens"
+   ],
+   "structural": 2,
+   "width": "2 params"
+  },
+  {
+   "estimated": [
+    "3 character models (12085 cells)"
+   ],
+   "fitted": 0,
+   "model": "S2 three position vocabularies",
+   "predicts": [
+    "tok_sd",
+    "p_final|m",
+    "single_m",
+    "mi_cross",
+    "cluster",
+    "types"
+   ],
+   "restates": [
+    "lf_m",
+    "end_am",
+    "li_gallows",
+    "coverage",
+    "len_pos"
+   ],
+   "structural": 3,
+   "width": "2 params"
+  },
+  {
+   "estimated": [
+    "1 character model (8086 cells)"
+   ],
+   "fitted": 3,
+   "model": "S3c one vocabulary + 3 form rules",
+   "predicts": [
+    "p_final|m",
+    "coverage",
+    "len_pos",
+    "mi_cross",
+    "cluster",
+    "types"
+   ],
+   "restates": [
+    "lf_m",
+    "li_gallows"
+   ],
+   "structural": 4,
+   "width": "2 params"
+  },
+  {
+   "estimated": [
+    "3 character models",
+    "onset table (8x8)"
+   ],
+   "fitted": 0,
+   "model": "S4 S2 + boundary-glyph table",
+   "predicts": [
+    "tok_sd",
+    "p_final|m",
+    "mi_cross",
+    "cluster",
+    "types",
+    "run"
+   ],
+   "restates": [
+    "lf_m",
+    "coverage",
+    "mi_in",
+    "sandhi"
+   ],
+   "structural": 4,
+   "width": "2 params"
+  }
+ ]
+}

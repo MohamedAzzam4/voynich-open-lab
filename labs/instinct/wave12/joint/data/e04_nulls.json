@@ -1,0 +1,75 @@
+{
+ "class_floor": {
+  "expected": 455,
+  "observed": 803,
+  "p_lf": 0.1066,
+  "tokens": 23143
+ },
+ "exchangeable_breaks": {
+  "cls": {
+   "mean": 470.6333,
+   "sd": 17.8988
+  },
+  "cluster_page": {
+   "mean": 2.6386,
+   "sd": 0.3696
+  },
+  "coverage": {
+   "mean": 0.2027,
+   "sd": 0.0083
+  },
+  "doubleton": {
+   "mean": 0.1091,
+   "sd": 0.0
+  },
+  "end_am": {
+   "mean": 0.1019,
+   "sd": 0.0119
+  },
+  "lf_m": {
+   "mean": 0.0231,
+   "sd": 0.0023
+  },
+  "mi_cross": {
+   "mean": 0.06,
+   "sd": 0.007
+  },
+  "mi_in": {
+   "mean": 0.0142,
+   "sd": 0.0009
+  },
+  "p_final_given_m": {
+   "mean": 0.1031,
+   "sd": 0.0101
+  },
+  "single_m": {
+   "mean": 0.1072,
+   "sd": 0.0129
+  }
+ },
+ "real": {
+  "cls": 803,
+  "cluster_page": 2.6595,
+  "coverage": 0.5184,
+  "doubleton": 0.1091,
+  "end_am": 0.8034,
+  "lf_m": 0.1808,
+  "mi_cross": 0.0707,
+  "mi_in": 0.2609,
+  "p_final_given_m": 0.808,
+  "single_m": 0.869
+ },
+ "shuffled_tokens": {
+  "cls": 479,
+  "cluster_page": 0.9386,
+  "coverage": 0.2039,
+  "doubleton": 0.1091,
+  "end_am": 0.1154,
+  "lf_m": 0.0255,
+  "mi_cross": 0.0572,
+  "mi_in": 0.0115,
+  "p_final_given_m": 0.1141,
+  "single_m": 0.1145,
+  "types": 4823
+ }
+}

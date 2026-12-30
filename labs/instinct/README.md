@@ -51,6 +51,7 @@ What the corpus-level verdict actually detects, and the real-language comparison
 The stateful-model hunt, the genre control that withdraws the repetition anomaly, and the working model of the line-scoped state are in [wave7/](wave7/README.md).
 The line-final sub-lexicon, the refutation of the line-final premise, and the closure of the homophonic cipher are in [wave8/](wave8/README.md).
 The characterisation of the line-final class as a form rule, and the localisation of the doubleton and rare-word clustering deficits, are in [wave9/](wave9/README.md).
+The line-layer model, the two generative residuals, and the first non-form signal to survive a null are in [wave10/](wave10/README.md), [wave11/](wave11/README.md) and [wave12/](wave12/README.md).
 
 The transcriptions are already in this repository at `data/ZL3b-n.txt` (Zandbergen-Landini, EVA, IVTFF 2.0) and `data/IT2a-n.txt` (Takahashi). Nothing here needs to download them again.
 
