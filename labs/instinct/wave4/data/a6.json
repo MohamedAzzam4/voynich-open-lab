@@ -1,0 +1,35 @@
+{
+ "note": "o-class lift by final character, within-line vs crossing",
+ "within": {
+  "ydn": {
+   "n": 0,
+   "base_qo": 0.193,
+   "base_o": 0.257,
+   "lift_qo": null,
+   "lift_o": null
+  },
+  "rlmsoaei": {
+   "n": 0,
+   "base_qo": 0.193,
+   "base_o": 0.257,
+   "lift_qo": null,
+   "lift_o": null
+  }
+ },
+ "cross": {
+  "ydn": {
+   "n": 0,
+   "base_qo": 0.126,
+   "base_o": 0.117,
+   "lift_qo": null,
+   "lift_o": null
+  },
+  "rlmsoaei": {
+   "n": 0,
+   "base_qo": 0.126,
+   "base_o": 0.117,
+   "lift_qo": null,
+   "lift_o": null
+  }
+ }
+}

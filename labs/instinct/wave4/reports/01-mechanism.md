@@ -56,6 +56,22 @@ The attractor class is `{-y, -d}`, the two EVA glyphs that descend below the bas
 and nothing else. Not a vowel class, not a suffix class: `-edy` and `-eedy` carry the
 same final glyph as `-y` and behave the same way.
 
+### The whole `q-` onset system is line-scoped, not just the `-y` rule
+
+The same collapse happens on the repelling side of the matrix. Within a line, a previous
+word ending `-n`, `-r` or `-l` suppresses a following `qo-` to 0.36×, 0.29× and 0.52× of
+its base rate. Across a line break those become 0.81×, 1.08× and 1.32×: the suppression is
+gone as completely as the attraction is. `data/a6.json` has the full table by final
+character for both onset classes.
+
+So this is not a quirk of `-y`. Every association between the previous word's final glyph
+and the next word's `qo-` status is a within-line association. The boundary mutual
+information falls from 0.246 bits inside the line to 0.074 across a break, about 30% of
+its within-line value, and the part that survives is the part that is not about `qo-` at
+all. The bare-`o-` side of the matrix is too weak to resolve this way (lifts 1.27 to 1.40,
+and `-r` holds at 1.33 across the break), so I do not claim the whole two-class matrix is
+line-scoped; I claim the `q-` column is.
+
 ### The effect lives in the first glyph, not in the word
 
 I(previous final glyph; next word) = 0.80 bits, of which I(previous final glyph; next
