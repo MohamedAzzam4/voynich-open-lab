@@ -1,0 +1,3002 @@
+{
+  "parser_audit": {
+    "ZL3b_tokens": 38835,
+    "ZL3b_daiin": 848,
+    "ZL3b_types": 8104,
+    "IT2a_tokens": 37759,
+    "IT2a_daiin": 863,
+    "IT2a_types": 8026
+  },
+  "EXP37_full_sandhi_4lang_AUC": {
+    "n_currierB_pages": 82,
+    "n_quires": 9,
+    "scorecard_15_metrics": [
+      {
+        "model": "REAL VOYNICH (Currier B, n=82 pp)",
+        "tokens": 23083,
+        "types": 4802,
+        "H1": 3.87,
+        "H2": 1.999,
+        "IoC": 0.0767,
+        "CorpMPD": 0.781,
+        "PageMPD": 0.541,
+        "BoundaryMI": 0.2488,
+        "Within_y_qo_gap": 40.0,
+        "CrossLine_y_qo_gap": 6.2,
+        "Lag1_pct": 0.922,
+        "qoy_over_qonrl_mult": 3.93,
+        "LineFill_corr": -0.205,
+        "LineFinal_m_ratio": 35.2,
+        "Topic_ExMI": 0.2425,
+        "TTR": 0.208,
+        "Hapax_share": 0.681
+      },
+      {
+        "model": "PEER: i.i.d. Word Table (Currier B)",
+        "tokens": 23083,
+        "types": 3523,
+        "H1": 3.869,
+        "H2": 1.996,
+        "IoC": 0.0769,
+        "CorpMPD": 0.778,
+        "PageMPD": 0.534,
+        "BoundaryMI": 0.0079,
+        "Within_y_qo_gap": 0.6,
+        "CrossLine_y_qo_gap": 4.2,
+        "Lag1_pct": 0.364,
+        "qoy_over_qonrl_mult": 1.05,
+        "LineFill_corr": 0.002,
+        "LineFinal_m_ratio": 0.9,
+        "Topic_ExMI": -0.0024,
+        "TTR": 0.153,
+        "Hapax_share": 0.412
+      },
+      {
+        "model": "PEER: v2 Slot-Conditioned Generator",
+        "tokens": 23083,
+        "types": 3485,
+        "H1": 3.87,
+        "H2": 1.992,
+        "IoC": 0.0766,
+        "CorpMPD": 0.778,
+        "PageMPD": 0.529,
+        "BoundaryMI": 0.0087,
+        "Within_y_qo_gap": 1.6,
+        "CrossLine_y_qo_gap": -4.4,
+        "Lag1_pct": 0.504,
+        "qoy_over_qonrl_mult": 0.65,
+        "LineFill_corr": 0.008,
+        "LineFinal_m_ratio": 0.8,
+        "Topic_ExMI": 0.0009,
+        "TTR": 0.151,
+        "Hapax_share": 0.395
+      },
+      {
+        "model": "EXP-37A: Full-Sandhi (Italian Dante)",
+        "tokens": 23083,
+        "types": 3331,
+        "H1": 3.856,
+        "H2": 2.019,
+        "IoC": 0.0762,
+        "CorpMPD": 0.781,
+        "PageMPD": 0.502,
+        "BoundaryMI": 0.159,
+        "Within_y_qo_gap": 41.9,
+        "CrossLine_y_qo_gap": -1.4,
+        "Lag1_pct": 0.972,
+        "qoy_over_qonrl_mult": 7.09,
+        "LineFill_corr": -0.276,
+        "LineFinal_m_ratio": 10.8,
+        "Topic_ExMI": 0.0292,
+        "TTR": 0.144,
+        "Hapax_share": 0.356,
+        "H_P_given_C_bits": 1.419
+      },
+      {
+        "model": "EXP-37A: Full-Sandhi (German Faust)",
+        "tokens": 23083,
+        "types": 3341,
+        "H1": 3.857,
+        "H2": 2.015,
+        "IoC": 0.0764,
+        "CorpMPD": 0.776,
+        "PageMPD": 0.523,
+        "BoundaryMI": 0.1655,
+        "Within_y_qo_gap": 43.8,
+        "CrossLine_y_qo_gap": 0.1,
+        "Lag1_pct": 0.986,
+        "qoy_over_qonrl_mult": 3.3,
+        "LineFill_corr": -0.222,
+        "LineFinal_m_ratio": 10.7,
+        "Topic_ExMI": 0.0837,
+        "TTR": 0.145,
+        "Hapax_share": 0.46,
+        "H_P_given_C_bits": 1.458
+      },
+      {
+        "model": "EXP-37A: Full-Sandhi (German Medical)",
+        "tokens": 23083,
+        "types": 4384,
+        "H1": 3.882,
+        "H2": 2.168,
+        "IoC": 0.0759,
+        "CorpMPD": 0.774,
+        "PageMPD": 0.401,
+        "BoundaryMI": 0.1137,
+        "Within_y_qo_gap": 38.1,
+        "CrossLine_y_qo_gap": 3.5,
+        "Lag1_pct": 0.797,
+        "qoy_over_qonrl_mult": 2.17,
+        "LineFill_corr": -0.238,
+        "LineFinal_m_ratio": 7.6,
+        "Topic_ExMI": 0.1458,
+        "TTR": 0.19,
+        "Hapax_share": 0.305,
+        "H_P_given_C_bits": 1.354
+      },
+      {
+        "model": "EXP-37A: Full-Sandhi (Culpeper Herbal)",
+        "tokens": 23083,
+        "types": 2575,
+        "H1": 3.833,
+        "H2": 1.897,
+        "IoC": 0.0771,
+        "CorpMPD": 0.803,
+        "PageMPD": 0.56,
+        "BoundaryMI": 0.1771,
+        "Within_y_qo_gap": 45.9,
+        "CrossLine_y_qo_gap": 7.2,
+        "Lag1_pct": 0.92,
+        "qoy_over_qonrl_mult": 19.6,
+        "LineFill_corr": -0.223,
+        "LineFinal_m_ratio": 18.1,
+        "Topic_ExMI": 0.0439,
+        "TTR": 0.112,
+        "Hapax_share": 0.444,
+        "H_P_given_C_bits": 1.3
+      },
+      {
+        "model": "EXP-37A: Full-Sandhi (Latin Caesar)",
+        "tokens": 23083,
+        "types": 4547,
+        "H1": 3.875,
+        "H2": 2.149,
+        "IoC": 0.0763,
+        "CorpMPD": 0.782,
+        "PageMPD": 0.464,
+        "BoundaryMI": 0.1186,
+        "Within_y_qo_gap": 41.0,
+        "CrossLine_y_qo_gap": 2.1,
+        "Lag1_pct": 0.694,
+        "qoy_over_qonrl_mult": 1.8,
+        "LineFill_corr": -0.248,
+        "LineFinal_m_ratio": 9.5,
+        "Topic_ExMI": 0.0571,
+        "TTR": 0.197,
+        "Hapax_share": 0.443,
+        "H_P_given_C_bits": 1.382
+      },
+      {
+        "model": "EXP-37B: Pure-Synth Full-Sandhi (Italian)",
+        "tokens": 23083,
+        "types": 3426,
+        "H1": 3.865,
+        "H2": 2.05,
+        "IoC": 0.0757,
+        "CorpMPD": 0.772,
+        "PageMPD": 0.486,
+        "BoundaryMI": 0.1645,
+        "Within_y_qo_gap": 42.6,
+        "CrossLine_y_qo_gap": 1.9,
+        "Lag1_pct": 1.044,
+        "qoy_over_qonrl_mult": 41.11,
+        "LineFill_corr": -0.241,
+        "LineFinal_m_ratio": 13.3,
+        "Topic_ExMI": 0.0274,
+        "TTR": 0.148,
+        "Hapax_share": 0.356,
+        "H_P_given_C_bits": 1.386
+      },
+      {
+        "model": "EXP-37B: Pure-Synth Full-Sandhi (German)",
+        "tokens": 23083,
+        "types": 2877,
+        "H1": 3.864,
+        "H2": 2.042,
+        "IoC": 0.0764,
+        "CorpMPD": 0.78,
+        "PageMPD": 0.507,
+        "BoundaryMI": 0.1496,
+        "Within_y_qo_gap": 42.9,
+        "CrossLine_y_qo_gap": 2.7,
+        "Lag1_pct": 0.895,
+        "qoy_over_qonrl_mult": 1.07,
+        "LineFill_corr": -0.217,
+        "LineFinal_m_ratio": 16.7,
+        "Topic_ExMI": 0.0744,
+        "TTR": 0.125,
+        "Hapax_share": 0.274,
+        "H_P_given_C_bits": 1.497
+      }
+    ],
+    "held_out_quire_AUC": {
+      "SANITY_CONTROL_RealEven_vs_RealOdd": {
+        "pooled_15feat_AUC": 0.6008,
+        "pooled_18feat_AUC": 0.5961,
+        "top6_separating_features": [
+          [
+            0.618,
+            "glyph_variety",
+            "Real>Gen",
+            18.012,
+            17.549
+          ],
+          [
+            0.582,
+            "H1",
+            "Real>Gen",
+            3.807,
+            3.787
+          ],
+          [
+            0.574,
+            "page_linefill",
+            "Real>Gen",
+            -0.226,
+            -0.313
+          ],
+          [
+            0.57,
+            "len_ent",
+            "Real>Gen",
+            2.749,
+            2.716
+          ],
+          [
+            0.567,
+            "hapax_share",
+            "Real>Gen",
+            0.84,
+            0.825
+          ],
+          [
+            0.565,
+            "bigram_inv",
+            "Real>Gen",
+            92.354,
+            87.683
+          ]
+        ]
+      },
+      "PEER: i.i.d. Word Table (Currier B)": {
+        "pooled_15feat_AUC": 0.7427,
+        "pooled_18feat_AUC": 0.9891,
+        "top6_separating_features": [
+          [
+            0.945,
+            "page_y_qo_gap",
+            "Real>Gen",
+            0.363,
+            0.0
+          ],
+          [
+            0.847,
+            "page_linefill",
+            "Gen>Real",
+            -0.271,
+            0.043
+          ],
+          [
+            0.768,
+            "H1",
+            "Gen>Real",
+            3.81,
+            3.857
+          ],
+          [
+            0.766,
+            "page_bMI",
+            "Real>Gen",
+            0.481,
+            0.33
+          ],
+          [
+            0.744,
+            "adj_repeats",
+            "Real>Gen",
+            0.009,
+            0.004
+          ],
+          [
+            0.718,
+            "top10_share",
+            "Real>Gen",
+            0.242,
+            0.196
+          ]
+        ]
+      },
+      "PEER: v2 Slot-Conditioned Generator": {
+        "pooled_15feat_AUC": 0.7467,
+        "pooled_18feat_AUC": 0.9952,
+        "top6_separating_features": [
+          [
+            0.963,
+            "page_y_qo_gap",
+            "Real>Gen",
+            0.363,
+            0.003
+          ],
+          [
+            0.811,
+            "page_linefill",
+            "Gen>Real",
+            -0.271,
+            0.01
+          ],
+          [
+            0.779,
+            "H1",
+            "Gen>Real",
+            3.81,
+            3.858
+          ],
+          [
+            0.76,
+            "page_bMI",
+            "Real>Gen",
+            0.481,
+            0.336
+          ],
+          [
+            0.698,
+            "top10_share",
+            "Real>Gen",
+            0.242,
+            0.201
+          ],
+          [
+            0.694,
+            "adj_repeats",
+            "Real>Gen",
+            0.009,
+            0.005
+          ]
+        ]
+      },
+      "EXP-37A: Full-Sandhi (Italian Dante)": {
+        "pooled_15feat_AUC": 0.7662,
+        "pooled_18feat_AUC": 0.83,
+        "top6_separating_features": [
+          [
+            0.725,
+            "len_mean",
+            "Real>Gen",
+            5.025,
+            4.85
+          ],
+          [
+            0.701,
+            "H2",
+            "Gen>Real",
+            1.831,
+            1.908
+          ],
+          [
+            0.682,
+            "q_init_share",
+            "Real>Gen",
+            0.16,
+            0.12
+          ],
+          [
+            0.681,
+            "H1",
+            "Gen>Real",
+            3.81,
+            3.844
+          ],
+          [
+            0.664,
+            "page_linefill",
+            "Real>Gen",
+            -0.271,
+            -0.39
+          ],
+          [
+            0.611,
+            "MPD",
+            "Real>Gen",
+            0.541,
+            0.502
+          ]
+        ]
+      },
+      "EXP-37A: Full-Sandhi (German Faust)": {
+        "pooled_15feat_AUC": 0.7103,
+        "pooled_18feat_AUC": 0.7609,
+        "top6_separating_features": [
+          [
+            0.71,
+            "len_mean",
+            "Real>Gen",
+            5.025,
+            4.86
+          ],
+          [
+            0.704,
+            "H2",
+            "Gen>Real",
+            1.831,
+            1.914
+          ],
+          [
+            0.691,
+            "H1",
+            "Gen>Real",
+            3.81,
+            3.844
+          ],
+          [
+            0.654,
+            "page_linefill",
+            "Real>Gen",
+            -0.271,
+            -0.39
+          ],
+          [
+            0.642,
+            "page_y_qo_gap",
+            "Gen>Real",
+            0.363,
+            0.439
+          ],
+          [
+            0.627,
+            "q_init_share",
+            "Real>Gen",
+            0.16,
+            0.131
+          ]
+        ]
+      },
+      "EXP-37A: Full-Sandhi (German Medical)": {
+        "pooled_15feat_AUC": 0.8937,
+        "pooled_18feat_AUC": 0.9255,
+        "top6_separating_features": [
+          [
+            0.89,
+            "H2",
+            "Gen>Real",
+            1.831,
+            2.033
+          ],
+          [
+            0.808,
+            "MPD",
+            "Real>Gen",
+            0.541,
+            0.401
+          ],
+          [
+            0.788,
+            "H1",
+            "Gen>Real",
+            3.81,
+            3.862
+          ],
+          [
+            0.731,
+            "len_ent",
+            "Gen>Real",
+            2.774,
+            2.863
+          ],
+          [
+            0.718,
+            "len_sd",
+            "Gen>Real",
+            1.751,
+            1.853
+          ],
+          [
+            0.709,
+            "q_init_share",
+            "Real>Gen",
+            0.16,
+            0.115
+          ]
+        ]
+      },
+      "EXP-37A: Full-Sandhi (Culpeper Herbal)": {
+        "pooled_15feat_AUC": 0.7148,
+        "pooled_18feat_AUC": 0.8032,
+        "top6_separating_features": [
+          [
+            0.837,
+            "len_mean",
+            "Real>Gen",
+            5.025,
+            4.702
+          ],
+          [
+            0.73,
+            "top10_share",
+            "Gen>Real",
+            0.242,
+            0.288
+          ],
+          [
+            0.728,
+            "len_ent",
+            "Real>Gen",
+            2.774,
+            2.694
+          ],
+          [
+            0.72,
+            "len_sd",
+            "Real>Gen",
+            1.751,
+            1.663
+          ],
+          [
+            0.658,
+            "q_init_share",
+            "Real>Gen",
+            0.16,
+            0.125
+          ],
+          [
+            0.657,
+            "page_y_qo_gap",
+            "Gen>Real",
+            0.363,
+            0.441
+          ]
+        ]
+      },
+      "EXP-37A: Full-Sandhi (Latin Caesar)": {
+        "pooled_15feat_AUC": 0.9201,
+        "pooled_18feat_AUC": 0.9573,
+        "top6_separating_features": [
+          [
+            0.907,
+            "H2",
+            "Gen>Real",
+            1.831,
+            2.033
+          ],
+          [
+            0.843,
+            "top10_share",
+            "Real>Gen",
+            0.242,
+            0.167
+          ],
+          [
+            0.795,
+            "H1",
+            "Gen>Real",
+            3.81,
+            3.861
+          ],
+          [
+            0.742,
+            "freq_spread",
+            "Real>Gen",
+            0.854,
+            0.586
+          ],
+          [
+            0.737,
+            "TTR",
+            "Gen>Real",
+            0.685,
+            0.795
+          ],
+          [
+            0.686,
+            "hapax_share",
+            "Gen>Real",
+            0.793,
+            0.841
+          ]
+        ]
+      },
+      "EXP-37B: Pure-Synth Full-Sandhi (Italian)": {
+        "pooled_15feat_AUC": 0.8743,
+        "pooled_18feat_AUC": 0.9094,
+        "top6_separating_features": [
+          [
+            0.779,
+            "len_sd",
+            "Gen>Real",
+            1.751,
+            1.869
+          ],
+          [
+            0.758,
+            "H2",
+            "Gen>Real",
+            1.831,
+            1.937
+          ],
+          [
+            0.755,
+            "len_ent",
+            "Gen>Real",
+            2.774,
+            2.862
+          ],
+          [
+            0.752,
+            "len_mean",
+            "Real>Gen",
+            5.025,
+            4.813
+          ],
+          [
+            0.739,
+            "H1",
+            "Gen>Real",
+            3.81,
+            3.852
+          ],
+          [
+            0.7,
+            "q_init_share",
+            "Real>Gen",
+            0.16,
+            0.116
+          ]
+        ]
+      },
+      "EXP-37B: Pure-Synth Full-Sandhi (German)": {
+        "pooled_15feat_AUC": 0.8282,
+        "pooled_18feat_AUC": 0.8721,
+        "top6_separating_features": [
+          [
+            0.756,
+            "H2",
+            "Gen>Real",
+            1.831,
+            1.938
+          ],
+          [
+            0.741,
+            "H1",
+            "Gen>Real",
+            3.81,
+            3.852
+          ],
+          [
+            0.669,
+            "page_linefill",
+            "Real>Gen",
+            -0.271,
+            -0.39
+          ],
+          [
+            0.668,
+            "len_mean",
+            "Real>Gen",
+            5.025,
+            4.897
+          ],
+          [
+            0.662,
+            "q_init_share",
+            "Real>Gen",
+            0.16,
+            0.124
+          ],
+          [
+            0.64,
+            "len_ent",
+            "Gen>Real",
+            2.774,
+            2.823
+          ]
+        ]
+      }
+    }
+  },
+  "EXP38_manuscript_bifolio_audit_ZL3b": {
+    "corpus": "ZL3b",
+    "sheet_purity_audit": {
+      "all_complete_bifolios_same_hand_and_lang": "46/48",
+      "herbal_bifolios_same_hand_and_lang": "29/29"
+    },
+    "per_quire_bifolio_symmetry": {
+      "A": {
+        "sections": [
+          "H",
+          "T"
+        ],
+        "hands": [
+          "1"
+        ],
+        "langs": [
+          "A"
+        ],
+        "is_pure_single_hand": true,
+        "raw_EVA": {
+          "k_sheets": 4,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.3647,
+          "null_mean_cos": 0.3119,
+          "adj_leaves_cos": 0.2565,
+          "Z": 1.62,
+          "rank": "2/24",
+          "p": 0.08333,
+          "pairs": [
+            [
+              "f1",
+              "f8",
+              0.5901
+            ],
+            [
+              "f2",
+              "f7",
+              0.2541
+            ],
+            [
+              "f3",
+              "f6",
+              0.3684
+            ],
+            [
+              "f4",
+              "f5",
+              0.2463
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 4,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.4438,
+          "null_mean_cos": 0.365,
+          "adj_leaves_cos": 0.3211,
+          "Z": 2.58,
+          "rank": "1/24",
+          "p": 0.04167,
+          "pairs": [
+            [
+              "f1",
+              "f8",
+              0.6062
+            ],
+            [
+              "f2",
+              "f7",
+              0.3849
+            ],
+            [
+              "f3",
+              "f6",
+              0.457
+            ],
+            [
+              "f4",
+              "f5",
+              0.3271
+            ]
+          ]
+        }
+      },
+      "B": {
+        "sections": [
+          "H"
+        ],
+        "hands": [
+          "1"
+        ],
+        "langs": [
+          "A"
+        ],
+        "is_pure_single_hand": true,
+        "raw_EVA": {
+          "k_sheets": 3,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.3112,
+          "null_mean_cos": 0.3308,
+          "adj_leaves_cos": 0.3432,
+          "Z": -0.48,
+          "rank": "4/6",
+          "p": 0.66667,
+          "pairs": [
+            [
+              "f9",
+              "f16",
+              0.2955
+            ],
+            [
+              "f10",
+              "f15",
+              0.3601
+            ],
+            [
+              "f11",
+              "f14",
+              0.2781
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 3,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.4505,
+          "null_mean_cos": 0.3776,
+          "adj_leaves_cos": 0.3931,
+          "Z": 1.24,
+          "rank": "2/6",
+          "p": 0.33333,
+          "pairs": [
+            [
+              "f9",
+              "f16",
+              0.4484
+            ],
+            [
+              "f10",
+              "f15",
+              0.4497
+            ],
+            [
+              "f11",
+              "f14",
+              0.4533
+            ]
+          ]
+        }
+      },
+      "C": {
+        "sections": [
+          "H"
+        ],
+        "hands": [
+          "1"
+        ],
+        "langs": [
+          "A"
+        ],
+        "is_pure_single_hand": true,
+        "raw_EVA": {
+          "k_sheets": 4,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.4095,
+          "null_mean_cos": 0.3223,
+          "adj_leaves_cos": 0.3389,
+          "Z": 2.18,
+          "rank": "1/24",
+          "p": 0.04167,
+          "pairs": [
+            [
+              "f17",
+              "f24",
+              0.4512
+            ],
+            [
+              "f18",
+              "f23",
+              0.3697
+            ],
+            [
+              "f19",
+              "f22",
+              0.3933
+            ],
+            [
+              "f20",
+              "f21",
+              0.4238
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 4,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.4667,
+          "null_mean_cos": 0.3975,
+          "adj_leaves_cos": 0.4173,
+          "Z": 1.82,
+          "rank": "2/24",
+          "p": 0.08333,
+          "pairs": [
+            [
+              "f17",
+              "f24",
+              0.4985
+            ],
+            [
+              "f18",
+              "f23",
+              0.4412
+            ],
+            [
+              "f19",
+              "f22",
+              0.4249
+            ],
+            [
+              "f20",
+              "f21",
+              0.5021
+            ]
+          ]
+        }
+      },
+      "D": {
+        "sections": [
+          "H"
+        ],
+        "hands": [
+          "1",
+          "2"
+        ],
+        "langs": [
+          "A",
+          "B"
+        ],
+        "is_pure_single_hand": false,
+        "raw_EVA": {
+          "k_sheets": 4,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.4282,
+          "null_mean_cos": 0.2904,
+          "adj_leaves_cos": 0.221,
+          "Z": 1.56,
+          "rank": "4/24",
+          "p": 0.16667,
+          "pairs": [
+            [
+              "f25",
+              "f32",
+              0.2572
+            ],
+            [
+              "f26",
+              "f31",
+              0.7076
+            ],
+            [
+              "f27",
+              "f30",
+              0.346
+            ],
+            [
+              "f28",
+              "f29",
+              0.4018
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 4,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.4496,
+          "null_mean_cos": 0.3386,
+          "adj_leaves_cos": 0.2793,
+          "Z": 1.57,
+          "rank": "3/24",
+          "p": 0.125,
+          "pairs": [
+            [
+              "f25",
+              "f32",
+              0.2421
+            ],
+            [
+              "f26",
+              "f31",
+              0.7288
+            ],
+            [
+              "f27",
+              "f30",
+              0.3925
+            ],
+            [
+              "f28",
+              "f29",
+              0.435
+            ]
+          ]
+        }
+      },
+      "E": {
+        "sections": [
+          "H"
+        ],
+        "hands": [
+          "1",
+          "2"
+        ],
+        "langs": [
+          "A",
+          "B"
+        ],
+        "is_pure_single_hand": false,
+        "raw_EVA": {
+          "k_sheets": 4,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.4685,
+          "null_mean_cos": 0.3009,
+          "adj_leaves_cos": 0.377,
+          "Z": 2.04,
+          "rank": "2/24",
+          "p": 0.08333,
+          "pairs": [
+            [
+              "f33",
+              "f40",
+              0.4819
+            ],
+            [
+              "f34",
+              "f39",
+              0.5539
+            ],
+            [
+              "f35",
+              "f38",
+              0.3207
+            ],
+            [
+              "f36",
+              "f37",
+              0.5174
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 4,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.5083,
+          "null_mean_cos": 0.3279,
+          "adj_leaves_cos": 0.4211,
+          "Z": 1.9,
+          "rank": "2/24",
+          "p": 0.08333,
+          "pairs": [
+            [
+              "f33",
+              "f40",
+              0.541
+            ],
+            [
+              "f34",
+              "f39",
+              0.648
+            ],
+            [
+              "f35",
+              "f38",
+              0.3428
+            ],
+            [
+              "f36",
+              "f37",
+              0.5012
+            ]
+          ]
+        }
+      },
+      "F": {
+        "sections": [
+          "H"
+        ],
+        "hands": [
+          "1",
+          "2",
+          "5"
+        ],
+        "langs": [
+          "A",
+          "B"
+        ],
+        "is_pure_single_hand": false,
+        "raw_EVA": {
+          "k_sheets": 4,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.4804,
+          "null_mean_cos": 0.3181,
+          "adj_leaves_cos": 0.1865,
+          "Z": 1.95,
+          "rank": "1/24",
+          "p": 0.04167,
+          "pairs": [
+            [
+              "f41",
+              "f48",
+              0.4158
+            ],
+            [
+              "f42",
+              "f47",
+              0.5185
+            ],
+            [
+              "f43",
+              "f46",
+              0.5843
+            ],
+            [
+              "f44",
+              "f45",
+              0.4031
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 4,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.5675,
+          "null_mean_cos": 0.4014,
+          "adj_leaves_cos": 0.2772,
+          "Z": 1.9,
+          "rank": "2/24",
+          "p": 0.08333,
+          "pairs": [
+            [
+              "f41",
+              "f48",
+              0.4889
+            ],
+            [
+              "f42",
+              "f47",
+              0.579
+            ],
+            [
+              "f43",
+              "f46",
+              0.6728
+            ],
+            [
+              "f44",
+              "f45",
+              0.5293
+            ]
+          ]
+        }
+      },
+      "G": {
+        "sections": [
+          "H"
+        ],
+        "hands": [
+          "1",
+          "2"
+        ],
+        "langs": [
+          "A",
+          "B"
+        ],
+        "is_pure_single_hand": false,
+        "raw_EVA": {
+          "k_sheets": 4,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.4953,
+          "null_mean_cos": 0.3162,
+          "adj_leaves_cos": 0.2682,
+          "Z": 2.2,
+          "rank": "2/24",
+          "p": 0.08333,
+          "pairs": [
+            [
+              "f49",
+              "f56",
+              0.6383
+            ],
+            [
+              "f50",
+              "f55",
+              0.6358
+            ],
+            [
+              "f51",
+              "f54",
+              0.4161
+            ],
+            [
+              "f52",
+              "f53",
+              0.2911
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 4,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.5495,
+          "null_mean_cos": 0.3805,
+          "adj_leaves_cos": 0.3103,
+          "Z": 2.12,
+          "rank": "1/24",
+          "p": 0.04167,
+          "pairs": [
+            [
+              "f49",
+              "f56",
+              0.6091
+            ],
+            [
+              "f50",
+              "f55",
+              0.7206
+            ],
+            [
+              "f51",
+              "f54",
+              0.5266
+            ],
+            [
+              "f52",
+              "f53",
+              0.3417
+            ]
+          ]
+        }
+      },
+      "M": {
+        "sections": [
+          "B",
+          "T"
+        ],
+        "hands": [
+          "2"
+        ],
+        "langs": [
+          "B"
+        ],
+        "is_pure_single_hand": true,
+        "raw_EVA": {
+          "k_sheets": 5,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.4101,
+          "null_mean_cos": 0.3838,
+          "adj_leaves_cos": 0.3787,
+          "Z": 1.37,
+          "rank": "8/120",
+          "p": 0.06667,
+          "pairs": [
+            [
+              "f75",
+              "f84",
+              0.4394
+            ],
+            [
+              "f76",
+              "f83",
+              0.4557
+            ],
+            [
+              "f77",
+              "f82",
+              0.3268
+            ],
+            [
+              "f78",
+              "f81",
+              0.3812
+            ],
+            [
+              "f79",
+              "f80",
+              0.4476
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 5,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.4253,
+          "null_mean_cos": 0.4045,
+          "adj_leaves_cos": 0.4003,
+          "Z": 1.08,
+          "rank": "20/120",
+          "p": 0.16667,
+          "pairs": [
+            [
+              "f75",
+              "f84",
+              0.3996
+            ],
+            [
+              "f76",
+              "f83",
+              0.5083
+            ],
+            [
+              "f77",
+              "f82",
+              0.3849
+            ],
+            [
+              "f78",
+              "f81",
+              0.3725
+            ],
+            [
+              "f79",
+              "f80",
+              0.4614
+            ]
+          ]
+        }
+      },
+      "T": {
+        "sections": [
+          "S"
+        ],
+        "hands": [
+          "3",
+          "?"
+        ],
+        "langs": [
+          "B"
+        ],
+        "is_pure_single_hand": false,
+        "raw_EVA": {
+          "k_sheets": 6,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.3787,
+          "null_mean_cos": 0.3066,
+          "adj_leaves_cos": 0.3031,
+          "Z": 2.69,
+          "rank": "2/720",
+          "p": 0.00278,
+          "pairs": [
+            [
+              "f103",
+              "f116",
+              0.4123
+            ],
+            [
+              "f104",
+              "f115",
+              0.3949
+            ],
+            [
+              "f105",
+              "f114",
+              0.3747
+            ],
+            [
+              "f106",
+              "f113",
+              0.3892
+            ],
+            [
+              "f107",
+              "f112",
+              0.2879
+            ],
+            [
+              "f108",
+              "f111",
+              0.4131
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 6,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.3831,
+          "null_mean_cos": 0.3271,
+          "adj_leaves_cos": 0.2962,
+          "Z": 2.62,
+          "rank": "6/720",
+          "p": 0.00833,
+          "pairs": [
+            [
+              "f103",
+              "f116",
+              0.3266
+            ],
+            [
+              "f104",
+              "f115",
+              0.3941
+            ],
+            [
+              "f105",
+              "f114",
+              0.4026
+            ],
+            [
+              "f106",
+              "f113",
+              0.4269
+            ],
+            [
+              "f107",
+              "f112",
+              0.2912
+            ],
+            [
+              "f108",
+              "f111",
+              0.4571
+            ]
+          ]
+        }
+      }
+    },
+    "Hand1_HerbalA_pooled_within_quire_raw": {
+      "n_quires": 7,
+      "total_bifolios": 21,
+      "quires_included": {
+        "A": 4,
+        "B": 3,
+        "C": 4,
+        "D": 3,
+        "E": 2,
+        "F": 2,
+        "G": 3
+      },
+      "obs_mean_cos": 0.2047,
+      "null_mean_cos": 0.1779,
+      "Z": 2.52,
+      "p": 0.0056
+    },
+    "Hand1_HerbalA_pooled_within_quire_core": {
+      "n_quires": 7,
+      "total_bifolios": 21,
+      "quires_included": {
+        "A": 4,
+        "B": 3,
+        "C": 4,
+        "D": 3,
+        "E": 2,
+        "F": 2,
+        "G": 3
+      },
+      "obs_mean_cos": 0.2696,
+      "null_mean_cos": 0.2327,
+      "Z": 3.26,
+      "p": 0.0004
+    },
+    "recto_verso_vs_verso_recto_by_scribe": [
+      {
+        "group": "Hand 1 (Herbal A, Q=A..G)",
+        "n_rv": 46,
+        "n_vr": 38,
+        "same_leaf_R_to_V_cos": 0.2033,
+        "diff_leaf_V_to_R_cos": 0.1795,
+        "diff_R_to_V_minus_V_to_R": 0.0237,
+        "perm_p_value": 0.047
+      },
+      {
+        "group": "Hand 2 (Balneological B, Q=M)",
+        "n_rv": 10,
+        "n_vr": 9,
+        "same_leaf_R_to_V_cos": 0.3498,
+        "diff_leaf_V_to_R_cos": 0.3175,
+        "diff_R_to_V_minus_V_to_R": 0.0323,
+        "perm_p_value": 0.1084
+      },
+      {
+        "group": "Hand 2 (Herbal B, Q=D..G)",
+        "n_rv": 10,
+        "n_vr": 6,
+        "same_leaf_R_to_V_cos": 0.3731,
+        "diff_leaf_V_to_R_cos": 0.3506,
+        "diff_R_to_V_minus_V_to_R": 0.0225,
+        "perm_p_value": 0.2567
+      },
+      {
+        "group": "Hand 3 (Starred Recipes B, Q=T)",
+        "n_rv": 10,
+        "n_vr": 10,
+        "same_leaf_R_to_V_cos": 0.349,
+        "diff_leaf_V_to_R_cos": 0.2637,
+        "diff_R_to_V_minus_V_to_R": 0.0852,
+        "perm_p_value": 0.0032
+      }
+    ]
+  },
+  "EXP38_manuscript_bifolio_audit_IT2a": {
+    "corpus": "IT2a",
+    "sheet_purity_audit": {
+      "all_complete_bifolios_same_hand_and_lang": "47/49",
+      "herbal_bifolios_same_hand_and_lang": "29/29"
+    },
+    "per_quire_bifolio_symmetry": {
+      "A": {
+        "sections": [
+          "H",
+          "T"
+        ],
+        "hands": [
+          "1"
+        ],
+        "langs": [
+          "A"
+        ],
+        "is_pure_single_hand": true,
+        "raw_EVA": {
+          "k_sheets": 4,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.3551,
+          "null_mean_cos": 0.3082,
+          "adj_leaves_cos": 0.2683,
+          "Z": 1.32,
+          "rank": "3/24",
+          "p": 0.125,
+          "pairs": [
+            [
+              "f1",
+              "f8",
+              0.5814
+            ],
+            [
+              "f2",
+              "f7",
+              0.2364
+            ],
+            [
+              "f3",
+              "f6",
+              0.368
+            ],
+            [
+              "f4",
+              "f5",
+              0.2347
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 4,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.4191,
+          "null_mean_cos": 0.3645,
+          "adj_leaves_cos": 0.3262,
+          "Z": 2.29,
+          "rank": "1/24",
+          "p": 0.04167,
+          "pairs": [
+            [
+              "f1",
+              "f8",
+              0.5881
+            ],
+            [
+              "f2",
+              "f7",
+              0.3397
+            ],
+            [
+              "f3",
+              "f6",
+              0.4285
+            ],
+            [
+              "f4",
+              "f5",
+              0.3203
+            ]
+          ]
+        }
+      },
+      "B": {
+        "sections": [
+          "H"
+        ],
+        "hands": [
+          "1"
+        ],
+        "langs": [
+          "A"
+        ],
+        "is_pure_single_hand": true,
+        "raw_EVA": {
+          "k_sheets": 3,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.3458,
+          "null_mean_cos": 0.3239,
+          "adj_leaves_cos": 0.339,
+          "Z": 0.51,
+          "rank": "3/6",
+          "p": 0.5,
+          "pairs": [
+            [
+              "f9",
+              "f16",
+              0.3363
+            ],
+            [
+              "f10",
+              "f15",
+              0.3683
+            ],
+            [
+              "f11",
+              "f14",
+              0.3328
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 3,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.4255,
+          "null_mean_cos": 0.3548,
+          "adj_leaves_cos": 0.3829,
+          "Z": 1.17,
+          "rank": "2/6",
+          "p": 0.33333,
+          "pairs": [
+            [
+              "f9",
+              "f16",
+              0.4205
+            ],
+            [
+              "f10",
+              "f15",
+              0.3624
+            ],
+            [
+              "f11",
+              "f14",
+              0.4937
+            ]
+          ]
+        }
+      },
+      "C": {
+        "sections": [
+          "H"
+        ],
+        "hands": [
+          "1"
+        ],
+        "langs": [
+          "A"
+        ],
+        "is_pure_single_hand": true,
+        "raw_EVA": {
+          "k_sheets": 4,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.4229,
+          "null_mean_cos": 0.3229,
+          "adj_leaves_cos": 0.3433,
+          "Z": 2.39,
+          "rank": "1/24",
+          "p": 0.04167,
+          "pairs": [
+            [
+              "f17",
+              "f24",
+              0.4411
+            ],
+            [
+              "f18",
+              "f23",
+              0.3727
+            ],
+            [
+              "f19",
+              "f22",
+              0.4202
+            ],
+            [
+              "f20",
+              "f21",
+              0.4578
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 4,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.4762,
+          "null_mean_cos": 0.3857,
+          "adj_leaves_cos": 0.3958,
+          "Z": 2.29,
+          "rank": "1/24",
+          "p": 0.04167,
+          "pairs": [
+            [
+              "f17",
+              "f24",
+              0.4911
+            ],
+            [
+              "f18",
+              "f23",
+              0.466
+            ],
+            [
+              "f19",
+              "f22",
+              0.4495
+            ],
+            [
+              "f20",
+              "f21",
+              0.4983
+            ]
+          ]
+        }
+      },
+      "D": {
+        "sections": [
+          "H"
+        ],
+        "hands": [
+          "1",
+          "2"
+        ],
+        "langs": [
+          "A",
+          "B"
+        ],
+        "is_pure_single_hand": false,
+        "raw_EVA": {
+          "k_sheets": 4,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.3965,
+          "null_mean_cos": 0.2754,
+          "adj_leaves_cos": 0.1959,
+          "Z": 1.43,
+          "rank": "5/24",
+          "p": 0.20833,
+          "pairs": [
+            [
+              "f25",
+              "f32",
+              0.2583
+            ],
+            [
+              "f26",
+              "f31",
+              0.6799
+            ],
+            [
+              "f27",
+              "f30",
+              0.2615
+            ],
+            [
+              "f28",
+              "f29",
+              0.3863
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 4,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.4088,
+          "null_mean_cos": 0.306,
+          "adj_leaves_cos": 0.2502,
+          "Z": 1.53,
+          "rank": "5/24",
+          "p": 0.20833,
+          "pairs": [
+            [
+              "f25",
+              "f32",
+              0.2655
+            ],
+            [
+              "f26",
+              "f31",
+              0.7084
+            ],
+            [
+              "f27",
+              "f30",
+              0.2845
+            ],
+            [
+              "f28",
+              "f29",
+              0.3768
+            ]
+          ]
+        }
+      },
+      "E": {
+        "sections": [
+          "H"
+        ],
+        "hands": [
+          "1",
+          "2"
+        ],
+        "langs": [
+          "A",
+          "B"
+        ],
+        "is_pure_single_hand": false,
+        "raw_EVA": {
+          "k_sheets": 4,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.4689,
+          "null_mean_cos": 0.3106,
+          "adj_leaves_cos": 0.3576,
+          "Z": 1.95,
+          "rank": "2/24",
+          "p": 0.08333,
+          "pairs": [
+            [
+              "f33",
+              "f40",
+              0.5047
+            ],
+            [
+              "f34",
+              "f39",
+              0.5818
+            ],
+            [
+              "f35",
+              "f38",
+              0.275
+            ],
+            [
+              "f36",
+              "f37",
+              0.5139
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 4,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.5092,
+          "null_mean_cos": 0.3429,
+          "adj_leaves_cos": 0.4084,
+          "Z": 1.77,
+          "rank": "2/24",
+          "p": 0.08333,
+          "pairs": [
+            [
+              "f33",
+              "f40",
+              0.5732
+            ],
+            [
+              "f34",
+              "f39",
+              0.6771
+            ],
+            [
+              "f35",
+              "f38",
+              0.3111
+            ],
+            [
+              "f36",
+              "f37",
+              0.4755
+            ]
+          ]
+        }
+      },
+      "F": {
+        "sections": [
+          "H"
+        ],
+        "hands": [
+          "1",
+          "2",
+          "5"
+        ],
+        "langs": [
+          "A",
+          "B"
+        ],
+        "is_pure_single_hand": false,
+        "raw_EVA": {
+          "k_sheets": 4,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.4854,
+          "null_mean_cos": 0.3214,
+          "adj_leaves_cos": 0.1986,
+          "Z": 2.1,
+          "rank": "1/24",
+          "p": 0.04167,
+          "pairs": [
+            [
+              "f41",
+              "f48",
+              0.4315
+            ],
+            [
+              "f42",
+              "f47",
+              0.5319
+            ],
+            [
+              "f43",
+              "f46",
+              0.5938
+            ],
+            [
+              "f44",
+              "f45",
+              0.3842
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 4,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.5751,
+          "null_mean_cos": 0.3962,
+          "adj_leaves_cos": 0.2426,
+          "Z": 2.0,
+          "rank": "2/24",
+          "p": 0.08333,
+          "pairs": [
+            [
+              "f41",
+              "f48",
+              0.5392
+            ],
+            [
+              "f42",
+              "f47",
+              0.5653
+            ],
+            [
+              "f43",
+              "f46",
+              0.6794
+            ],
+            [
+              "f44",
+              "f45",
+              0.5166
+            ]
+          ]
+        }
+      },
+      "G": {
+        "sections": [
+          "H"
+        ],
+        "hands": [
+          "1",
+          "2"
+        ],
+        "langs": [
+          "A",
+          "B"
+        ],
+        "is_pure_single_hand": false,
+        "raw_EVA": {
+          "k_sheets": 4,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.4633,
+          "null_mean_cos": 0.2997,
+          "adj_leaves_cos": 0.2725,
+          "Z": 2.18,
+          "rank": "2/24",
+          "p": 0.08333,
+          "pairs": [
+            [
+              "f49",
+              "f56",
+              0.6122
+            ],
+            [
+              "f50",
+              "f55",
+              0.5986
+            ],
+            [
+              "f51",
+              "f54",
+              0.3942
+            ],
+            [
+              "f52",
+              "f53",
+              0.2483
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 4,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.5226,
+          "null_mean_cos": 0.3734,
+          "adj_leaves_cos": 0.3117,
+          "Z": 2.03,
+          "rank": "2/24",
+          "p": 0.08333,
+          "pairs": [
+            [
+              "f49",
+              "f56",
+              0.5694
+            ],
+            [
+              "f50",
+              "f55",
+              0.6944
+            ],
+            [
+              "f51",
+              "f54",
+              0.4959
+            ],
+            [
+              "f52",
+              "f53",
+              0.3306
+            ]
+          ]
+        }
+      },
+      "M": {
+        "sections": [
+          "B",
+          "T"
+        ],
+        "hands": [
+          "2"
+        ],
+        "langs": [
+          "B"
+        ],
+        "is_pure_single_hand": true,
+        "raw_EVA": {
+          "k_sheets": 5,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.4162,
+          "null_mean_cos": 0.3913,
+          "adj_leaves_cos": 0.3811,
+          "Z": 1.18,
+          "rank": "16/120",
+          "p": 0.13333,
+          "pairs": [
+            [
+              "f75",
+              "f84",
+              0.3986
+            ],
+            [
+              "f76",
+              "f83",
+              0.4864
+            ],
+            [
+              "f77",
+              "f82",
+              0.3395
+            ],
+            [
+              "f78",
+              "f81",
+              0.4139
+            ],
+            [
+              "f79",
+              "f80",
+              0.4426
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 5,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.4106,
+          "null_mean_cos": 0.3799,
+          "adj_leaves_cos": 0.3862,
+          "Z": 1.46,
+          "rank": "16/120",
+          "p": 0.13333,
+          "pairs": [
+            [
+              "f75",
+              "f84",
+              0.3661
+            ],
+            [
+              "f76",
+              "f83",
+              0.5344
+            ],
+            [
+              "f77",
+              "f82",
+              0.4097
+            ],
+            [
+              "f78",
+              "f81",
+              0.3251
+            ],
+            [
+              "f79",
+              "f80",
+              0.4179
+            ]
+          ]
+        }
+      },
+      "T": {
+        "sections": [
+          "S"
+        ],
+        "hands": [
+          "3",
+          "?"
+        ],
+        "langs": [
+          "B"
+        ],
+        "is_pure_single_hand": false,
+        "raw_EVA": {
+          "k_sheets": 6,
+          "rep": "Raw_EVA",
+          "obs_conj_cos": 0.3832,
+          "null_mean_cos": 0.3079,
+          "adj_leaves_cos": 0.3023,
+          "Z": 2.74,
+          "rank": "2/720",
+          "p": 0.00278,
+          "pairs": [
+            [
+              "f103",
+              "f116",
+              0.4246
+            ],
+            [
+              "f104",
+              "f115",
+              0.4134
+            ],
+            [
+              "f105",
+              "f114",
+              0.3584
+            ],
+            [
+              "f106",
+              "f113",
+              0.3971
+            ],
+            [
+              "f107",
+              "f112",
+              0.2936
+            ],
+            [
+              "f108",
+              "f111",
+              0.4121
+            ]
+          ]
+        },
+        "qeyi_core": {
+          "k_sheets": 6,
+          "rep": "qeyi_Core",
+          "obs_conj_cos": 0.3747,
+          "null_mean_cos": 0.3125,
+          "adj_leaves_cos": 0.2815,
+          "Z": 2.82,
+          "rank": "2/720",
+          "p": 0.00278,
+          "pairs": [
+            [
+              "f103",
+              "f116",
+              0.3693
+            ],
+            [
+              "f104",
+              "f115",
+              0.3775
+            ],
+            [
+              "f105",
+              "f114",
+              0.364
+            ],
+            [
+              "f106",
+              "f113",
+              0.4292
+            ],
+            [
+              "f107",
+              "f112",
+              0.2634
+            ],
+            [
+              "f108",
+              "f111",
+              0.4448
+            ]
+          ]
+        }
+      }
+    },
+    "Hand1_HerbalA_pooled_within_quire_raw": {
+      "n_quires": 7,
+      "total_bifolios": 21,
+      "quires_included": {
+        "A": 4,
+        "B": 3,
+        "C": 4,
+        "D": 3,
+        "E": 2,
+        "F": 2,
+        "G": 3
+      },
+      "obs_mean_cos": 0.2062,
+      "null_mean_cos": 0.1777,
+      "Z": 2.64,
+      "p": 0.0036
+    },
+    "Hand1_HerbalA_pooled_within_quire_core": {
+      "n_quires": 7,
+      "total_bifolios": 21,
+      "quires_included": {
+        "A": 4,
+        "B": 3,
+        "C": 4,
+        "D": 3,
+        "E": 2,
+        "F": 2,
+        "G": 3
+      },
+      "obs_mean_cos": 0.261,
+      "null_mean_cos": 0.2284,
+      "Z": 3.04,
+      "p": 0.001
+    },
+    "recto_verso_vs_verso_recto_by_scribe": [
+      {
+        "group": "Hand 1 (Herbal A, Q=A..G)",
+        "n_rv": 46,
+        "n_vr": 38,
+        "same_leaf_R_to_V_cos": 0.198,
+        "diff_leaf_V_to_R_cos": 0.1707,
+        "diff_R_to_V_minus_V_to_R": 0.0273,
+        "perm_p_value": 0.0196
+      },
+      {
+        "group": "Hand 2 (Balneological B, Q=M)",
+        "n_rv": 10,
+        "n_vr": 9,
+        "same_leaf_R_to_V_cos": 0.343,
+        "diff_leaf_V_to_R_cos": 0.3003,
+        "diff_R_to_V_minus_V_to_R": 0.0427,
+        "perm_p_value": 0.0744
+      },
+      {
+        "group": "Hand 2 (Herbal B, Q=D..G)",
+        "n_rv": 10,
+        "n_vr": 6,
+        "same_leaf_R_to_V_cos": 0.3831,
+        "diff_leaf_V_to_R_cos": 0.3612,
+        "diff_R_to_V_minus_V_to_R": 0.0219,
+        "perm_p_value": 0.2657
+      },
+      {
+        "group": "Hand 3 (Starred Recipes B, Q=T)",
+        "n_rv": 10,
+        "n_vr": 10,
+        "same_leaf_R_to_V_cos": 0.3415,
+        "diff_leaf_V_to_R_cos": 0.2631,
+        "diff_R_to_V_minus_V_to_R": 0.0784,
+        "perm_p_value": 0.0088
+      }
+    ]
+  },
+  "EXP39_multimodal_q20_stars": {
+    "page_star_table": [
+      {
+        "folio": "f103r",
+        "pdf_page": 188,
+        "side": "r",
+        "fnum": 103,
+        "red_pct": 1.6433,
+        "dark_pct": 11.062,
+        "red_share": 0.1486,
+        "n_stars_detected": 16,
+        "n_red_stars": 8,
+        "red_star_frac": 0.5,
+        "has_comet_tails": 0
+      },
+      {
+        "folio": "f103v",
+        "pdf_page": 189,
+        "side": "v",
+        "fnum": 103,
+        "red_pct": 1.3106,
+        "dark_pct": 8.762,
+        "red_share": 0.1496,
+        "n_stars_detected": 13,
+        "n_red_stars": 4,
+        "red_star_frac": 0.308,
+        "has_comet_tails": 0
+      },
+      {
+        "folio": "f104r",
+        "pdf_page": 190,
+        "side": "r",
+        "fnum": 104,
+        "red_pct": 1.3734,
+        "dark_pct": 14.808,
+        "red_share": 0.0927,
+        "n_stars_detected": 11,
+        "n_red_stars": 6,
+        "red_star_frac": 0.545,
+        "has_comet_tails": 0
+      },
+      {
+        "folio": "f104v",
+        "pdf_page": 191,
+        "side": "v",
+        "fnum": 104,
+        "red_pct": 0.7625,
+        "dark_pct": 11.013,
+        "red_share": 0.0692,
+        "n_stars_detected": 16,
+        "n_red_stars": 7,
+        "red_star_frac": 0.438,
+        "has_comet_tails": 0
+      },
+      {
+        "folio": "f105r",
+        "pdf_page": 192,
+        "side": "r",
+        "fnum": 105,
+        "red_pct": 0.5452,
+        "dark_pct": 13.765,
+        "red_share": 0.0396,
+        "n_stars_detected": 11,
+        "n_red_stars": 5,
+        "red_star_frac": 0.455,
+        "has_comet_tails": 1
+      },
+      {
+        "folio": "f105v",
+        "pdf_page": 193,
+        "side": "v",
+        "fnum": 105,
+        "red_pct": 0.0414,
+        "dark_pct": 8.033,
+        "red_share": 0.0052,
+        "n_stars_detected": 13,
+        "n_red_stars": 1,
+        "red_star_frac": 0.077,
+        "has_comet_tails": 1
+      },
+      {
+        "folio": "f106r",
+        "pdf_page": 194,
+        "side": "r",
+        "fnum": 106,
+        "red_pct": 0.3169,
+        "dark_pct": 11.253,
+        "red_share": 0.0282,
+        "n_stars_detected": 17,
+        "n_red_stars": 6,
+        "red_star_frac": 0.353,
+        "has_comet_tails": 1
+      },
+      {
+        "folio": "f106v",
+        "pdf_page": 196,
+        "side": "v",
+        "fnum": 106,
+        "red_pct": 0.3995,
+        "dark_pct": 4.562,
+        "red_share": 0.0876,
+        "n_stars_detected": 16,
+        "n_red_stars": 7,
+        "red_star_frac": 0.438,
+        "has_comet_tails": 1
+      },
+      {
+        "folio": "f107r",
+        "pdf_page": 197,
+        "side": "r",
+        "fnum": 107,
+        "red_pct": 0.4934,
+        "dark_pct": 9.784,
+        "red_share": 0.0504,
+        "n_stars_detected": 16,
+        "n_red_stars": 9,
+        "red_star_frac": 0.562,
+        "has_comet_tails": 1
+      },
+      {
+        "folio": "f107v",
+        "pdf_page": 198,
+        "side": "v",
+        "fnum": 107,
+        "red_pct": 0.2021,
+        "dark_pct": 5.273,
+        "red_share": 0.0383,
+        "n_stars_detected": 15,
+        "n_red_stars": 5,
+        "red_star_frac": 0.333,
+        "has_comet_tails": 0
+      },
+      {
+        "folio": "f108r",
+        "pdf_page": 199,
+        "side": "r",
+        "fnum": 108,
+        "red_pct": 1.3815,
+        "dark_pct": 10.425,
+        "red_share": 0.1325,
+        "n_stars_detected": 15,
+        "n_red_stars": 5,
+        "red_star_frac": 0.333,
+        "has_comet_tails": 0
+      },
+      {
+        "folio": "f108v",
+        "pdf_page": 200,
+        "side": "v",
+        "fnum": 108,
+        "red_pct": 0.3797,
+        "dark_pct": 2.464,
+        "red_share": 0.1541,
+        "n_stars_detected": 15,
+        "n_red_stars": 9,
+        "red_star_frac": 0.6,
+        "has_comet_tails": 0
+      },
+      {
+        "folio": "f111r",
+        "pdf_page": 201,
+        "side": "r",
+        "fnum": 111,
+        "red_pct": 0.4159,
+        "dark_pct": 15.195,
+        "red_share": 0.0274,
+        "n_stars_detected": 17,
+        "n_red_stars": 7,
+        "red_star_frac": 0.412,
+        "has_comet_tails": 1
+      },
+      {
+        "folio": "f111v",
+        "pdf_page": 202,
+        "side": "v",
+        "fnum": 111,
+        "red_pct": 0.9806,
+        "dark_pct": 4.14,
+        "red_share": 0.2369,
+        "n_stars_detected": 18,
+        "n_red_stars": 10,
+        "red_star_frac": 0.556,
+        "has_comet_tails": 0
+      },
+      {
+        "folio": "f112r",
+        "pdf_page": 203,
+        "side": "r",
+        "fnum": 112,
+        "red_pct": 0.4744,
+        "dark_pct": 13.574,
+        "red_share": 0.0349,
+        "n_stars_detected": 13,
+        "n_red_stars": 6,
+        "red_star_frac": 0.462,
+        "has_comet_tails": 1
+      },
+      {
+        "folio": "f112v",
+        "pdf_page": 204,
+        "side": "v",
+        "fnum": 112,
+        "red_pct": 0.4466,
+        "dark_pct": 1.0,
+        "red_share": 0.4466,
+        "n_stars_detected": 8,
+        "n_red_stars": 5,
+        "red_star_frac": 0.625,
+        "has_comet_tails": 0
+      },
+      {
+        "folio": "f113r",
+        "pdf_page": 205,
+        "side": "r",
+        "fnum": 113,
+        "red_pct": 0.4005,
+        "dark_pct": 22.322,
+        "red_share": 0.0179,
+        "n_stars_detected": 17,
+        "n_red_stars": 9,
+        "red_star_frac": 0.529,
+        "has_comet_tails": 0
+      },
+      {
+        "folio": "f113v",
+        "pdf_page": 206,
+        "side": "v",
+        "fnum": 113,
+        "red_pct": 0.5451,
+        "dark_pct": 8.709,
+        "red_share": 0.0626,
+        "n_stars_detected": 16,
+        "n_red_stars": 6,
+        "red_star_frac": 0.375,
+        "has_comet_tails": 0
+      },
+      {
+        "folio": "f114r",
+        "pdf_page": 207,
+        "side": "r",
+        "fnum": 114,
+        "red_pct": 0.573,
+        "dark_pct": 24.785,
+        "red_share": 0.0231,
+        "n_stars_detected": 13,
+        "n_red_stars": 6,
+        "red_star_frac": 0.462,
+        "has_comet_tails": 0
+      },
+      {
+        "folio": "f114v",
+        "pdf_page": 208,
+        "side": "v",
+        "fnum": 114,
+        "red_pct": 0.7938,
+        "dark_pct": 5.5,
+        "red_share": 0.1443,
+        "n_stars_detected": 15,
+        "n_red_stars": 7,
+        "red_star_frac": 0.467,
+        "has_comet_tails": 0
+      },
+      {
+        "folio": "f115r",
+        "pdf_page": 209,
+        "side": "r",
+        "fnum": 115,
+        "red_pct": 0.6929,
+        "dark_pct": 24.175,
+        "red_share": 0.0287,
+        "n_stars_detected": 13,
+        "n_red_stars": 7,
+        "red_star_frac": 0.538,
+        "has_comet_tails": 0
+      },
+      {
+        "folio": "f115v",
+        "pdf_page": 210,
+        "side": "v",
+        "fnum": 115,
+        "red_pct": 0.4168,
+        "dark_pct": 9.556,
+        "red_share": 0.0436,
+        "n_stars_detected": 16,
+        "n_red_stars": 4,
+        "red_star_frac": 0.25,
+        "has_comet_tails": 0
+      },
+      {
+        "folio": "f116r",
+        "pdf_page": 211,
+        "side": "r",
+        "fnum": 116,
+        "red_pct": 1.5011,
+        "dark_pct": 35.045,
+        "red_share": 0.0428,
+        "n_stars_detected": 14,
+        "n_red_stars": 9,
+        "red_star_frac": 0.643,
+        "has_comet_tails": 0
+      }
+    ],
+    "audit_ZL3b": {
+      "corpus": "ZL3b",
+      "side_confounder_r": {
+        "red_pct_vs_recto": 0.2817,
+        "red_star_frac_vs_recto": 0.2969
+      },
+      "mantel_23x23_star_red_pct_vs_text": {
+        "r": 0.1364,
+        "p": 0.054
+      },
+      "mantel_23x23_red_star_frac_vs_text": {
+        "r": 0.141,
+        "p": 0.045
+      },
+      "mantel_23x23_comet_tails_vs_text": {
+        "r": -0.0741,
+        "p": 0.8472
+      },
+      "star_bifolio_symmetry_red_pct": {
+        "obs_mean_abs_diff": 0.2228,
+        "null_mean_diff": 0.4643,
+        "rank_smallest_of_720": "13/720",
+        "p": 0.03333
+      },
+      "star_bifolio_symmetry_red_star_frac": {
+        "obs_mean_abs_diff": 0.1175,
+        "null_mean_diff": 0.1031,
+        "rank_smallest_of_720": "553/720",
+        "p": 0.86667
+      },
+      "page_marker_correlations": {
+        "qo_pct": {
+          "r_red_pct": 0.412,
+          "p_red_2s": 0.0545,
+          "r_red_star_frac": 0.325,
+          "r_comet_tails": -0.565,
+          "p_tail_2s": 0.003
+        },
+        "lk_pct": {
+          "r_red_pct": -0.269,
+          "p_red_2s": 0.2019,
+          "r_red_star_frac": -0.261,
+          "r_comet_tails": -0.056,
+          "p_tail_2s": 0.7991
+        },
+        "chedy_shedy": {
+          "r_red_pct": 0.609,
+          "p_red_2s": 0.0035,
+          "r_red_star_frac": 0.306,
+          "r_comet_tails": -0.17,
+          "p_tail_2s": 0.4513
+        },
+        "ol_pct": {
+          "r_red_pct": 0.445,
+          "p_red_2s": 0.038,
+          "r_red_star_frac": 0.135,
+          "r_comet_tails": -0.15,
+          "p_tail_2s": 0.5202
+        },
+        "daiin_pct": {
+          "r_red_pct": -0.25,
+          "p_red_2s": 0.2229,
+          "r_red_star_frac": -0.29,
+          "r_comet_tails": 0.068,
+          "p_tail_2s": 0.7441
+        },
+        "ar_or_al": {
+          "r_red_pct": -0.275,
+          "p_red_2s": 0.2024,
+          "r_red_star_frac": -0.149,
+          "r_comet_tails": 0.33,
+          "p_tail_2s": 0.1164
+        },
+        "okedy_okeedy": {
+          "r_red_pct": 0.191,
+          "p_red_2s": 0.3953,
+          "r_red_star_frac": 0.092,
+          "r_comet_tails": -0.089,
+          "p_tail_2s": 0.7446
+        },
+        "shey_pct": {
+          "r_red_pct": 0.629,
+          "p_red_2s": 0.002,
+          "r_red_star_frac": 0.245,
+          "r_comet_tails": -0.286,
+          "p_tail_2s": 0.2044
+        },
+        "n_recipes": {
+          "r_red_pct": 0.098,
+          "p_red_2s": 0.6532,
+          "r_red_star_frac": -0.141,
+          "r_comet_tails": -0.183,
+          "p_tail_2s": 0.4223
+        }
+      },
+      "within_page_red_vs_hollow_recipes": {
+        "n_aligned_pages": 9,
+        "n_aligned_recipes": 124,
+        "pages": [
+          [
+            "f103v",
+            13,
+            13,
+            4
+          ],
+          [
+            "f105r",
+            10,
+            11,
+            5
+          ],
+          [
+            "f106v",
+            15,
+            16,
+            6
+          ],
+          [
+            "f107v",
+            15,
+            15,
+            5
+          ],
+          [
+            "f108r",
+            14,
+            15,
+            4
+          ],
+          [
+            "f113r",
+            16,
+            17,
+            8
+          ],
+          [
+            "f113v",
+            15,
+            16,
+            5
+          ],
+          [
+            "f114r",
+            13,
+            13,
+            6
+          ],
+          [
+            "f115r",
+            13,
+            13,
+            7
+          ]
+        ],
+        "feature_tests": {
+          "rec_len": {
+            "red_mean": 33.04,
+            "hollow_mean": 34.1216,
+            "diff": -1.0816,
+            "within_page_perm_p_2sided": 0.6288
+          },
+          "starts_p_gallows": {
+            "red_mean": 0.58,
+            "hollow_mean": 0.5811,
+            "diff": -0.0011,
+            "within_page_perm_p_2sided": 1.0
+          },
+          "starts_k_t_gallows": {
+            "red_mean": 0.36,
+            "hollow_mean": 0.2568,
+            "diff": 0.1032,
+            "within_page_perm_p_2sided": 0.2629
+          },
+          "qo_rate": {
+            "red_mean": 0.1648,
+            "hollow_mean": 0.1599,
+            "diff": 0.0049,
+            "within_page_perm_p_2sided": 0.7301
+          },
+          "lk_rate": {
+            "red_mean": 0.0336,
+            "hollow_mean": 0.0323,
+            "diff": 0.0013,
+            "within_page_perm_p_2sided": 0.8614
+          },
+          "chedy_rate": {
+            "red_mean": 0.031,
+            "hollow_mean": 0.0228,
+            "diff": 0.0083,
+            "within_page_perm_p_2sided": 0.1283
+          },
+          "daiin_rate": {
+            "red_mean": 0.0112,
+            "hollow_mean": 0.0129,
+            "diff": -0.0017,
+            "within_page_perm_p_2sided": 0.6415
+          }
+        }
+      }
+    },
+    "audit_IT2a": {
+      "corpus": "IT2a",
+      "side_confounder_r": {
+        "red_pct_vs_recto": 0.2817,
+        "red_star_frac_vs_recto": 0.2969
+      },
+      "mantel_23x23_star_red_pct_vs_text": {
+        "r": 0.0843,
+        "p": 0.1578
+      },
+      "mantel_23x23_red_star_frac_vs_text": {
+        "r": 0.1372,
+        "p": 0.0552
+      },
+      "mantel_23x23_comet_tails_vs_text": {
+        "r": -0.041,
+        "p": 0.6963
+      },
+      "star_bifolio_symmetry_red_pct": {
+        "obs_mean_abs_diff": 0.2228,
+        "null_mean_diff": 0.4643,
+        "rank_smallest_of_720": "13/720",
+        "p": 0.03333
+      },
+      "star_bifolio_symmetry_red_star_frac": {
+        "obs_mean_abs_diff": 0.1175,
+        "null_mean_diff": 0.1031,
+        "rank_smallest_of_720": "553/720",
+        "p": 0.86667
+      },
+      "page_marker_correlations": {
+        "qo_pct": {
+          "r_red_pct": 0.395,
+          "p_red_2s": 0.0665,
+          "r_red_star_frac": 0.326,
+          "r_comet_tails": -0.56,
+          "p_tail_2s": 0.0025
+        },
+        "lk_pct": {
+          "r_red_pct": -0.28,
+          "p_red_2s": 0.1839,
+          "r_red_star_frac": -0.201,
+          "r_comet_tails": -0.073,
+          "p_tail_2s": 0.7336
+        },
+        "chedy_shedy": {
+          "r_red_pct": 0.631,
+          "p_red_2s": 0.001,
+          "r_red_star_frac": 0.293,
+          "r_comet_tails": -0.187,
+          "p_tail_2s": 0.3983
+        },
+        "ol_pct": {
+          "r_red_pct": 0.331,
+          "p_red_2s": 0.1184,
+          "r_red_star_frac": 0.141,
+          "r_comet_tails": -0.168,
+          "p_tail_2s": 0.4698
+        },
+        "daiin_pct": {
+          "r_red_pct": -0.269,
+          "p_red_2s": 0.1869,
+          "r_red_star_frac": -0.286,
+          "r_comet_tails": 0.104,
+          "p_tail_2s": 0.6452
+        },
+        "ar_or_al": {
+          "r_red_pct": -0.308,
+          "p_red_2s": 0.1474,
+          "r_red_star_frac": -0.097,
+          "r_comet_tails": 0.303,
+          "p_tail_2s": 0.1669
+        },
+        "okedy_okeedy": {
+          "r_red_pct": 0.198,
+          "p_red_2s": 0.3708,
+          "r_red_star_frac": 0.082,
+          "r_comet_tails": -0.117,
+          "p_tail_2s": 0.6532
+        },
+        "shey_pct": {
+          "r_red_pct": 0.614,
+          "p_red_2s": 0.003,
+          "r_red_star_frac": 0.25,
+          "r_comet_tails": -0.251,
+          "p_tail_2s": 0.3018
+        },
+        "n_recipes": {
+          "r_red_pct": 0.12,
+          "p_red_2s": 0.5757,
+          "r_red_star_frac": -0.134,
+          "r_comet_tails": -0.196,
+          "p_tail_2s": 0.3938
+        }
+      },
+      "within_page_red_vs_hollow_recipes": {
+        "n_aligned_pages": 9,
+        "n_aligned_recipes": 127,
+        "pages": [
+          [
+            "f103v",
+            13,
+            13,
+            4
+          ],
+          [
+            "f105r",
+            10,
+            11,
+            5
+          ],
+          [
+            "f106v",
+            15,
+            16,
+            6
+          ],
+          [
+            "f107r",
+            15,
+            16,
+            8
+          ],
+          [
+            "f107v",
+            15,
+            15,
+            5
+          ],
+          [
+            "f108r",
+            16,
+            15,
+            5
+          ],
+          [
+            "f113r",
+            16,
+            17,
+            8
+          ],
+          [
+            "f113v",
+            15,
+            16,
+            5
+          ],
+          [
+            "f115r",
+            13,
+            13,
+            7
+          ]
+        ],
+        "feature_tests": {
+          "rec_len": {
+            "red_mean": 32.5283,
+            "hollow_mean": 32.1892,
+            "diff": 0.3391,
+            "within_page_perm_p_2sided": 0.8757
+          },
+          "starts_p_gallows": {
+            "red_mean": 0.6604,
+            "hollow_mean": 0.5405,
+            "diff": 0.1198,
+            "within_page_perm_p_2sided": 0.1963
+          },
+          "starts_k_t_gallows": {
+            "red_mean": 0.3019,
+            "hollow_mean": 0.3108,
+            "diff": -0.0089,
+            "within_page_perm_p_2sided": 1.0
+          },
+          "qo_rate": {
+            "red_mean": 0.1608,
+            "hollow_mean": 0.1573,
+            "diff": 0.0035,
+            "within_page_perm_p_2sided": 0.8091
+          },
+          "lk_rate": {
+            "red_mean": 0.0349,
+            "hollow_mean": 0.0368,
+            "diff": -0.0019,
+            "within_page_perm_p_2sided": 0.8001
+          },
+          "chedy_rate": {
+            "red_mean": 0.03,
+            "hollow_mean": 0.0216,
+            "diff": 0.0084,
+            "within_page_perm_p_2sided": 0.1103
+          },
+          "daiin_rate": {
+            "red_mean": 0.0075,
+            "hollow_mean": 0.0123,
+            "diff": -0.0048,
+            "within_page_perm_p_2sided": 0.1543
+          }
+        }
+      }
+    }
+  }
+}
