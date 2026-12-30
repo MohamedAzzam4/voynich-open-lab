@@ -1,0 +1,50 @@
+{
+ "arms": {
+  "edge": {
+   "attested_corr": 0.999396,
+   "exact_total": 25004.241119,
+   "ratio": 0.99998,
+   "raw_exact": 0.845237,
+   "raw_shuffle": 0.848881,
+   "reps": 200,
+   "shuffle_total": 25003.75
+  },
+  "iid": {
+   "attested_corr": 0.998731,
+   "exact_total": 23569.070231,
+   "ratio": 0.999728,
+   "raw_exact": 1.658756,
+   "raw_shuffle": 1.663678,
+   "reps": 200,
+   "shuffle_total": 23562.66
+  },
+  "line": {
+   "attested_corr": 0.999307,
+   "exact_total": 24036.989862,
+   "ratio": 1.000032,
+   "raw_exact": 0.99753,
+   "raw_shuffle": 0.996762,
+   "reps": 200,
+   "shuffle_total": 24037.75
+  },
+  "page": {
+   "attested_corr": 0.999256,
+   "exact_total": 23730.633664,
+   "ratio": 0.998731,
+   "raw_exact": 1.524645,
+   "raw_shuffle": 1.523158,
+   "reps": 200,
+   "shuffle_total": 23700.51
+  },
+  "section": {
+   "attested_corr": 0.998939,
+   "exact_total": 23635.636935,
+   "ratio": 1.000163,
+   "raw_exact": 1.564208,
+   "raw_shuffle": 1.562181,
+   "reps": 200,
+   "shuffle_total": 23639.48
+  }
+ },
+ "corpus": "voynich"
+}

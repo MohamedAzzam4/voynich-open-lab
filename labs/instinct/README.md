@@ -56,6 +56,7 @@ The section-scale self-citation process that accounts for the page clustering, a
 The boundary form term, the ceiling on the in-line mutual information, and the consolidated state of knowledge, are in [wave14/](wave14/README.md).
 The type inventory gap resolved as an instrument artefact plus one section, and the line-length serial correlation resolved as a section mixture, are in [wave15/](wave15/README.md).
 Section B's repetition resolved as a pooling effect rather than a grammar deficit, and the page-scale width signal resolved as the section mixture, are in [wave16/](wave16/README.md).
+The page measure's inability to separate section B's register from its grammar, and the correction of the distributional signal from 1.68 bits to 1.13 with 0.49 surviving, are in [wave17/](wave17/README.md).
 
 The transcriptions are already in this repository at `data/ZL3b-n.txt` (Zandbergen-Landini, EVA, IVTFF 2.0) and `data/IT2a-n.txt` (Takahashi). Nothing here needs to download them again.
 

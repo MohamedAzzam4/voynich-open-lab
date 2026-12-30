@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "numbers": "e01_null.json",
+   "reason": "1.68 is 2.05 raw against a 0.37 null, and both come from a five-shuffle E. With an exact E the same estimator reads 1.66 raw and 0.53 null, and the excess is 1.13.",
+   "sentence": "the manuscript produces 1.68 bits of form-unrelated collocation at distance one",
+   "status": "number stands as the output of wave 12's estimator, interpretation withdrawn",
+   "where": "wave12/semantics \u00a73, and \u00a77 row \"unrelated collocation excess, d = 1\""
+  },
+  {
+   "numbers": "e01_null.json, e02_chain.json",
+   "reason": "both sides of that comparison carry the same estimator; recomputed with the exact E the generator arm and the corpus arm have to be re-measured, and the composition null has to be subtracted before the ratio means anything.",
+   "sentence": "the form generator sits at the shuffle floor, 0.59 against the manuscript's 1.68 on the decisive one",
+   "status": "withdrawn as a comparison of like with like",
+   "where": "wave12/semantics \u00a78 verdict row 4 and the one-sentence answer"
+  },
+  {
+   "numbers": "e02_chain.json, e03_pairs.json",
+   "reason": "section, page and line composition together take X of the 1.13, and the residue is carried by pairs inside wave 13's phrase stock.",
+   "sentence": "the one non-form signal that survived a null, 1.68 bits of form-independent collocation",
+   "status": "survives the null it was given, does not survive the composition null",
+   "where": "STATE_OF_KNOWLEDGE \u00a71.8 and \u00a74.5"
+  }
+ ]
+}
