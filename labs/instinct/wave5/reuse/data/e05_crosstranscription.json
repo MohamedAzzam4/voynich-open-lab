@@ -1,0 +1,80 @@
+{
+ "IT2a": {
+  "k2": [
+   1530,
+   3246
+  ],
+  "k3": [
+   93,
+   109
+  ],
+  "k4": [
+   2,
+   2
+  ],
+  "k5": [
+   0,
+   0
+  ],
+  "pages": 82,
+  "split3": {
+   "excess": 109,
+   "excess_by_level": {
+    "cross_quire": 34,
+    "overlap": 1,
+    "within_page": 10,
+    "within_quire": 64
+   },
+   "repeated": 93,
+   "repeated_occurrences": 202,
+   "types": 17797,
+   "types_by_level": {
+    "cross_quire": 28,
+    "overlap": 1,
+    "within_page": 10,
+    "within_quire": 54
+   }
+  },
+  "tokens": 22822,
+  "types": 4820
+ },
+ "ZL3b": {
+  "k2": [
+   1590,
+   3477
+  ],
+  "k3": [
+   110,
+   130
+  ],
+  "k4": [
+   1,
+   1
+  ],
+  "k5": [
+   0,
+   0
+  ],
+  "pages": 82,
+  "split3": {
+   "excess": 130,
+   "excess_by_level": {
+    "cross_quire": 45,
+    "overlap": 1,
+    "within_page": 12,
+    "within_quire": 72
+   },
+   "repeated": 110,
+   "repeated_occurrences": 240,
+   "types": 18094,
+   "types_by_level": {
+    "cross_quire": 35,
+    "overlap": 1,
+    "within_page": 12,
+    "within_quire": 62
+   }
+  },
+  "tokens": 23143,
+  "types": 4823
+ }
+}

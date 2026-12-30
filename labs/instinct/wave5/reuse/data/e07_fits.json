@@ -1,0 +1,95 @@
+{
+ "fits": {
+  "M1_topic": {
+   "cls": "TopicGen",
+   "param": "sigma_page",
+   "probes": {
+    "hi": [
+     1.0,
+     12.853659
+    ],
+    "lo": [
+     0.0,
+     9.865854
+    ],
+    "target": 11.292683
+   },
+   "value": 0.477551
+  },
+  "M3_gamma": {
+   "cls": "GammaGen",
+   "param": "gamma",
+   "probes": {
+    "hi": [
+     1.12,
+     15.384782
+    ],
+    "lo": [
+     1.0,
+     12.880785
+    ],
+    "target": 14.686946
+   },
+   "value": 1.086557
+  },
+  "M5_phrase": {
+   "cls": "PhraseGen",
+   "extra": {
+    "replace_mode": true
+   },
+   "param": "p_bi",
+   "probes": {
+    "hi": [
+     0.4,
+     76.666667
+    ],
+    "lo": [
+     0.2,
+     33
+    ],
+    "target": 110
+   },
+   "value": 0.552672
+  }
+ },
+ "real": {
+  "H1": 3.8602,
+  "H2": 1.930956,
+  "H2_boundary": 2.0007,
+  "IoC": 0.076713,
+  "MPD_corpus": 0.819614,
+  "MPD_page": 0.615632,
+  "boundary_MI": 0.260865,
+  "crossline_y_before_o_pct": 39.700375,
+  "crossline_y_before_qo_pct": 45.098039,
+  "daiin": 305,
+  "h1_gap": 0.067508,
+  "hapax_share": 0.681733,
+  "lag1_repeat_pct": 0.91894,
+  "linefill_corr": -0.221112,
+  "page_letter_tvd": 0.120178,
+  "page_max_count": 11.292683,
+  "page_top3_share": 0.106227,
+  "rep3": 110,
+  "rep4": 1,
+  "tokens": 23143,
+  "top10_share": 14.686946,
+  "ttr": 0.2084,
+  "types": 4823,
+  "y_before_o_pct": 38.043037,
+  "y_before_qo_pct": 78.101803
+ },
+ "sigma_letter": 0.481145,
+ "sigma_probes": [
+  [
+   0.0,
+   0.025801,
+   0.005073
+  ],
+  [
+   0.6,
+   0.135041,
+   0.089459
+  ]
+ ]
+}

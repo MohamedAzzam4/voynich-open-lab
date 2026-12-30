@@ -1,0 +1,1889 @@
+{
+ "corpus": {
+  "pages": 82,
+  "tokens": 23143,
+  "types": 4823
+ },
+ "k2": {
+  "excess": 3477,
+  "excess_by_level": {
+   "adjacent": 2,
+   "cross_quire": 1313,
+   "overlap": 8,
+   "within_line": 14,
+   "within_page": 403,
+   "within_quire": 1737
+  },
+  "repeated": 1590,
+  "repeated_occurrences": 5067,
+  "types": 17199,
+  "types_by_level": {
+   "adjacent": 2,
+   "cross_quire": 585,
+   "overlap": 6,
+   "within_line": 11,
+   "within_page": 235,
+   "within_quire": 751
+  }
+ },
+ "k3": {
+  "excess": 130,
+  "excess_by_level": {
+   "cross_quire": 45,
+   "overlap": 1,
+   "within_page": 12,
+   "within_quire": 72
+  },
+  "repeated": 110,
+  "repeated_occurrences": 240,
+  "types": 18094,
+  "types_by_level": {
+   "cross_quire": 35,
+   "overlap": 1,
+   "within_page": 12,
+   "within_quire": 62
+  }
+ },
+ "k4": {
+  "excess": 1,
+  "excess_by_level": {
+   "within_quire": 1
+  },
+  "repeated": 1,
+  "repeated_occurrences": 2,
+  "types": 15784,
+  "types_by_level": {
+   "within_quire": 1
+  }
+ },
+ "k5": {
+  "excess": 0,
+  "excess_by_level": {},
+  "repeated": 0,
+  "repeated_occurrences": 0,
+  "types": 13377,
+  "types_by_level": {}
+ },
+ "k6": {
+  "excess": 0,
+  "excess_by_level": {},
+  "repeated": 0,
+  "repeated_occurrences": 0,
+  "types": 11046,
+  "types_by_level": {}
+ },
+ "repeated_trigram_rows": [
+  {
+   "bigram_12": 6,
+   "bigram_23": 35,
+   "count": 5,
+   "freq": [
+    424,
+    103,
+    371
+   ],
+   "sections": {
+    "B": 2,
+    "H": 2,
+    "T": 1
+   },
+   "w1": "ol",
+   "w2": "s",
+   "w3": "aiin"
+  },
+  {
+   "bigram_12": 24,
+   "bigram_23": 21,
+   "count": 5,
+   "freq": [
+    424,
+    422,
+    274
+   ],
+   "sections": {
+    "B": 5
+   },
+   "w1": "ol",
+   "w2": "shedy",
+   "w3": "qokedy"
+  },
+  {
+   "bigram_12": 7,
+   "bigram_23": 15,
+   "count": 4,
+   "freq": [
+    247,
+    136,
+    493
+   ],
+   "sections": {
+    "B": 2,
+    "S": 2
+   },
+   "w1": "chey",
+   "w2": "qol",
+   "w3": "chedy"
+  },
+  {
+   "bigram_12": 7,
+   "bigram_23": 44,
+   "count": 4,
+   "freq": [
+    260,
+    260,
+    371
+   ],
+   "sections": {
+    "B": 1,
+    "C": 1,
+    "H": 1,
+    "S": 1
+   },
+   "w1": "or",
+   "w2": "or",
+   "w3": "aiin"
+  },
+  {
+   "bigram_12": 35,
+   "bigram_23": 10,
+   "count": 4,
+   "freq": [
+    103,
+    371,
+    247
+   ],
+   "sections": {
+    "B": 1,
+    "S": 3
+   },
+   "w1": "s",
+   "w2": "aiin",
+   "w3": "chey"
+  },
+  {
+   "bigram_12": 19,
+   "bigram_23": 12,
+   "count": 3,
+   "freq": [
+    493,
+    262,
+    262
+   ],
+   "sections": {
+    "S": 3
+   },
+   "w1": "chedy",
+   "w2": "qokeey",
+   "w3": "qokeey"
+  },
+  {
+   "bigram_12": 7,
+   "bigram_23": 35,
+   "count": 3,
+   "freq": [
+    136,
+    103,
+    371
+   ],
+   "sections": {
+    "B": 1,
+    "S": 2
+   },
+   "w1": "l",
+   "w2": "s",
+   "w3": "aiin"
+  },
+  {
+   "bigram_12": 22,
+   "bigram_23": 13,
+   "count": 3,
+   "freq": [
+    424,
+    493,
+    136
+   ],
+   "sections": {
+    "B": 3
+   },
+   "w1": "ol",
+   "w2": "chedy",
+   "w3": "qol"
+  },
+  {
+   "bigram_12": 44,
+   "bigram_23": 8,
+   "count": 3,
+   "freq": [
+    260,
+    371,
+    424
+   ],
+   "sections": {
+    "B": 1,
+    "C": 1,
+    "T": 1
+   },
+   "w1": "or",
+   "w2": "aiin",
+   "w3": "ol"
+  },
+  {
+   "bigram_12": 15,
+   "bigram_23": 15,
+   "count": 3,
+   "freq": [
+    274,
+    274,
+    274
+   ],
+   "sections": {
+    "B": 3
+   },
+   "w1": "qokedy",
+   "w2": "qokedy",
+   "w3": "qokedy"
+  },
+  {
+   "bigram_12": 21,
+   "bigram_23": 15,
+   "count": 3,
+   "freq": [
+    422,
+    274,
+    307
+   ],
+   "sections": {
+    "B": 3
+   },
+   "w1": "shedy",
+   "w2": "qokedy",
+   "w3": "qokeedy"
+  },
+  {
+   "bigram_12": 5,
+   "bigram_23": 11,
+   "count": 3,
+   "freq": [
+    81,
+    274,
+    493
+   ],
+   "sections": {
+    "B": 2,
+    "T": 1
+   },
+   "w1": "sheedy",
+   "w2": "qokedy",
+   "w3": "chedy"
+  },
+  {
+   "bigram_12": 17,
+   "bigram_23": 13,
+   "count": 3,
+   "freq": [
+    201,
+    275,
+    493
+   ],
+   "sections": {
+    "B": 2,
+    "S": 1
+   },
+   "w1": "shey",
+   "w2": "qokain",
+   "w3": "chedy"
+  },
+  {
+   "bigram_12": 4,
+   "bigram_23": 3,
+   "count": 2,
+   "freq": [
+    371,
+    103,
+    275
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "aiin",
+   "w2": "okeedy",
+   "w3": "qokain"
+  },
+  {
+   "bigram_12": 2,
+   "bigram_23": 44,
+   "count": 2,
+   "freq": [
+    371,
+    260,
+    371
+   ],
+   "sections": {
+    "H": 1,
+    "S": 1
+   },
+   "w1": "aiin",
+   "w2": "or",
+   "w3": "aiin"
+  },
+  {
+   "bigram_12": 3,
+   "bigram_23": 2,
+   "count": 2,
+   "freq": [
+    371,
+    93,
+    243
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "aiin",
+   "w2": "oteey",
+   "w3": "qokaiin"
+  },
+  {
+   "bigram_12": 8,
+   "bigram_23": 24,
+   "count": 2,
+   "freq": [
+    185,
+    266,
+    371
+   ],
+   "sections": {
+    "S": 1,
+    "T": 1
+   },
+   "w1": "al",
+   "w2": "ar",
+   "w3": "aiin"
+  },
+  {
+   "bigram_12": 24,
+   "bigram_23": 2,
+   "count": 2,
+   "freq": [
+    266,
+    371,
+    266
+   ],
+   "sections": {
+    "C": 1,
+    "T": 1
+   },
+   "w1": "ar",
+   "w2": "aiin",
+   "w3": "ar"
+  },
+  {
+   "bigram_12": 24,
+   "bigram_23": 7,
+   "count": 2,
+   "freq": [
+    266,
+    371,
+    168
+   ],
+   "sections": {
+    "S": 1,
+    "T": 1
+   },
+   "w1": "ar",
+   "w2": "aiin",
+   "w3": "okaiin"
+  },
+  {
+   "bigram_12": 24,
+   "bigram_23": 5,
+   "count": 2,
+   "freq": [
+    266,
+    371,
+    123
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "ar",
+   "w2": "aiin",
+   "w3": "okeey"
+  },
+  {
+   "bigram_12": 14,
+   "bigram_23": 8,
+   "count": 2,
+   "freq": [
+    266,
+    185,
+    266
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "ar",
+   "w2": "al",
+   "w3": "ar"
+  },
+  {
+   "bigram_12": 3,
+   "bigram_23": 35,
+   "count": 2,
+   "freq": [
+    121,
+    103,
+    371
+   ],
+   "sections": {
+    "H": 2
+   },
+   "w1": "chckhy",
+   "w2": "s",
+   "w3": "aiin"
+  },
+  {
+   "bigram_12": 3,
+   "bigram_23": 3,
+   "count": 2,
+   "freq": [
+    493,
+    100,
+    493
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "chedy",
+   "w2": "chol",
+   "w3": "chedy"
+  },
+  {
+   "bigram_12": 2,
+   "bigram_23": 6,
+   "count": 2,
+   "freq": [
+    493,
+    128,
+    247
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "chedy",
+   "w2": "okain",
+   "w3": "chey"
+  },
+  {
+   "bigram_12": 5,
+   "bigram_23": 24,
+   "count": 2,
+   "freq": [
+    493,
+    424,
+    422
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "chedy",
+   "w2": "ol",
+   "w3": "shedy"
+  },
+  {
+   "bigram_12": 10,
+   "bigram_23": 4,
+   "count": 2,
+   "freq": [
+    493,
+    243,
+    109
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "chedy",
+   "w2": "qokaiin",
+   "w3": "otaiin"
+  },
+  {
+   "bigram_12": 18,
+   "bigram_23": 11,
+   "count": 2,
+   "freq": [
+    493,
+    275,
+    121
+   ],
+   "sections": {
+    "B": 1,
+    "T": 1
+   },
+   "w1": "chedy",
+   "w2": "qokain",
+   "w3": "chckhy"
+  },
+  {
+   "bigram_12": 18,
+   "bigram_23": 4,
+   "count": 2,
+   "freq": [
+    493,
+    275,
+    29
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "chedy",
+   "w2": "qokain",
+   "w3": "checthy"
+  },
+  {
+   "bigram_12": 4,
+   "bigram_23": 3,
+   "count": 2,
+   "freq": [
+    54,
+    307,
+    139
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "cheedy",
+   "w2": "qokeedy",
+   "w3": "otedy"
+  },
+  {
+   "bigram_12": 3,
+   "bigram_23": 7,
+   "count": 2,
+   "freq": [
+    134,
+    247,
+    262
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "cheey",
+   "w2": "chey",
+   "w3": "qokeey"
+  },
+  {
+   "bigram_12": 4,
+   "bigram_23": 8,
+   "count": 2,
+   "freq": [
+    134,
+    305,
+    201
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "cheey",
+   "w2": "daiin",
+   "w3": "shey"
+  },
+  {
+   "bigram_12": 5,
+   "bigram_23": 11,
+   "count": 2,
+   "freq": [
+    247,
+    424,
+    371
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "chey",
+   "w2": "ol",
+   "w3": "aiin"
+  },
+  {
+   "bigram_12": 8,
+   "bigram_23": 4,
+   "count": 2,
+   "freq": [
+    247,
+    275,
+    77
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "chey",
+   "w2": "qokain",
+   "w3": "o"
+  },
+  {
+   "bigram_12": 6,
+   "bigram_23": 12,
+   "count": 2,
+   "freq": [
+    247,
+    307,
+    274
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "chey",
+   "w2": "qokeedy",
+   "w3": "qokedy"
+  },
+  {
+   "bigram_12": 7,
+   "bigram_23": 7,
+   "count": 2,
+   "freq": [
+    247,
+    262,
+    123
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "chey",
+   "w2": "qokeey",
+   "w3": "okeey"
+  },
+  {
+   "bigram_12": 10,
+   "bigram_23": 4,
+   "count": 2,
+   "freq": [
+    305,
+    247,
+    115
+   ],
+   "sections": {
+    "B": 1,
+    "T": 1
+   },
+   "w1": "daiin",
+   "w2": "chey",
+   "w3": "lchedy"
+  },
+  {
+   "bigram_12": 2,
+   "bigram_23": 3,
+   "count": 2,
+   "freq": [
+    111,
+    114,
+    305
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "dain",
+   "w2": "dy",
+   "w3": "daiin"
+  },
+  {
+   "bigram_12": 3,
+   "bigram_23": 7,
+   "count": 2,
+   "freq": [
+    128,
+    184,
+    424
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "dal",
+   "w2": "dar",
+   "w3": "ol"
+  },
+  {
+   "bigram_12": 8,
+   "bigram_23": 14,
+   "count": 2,
+   "freq": [
+    184,
+    266,
+    185
+   ],
+   "sections": {
+    "H": 1,
+    "S": 1
+   },
+   "w1": "dar",
+   "w2": "ar",
+   "w3": "al"
+  },
+  {
+   "bigram_12": 5,
+   "bigram_23": 11,
+   "count": 2,
+   "freq": [
+    184,
+    422,
+    275
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "dar",
+   "w2": "shedy",
+   "w3": "qokain"
+  },
+  {
+   "bigram_12": 11,
+   "bigram_23": 18,
+   "count": 2,
+   "freq": [
+    136,
+    493,
+    275
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "l",
+   "w2": "chedy",
+   "w3": "qokain"
+  },
+  {
+   "bigram_12": 7,
+   "bigram_23": 3,
+   "count": 2,
+   "freq": [
+    136,
+    27,
+    275
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "l",
+   "w2": "keey",
+   "w3": "qokain"
+  },
+  {
+   "bigram_12": 2,
+   "bigram_23": 9,
+   "count": 2,
+   "freq": [
+    136,
+    81,
+    307
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "l",
+   "w2": "sheedy",
+   "w3": "qokeedy"
+  },
+  {
+   "bigram_12": 2,
+   "bigram_23": 14,
+   "count": 2,
+   "freq": [
+    31,
+    266,
+    185
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "lkar",
+   "w2": "ar",
+   "w3": "al"
+  },
+  {
+   "bigram_12": 12,
+   "bigram_23": 11,
+   "count": 2,
+   "freq": [
+    77,
+    136,
+    493
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "o",
+   "w2": "l",
+   "w3": "chedy"
+  },
+  {
+   "bigram_12": 12,
+   "bigram_23": 3,
+   "count": 2,
+   "freq": [
+    77,
+    136,
+    83
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "o",
+   "w2": "l",
+   "w3": "r"
+  },
+  {
+   "bigram_12": 5,
+   "bigram_23": 10,
+   "count": 2,
+   "freq": [
+    168,
+    493,
+    307
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "okaiin",
+   "w2": "chedy",
+   "w3": "qokeedy"
+  },
+  {
+   "bigram_12": 2,
+   "bigram_23": 2,
+   "count": 2,
+   "freq": [
+    96,
+    128,
+    35
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "okal",
+   "w2": "dal",
+   "w3": "olchedy"
+  },
+  {
+   "bigram_12": 4,
+   "bigram_23": 6,
+   "count": 2,
+   "freq": [
+    109,
+    109,
+    274
+   ],
+   "sections": {
+    "B": 1,
+    "H": 1
+   },
+   "w1": "okedy",
+   "w2": "okedy",
+   "w3": "qokedy"
+  },
+  {
+   "bigram_12": 2,
+   "bigram_23": 2,
+   "count": 2,
+   "freq": [
+    123,
+    10,
+    97
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "okeey",
+   "w2": "lr",
+   "w3": "ain"
+  },
+  {
+   "bigram_12": 11,
+   "bigram_23": 3,
+   "count": 2,
+   "freq": [
+    424,
+    371,
+    493
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "ol",
+   "w2": "aiin",
+   "w3": "chedy"
+  },
+  {
+   "bigram_12": 22,
+   "bigram_23": 18,
+   "count": 2,
+   "freq": [
+    424,
+    493,
+    275
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "ol",
+   "w2": "chedy",
+   "w3": "qokain"
+  },
+  {
+   "bigram_12": 6,
+   "bigram_23": 4,
+   "count": 2,
+   "freq": [
+    424,
+    54,
+    307
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "ol",
+   "w2": "cheedy",
+   "w3": "qokeedy"
+  },
+  {
+   "bigram_12": 10,
+   "bigram_23": 4,
+   "count": 2,
+   "freq": [
+    424,
+    134,
+    305
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "ol",
+   "w2": "cheey",
+   "w3": "daiin"
+  },
+  {
+   "bigram_12": 7,
+   "bigram_23": 10,
+   "count": 2,
+   "freq": [
+    424,
+    424,
+    98
+   ],
+   "sections": {
+    "B": 1,
+    "C": 1
+   },
+   "w1": "ol",
+   "w2": "ol",
+   "w3": "sheey"
+  },
+  {
+   "bigram_12": 6,
+   "bigram_23": 11,
+   "count": 2,
+   "freq": [
+    424,
+    260,
+    97
+   ],
+   "sections": {
+    "B": 1,
+    "H": 1
+   },
+   "w1": "ol",
+   "w2": "or",
+   "w3": "ain"
+  },
+  {
+   "bigram_12": 24,
+   "bigram_23": 13,
+   "count": 2,
+   "freq": [
+    424,
+    422,
+    262
+   ],
+   "sections": {
+    "B": 1,
+    "T": 1
+   },
+   "w1": "ol",
+   "w2": "shedy",
+   "w3": "qokeey"
+  },
+  {
+   "bigram_12": 9,
+   "bigram_23": 3,
+   "count": 2,
+   "freq": [
+    260,
+    40,
+    243
+   ],
+   "sections": {
+    "S": 1,
+    "T": 1
+   },
+   "w1": "or",
+   "w2": "aiiin",
+   "w3": "qokaiin"
+  },
+  {
+   "bigram_12": 44,
+   "bigram_23": 2,
+   "count": 2,
+   "freq": [
+    260,
+    371,
+    43
+   ],
+   "sections": {
+    "H": 1,
+    "T": 1
+   },
+   "w1": "or",
+   "w2": "aiin",
+   "w3": "chody"
+  },
+  {
+   "bigram_12": 44,
+   "bigram_23": 7,
+   "count": 2,
+   "freq": [
+    260,
+    371,
+    168
+   ],
+   "sections": {
+    "H": 2
+   },
+   "w1": "or",
+   "w2": "aiin",
+   "w3": "okaiin"
+  },
+  {
+   "bigram_12": 44,
+   "bigram_23": 5,
+   "count": 2,
+   "freq": [
+    260,
+    371,
+    109
+   ],
+   "sections": {
+    "H": 1,
+    "S": 1
+   },
+   "w1": "or",
+   "w2": "aiin",
+   "w3": "otaiin"
+  },
+  {
+   "bigram_12": 44,
+   "bigram_23": 9,
+   "count": 2,
+   "freq": [
+    260,
+    371,
+    115
+   ],
+   "sections": {
+    "T": 2
+   },
+   "w1": "or",
+   "w2": "aiin",
+   "w3": "otar"
+  },
+  {
+   "bigram_12": 6,
+   "bigram_23": 15,
+   "count": 2,
+   "freq": [
+    139,
+    274,
+    274
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "otedy",
+   "w2": "qokedy",
+   "w3": "qokedy"
+  },
+  {
+   "bigram_12": 4,
+   "bigram_23": 15,
+   "count": 2,
+   "freq": [
+    139,
+    422,
+    307
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "otedy",
+   "w2": "shedy",
+   "w3": "qokeedy"
+  },
+  {
+   "bigram_12": 3,
+   "bigram_23": 4,
+   "count": 2,
+   "freq": [
+    88,
+    109,
+    493
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "oteedy",
+   "w2": "okedy",
+   "w3": "chedy"
+  },
+  {
+   "bigram_12": 9,
+   "bigram_23": 10,
+   "count": 2,
+   "freq": [
+    243,
+    493,
+    307
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "qokaiin",
+   "w2": "chedy",
+   "w3": "qokeedy"
+  },
+  {
+   "bigram_12": 13,
+   "bigram_23": 22,
+   "count": 2,
+   "freq": [
+    275,
+    424,
+    493
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "qokain",
+   "w2": "ol",
+   "w3": "chedy"
+  },
+  {
+   "bigram_12": 2,
+   "bigram_23": 3,
+   "count": 2,
+   "freq": [
+    275,
+    12,
+    275
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "qokain",
+   "w2": "olshey",
+   "w3": "qokain"
+  },
+  {
+   "bigram_12": 3,
+   "bigram_23": 4,
+   "count": 2,
+   "freq": [
+    170,
+    57,
+    275
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "qokal",
+   "w2": "chcthy",
+   "w3": "qokain"
+  },
+  {
+   "bigram_12": 3,
+   "bigram_23": 2,
+   "count": 2,
+   "freq": [
+    170,
+    102,
+    37
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "qokal",
+   "w2": "otal",
+   "w3": "otam"
+  },
+  {
+   "bigram_12": 13,
+   "bigram_23": 21,
+   "count": 2,
+   "freq": [
+    170,
+    422,
+    274
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "qokal",
+   "w2": "shedy",
+   "w3": "qokedy"
+  },
+  {
+   "bigram_12": 3,
+   "bigram_23": 13,
+   "count": 2,
+   "freq": [
+    141,
+    275,
+    493
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "qokar",
+   "w2": "qokain",
+   "w3": "chedy"
+  },
+  {
+   "bigram_12": 11,
+   "bigram_23": 11,
+   "count": 2,
+   "freq": [
+    141,
+    422,
+    275
+   ],
+   "sections": {
+    "B": 1,
+    "T": 1
+   },
+   "w1": "qokar",
+   "w2": "shedy",
+   "w3": "qokain"
+  },
+  {
+   "bigram_12": 11,
+   "bigram_23": 9,
+   "count": 2,
+   "freq": [
+    141,
+    422,
+    422
+   ],
+   "sections": {
+    "T": 2
+   },
+   "w1": "qokar",
+   "w2": "shedy",
+   "w3": "shedy"
+  },
+  {
+   "bigram_12": 3,
+   "bigram_23": 3,
+   "count": 2,
+   "freq": [
+    274,
+    115,
+    274
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "qokedy",
+   "w2": "lchedy",
+   "w3": "qokedy"
+  },
+  {
+   "bigram_12": 4,
+   "bigram_23": 2,
+   "count": 2,
+   "freq": [
+    274,
+    27,
+    129
+   ],
+   "sections": {
+    "B": 1,
+    "T": 1
+   },
+   "w1": "qokedy",
+   "w2": "lkedy",
+   "w3": "chdy"
+  },
+  {
+   "bigram_12": 15,
+   "bigram_23": 12,
+   "count": 2,
+   "freq": [
+    274,
+    307,
+    274
+   ],
+   "sections": {
+    "B": 1,
+    "T": 1
+   },
+   "w1": "qokedy",
+   "w2": "qokeedy",
+   "w3": "qokedy"
+  },
+  {
+   "bigram_12": 15,
+   "bigram_23": 18,
+   "count": 2,
+   "freq": [
+    274,
+    307,
+    307
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "qokedy",
+   "w2": "qokeedy",
+   "w3": "qokeedy"
+  },
+  {
+   "bigram_12": 6,
+   "bigram_23": 5,
+   "count": 2,
+   "freq": [
+    307,
+    141,
+    424
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "qokeedy",
+   "w2": "qokar",
+   "w3": "ol"
+  },
+  {
+   "bigram_12": 18,
+   "bigram_23": 7,
+   "count": 2,
+   "freq": [
+    307,
+    307,
+    493
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "qokeedy",
+   "w2": "qokeedy",
+   "w3": "chedy"
+  },
+  {
+   "bigram_12": 9,
+   "bigram_23": 9,
+   "count": 2,
+   "freq": [
+    262,
+    307,
+    262
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "qokeey",
+   "w2": "qokeedy",
+   "w3": "qokeey"
+  },
+  {
+   "bigram_12": 12,
+   "bigram_23": 4,
+   "count": 2,
+   "freq": [
+    262,
+    262,
+    115
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "qokeey",
+   "w2": "qokeey",
+   "w3": "lchedy"
+  },
+  {
+   "bigram_12": 3,
+   "bigram_23": 17,
+   "count": 2,
+   "freq": [
+    112,
+    422,
+    243
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "qoky",
+   "w2": "shedy",
+   "w3": "qokaiin"
+  },
+  {
+   "bigram_12": 15,
+   "bigram_23": 19,
+   "count": 2,
+   "freq": [
+    136,
+    493,
+    262
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "qol",
+   "w2": "chedy",
+   "w3": "qokeey"
+  },
+  {
+   "bigram_12": 15,
+   "bigram_23": 13,
+   "count": 2,
+   "freq": [
+    136,
+    493,
+    136
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "qol",
+   "w2": "chedy",
+   "w3": "qol"
+  },
+  {
+   "bigram_12": 4,
+   "bigram_23": 3,
+   "count": 2,
+   "freq": [
+    136,
+    134,
+    247
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "qol",
+   "w2": "cheey",
+   "w3": "chey"
+  },
+  {
+   "bigram_12": 10,
+   "bigram_23": 6,
+   "count": 2,
+   "freq": [
+    136,
+    422,
+    424
+   ],
+   "sections": {
+    "B": 1,
+    "T": 1
+   },
+   "w1": "qol",
+   "w2": "shedy",
+   "w3": "ol"
+  },
+  {
+   "bigram_12": 3,
+   "bigram_23": 4,
+   "count": 2,
+   "freq": [
+    21,
+    62,
+    422
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "qotchdy",
+   "w2": "qotar",
+   "w3": "shedy"
+  },
+  {
+   "bigram_12": 2,
+   "bigram_23": 9,
+   "count": 2,
+   "freq": [
+    76,
+    243,
+    422
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "qoteedy",
+   "w2": "qokaiin",
+   "w3": "shedy"
+  },
+  {
+   "bigram_12": 18,
+   "bigram_23": 8,
+   "count": 2,
+   "freq": [
+    83,
+    371,
+    424
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "r",
+   "w2": "aiin",
+   "w3": "ol"
+  },
+  {
+   "bigram_12": 7,
+   "bigram_23": 4,
+   "count": 2,
+   "freq": [
+    83,
+    424,
+    111
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "r",
+   "w2": "ol",
+   "w3": "dain"
+  },
+  {
+   "bigram_12": 35,
+   "bigram_23": 2,
+   "count": 2,
+   "freq": [
+    103,
+    371,
+    10
+   ],
+   "sections": {
+    "B": 1,
+    "H": 1
+   },
+   "w1": "s",
+   "w2": "aiin",
+   "w3": "shee"
+  },
+  {
+   "bigram_12": 4,
+   "bigram_23": 44,
+   "count": 2,
+   "freq": [
+    85,
+    260,
+    371
+   ],
+   "sections": {
+    "H": 1,
+    "S": 1
+   },
+   "w1": "saiin",
+   "w2": "or",
+   "w3": "aiin"
+  },
+  {
+   "bigram_12": 2,
+   "bigram_23": 8,
+   "count": 2,
+   "freq": [
+    51,
+    422,
+    136
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "sar",
+   "w2": "shedy",
+   "w3": "qol"
+  },
+  {
+   "bigram_12": 3,
+   "bigram_23": 15,
+   "count": 2,
+   "freq": [
+    33,
+    274,
+    274
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "sheckhy",
+   "w2": "qokedy",
+   "w3": "qokedy"
+  },
+  {
+   "bigram_12": 17,
+   "bigram_23": 9,
+   "count": 2,
+   "freq": [
+    422,
+    243,
+    493
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "shedy",
+   "w2": "qokaiin",
+   "w3": "chedy"
+  },
+  {
+   "bigram_12": 11,
+   "bigram_23": 5,
+   "count": 2,
+   "freq": [
+    422,
+    275,
+    184
+   ],
+   "sections": {
+    "B": 1,
+    "T": 1
+   },
+   "w1": "shedy",
+   "w2": "qokain",
+   "w3": "dar"
+  },
+  {
+   "bigram_12": 11,
+   "bigram_23": 6,
+   "count": 2,
+   "freq": [
+    422,
+    275,
+    201
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "shedy",
+   "w2": "qokain",
+   "w3": "shey"
+  },
+  {
+   "bigram_12": 21,
+   "bigram_23": 6,
+   "count": 2,
+   "freq": [
+    422,
+    274,
+    275
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "shedy",
+   "w2": "qokedy",
+   "w3": "qokain"
+  },
+  {
+   "bigram_12": 21,
+   "bigram_23": 9,
+   "count": 2,
+   "freq": [
+    422,
+    274,
+    422
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "shedy",
+   "w2": "qokedy",
+   "w3": "shedy"
+  },
+  {
+   "bigram_12": 15,
+   "bigram_23": 2,
+   "count": 2,
+   "freq": [
+    422,
+    307,
+    128
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "shedy",
+   "w2": "qokeedy",
+   "w3": "dal"
+  },
+  {
+   "bigram_12": 15,
+   "bigram_23": 12,
+   "count": 2,
+   "freq": [
+    422,
+    307,
+    274
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "shedy",
+   "w2": "qokeedy",
+   "w3": "qokedy"
+  },
+  {
+   "bigram_12": 15,
+   "bigram_23": 6,
+   "count": 2,
+   "freq": [
+    422,
+    307,
+    87
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "shedy",
+   "w2": "qokeedy",
+   "w3": "qotedy"
+  },
+  {
+   "bigram_12": 8,
+   "bigram_23": 2,
+   "count": 2,
+   "freq": [
+    422,
+    136,
+    91
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "shedy",
+   "w2": "qol",
+   "w3": "otain"
+  },
+  {
+   "bigram_12": 8,
+   "bigram_23": 10,
+   "count": 2,
+   "freq": [
+    422,
+    136,
+    422
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "shedy",
+   "w2": "qol",
+   "w3": "shedy"
+  },
+  {
+   "bigram_12": 3,
+   "bigram_23": 4,
+   "count": 2,
+   "freq": [
+    422,
+    58,
+    88
+   ],
+   "sections": {
+    "B": 1,
+    "S": 1
+   },
+   "w1": "shedy",
+   "w2": "qotain",
+   "w3": "oteedy"
+  },
+  {
+   "bigram_12": 3,
+   "bigram_23": 8,
+   "count": 2,
+   "freq": [
+    98,
+    260,
+    266
+   ],
+   "sections": {
+    "S": 1,
+    "T": 1
+   },
+   "w1": "sheey",
+   "w2": "or",
+   "w3": "ar"
+  },
+  {
+   "bigram_12": 4,
+   "bigram_23": 11,
+   "count": 2,
+   "freq": [
+    201,
+    141,
+    422
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "shey",
+   "w2": "qokar",
+   "w3": "shedy"
+  },
+  {
+   "bigram_12": 7,
+   "bigram_23": 4,
+   "count": 2,
+   "freq": [
+    164,
+    134,
+    262
+   ],
+   "sections": {
+    "S": 2
+   },
+   "w1": "y",
+   "w2": "cheey",
+   "w3": "qokeey"
+  },
+  {
+   "bigram_12": 6,
+   "bigram_23": 5,
+   "count": 2,
+   "freq": [
+    164,
+    422,
+    139
+   ],
+   "sections": {
+    "B": 2
+   },
+   "w1": "y",
+   "w2": "shedy",
+   "w3": "otedy"
+  }
+ ]
+}
