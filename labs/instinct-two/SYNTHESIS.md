@@ -1,0 +1,186 @@
+# What the branch establishes, and what is left
+
+`instinct-two`, 30 December 2026. Four lanes ran in parallel on the same parser and the
+same metric definitions: content, structure, generator, visual. Fourteen experiments are
+recorded in `experiments/REGISTRY.md`, every one reproduces from the repository root, and
+the two earlier labs' headline numbers were re-derived from one code path before any of
+this started (`RECONCILE.md`).
+
+Nothing here is a decipherment. Not one word has been read. What the branch does is narrow
+the mechanism: it says what the text is not, what kind of rule system its arrangement
+obeys, and where the only remaining room for meaning is.
+
+---
+
+## 1. What is now established
+
+**The arrangement is a small rule table, not syntax.** The boundary mutual information is
+real (0.2468 bits within a line against 0.0168 for the same words shuffled, Z = 186 over
+1,000 permutations), but 90% of it sits in 17 (last glyph, first glyph) cells. Its effective
+cell count is 16.8, against 78.3 for Latin and 68.7 for Italian measured identically.
+Latin spreads 0.052 bits over ~78 cells; the manuscript puts 0.247 bits into ~17. Syntax
+does not look like that. A table does. (`EXP-45`)
+
+**The junction rule is morphological, and it is line-internal.** Conditioning on the last
+glyph understates it: the `qo-` lift is 1.98 after `-dy`, 1.68 after `-ey`, 1.67 after
+`-ed`, and only 1.12 after a bare `-y`. And the rule does not merely weaken at a line
+break, it inverts: P(next starts `qo-` | this word ends `-y`) is 31.1% inside a line,
+13.7% across a continuing line break, below the 18.1% corpus baseline. A rule of a spoken
+language has no reason to stop at a line end. A table read line by line does. (`EXP-45`)
+
+**Adjacent repeats need their own mechanism.** The `-dy` class tops both the sandhi lift
+and the repeat rate, but the rank correlation across ending classes is only 0.35, and a
+model built from word table + junction + line position + repeat rule still misses the
+repeat rate. Repeats are not a by-product of the wall. (`EXP-45`, `EXP-50`)
+
+**The sheet is a production unit, not a content unit.** Conjugate bifolio symmetry survives
+every confound that can be built for it: reading-order distance, hand, dialect, section and
+page length (adjusted coefficient +0.080 on ZL3b and +0.085 on IT2a, p = 0.0002, 5,000
+pairing permutations), and it survives deleting the innermost sheet. But it is carried by
+letter 3-gram and function-word profiles; rare content vocabulary adds nothing under joint
+control. Phrase-level parallelism across sections is falsified: Herbal and Quire 20 pairs
+share fewer n-grams than length-matched cross-section pairs, and no pair in the manuscript
+carries a shared four-word run across sections. The only phrase continuity is between the
+recto and verso of one leaf. The signal is strong enough to recover a held-out quire's
+physical collation from text alone, 34/38 and 31/38 against a chance of 9, with a placebo
+at exactly chance. (`EXP-40`, `EXP-41`, `EXP-43`)
+
+**The type inventory is one shared table with mild drift, not a per-page invented code.**
+4,911 types against 3,588 expected from i.i.d. resampling of the same frequencies (ratio
+1.369, 95% CI 3,533 to 3,636). The excess sits in long compositional forms: 52.1% of it at
+word length 7 or more, which carries only 19.7% of tokens. Hapax types rarely have a
+same-page one-glyph neighbour (20.1%, against 73.6% for types with count >= 3). Types
+appear on 86 to 99% of the pages the null predicts. (`EXP-46`)
+
+**Labels are a register, and isolation is the strong form of the result.** Only 7% of
+jar-label words occur anywhere in the prose, against 55 to 80% for every other label type.
+The 2.1x prose-perplexity ratio reproduces at 2.18, but another label type reaches 2.24, so
+perplexity is the weaker instrument. The locus inventory matches Zandbergen exactly, the
+299 `Lz` loci equal the 299 surviving zodiac nymphs one for one, and the label layer exists
+only where objects are itemised: 3 `Lp` in the whole herbal section against 194 `Lf` and
+40 `Lc` in pharma. (`EXP-48`, `EXP-51`)
+
+**The marginal stars are decoration, the f49v column is not.** Red and hollow stars alternate
+without linguistic consequence; the red/hollow distinction is not even a stable colour
+across pages, and stars are not one per paragraph. The `f49v` margin column reproduces to
+the digit from the images: 26 original-ink glyphs, lag-7 match 36.84% against a 7.76% null
+(p = 0.0001), and it does not couple to the line beside it (p = 0.987). (`EXP-47`)
+
+**No generator built from the agreed constraints yet matches the text, and the distance is
+real.** Round 1 sits at 15-feature AUC 0.779 (protocol A) and 0.760 (protocol B) against a
+target below 0.65. Round 2 fixed the largest single feature (per-page H2, single-feature
+AUC 0.691 to 0.530) and made protocol A worse (0.811) while protocol B improved (0.743),
+because the refitted letter mix over-tightens the letter layer (boundary MI 0.27 against
+0.247) while the length constraint pushes the type count below the band. The nulls are the
+important part: an i.i.d. draw from each page's own word frequencies is separable from the
+real text at AUC 1.000, and a global i.i.d. draw at 0.952 / 0.879, so the 0.72 to 0.78 band
+is genuine distance from a trivial process, not a classifier floor. (`EXP-44`, `EXP-53`)
+
+**No single model survives both blocks.** A constrained grammar with junction, line-edge and
+repeat rules reproduces the whole arrangement block and fails the lexicon (types 2x, H2
++0.4). Every codebook variant reproduces the lexicon and fails the arrangement block. The
+post-hoc two-mechanism model gets boundary MI, sandhi, line-final `-m`, H2, mean length and
+top-10 share, and still misses the type count and the repeat rate. (`EXP-49`, `EXP-50`)
+
+---
+
+## 2. What did not survive
+
+- "9 of 9 quires positive": true in the `qeyi`-core representation, 8 of 9 in raw EVA on
+  ZL3b. The published wording needs the qualifier.
+- Cross-section parallel passages, single-word or phrase-level, once length is matched.
+- The jar-label perplexity ratio as a unique signature of the label layer.
+- The published red-versus-hollow star null: it was measured with a fixed pixel threshold
+  that does not hold across pages, and the result here is inconclusive rather than a
+  replication.
+- The "topical source sheet" reading of bifolio symmetry. The halves of a sheet share
+  orthography, not content.
+- The generator target itself: below 0.65 on both protocols was not reached in two rounds.
+
+---
+
+## 3. The two surviving explanations
+
+**(A) A glyph-group or syllabic encoding of real language**, written sheet by sheet, with a
+small junction table applied line by line.
+
+**(B) A grammar-generated pseudo-text**, a hoax or an art object, produced by a line-filling
+mechanism over a fixed word table.
+
+| Established fact | What (A) must explain | What (B) must explain |
+| --- | --- | --- |
+| 17-cell junction table | a syllable cipher needs a boundary rule; a small table is plausible but the rule must be morphological (`-dy`, `-ey`, `-ed`) not glyph-level | natural: a junction table is exactly this |
+| Sandhi inverts across a line break | the encoder or scribe must reset per written line, which is a property of the writing act, not of the language | natural: the line is the generation unit |
+| Repeats independent of the wall | needs a second repetition device on top of the cipher | natural: a repeat rule |
+| Sheet = production state, no shared content | the same scribe encoded unrelated content on the two halves of one sheet while holding orthography constant | natural |
+| One shared type inventory, mild drift | natural: one codebook, one mapping | natural if the table is fixed |
+| Labels isolated, object-bound | natural: names | natural: a separate channel |
+| 0.30 bits/word residual order | this is where the meaning would be; it is small (11% of Latin) but not zero | the hardest item: a hoax generator must produce that residue as noise |
+
+Neither hypothesis is favoured by the current evidence. (A) is embarrassed by the
+line-internal reset and by the absence of shared content across a sheet. (B) is embarrassed
+by the shared inventory (a hoax generator would have no reason to keep one closed table
+with mild drift) and by the residual word-order information.
+
+---
+
+## 4. Three experiments that could separate them
+
+Each is cheap, each has a pre-registerable threshold, and each gives a binary answer.
+
+**E1. The line-unit test.** The wall resets at the written line. If the unit is the line,
+the rule should be absent or weak in short lines (labels, radial text, two-word recipe
+lines) and full-strength in long ones, and it should depend on position in the line rather
+than on the word pair. If the unit is the word pair, the wall should be the same at any line
+length.
+*Threshold:* a wall below 10 points in short lines against above 30 in long lines, after
+controlling for ending class, supports (B). A wall of the same size in both supports (A).
+
+**E2. The codebook-consistency test.** A syllabic mapping is shared: distant pages should
+share types at the rate a closed codebook predicts. A per-page generator should drift.
+`EXP-46` already measured the drift and found it mild, which leans (A), but it did not test
+the prediction directly.
+*Threshold:* type overlap between distant page pairs at or above 90% of the closed-codebook
+prediction supports (A); overlap tracking a per-page process supports (B).
+
+**E3. The content-residue test.** Meaning, if it exists, lives in the 0.30 bits/word that
+survive the junction and the line position. Measure excess word-to-folio topic information
+for the real text and for the best generator, matched on boundary MI, sandhi, line fill and
+H2. If the real text carries topic structure the generator does not, there is content.
+*Threshold:* a pre-registered margin of +0.05 bits of excess topic MI at matched arrangement
+statistics supports (A). Equality supports (B), and would be the strongest single result
+this branch could produce, because it would mean the manuscript's apparent topical
+structure is a property of the mechanism.
+
+---
+
+## 5. Open edges, stated plainly
+
+- Not one word is read. Every claim above is about statistics and production, not meaning.
+- The generator gap may be a fitting problem, not an epistemic one. A better generator
+  could close it without the text meaning anything, and that would prove nothing about (A)
+  or (B).
+- Every content test is confounded by the production state, because the manuscript's
+  variance is dominated by orthographic drift between pages and sheets. E3 is the first
+  design that tries to hold that constant.
+- The corpus is Currier B. Currier A was never fitted, and its sandhi is much weaker
+  (49.7% against 78.1%). Anything claimed here may be a Currier B statement.
+- The label results rest on 40 jar loci, 194 root labels and 299 nymph labels. They are
+  real effects on small samples.
+- Every visual claim now rests on Yale's 2026 IIIF rendering, not the 2014 multispectral
+  set, and the two differ in colour. The star result is the one that suffers most from this.
+
+---
+
+## 6. Where the numbers live
+
+| Lane | Experiments | Result files |
+| --- | --- | --- |
+| content | EXP-40, 41, 43 | `content-tests/results/` |
+| structure | EXP-45, 46, 49, 50, 51 | `structure-codebook/results/` |
+| generator | EXP-44, 52 (nulls), 53 | `generator-nulls/results/` |
+| visual | EXP-47, 48 | `visual/results/` |
+| coordinator | EXP-42 | `RECONCILE.md`, `tests/` |
+
+Shared conventions, seeds and controls are pinned in `README.md`; the published numbers
+each lane was measured against are reconciled in `RECONCILE.md`.

@@ -1,4 +1,4 @@
-# Pre-registration — round 2 (EXP-49), generator and nulls
+# Pre-registration — round 2 (EXP-53), generator and nulls
 
 Status disclosure first: this file was written **after** the round-2 run it describes.
 Main asked for the round mid-session and the run was executed in the same call, so the

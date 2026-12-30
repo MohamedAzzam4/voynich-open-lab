@@ -194,7 +194,7 @@ The three candidate walls, each measurable:
   parser and page set that are no longer in the repository.
 - The per-page feature values are convention-free once the parse and page set are fixed.
 
-## 11. Round 2 (EXP-49, post-hoc) — the parent asked for three changes mid-session
+## 11. Round 2 (EXP-53, post-hoc) — the parent asked for three changes mid-session
 
 `PRE_REGISTRATION-R2.md` records the setting and, plainly, that it was written after the
 run: main asked for the round mid-session and it was executed in the same call, so this

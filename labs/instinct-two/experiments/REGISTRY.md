@@ -19,7 +19,8 @@ question, one owner. A lane claims its id here before it runs the experiment.
 | EXP-50 | structure-codebook | POST HOC, exploratory: does a closed position-conditioned word table plus a junction rule plus a repeat rate reproduce the arrangement block and the character statistics? | done (post hoc) | structure-codebook/results/EXP-50.json |
 | EXP-51 | structure-codebook | Does the prose around the object-bound label layer behave differently from prose with no label layer, and does the junction rule cross the layer boundary? | done (post hoc) | structure-codebook/results/EXP-51.json |
 | EXP-52 | generator-nulls | POST HOC, proposed by the generator lane: how far from the real text do the trivial nulls sit, so the AUC target has a floor? | done (post hoc) | generator-nulls/results/EXP-44.json (nulls block) |
-| EXP-53 | any | Reserved. Claim it here before use. | open | - |
+| EXP-53 | generator-nulls | POST HOC, round 2: fit each page's letter mix to the real per-page H2, use the ending-class sandhi and add a length constraint. | done (post hoc), FALSIFIED (0.811 A, 0.743 B) | generator-nulls/results/EXP-53.json |
+| EXP-54 | any | Reserved. Claim it here before use. | open | - |
 
 Rules:
 
