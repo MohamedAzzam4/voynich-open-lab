@@ -1,0 +1,1885 @@
+{
+  "exp_id": "EXP-41",
+  "lane": "content-tests",
+  "claim": "Phrase-level parallelism: some pairs of Voynich pages share 2- and 3-word sequences beyond what length-matched page pairs elsewhere in the manuscript share, in particular Herbal pages against Quire 20 recipes and the two halves of a physical sheet.",
+  "pre_registered": {
+    "cross_section_confirmed": "herbal_q20 3-gram mean > both same-section baselines, p < 0.01, and one pair with a >= 4-word run",
+    "cross_section_falsified": "herbal_q20 at or below the same-section baselines",
+    "sheet_confirmed": "conjugate > within_quire on 3-grams at p < 0.01",
+    "boot": 2000,
+    "seed": 11
+  },
+  "seeds": {
+    "smoke": 3,
+    "main": 11,
+    "band": [
+      3,
+      5,
+      11,
+      13,
+      17
+    ],
+    "permutations": 5000
+  },
+  "code_sha": "5bacbd814cf5bd11",
+  "scope": {
+    "corpora": [
+      "ZL3b",
+      "IT2a"
+    ],
+    "units": [
+      "leaf (prose lines)",
+      "Quire 20 recipe (paragraph run)"
+    ],
+    "n_grams": [
+      2,
+      3,
+      4
+    ],
+    "min_tokens": 20,
+    "length_matching": "decile bands of min(len_A, len_B) over the pair pool"
+  },
+  "metrics": {
+    "ZL3b": {
+      "corpus": "ZL3b",
+      "n_leaves": 100,
+      "n_pages": 207,
+      "n_recipes": 25,
+      "n_herbal": 128,
+      "n_q20_pages": 23,
+      "leaf_pair_pool": 4950,
+      "page_pair_pool": 21321,
+      "groups": {
+        "conjugate": {
+          "shared_2gram": {
+            "n_pairs": 51,
+            "mean_shared": 7.3922,
+            "length_expected": 5.6612,
+            "residual": 1.731,
+            "residual_ci95": [
+              0.0976,
+              3.3905
+            ],
+            "total_shared": 377,
+            "total_expected": 288.72,
+            "poisson_z": 5.2,
+            "share_above_expected": 0.549,
+            "length_model_r2": 0.6296,
+            "group_len_range": [
+              36,
+              1210
+            ],
+            "pool_len_range": [
+              45,
+              1191
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 51,
+            "mean_shared": 0.2745,
+            "length_expected": 0.1532,
+            "residual": 0.1213,
+            "residual_ci95": [
+              -0.0513,
+              0.32
+            ],
+            "total_shared": 14,
+            "total_expected": 7.82,
+            "poisson_z": 2.21,
+            "share_above_expected": 0.451,
+            "length_model_r2": 0.1548,
+            "group_len_range": [
+              36,
+              1210
+            ],
+            "pool_len_range": [
+              45,
+              1191
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 51,
+            "mean_shared": 0.0196,
+            "length_expected": 0.0,
+            "residual": 0.0196,
+            "residual_ci95": [
+              0.0,
+              0.0588
+            ],
+            "total_shared": 1,
+            "total_expected": 0.0,
+            "poisson_z": null,
+            "share_above_expected": 0.0196,
+            "length_model_r2": 1.0,
+            "group_len_range": [
+              36,
+              1210
+            ],
+            "pool_len_range": [
+              45,
+              1191
+            ]
+          }
+        },
+        "conjugate_outer": {
+          "shared_2gram": {
+            "n_pairs": 35,
+            "mean_shared": 8.1714,
+            "length_expected": 7.0144,
+            "residual": 1.1571,
+            "residual_ci95": [
+              -0.8049,
+              3.3307
+            ],
+            "total_shared": 286,
+            "total_expected": 245.5,
+            "poisson_z": 2.58,
+            "share_above_expected": 0.4857,
+            "length_model_r2": 0.6296,
+            "group_len_range": [
+              87,
+              1210
+            ],
+            "pool_len_range": [
+              45,
+              1191
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 35,
+            "mean_shared": 0.3429,
+            "length_expected": 0.2086,
+            "residual": 0.1342,
+            "residual_ci95": [
+              -0.1047,
+              0.4165
+            ],
+            "total_shared": 12,
+            "total_expected": 7.3,
+            "poisson_z": 1.74,
+            "share_above_expected": 0.3714,
+            "length_model_r2": 0.1548,
+            "group_len_range": [
+              87,
+              1210
+            ],
+            "pool_len_range": [
+              45,
+              1191
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 35,
+            "mean_shared": 0.0286,
+            "length_expected": 0.0,
+            "residual": 0.0286,
+            "residual_ci95": [
+              0.0,
+              0.0857
+            ],
+            "total_shared": 1,
+            "total_expected": 0.0,
+            "poisson_z": null,
+            "share_above_expected": 0.0286,
+            "length_model_r2": 1.0,
+            "group_len_range": [
+              87,
+              1210
+            ],
+            "pool_len_range": [
+              45,
+              1191
+            ]
+          }
+        },
+        "within_quire": {
+          "shared_2gram": {
+            "n_pairs": 144,
+            "mean_shared": 9.8611,
+            "length_expected": 9.5046,
+            "residual": 0.3566,
+            "residual_ci95": [
+              -0.8554,
+              1.5953
+            ],
+            "total_shared": 1420,
+            "total_expected": 1368.66,
+            "poisson_z": 1.39,
+            "share_above_expected": 0.3958,
+            "length_model_r2": 0.6296,
+            "group_len_range": [
+              102,
+              1191
+            ],
+            "pool_len_range": [
+              45,
+              1191
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 144,
+            "mean_shared": 0.3056,
+            "length_expected": 0.2679,
+            "residual": 0.0376,
+            "residual_ci95": [
+              -0.0704,
+              0.1746
+            ],
+            "total_shared": 44,
+            "total_expected": 38.58,
+            "poisson_z": 0.87,
+            "share_above_expected": 0.3264,
+            "length_model_r2": 0.1548,
+            "group_len_range": [
+              102,
+              1191
+            ],
+            "pool_len_range": [
+              45,
+              1191
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 144,
+            "mean_shared": 0.0,
+            "length_expected": 0.0,
+            "residual": 0.0,
+            "residual_ci95": [
+              0.0,
+              0.0
+            ],
+            "total_shared": 0,
+            "total_expected": 0.0,
+            "poisson_z": null,
+            "share_above_expected": 0.0,
+            "length_model_r2": 1.0,
+            "group_len_range": [
+              102,
+              1191
+            ],
+            "pool_len_range": [
+              45,
+              1191
+            ]
+          }
+        },
+        "same_leaf_rv": {
+          "shared_2gram": {
+            "n_pairs": 126,
+            "mean_shared": 2.3968,
+            "length_expected": 1.7456,
+            "residual": 0.6512,
+            "residual_ci95": [
+              0.192,
+              1.15
+            ],
+            "total_shared": 302,
+            "total_expected": 219.94,
+            "poisson_z": 5.53,
+            "share_above_expected": 0.5317,
+            "length_model_r2": 0.5423,
+            "group_len_range": [
+              31,
+              624
+            ],
+            "pool_len_range": [
+              31,
+              624
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 126,
+            "mean_shared": 0.0952,
+            "length_expected": 0.0472,
+            "residual": 0.0481,
+            "residual_ci95": [
+              -0.004,
+              0.1109
+            ],
+            "total_shared": 12,
+            "total_expected": 5.94,
+            "poisson_z": 2.49,
+            "share_above_expected": 0.2857,
+            "length_model_r2": 0.0525,
+            "group_len_range": [
+              31,
+              624
+            ],
+            "pool_len_range": [
+              31,
+              624
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 126,
+            "mean_shared": 0.0,
+            "length_expected": 0.0006,
+            "residual": -0.0006,
+            "residual_ci95": [
+              -0.0009,
+              -0.0003
+            ],
+            "total_shared": 0,
+            "total_expected": 0.07,
+            "poisson_z": null,
+            "share_above_expected": 0.3333,
+            "length_model_r2": 0.0023,
+            "group_len_range": [
+              31,
+              624
+            ],
+            "pool_len_range": [
+              31,
+              624
+            ]
+          }
+        },
+        "facing": {
+          "shared_2gram": {
+            "n_pairs": 84,
+            "mean_shared": 1.9286,
+            "length_expected": 1.9049,
+            "residual": 0.0236,
+            "residual_ci95": [
+              -0.5302,
+              0.6087
+            ],
+            "total_shared": 162,
+            "total_expected": 160.01,
+            "poisson_z": 0.16,
+            "share_above_expected": 0.3929,
+            "length_model_r2": 0.5423,
+            "group_len_range": [
+              31,
+              624
+            ],
+            "pool_len_range": [
+              31,
+              624
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 84,
+            "mean_shared": 0.0357,
+            "length_expected": 0.0523,
+            "residual": -0.0166,
+            "residual_ci95": [
+              -0.0508,
+              0.0255
+            ],
+            "total_shared": 3,
+            "total_expected": 4.4,
+            "poisson_z": null,
+            "share_above_expected": 0.2143,
+            "length_model_r2": 0.0525,
+            "group_len_range": [
+              31,
+              624
+            ],
+            "pool_len_range": [
+              31,
+              624
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 84,
+            "mean_shared": 0.0,
+            "length_expected": 0.0005,
+            "residual": -0.0005,
+            "residual_ci95": [
+              -0.0008,
+              -0.0002
+            ],
+            "total_shared": 0,
+            "total_expected": 0.04,
+            "poisson_z": null,
+            "share_above_expected": 0.2976,
+            "length_model_r2": 0.0023,
+            "group_len_range": [
+              31,
+              624
+            ],
+            "pool_len_range": [
+              31,
+              624
+            ]
+          }
+        },
+        "herbal_q20": {
+          "shared_2gram": {
+            "n_pairs": 2944,
+            "mean_shared": 0.4175,
+            "length_expected": 0.5681,
+            "residual": -0.1507,
+            "residual_ci95": [
+              -0.1776,
+              -0.1019
+            ],
+            "total_shared": 1229,
+            "total_expected": 1672.59,
+            "poisson_z": -10.85,
+            "share_above_expected": 0.2609,
+            "length_model_r2": 0.4167,
+            "group_len_range": [
+              44,
+              624
+            ],
+            "pool_len_range": [
+              31,
+              624
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 2944,
+            "mean_shared": 0.0027,
+            "length_expected": 0.0075,
+            "residual": -0.0047,
+            "residual_ci95": [
+              -0.0076,
+              -0.004
+            ],
+            "total_shared": 8,
+            "total_expected": 21.98,
+            "poisson_z": -2.98,
+            "share_above_expected": 0.0591,
+            "length_model_r2": 0.0209,
+            "group_len_range": [
+              44,
+              624
+            ],
+            "pool_len_range": [
+              31,
+              624
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 2944,
+            "mean_shared": 0.0,
+            "length_expected": 0.0,
+            "residual": 0.0,
+            "residual_ci95": [
+              0.0,
+              0.0
+            ],
+            "total_shared": 0,
+            "total_expected": 0.0,
+            "poisson_z": null,
+            "share_above_expected": 0.0,
+            "length_model_r2": 1.0,
+            "group_len_range": [
+              44,
+              624
+            ],
+            "pool_len_range": [
+              31,
+              624
+            ]
+          }
+        },
+        "herbal_herbal": {
+          "shared_2gram": {
+            "n_pairs": 8128,
+            "mean_shared": 0.2614,
+            "length_expected": 0.0517,
+            "residual": 0.2097,
+            "residual_ci95": [
+              0.1929,
+              0.2524
+            ],
+            "total_shared": 2125,
+            "total_expected": 420.3,
+            "poisson_z": 83.15,
+            "share_above_expected": 0.5586,
+            "length_model_r2": 0.4167,
+            "group_len_range": [
+              44,
+              163
+            ],
+            "pool_len_range": [
+              31,
+              624
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 8128,
+            "mean_shared": 0.0023,
+            "length_expected": -0.0006,
+            "residual": 0.0029,
+            "residual_ci95": [
+              0.0006,
+              0.0052
+            ],
+            "total_shared": 19,
+            "total_expected": -4.61,
+            "poisson_z": null,
+            "share_above_expected": 0.7261,
+            "length_model_r2": 0.0209,
+            "group_len_range": [
+              44,
+              163
+            ],
+            "pool_len_range": [
+              31,
+              624
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 8128,
+            "mean_shared": 0.0,
+            "length_expected": 0.0,
+            "residual": 0.0,
+            "residual_ci95": [
+              0.0,
+              0.0
+            ],
+            "total_shared": 0,
+            "total_expected": 0.0,
+            "poisson_z": null,
+            "share_above_expected": 0.0,
+            "length_model_r2": 1.0,
+            "group_len_range": [
+              44,
+              163
+            ],
+            "pool_len_range": [
+              31,
+              624
+            ]
+          }
+        },
+        "q20_q20": {
+          "shared_2gram": {
+            "n_pairs": 253,
+            "mean_shared": 5.2846,
+            "length_expected": 12.6945,
+            "residual": -7.4099,
+            "residual_ci95": [
+              -7.8025,
+              -6.9719
+            ],
+            "total_shared": 1337,
+            "total_expected": 3211.7,
+            "poisson_z": -33.08,
+            "share_above_expected": 0.0435,
+            "length_model_r2": 0.77,
+            "group_len_range": [
+              376,
+              624
+            ],
+            "pool_len_range": [
+              31,
+              560
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 253,
+            "mean_shared": 0.0909,
+            "length_expected": 0.4381,
+            "residual": -0.3472,
+            "residual_ci95": [
+              -0.3836,
+              -0.3065
+            ],
+            "total_shared": 23,
+            "total_expected": 110.83,
+            "poisson_z": -8.34,
+            "share_above_expected": 0.083,
+            "length_model_r2": 0.1172,
+            "group_len_range": [
+              376,
+              624
+            ],
+            "pool_len_range": [
+              31,
+              560
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 253,
+            "mean_shared": 0.0,
+            "length_expected": 0.0091,
+            "residual": -0.0091,
+            "residual_ci95": [
+              -0.0094,
+              -0.0089
+            ],
+            "total_shared": 0,
+            "total_expected": 2.31,
+            "poisson_z": null,
+            "share_above_expected": 0.0,
+            "length_model_r2": 0.007,
+            "group_len_range": [
+              376,
+              624
+            ],
+            "pool_len_range": [
+              31,
+              560
+            ]
+          }
+        },
+        "herbal_q20_recipes": {
+          "shared_2gram": {
+            "n_pairs": 3200,
+            "mean_shared": 0.3847,
+            "length_expected": 2.6279,
+            "residual": -2.2432,
+            "residual_ci95": [
+              -2.3601,
+              -2.1172
+            ],
+            "total_shared": 1231,
+            "total_expected": 8409.18,
+            "poisson_z": -78.28,
+            "share_above_expected": 0.1341,
+            "length_model_r2": 0.3839,
+            "group_len_range": [
+              44,
+              624
+            ],
+            "pool_len_range": [
+              95,
+              624
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 3200,
+            "mean_shared": 0.0025,
+            "length_expected": 0.0571,
+            "residual": -0.0546,
+            "residual_ci95": [
+              -0.0593,
+              -0.0524
+            ],
+            "total_shared": 8,
+            "total_expected": 182.58,
+            "poisson_z": -12.92,
+            "share_above_expected": 0.1369,
+            "length_model_r2": 0.0243,
+            "group_len_range": [
+              44,
+              624
+            ],
+            "pool_len_range": [
+              95,
+              624
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 3200,
+            "mean_shared": 0.0,
+            "length_expected": 0.0,
+            "residual": 0.0,
+            "residual_ci95": [
+              0.0,
+              0.0
+            ],
+            "total_shared": 0,
+            "total_expected": 0.0,
+            "poisson_z": null,
+            "share_above_expected": 0.0,
+            "length_model_r2": 1.0,
+            "group_len_range": [
+              44,
+              624
+            ],
+            "pool_len_range": [
+              95,
+              624
+            ]
+          }
+        }
+      },
+      "top_cross_section": [
+        {
+          "herbal": "f33r",
+          "q20": "f113v.R1",
+          "shared_2": 5,
+          "shared_3": 2,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "or",
+              "aiin",
+              "otaiin"
+            ],
+            "a": "f33r.5",
+            "b": "f113v.43"
+          },
+          "phrases": [
+            "aiin or aiin",
+            "or aiin otaiin"
+          ]
+        },
+        {
+          "herbal": "f6v",
+          "q20": "f111r.R1",
+          "shared_2": 2,
+          "shared_3": 1,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "s",
+              "ain",
+              "ar"
+            ],
+            "a": "f6v.15",
+            "b": "f111r.33"
+          },
+          "phrases": [
+            "s ain ar"
+          ]
+        },
+        {
+          "herbal": "f39r",
+          "q20": "f115r.R1",
+          "shared_2": 4,
+          "shared_3": 1,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "dar",
+              "ar",
+              "al"
+            ],
+            "a": "f39r.7",
+            "b": "f115r.8"
+          },
+          "phrases": [
+            "dar ar al"
+          ]
+        },
+        {
+          "herbal": "f39v",
+          "q20": "f112v.R1",
+          "shared_2": 4,
+          "shared_3": 1,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "saiin",
+              "or",
+              "aiin"
+            ],
+            "a": "f39v.3",
+            "b": "f112v.18"
+          },
+          "phrases": [
+            "saiin or aiin"
+          ]
+        },
+        {
+          "herbal": "f44r",
+          "q20": "f114v.R1",
+          "shared_2": 2,
+          "shared_3": 1,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "choky",
+              "chol",
+              "dam"
+            ],
+            "a": "f44r.10",
+            "b": "f114v.16"
+          },
+          "phrases": [
+            "choky chol dam"
+          ]
+        },
+        {
+          "herbal": "f49r",
+          "q20": "f103v.R1",
+          "shared_2": 2,
+          "shared_3": 1,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "ol",
+              "chey",
+              "chey"
+            ],
+            "a": "f49r.17",
+            "b": "f103v.38"
+          },
+          "phrases": [
+            "ol chey chey"
+          ]
+        },
+        {
+          "herbal": "f55v",
+          "q20": "f104r.R1",
+          "shared_2": 6,
+          "shared_3": 1,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "or",
+              "or",
+              "aiin"
+            ],
+            "a": "f55v.9",
+            "b": "f104r.28"
+          },
+          "phrases": [
+            "or or aiin"
+          ]
+        },
+        {
+          "herbal": "f1v",
+          "q20": "f103r.R1",
+          "shared_2": 0,
+          "shared_3": 0,
+          "longest_run": 1,
+          "example": {
+            "words": [
+              "ol"
+            ],
+            "a": "f1v.1",
+            "b": "f103r.4"
+          },
+          "phrases": []
+        },
+        {
+          "herbal": "f1v",
+          "q20": "f103v.R1",
+          "shared_2": 0,
+          "shared_3": 0,
+          "longest_run": 1,
+          "example": {
+            "words": [
+              "char"
+            ],
+            "a": "f1v.1",
+            "b": "f103v.3"
+          },
+          "phrases": []
+        },
+        {
+          "herbal": "f1v",
+          "q20": "f104r.R1",
+          "shared_2": 1,
+          "shared_3": 0,
+          "longest_run": 2,
+          "example": {
+            "words": [
+              "o",
+              "l"
+            ],
+            "a": "f1v.1",
+            "b": "f104r.4"
+          },
+          "phrases": []
+        },
+        {
+          "herbal": "f1v",
+          "q20": "f104v.R1",
+          "shared_2": 0,
+          "shared_3": 0,
+          "longest_run": 1,
+          "example": {
+            "words": [
+              "ol"
+            ],
+            "a": "f1v.1",
+            "b": "f104v.1"
+          },
+          "phrases": []
+        },
+        {
+          "herbal": "f1v",
+          "q20": "f105r.R1",
+          "shared_2": 0,
+          "shared_3": 0,
+          "longest_run": 1,
+          "example": {
+            "words": [
+              "or"
+            ],
+            "a": "f1v.2",
+            "b": "f105r.2"
+          },
+          "phrases": []
+        }
+      ],
+      "controls": {
+        "positive_self_10pct_copy": {
+          "shared_2gram": 61,
+          "shared_3gram": 49,
+          "shared_4gram": 39,
+          "longest_run": 12
+        },
+        "negative_herbal_q20_pair": {
+          "a": "f1v",
+          "b": "f103r",
+          "stats": {
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "longest_run": 1
+        }
+      },
+      "order_shuffle_diagnostic": {
+        "conjugate": {
+          "mean_observed": 0.2745,
+          "mean_null": 0.0461,
+          "note": "every group beats this null, including unrelated pages; diagnostic only"
+        },
+        "within_quire": {
+          "mean_observed": 0.28,
+          "mean_null": 0.045,
+          "note": "every group beats this null, including unrelated pages; diagnostic only"
+        },
+        "herbal_q20": {
+          "mean_observed": 0.0,
+          "mean_null": 0.0005,
+          "note": "every group beats this null, including unrelated pages; diagnostic only"
+        }
+      },
+      "pool_sizes": {
+        "leaf_within": 278,
+        "page_within": 1384,
+        "page_cross": 9502,
+        "recipe_recipe": 300
+      }
+    },
+    "IT2a": {
+      "corpus": "IT2a",
+      "n_leaves": 99,
+      "n_pages": 206,
+      "n_recipes": 25,
+      "n_herbal": 128,
+      "n_q20_pages": 23,
+      "leaf_pair_pool": 4851,
+      "page_pair_pool": 21115,
+      "groups": {
+        "conjugate": {
+          "shared_2gram": {
+            "n_pairs": 49,
+            "mean_shared": 7.0204,
+            "length_expected": 5.5479,
+            "residual": 1.4725,
+            "residual_ci95": [
+              -0.1154,
+              3.2298
+            ],
+            "total_shared": 344,
+            "total_expected": 271.85,
+            "poisson_z": 4.38,
+            "share_above_expected": 0.5918,
+            "length_model_r2": 0.5755,
+            "group_len_range": [
+              36,
+              1187
+            ],
+            "pool_len_range": [
+              45,
+              1176
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 49,
+            "mean_shared": 0.2245,
+            "length_expected": 0.1291,
+            "residual": 0.0954,
+            "residual_ci95": [
+              -0.0567,
+              0.2913
+            ],
+            "total_shared": 11,
+            "total_expected": 6.32,
+            "poisson_z": 1.86,
+            "share_above_expected": 0.4082,
+            "length_model_r2": 0.119,
+            "group_len_range": [
+              36,
+              1187
+            ],
+            "pool_len_range": [
+              45,
+              1176
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 49,
+            "mean_shared": 0.0204,
+            "length_expected": 0.0023,
+            "residual": 0.0181,
+            "residual_ci95": [
+              -0.0037,
+              0.0599
+            ],
+            "total_shared": 1,
+            "total_expected": 0.11,
+            "poisson_z": null,
+            "share_above_expected": 0.3469,
+            "length_model_r2": 0.007,
+            "group_len_range": [
+              36,
+              1187
+            ],
+            "pool_len_range": [
+              45,
+              1176
+            ]
+          }
+        },
+        "conjugate_outer": {
+          "shared_2gram": {
+            "n_pairs": 34,
+            "mean_shared": 7.2941,
+            "length_expected": 6.0828,
+            "residual": 1.2113,
+            "residual_ci95": [
+              -0.7843,
+              3.3526
+            ],
+            "total_shared": 248,
+            "total_expected": 206.81,
+            "poisson_z": 2.86,
+            "share_above_expected": 0.5588,
+            "length_model_r2": 0.5755,
+            "group_len_range": [
+              87,
+              1000
+            ],
+            "pool_len_range": [
+              45,
+              1176
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 34,
+            "mean_shared": 0.2353,
+            "length_expected": 0.16,
+            "residual": 0.0753,
+            "residual_ci95": [
+              -0.1287,
+              0.3548
+            ],
+            "total_shared": 8,
+            "total_expected": 5.44,
+            "poisson_z": 1.1,
+            "share_above_expected": 0.3235,
+            "length_model_r2": 0.119,
+            "group_len_range": [
+              87,
+              1000
+            ],
+            "pool_len_range": [
+              45,
+              1176
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 34,
+            "mean_shared": 0.0294,
+            "length_expected": 0.003,
+            "residual": 0.0264,
+            "residual_ci95": [
+              -0.004,
+              0.0858
+            ],
+            "total_shared": 1,
+            "total_expected": 0.1,
+            "poisson_z": null,
+            "share_above_expected": 0.2647,
+            "length_model_r2": 0.007,
+            "group_len_range": [
+              87,
+              1000
+            ],
+            "pool_len_range": [
+              45,
+              1176
+            ]
+          }
+        },
+        "within_quire": {
+          "shared_2gram": {
+            "n_pairs": 144,
+            "mean_shared": 8.9722,
+            "length_expected": 8.6408,
+            "residual": 0.3314,
+            "residual_ci95": [
+              -0.9826,
+              1.6485
+            ],
+            "total_shared": 1292,
+            "total_expected": 1244.28,
+            "poisson_z": 1.35,
+            "share_above_expected": 0.3681,
+            "length_model_r2": 0.5755,
+            "group_len_range": [
+              101,
+              1176
+            ],
+            "pool_len_range": [
+              45,
+              1176
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 144,
+            "mean_shared": 0.2361,
+            "length_expected": 0.2047,
+            "residual": 0.0314,
+            "residual_ci95": [
+              -0.0555,
+              0.1389
+            ],
+            "total_shared": 34,
+            "total_expected": 29.48,
+            "poisson_z": 0.83,
+            "share_above_expected": 0.2639,
+            "length_model_r2": 0.119,
+            "group_len_range": [
+              101,
+              1176
+            ],
+            "pool_len_range": [
+              45,
+              1176
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 144,
+            "mean_shared": 0.0,
+            "length_expected": 0.0041,
+            "residual": -0.0041,
+            "residual_ci95": [
+              -0.0049,
+              -0.0034
+            ],
+            "total_shared": 0,
+            "total_expected": 0.59,
+            "poisson_z": null,
+            "share_above_expected": 0.2083,
+            "length_model_r2": 0.007,
+            "group_len_range": [
+              101,
+              1176
+            ],
+            "pool_len_range": [
+              45,
+              1176
+            ]
+          }
+        },
+        "same_leaf_rv": {
+          "shared_2gram": {
+            "n_pairs": 126,
+            "mean_shared": 2.1905,
+            "length_expected": 1.6122,
+            "residual": 0.5783,
+            "residual_ci95": [
+              0.0675,
+              1.1508
+            ],
+            "total_shared": 276,
+            "total_expected": 203.14,
+            "poisson_z": 5.11,
+            "share_above_expected": 0.4921,
+            "length_model_r2": 0.5027,
+            "group_len_range": [
+              31,
+              615
+            ],
+            "pool_len_range": [
+              31,
+              615
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 126,
+            "mean_shared": 0.119,
+            "length_expected": 0.0412,
+            "residual": 0.0779,
+            "residual_ci95": [
+              0.0168,
+              0.1484
+            ],
+            "total_shared": 15,
+            "total_expected": 5.19,
+            "poisson_z": 4.31,
+            "share_above_expected": 0.3016,
+            "length_model_r2": 0.052,
+            "group_len_range": [
+              31,
+              615
+            ],
+            "pool_len_range": [
+              31,
+              615
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 126,
+            "mean_shared": 0.0,
+            "length_expected": 0.0009,
+            "residual": -0.0009,
+            "residual_ci95": [
+              -0.0013,
+              -0.0005
+            ],
+            "total_shared": 0,
+            "total_expected": 0.11,
+            "poisson_z": null,
+            "share_above_expected": 0.3095,
+            "length_model_r2": 0.0025,
+            "group_len_range": [
+              31,
+              615
+            ],
+            "pool_len_range": [
+              31,
+              615
+            ]
+          }
+        },
+        "facing": {
+          "shared_2gram": {
+            "n_pairs": 83,
+            "mean_shared": 1.8916,
+            "length_expected": 1.8022,
+            "residual": 0.0894,
+            "residual_ci95": [
+              -0.4231,
+              0.644
+            ],
+            "total_shared": 157,
+            "total_expected": 149.58,
+            "poisson_z": 0.61,
+            "share_above_expected": 0.4458,
+            "length_model_r2": 0.5027,
+            "group_len_range": [
+              31,
+              615
+            ],
+            "pool_len_range": [
+              31,
+              615
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 83,
+            "mean_shared": 0.0482,
+            "length_expected": 0.0475,
+            "residual": 0.0007,
+            "residual_ci95": [
+              -0.0396,
+              0.0511
+            ],
+            "total_shared": 4,
+            "total_expected": 3.94,
+            "poisson_z": null,
+            "share_above_expected": 0.2169,
+            "length_model_r2": 0.052,
+            "group_len_range": [
+              31,
+              615
+            ],
+            "pool_len_range": [
+              31,
+              615
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 83,
+            "mean_shared": 0.0,
+            "length_expected": 0.0011,
+            "residual": -0.0011,
+            "residual_ci95": [
+              -0.0015,
+              -0.0007
+            ],
+            "total_shared": 0,
+            "total_expected": 0.09,
+            "poisson_z": null,
+            "share_above_expected": 0.2771,
+            "length_model_r2": 0.0025,
+            "group_len_range": [
+              31,
+              615
+            ],
+            "pool_len_range": [
+              31,
+              615
+            ]
+          }
+        },
+        "herbal_q20": {
+          "shared_2gram": {
+            "n_pairs": 2944,
+            "mean_shared": 0.34,
+            "length_expected": 0.4292,
+            "residual": -0.0892,
+            "residual_ci95": [
+              -0.1198,
+              -0.0561
+            ],
+            "total_shared": 1001,
+            "total_expected": 1263.62,
+            "poisson_z": -7.39,
+            "share_above_expected": 0.2238,
+            "length_model_r2": 0.3933,
+            "group_len_range": [
+              41,
+              615
+            ],
+            "pool_len_range": [
+              31,
+              615
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 2944,
+            "mean_shared": 0.0031,
+            "length_expected": 0.0064,
+            "residual": -0.0034,
+            "residual_ci95": [
+              -0.005,
+              0.0018
+            ],
+            "total_shared": 9,
+            "total_expected": 18.95,
+            "poisson_z": -2.29,
+            "share_above_expected": 0.0425,
+            "length_model_r2": 0.014,
+            "group_len_range": [
+              41,
+              615
+            ],
+            "pool_len_range": [
+              31,
+              615
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 2944,
+            "mean_shared": 0.0,
+            "length_expected": 0.0,
+            "residual": 0.0,
+            "residual_ci95": [
+              0.0,
+              0.0
+            ],
+            "total_shared": 0,
+            "total_expected": 0.0,
+            "poisson_z": null,
+            "share_above_expected": 0.0,
+            "length_model_r2": 1.0,
+            "group_len_range": [
+              41,
+              615
+            ],
+            "pool_len_range": [
+              31,
+              615
+            ]
+          }
+        },
+        "herbal_herbal": {
+          "shared_2gram": {
+            "n_pairs": 8128,
+            "mean_shared": 0.2429,
+            "length_expected": 0.0409,
+            "residual": 0.2019,
+            "residual_ci95": [
+              0.1857,
+              0.2403
+            ],
+            "total_shared": 1974,
+            "total_expected": 332.55,
+            "poisson_z": 90.01,
+            "share_above_expected": 0.5567,
+            "length_model_r2": 0.3933,
+            "group_len_range": [
+              41,
+              157
+            ],
+            "pool_len_range": [
+              31,
+              615
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 8128,
+            "mean_shared": 0.0022,
+            "length_expected": -0.0004,
+            "residual": 0.0026,
+            "residual_ci95": [
+              0.0011,
+              0.0058
+            ],
+            "total_shared": 18,
+            "total_expected": -3.16,
+            "poisson_z": null,
+            "share_above_expected": 0.7996,
+            "length_model_r2": 0.014,
+            "group_len_range": [
+              41,
+              157
+            ],
+            "pool_len_range": [
+              31,
+              615
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 8128,
+            "mean_shared": 0.0,
+            "length_expected": 0.0,
+            "residual": 0.0,
+            "residual_ci95": [
+              0.0,
+              0.0
+            ],
+            "total_shared": 0,
+            "total_expected": 0.0,
+            "poisson_z": null,
+            "share_above_expected": 0.0,
+            "length_model_r2": 1.0,
+            "group_len_range": [
+              41,
+              157
+            ],
+            "pool_len_range": [
+              31,
+              615
+            ]
+          }
+        },
+        "q20_q20": {
+          "shared_2gram": {
+            "n_pairs": 253,
+            "mean_shared": 4.6047,
+            "length_expected": 12.4494,
+            "residual": -7.8447,
+            "residual_ci95": [
+              -8.2144,
+              -7.4254
+            ],
+            "total_shared": 1165,
+            "total_expected": 3149.7,
+            "poisson_z": -35.36,
+            "share_above_expected": 0.0316,
+            "length_model_r2": 0.7629,
+            "group_len_range": [
+              362,
+              615
+            ],
+            "pool_len_range": [
+              31,
+              547
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 253,
+            "mean_shared": 0.0632,
+            "length_expected": 0.3937,
+            "residual": -0.3305,
+            "residual_ci95": [
+              -0.3605,
+              -0.296
+            ],
+            "total_shared": 16,
+            "total_expected": 99.61,
+            "poisson_z": -8.38,
+            "share_above_expected": 0.0593,
+            "length_model_r2": 0.1311,
+            "group_len_range": [
+              362,
+              615
+            ],
+            "pool_len_range": [
+              31,
+              547
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 253,
+            "mean_shared": 0.0,
+            "length_expected": 0.0156,
+            "residual": -0.0156,
+            "residual_ci95": [
+              -0.0158,
+              -0.0154
+            ],
+            "total_shared": 0,
+            "total_expected": 3.96,
+            "poisson_z": null,
+            "share_above_expected": 0.0,
+            "length_model_r2": 0.0088,
+            "group_len_range": [
+              362,
+              615
+            ],
+            "pool_len_range": [
+              31,
+              547
+            ]
+          }
+        },
+        "herbal_q20_recipes": {
+          "shared_2gram": {
+            "n_pairs": 3200,
+            "mean_shared": 0.3131,
+            "length_expected": 2.6698,
+            "residual": -2.3567,
+            "residual_ci95": [
+              -2.4723,
+              -2.2141
+            ],
+            "total_shared": 1002,
+            "total_expected": 8543.41,
+            "poisson_z": -81.59,
+            "share_above_expected": 0.1519,
+            "length_model_r2": 0.3799,
+            "group_len_range": [
+              41,
+              615
+            ],
+            "pool_len_range": [
+              95,
+              615
+            ]
+          },
+          "shared_3gram": {
+            "n_pairs": 3200,
+            "mean_shared": 0.0028,
+            "length_expected": 0.0898,
+            "residual": -0.087,
+            "residual_ci95": [
+              -0.0933,
+              -0.0816
+            ],
+            "total_shared": 9,
+            "total_expected": 287.48,
+            "poisson_z": -16.42,
+            "share_above_expected": 0.1728,
+            "length_model_r2": 0.0377,
+            "group_len_range": [
+              41,
+              615
+            ],
+            "pool_len_range": [
+              95,
+              615
+            ]
+          },
+          "shared_4gram": {
+            "n_pairs": 3200,
+            "mean_shared": 0.0,
+            "length_expected": 0.0,
+            "residual": 0.0,
+            "residual_ci95": [
+              0.0,
+              0.0
+            ],
+            "total_shared": 0,
+            "total_expected": 0.0,
+            "poisson_z": null,
+            "share_above_expected": 0.0,
+            "length_model_r2": 1.0,
+            "group_len_range": [
+              41,
+              615
+            ],
+            "pool_len_range": [
+              95,
+              615
+            ]
+          }
+        }
+      },
+      "top_cross_section": [
+        {
+          "herbal": "f32r",
+          "q20": "f111v.R1",
+          "shared_2": 2,
+          "shared_3": 1,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "r",
+              "ol",
+              "dain"
+            ],
+            "a": "f32r.13",
+            "b": "f111v.18"
+          },
+          "phrases": [
+            "r ol dain"
+          ]
+        },
+        {
+          "herbal": "f33r",
+          "q20": "f113v.R1",
+          "shared_2": 4,
+          "shared_3": 1,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "or",
+              "aiin",
+              "otaiin"
+            ],
+            "a": "f33r.5",
+            "b": "f113v.43"
+          },
+          "phrases": [
+            "or aiin otaiin"
+          ]
+        },
+        {
+          "herbal": "f39r",
+          "q20": "f115r.R1",
+          "shared_2": 4,
+          "shared_3": 1,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "dar",
+              "ar",
+              "al"
+            ],
+            "a": "f39r.7",
+            "b": "f115r.8"
+          },
+          "phrases": [
+            "dar ar al"
+          ]
+        },
+        {
+          "herbal": "f39v",
+          "q20": "f107r.R1",
+          "shared_2": 4,
+          "shared_3": 1,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "or",
+              "aiin",
+              "okaiin"
+            ],
+            "a": "f39v.5",
+            "b": "f107r.11"
+          },
+          "phrases": [
+            "or aiin okaiin"
+          ]
+        },
+        {
+          "herbal": "f39v",
+          "q20": "f112v.R1",
+          "shared_2": 3,
+          "shared_3": 1,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "saiin",
+              "or",
+              "aiin"
+            ],
+            "a": "f39v.3",
+            "b": "f112v.18"
+          },
+          "phrases": [
+            "saiin or aiin"
+          ]
+        },
+        {
+          "herbal": "f44r",
+          "q20": "f114v.R1",
+          "shared_2": 2,
+          "shared_3": 1,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "choky",
+              "chol",
+              "dam"
+            ],
+            "a": "f44r.10",
+            "b": "f114v.16"
+          },
+          "phrases": [
+            "choky chol dam"
+          ]
+        },
+        {
+          "herbal": "f54r",
+          "q20": "f115r.R1",
+          "shared_2": 2,
+          "shared_3": 1,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "o",
+              "aiin",
+              "or"
+            ],
+            "a": "f54r.9",
+            "b": "f115r.21"
+          },
+          "phrases": [
+            "o aiin or"
+          ]
+        },
+        {
+          "herbal": "f55v",
+          "q20": "f107r.R1",
+          "shared_2": 3,
+          "shared_3": 1,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "or",
+              "aiin",
+              "okaiin"
+            ],
+            "a": "f55v.9",
+            "b": "f107r.11"
+          },
+          "phrases": [
+            "or aiin okaiin"
+          ]
+        },
+        {
+          "herbal": "f90r2",
+          "q20": "f114r.R1",
+          "shared_2": 2,
+          "shared_3": 1,
+          "longest_run": 3,
+          "example": {
+            "words": [
+              "al",
+              "s",
+              "ain"
+            ],
+            "a": "f90r2.4",
+            "b": "f114r.23"
+          },
+          "phrases": [
+            "al s ain"
+          ]
+        },
+        {
+          "herbal": "f1v",
+          "q20": "f103r.R1",
+          "shared_2": 0,
+          "shared_3": 0,
+          "longest_run": 1,
+          "example": {
+            "words": [
+              "am"
+            ],
+            "a": "f1v.1",
+            "b": "f103r.6"
+          },
+          "phrases": []
+        },
+        {
+          "herbal": "f1v",
+          "q20": "f103v.R1",
+          "shared_2": 0,
+          "shared_3": 0,
+          "longest_run": 1,
+          "example": {
+            "words": [
+              "ol"
+            ],
+            "a": "f1v.1",
+            "b": "f103v.4"
+          },
+          "phrases": []
+        },
+        {
+          "herbal": "f1v",
+          "q20": "f104r.R1",
+          "shared_2": 0,
+          "shared_3": 0,
+          "longest_run": 1,
+          "example": {
+            "words": [
+              "char"
+            ],
+            "a": "f1v.1",
+            "b": "f104r.1"
+          },
+          "phrases": []
+        }
+      ],
+      "controls": {
+        "positive_self_10pct_copy": {
+          "shared_2gram": 63,
+          "shared_3gram": 51,
+          "shared_4gram": 41,
+          "longest_run": 11
+        },
+        "negative_herbal_q20_pair": {
+          "a": "f1v",
+          "b": "f103r",
+          "stats": {
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "longest_run": 1
+        }
+      },
+      "order_shuffle_diagnostic": {
+        "conjugate": {
+          "mean_observed": 0.2245,
+          "mean_null": 0.0412,
+          "note": "every group beats this null, including unrelated pages; diagnostic only"
+        },
+        "within_quire": {
+          "mean_observed": 0.22,
+          "mean_null": 0.0462,
+          "note": "every group beats this null, including unrelated pages; diagnostic only"
+        },
+        "herbal_q20": {
+          "mean_observed": 0.0,
+          "mean_null": 0.0002,
+          "note": "every group beats this null, including unrelated pages; diagnostic only"
+        }
+      },
+      "pool_sizes": {
+        "leaf_within": 278,
+        "page_within": 1379,
+        "page_cross": 9306,
+        "recipe_recipe": 300
+      }
+    }
+  },
+  "nulls": {
+    "primary": "length-band-matched random leaf pairs drawn from the whole pair pool",
+    "boot": 2000,
+    "seed": 11,
+    "secondary_diagnostic": "within-line word shuffle (order destroyed, length and unigram preserved) - every group beats it, so it cannot test parallelism"
+  },
+  "verdict": "FALSIFIED",
+  "verdict_detail": {
+    "cross_section_exceeds_both_baselines": false,
+    "cross_section_pair_with_4word_run": false,
+    "sheet_phrase_level": {
+      "ZL3b": {
+        "conjugate_residual": 0.1213,
+        "within_quire_residual": 0.0376,
+        "conjugate_above_within_quire": true
+      },
+      "IT2a": {
+        "conjugate_residual": 0.0954,
+        "within_quire_residual": 0.0314,
+        "conjugate_above_within_quire": true
+      }
+    },
+    "facing_residual": {
+      "ZL3b": -0.0166,
+      "IT2a": 0.0007
+    }
+  }
+}

@@ -1,0 +1,3685 @@
+{
+  "exp_id": "EXP-43",
+  "lane": "content-tests",
+  "claim": "The conjugate-bifolio similarity is a mechanism, not a description: a pairing rule fitted on eight quires recovers the physical collation of the ninth from text alone, better than chance and better than the same features without training.",
+  "pre_registered": {
+    "confirmed": "pooled leave-one-out recovery >= 2x chance, binomial p < 0.01, pooled out-of-sample AUC >= 0.60",
+    "falsified": "recovery at chance or AUC <= 0.55",
+    "inconclusive": "in-sample recovery above chance but leave-one-out at chance",
+    "placebo": "shuffled pairing labels must sit at chance",
+    "seed": 11
+  },
+  "seeds": {
+    "smoke": 3,
+    "main": 11,
+    "band": [
+      3,
+      5,
+      11,
+      13,
+      17
+    ],
+    "permutations": 5000
+  },
+  "code_sha": "5bacbd814cf5bd11",
+  "scope": {
+    "corpora": [
+      "ZL3b",
+      "IT2a"
+    ],
+    "representation": "raw",
+    "units": "physical leaf, prose tokens only, >= 20 tokens",
+    "task": "recover the mirror bijection inside a quire from text features alone",
+    "features": [
+      "all_words_tfidf",
+      "function_words_50",
+      "content_df10",
+      "letter_3gram",
+      "word_length_profile",
+      "length_similarity",
+      "|i-(k-1-j)| (variant only)"
+    ],
+    "protocol": "leave-one-quire-out over the 9 quires with >= 3 complete sheets"
+  },
+  "metrics": {
+    "ZL3b": {
+      "corpus": "ZL3b",
+      "quires": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "M",
+        "T"
+      ],
+      "rep": "raw",
+      "panel_problems": [],
+      "variants": {
+        "text_all": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9375
+            },
+            "B": {
+              "k": 3,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                2,
+                0
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 6,
+              "auc": 0.6111
+            },
+            "C": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9167
+            },
+            "D": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9792
+            },
+            "E": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9375
+            },
+            "F": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9583
+            },
+            "G": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9792
+            },
+            "M": {
+              "k": 5,
+              "recovered": 5,
+              "chance": 1,
+              "predicted_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 120,
+              "auc": 0.8
+            },
+            "T": {
+              "k": 6,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                5,
+                4,
+                3,
+                1,
+                2,
+                0
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 720,
+              "auc": 0.8556
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 34,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.8947,
+          "chance_fraction": 0.2368,
+          "p_recovery": 1e-06,
+          "auc_pooled": 0.8357,
+          "weights": {
+            "intercept": -2.1186,
+            "all_words_tfidf": 1.5228,
+            "function_words_50": 0.6712,
+            "content_df10": -0.8136,
+            "letter_3gram": 1.2014,
+            "word_length_profile": -0.8541,
+            "length_similarity": 0.6196
+          },
+          "in_sample_auc": 0.889,
+          "in_sample_recovered": 34
+        },
+        "text_all_plus_dist": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                0,
+                1,
+                2
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.9583
+            },
+            "B": {
+              "k": 3,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                2,
+                0
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 6,
+              "auc": 0.6111
+            },
+            "C": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9167
+            },
+            "D": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 1.0
+            },
+            "E": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9375
+            },
+            "F": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9375
+            },
+            "G": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9792
+            },
+            "M": {
+              "k": 5,
+              "recovered": 5,
+              "chance": 1,
+              "predicted_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 120,
+              "auc": 0.82
+            },
+            "T": {
+              "k": 6,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                5,
+                4,
+                3,
+                1,
+                2,
+                0
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 720,
+              "auc": 0.85
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 32,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.8421,
+          "chance_fraction": 0.2368,
+          "p_recovery": 1e-06,
+          "auc_pooled": 0.8353,
+          "weights": null
+        },
+        "text_only_fw": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                0,
+                1,
+                2
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.8125
+            },
+            "B": {
+              "k": 3,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                2,
+                0
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 6,
+              "auc": 0.7222
+            },
+            "C": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.875
+            },
+            "D": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 24,
+              "auc": 0.875
+            },
+            "E": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                3,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.8333
+            },
+            "F": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                2,
+                3,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.8958
+            },
+            "G": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.8333
+            },
+            "M": {
+              "k": 5,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                3,
+                2,
+                4,
+                1
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 120,
+              "auc": 0.89
+            },
+            "T": {
+              "k": 6,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                5,
+                4,
+                3,
+                1,
+                2,
+                0
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 7,
+              "n_bijections": 720,
+              "auc": 0.7722
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 21,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.5526,
+          "chance_fraction": 0.2368,
+          "p_recovery": 0.000439,
+          "auc_pooled": 0.7299,
+          "weights": null
+        },
+        "text_only_ct": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                0,
+                1,
+                2
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 4,
+              "n_bijections": 24,
+              "auc": 0.6458
+            },
+            "B": {
+              "k": 3,
+              "recovered": 0,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                0,
+                2
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 5,
+              "n_bijections": 6,
+              "auc": 0.3333
+            },
+            "C": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                3,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.8542
+            },
+            "D": {
+              "k": 4,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                3,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 5,
+              "n_bijections": 24,
+              "auc": 0.7083
+            },
+            "E": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                3,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.875
+            },
+            "F": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                2,
+                3,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.8958
+            },
+            "G": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.8333
+            },
+            "M": {
+              "k": 5,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                3,
+                1,
+                4,
+                2
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 38,
+              "n_bijections": 120,
+              "auc": 0.63
+            },
+            "T": {
+              "k": 6,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                5,
+                4,
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 720,
+              "auc": 0.7667
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 16,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.4211,
+          "chance_fraction": 0.2368,
+          "p_recovery": 0.022036,
+          "auc_pooled": 0.6924,
+          "weights": null
+        },
+        "text_only_let": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                3,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 24,
+              "auc": 0.8125
+            },
+            "B": {
+              "k": 3,
+              "recovered": 3,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 6,
+              "auc": 0.7778
+            },
+            "C": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9583
+            },
+            "D": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9583
+            },
+            "E": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.8958
+            },
+            "F": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9583
+            },
+            "G": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.9375
+            },
+            "M": {
+              "k": 5,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                1,
+                3,
+                4,
+                0
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 4,
+              "n_bijections": 120,
+              "auc": 0.77
+            },
+            "T": {
+              "k": 6,
+              "recovered": 3,
+              "chance": 1,
+              "predicted_perm": [
+                5,
+                4,
+                3,
+                0,
+                2,
+                1
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 5,
+              "n_bijections": 720,
+              "auc": 0.8278
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 27,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.7105,
+          "chance_fraction": 0.2368,
+          "p_recovery": 1e-06,
+          "auc_pooled": 0.7249,
+          "weights": null
+        },
+        "text_only_allwords": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                0,
+                1,
+                2
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.5833
+            },
+            "B": {
+              "k": 3,
+              "recovered": 0,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                0,
+                2
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 4,
+              "n_bijections": 6,
+              "auc": 0.3333
+            },
+            "C": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9167
+            },
+            "D": {
+              "k": 4,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                3,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 4,
+              "n_bijections": 24,
+              "auc": 0.7708
+            },
+            "E": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                3,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.8958
+            },
+            "F": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.875
+            },
+            "G": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.875
+            },
+            "M": {
+              "k": 5,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                3,
+                1,
+                4,
+                2
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 8,
+              "n_bijections": 120,
+              "auc": 0.67
+            },
+            "T": {
+              "k": 6,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                5,
+                4,
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 720,
+              "auc": 0.8778
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 20,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.5263,
+          "chance_fraction": 0.2368,
+          "p_recovery": 0.001056,
+          "auc_pooled": 0.7786,
+          "weights": null
+        },
+        "dist_only": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                1,
+                3
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 24,
+              "n_bijections": 24,
+              "auc": 0.5
+            },
+            "B": {
+              "k": 3,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 6,
+              "n_bijections": 6,
+              "auc": 0.5
+            },
+            "C": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                1,
+                3
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 24,
+              "n_bijections": 24,
+              "auc": 0.5
+            },
+            "D": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                1,
+                3
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 24,
+              "n_bijections": 24,
+              "auc": 0.5
+            },
+            "E": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                1,
+                3
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 24,
+              "n_bijections": 24,
+              "auc": 0.5
+            },
+            "F": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                1,
+                3
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 24,
+              "n_bijections": 24,
+              "auc": 0.5
+            },
+            "G": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                1,
+                3
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 24,
+              "n_bijections": 24,
+              "auc": 0.5
+            },
+            "M": {
+              "k": 5,
+              "recovered": 0,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                2,
+                0,
+                3,
+                4
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 118,
+              "n_bijections": 120,
+              "auc": 0.5
+            },
+            "T": {
+              "k": 6,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                4,
+                0,
+                1,
+                5
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 710,
+              "n_bijections": 720,
+              "auc": 0.5
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 14,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.3684,
+          "chance_fraction": 0.2368,
+          "p_recovery": 0.073851,
+          "auc_pooled": 0.4389,
+          "weights": null
+        },
+        "untrained_text_all": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                0,
+                1,
+                2
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.75
+            },
+            "B": {
+              "k": 3,
+              "recovered": 0,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                0,
+                2
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 6,
+              "auc": 0.6111
+            },
+            "C": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9167
+            },
+            "D": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                2,
+                3,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 6,
+              "n_bijections": 24,
+              "auc": 0.7917
+            },
+            "E": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.8958
+            },
+            "F": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9167
+            },
+            "G": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.9167
+            },
+            "M": {
+              "k": 5,
+              "recovered": 5,
+              "chance": 1,
+              "predicted_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 120,
+              "auc": 0.89
+            },
+            "T": {
+              "k": 6,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                5,
+                4,
+                3,
+                1,
+                2,
+                0
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 720,
+              "auc": 0.8056
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 27,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.7105,
+          "chance_fraction": 0.2368,
+          "p_recovery": 1e-06,
+          "auc_pooled": 0.7521,
+          "weights": null
+        },
+        "placebo_shuffled_pairing": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                0,
+                1,
+                2
+              ],
+              "true_perm": [
+                3,
+                1,
+                0,
+                2
+              ],
+              "rank_of_true_bijection": 8,
+              "n_bijections": 24,
+              "auc": 0.5417
+            },
+            "B": {
+              "k": 3,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                1,
+                0,
+                2
+              ],
+              "rank_of_true_bijection": 5,
+              "n_bijections": 6,
+              "auc": 0.5
+            },
+            "C": {
+              "k": 4,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                0,
+                3,
+                2
+              ],
+              "true_perm": [
+                3,
+                1,
+                0,
+                2
+              ],
+              "rank_of_true_bijection": 4,
+              "n_bijections": 24,
+              "auc": 0.5625
+            },
+            "D": {
+              "k": 4,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                3,
+                0,
+                2
+              ],
+              "true_perm": [
+                2,
+                1,
+                0,
+                3
+              ],
+              "rank_of_true_bijection": 21,
+              "n_bijections": 24,
+              "auc": 0.4167
+            },
+            "E": {
+              "k": 4,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                3,
+                1
+              ],
+              "true_perm": [
+                3,
+                0,
+                2,
+                1
+              ],
+              "rank_of_true_bijection": 6,
+              "n_bijections": 24,
+              "auc": 0.6667
+            },
+            "F": {
+              "k": 4,
+              "recovered": 0,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "true_perm": [
+                2,
+                3,
+                0,
+                1
+              ],
+              "rank_of_true_bijection": 5,
+              "n_bijections": 24,
+              "auc": 0.7708
+            },
+            "G": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                1,
+                3,
+                0
+              ],
+              "true_perm": [
+                1,
+                2,
+                3,
+                0
+              ],
+              "rank_of_true_bijection": 17,
+              "n_bijections": 24,
+              "auc": 0.4583
+            },
+            "M": {
+              "k": 5,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                3,
+                2,
+                1,
+                4
+              ],
+              "true_perm": [
+                0,
+                2,
+                1,
+                4,
+                3
+              ],
+              "rank_of_true_bijection": 69,
+              "n_bijections": 120,
+              "auc": 0.43
+            },
+            "T": {
+              "k": 6,
+              "recovered": 0,
+              "chance": 1,
+              "predicted_perm": [
+                5,
+                2,
+                1,
+                3,
+                4,
+                0
+              ],
+              "true_perm": [
+                4,
+                1,
+                5,
+                2,
+                0,
+                3
+              ],
+              "rank_of_true_bijection": 390,
+              "n_bijections": 720,
+              "auc": 0.4111
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 9,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.2368,
+          "chance_fraction": 0.2368,
+          "p_recovery": 0.544347,
+          "auc_pooled": 0.5275,
+          "weights": null
+        }
+      }
+    },
+    "IT2a": {
+      "corpus": "IT2a",
+      "quires": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "M",
+        "T"
+      ],
+      "rep": "raw",
+      "panel_problems": [],
+      "variants": {
+        "text_all": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                0,
+                1,
+                2
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.9375
+            },
+            "B": {
+              "k": 3,
+              "recovered": 0,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                0,
+                2
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 6,
+              "auc": 0.6667
+            },
+            "C": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.875
+            },
+            "D": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 1.0
+            },
+            "E": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9375
+            },
+            "F": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9375
+            },
+            "G": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 1.0
+            },
+            "M": {
+              "k": 5,
+              "recovered": 5,
+              "chance": 1,
+              "predicted_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 120,
+              "auc": 0.72
+            },
+            "T": {
+              "k": 6,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                5,
+                4,
+                3,
+                1,
+                2,
+                0
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 4,
+              "n_bijections": 720,
+              "auc": 0.8333
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 31,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.8158,
+          "chance_fraction": 0.2368,
+          "p_recovery": 1e-06,
+          "auc_pooled": 0.8372,
+          "weights": {
+            "intercept": -2.0702,
+            "all_words_tfidf": 1.5152,
+            "function_words_50": 0.6627,
+            "content_df10": -0.7486,
+            "letter_3gram": 1.0747,
+            "word_length_profile": -0.9216,
+            "length_similarity": 0.657
+          },
+          "in_sample_auc": 0.8849,
+          "in_sample_recovered": 31
+        },
+        "text_all_plus_dist": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                0,
+                1,
+                2
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.9375
+            },
+            "B": {
+              "k": 3,
+              "recovered": 0,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                0,
+                2
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 6,
+              "auc": 0.7222
+            },
+            "C": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.8542
+            },
+            "D": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 1.0
+            },
+            "E": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9375
+            },
+            "F": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9583
+            },
+            "G": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 1.0
+            },
+            "M": {
+              "k": 5,
+              "recovered": 5,
+              "chance": 1,
+              "predicted_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 120,
+              "auc": 0.74
+            },
+            "T": {
+              "k": 6,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                5,
+                4,
+                3,
+                1,
+                2,
+                0
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 4,
+              "n_bijections": 720,
+              "auc": 0.8278
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 31,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.8158,
+          "chance_fraction": 0.2368,
+          "p_recovery": 1e-06,
+          "auc_pooled": 0.8384,
+          "weights": null
+        },
+        "text_only_fw": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                0,
+                1,
+                2
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.8125
+            },
+            "B": {
+              "k": 3,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                2,
+                0
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 6,
+              "auc": 0.8333
+            },
+            "C": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.8542
+            },
+            "D": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 24,
+              "auc": 0.8333
+            },
+            "E": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                3,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 24,
+              "auc": 0.7917
+            },
+            "F": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                2,
+                3,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.9167
+            },
+            "G": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.7292
+            },
+            "M": {
+              "k": 5,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                3,
+                2,
+                4,
+                1
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 120,
+              "auc": 0.87
+            },
+            "T": {
+              "k": 6,
+              "recovered": 3,
+              "chance": 1,
+              "predicted_perm": [
+                5,
+                4,
+                3,
+                0,
+                2,
+                1
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 13,
+              "n_bijections": 720,
+              "auc": 0.7667
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 20,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.5263,
+          "chance_fraction": 0.2368,
+          "p_recovery": 0.001056,
+          "auc_pooled": 0.7247,
+          "weights": null
+        },
+        "text_only_ct": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                0,
+                1,
+                2
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 6,
+              "n_bijections": 24,
+              "auc": 0.5417
+            },
+            "B": {
+              "k": 3,
+              "recovered": 0,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                0,
+                2
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 6,
+              "auc": 0.6667
+            },
+            "C": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9167
+            },
+            "D": {
+              "k": 4,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                3,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 6,
+              "n_bijections": 24,
+              "auc": 0.7083
+            },
+            "E": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.8125
+            },
+            "F": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                2,
+                3,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.9167
+            },
+            "G": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.8125
+            },
+            "M": {
+              "k": 5,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                3,
+                1,
+                4,
+                2
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 39,
+              "n_bijections": 120,
+              "auc": 0.6
+            },
+            "T": {
+              "k": 6,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                5,
+                4,
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 720,
+              "auc": 0.7667
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 20,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.5263,
+          "chance_fraction": 0.2368,
+          "p_recovery": 0.001056,
+          "auc_pooled": 0.6982,
+          "weights": null
+        },
+        "text_only_let": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                0,
+                1,
+                2
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.7917
+            },
+            "B": {
+              "k": 3,
+              "recovered": 3,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 6,
+              "auc": 0.8333
+            },
+            "C": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9583
+            },
+            "D": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9167
+            },
+            "E": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.8958
+            },
+            "F": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9583
+            },
+            "G": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.9375
+            },
+            "M": {
+              "k": 5,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                1,
+                3,
+                4,
+                0
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 120,
+              "auc": 0.76
+            },
+            "T": {
+              "k": 6,
+              "recovered": 3,
+              "chance": 1,
+              "predicted_perm": [
+                5,
+                4,
+                3,
+                0,
+                2,
+                1
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 5,
+              "n_bijections": 720,
+              "auc": 0.8222
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 27,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.7105,
+          "chance_fraction": 0.2368,
+          "p_recovery": 1e-06,
+          "auc_pooled": 0.7239,
+          "weights": null
+        },
+        "text_only_allwords": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                0,
+                1,
+                2
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 24,
+              "auc": 0.5417
+            },
+            "B": {
+              "k": 3,
+              "recovered": 0,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                0,
+                2
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 6,
+              "auc": 0.8333
+            },
+            "C": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9375
+            },
+            "D": {
+              "k": 4,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                3,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 5,
+              "n_bijections": 24,
+              "auc": 0.7292
+            },
+            "E": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                3,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.875
+            },
+            "F": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.8958
+            },
+            "G": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.875
+            },
+            "M": {
+              "k": 5,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                3,
+                0,
+                4,
+                2
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 16,
+              "n_bijections": 120,
+              "auc": 0.67
+            },
+            "T": {
+              "k": 6,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                5,
+                4,
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 720,
+              "auc": 0.8611
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 20,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.5263,
+          "chance_fraction": 0.2368,
+          "p_recovery": 0.001056,
+          "auc_pooled": 0.7759,
+          "weights": null
+        },
+        "dist_only": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                1,
+                3
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 24,
+              "n_bijections": 24,
+              "auc": 0.5
+            },
+            "B": {
+              "k": 3,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 6,
+              "n_bijections": 6,
+              "auc": 0.5
+            },
+            "C": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                1,
+                3
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 24,
+              "n_bijections": 24,
+              "auc": 0.5
+            },
+            "D": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                1,
+                3
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 24,
+              "n_bijections": 24,
+              "auc": 0.5
+            },
+            "E": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                1,
+                3
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 24,
+              "n_bijections": 24,
+              "auc": 0.5
+            },
+            "F": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                1,
+                3
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 24,
+              "n_bijections": 24,
+              "auc": 0.5
+            },
+            "G": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                1,
+                3
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 24,
+              "n_bijections": 24,
+              "auc": 0.5
+            },
+            "M": {
+              "k": 5,
+              "recovered": 0,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                2,
+                0,
+                3,
+                4
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 118,
+              "n_bijections": 120,
+              "auc": 0.5
+            },
+            "T": {
+              "k": 6,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                4,
+                0,
+                1,
+                5
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 710,
+              "n_bijections": 720,
+              "auc": 0.5
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 14,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.3684,
+          "chance_fraction": 0.2368,
+          "p_recovery": 0.073851,
+          "auc_pooled": 0.4389,
+          "weights": null
+        },
+        "untrained_text_all": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                0,
+                1,
+                2
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.75
+            },
+            "B": {
+              "k": 3,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                2,
+                0
+              ],
+              "true_perm": [
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 6,
+              "auc": 0.8333
+            },
+            "C": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9375
+            },
+            "D": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                2,
+                3,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 5,
+              "n_bijections": 24,
+              "auc": 0.75
+            },
+            "E": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.875
+            },
+            "F": {
+              "k": 4,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 1,
+              "n_bijections": 24,
+              "auc": 0.9375
+            },
+            "G": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                0,
+                1
+              ],
+              "true_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 24,
+              "auc": 0.8333
+            },
+            "M": {
+              "k": 5,
+              "recovered": 3,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                3,
+                2,
+                1,
+                4
+              ],
+              "true_perm": [
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 2,
+              "n_bijections": 120,
+              "auc": 0.88
+            },
+            "T": {
+              "k": 6,
+              "recovered": 4,
+              "chance": 1,
+              "predicted_perm": [
+                5,
+                4,
+                3,
+                1,
+                2,
+                0
+              ],
+              "true_perm": [
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "rank_of_true_bijection": 3,
+              "n_bijections": 720,
+              "auc": 0.8111
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 26,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.6842,
+          "chance_fraction": 0.2368,
+          "p_recovery": 3e-06,
+          "auc_pooled": 0.7562,
+          "weights": null
+        },
+        "placebo_shuffled_pairing": {
+          "per_quire": {
+            "A": {
+              "k": 4,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                1,
+                0
+              ],
+              "true_perm": [
+                3,
+                1,
+                0,
+                2
+              ],
+              "rank_of_true_bijection": 10,
+              "n_bijections": 24,
+              "auc": 0.5417
+            },
+            "B": {
+              "k": 3,
+              "recovered": 0,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                1
+              ],
+              "true_perm": [
+                1,
+                0,
+                2
+              ],
+              "rank_of_true_bijection": 5,
+              "n_bijections": 6,
+              "auc": 0.3333
+            },
+            "C": {
+              "k": 4,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                1,
+                0,
+                3,
+                2
+              ],
+              "true_perm": [
+                3,
+                1,
+                0,
+                2
+              ],
+              "rank_of_true_bijection": 6,
+              "n_bijections": 24,
+              "auc": 0.5417
+            },
+            "D": {
+              "k": 4,
+              "recovered": 0,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                3,
+                2,
+                1
+              ],
+              "true_perm": [
+                2,
+                1,
+                0,
+                3
+              ],
+              "rank_of_true_bijection": 18,
+              "n_bijections": 24,
+              "auc": 0.2708
+            },
+            "E": {
+              "k": 4,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                3,
+                1
+              ],
+              "true_perm": [
+                3,
+                0,
+                2,
+                1
+              ],
+              "rank_of_true_bijection": 6,
+              "n_bijections": 24,
+              "auc": 0.6042
+            },
+            "F": {
+              "k": 4,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                3,
+                1,
+                2
+              ],
+              "true_perm": [
+                2,
+                3,
+                0,
+                1
+              ],
+              "rank_of_true_bijection": 6,
+              "n_bijections": 24,
+              "auc": 0.6875
+            },
+            "G": {
+              "k": 4,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                2,
+                1,
+                3,
+                0
+              ],
+              "true_perm": [
+                1,
+                2,
+                3,
+                0
+              ],
+              "rank_of_true_bijection": 17,
+              "n_bijections": 24,
+              "auc": 0.4375
+            },
+            "M": {
+              "k": 5,
+              "recovered": 2,
+              "chance": 1,
+              "predicted_perm": [
+                0,
+                2,
+                3,
+                1,
+                4
+              ],
+              "true_perm": [
+                0,
+                2,
+                1,
+                4,
+                3
+              ],
+              "rank_of_true_bijection": 89,
+              "n_bijections": 120,
+              "auc": 0.38
+            },
+            "T": {
+              "k": 6,
+              "recovered": 1,
+              "chance": 1,
+              "predicted_perm": [
+                3,
+                2,
+                5,
+                1,
+                4,
+                0
+              ],
+              "true_perm": [
+                4,
+                1,
+                5,
+                2,
+                0,
+                3
+              ],
+              "rank_of_true_bijection": 254,
+              "n_bijections": 720,
+              "auc": 0.4833
+            }
+          },
+          "n_quires": 9,
+          "n_pairs": 38,
+          "recovered": 9,
+          "expected_by_chance": 9.0,
+          "recovered_fraction": 0.2368,
+          "chance_fraction": 0.2368,
+          "p_recovery": 0.544347,
+          "auc_pooled": 0.4897,
+          "weights": null
+        }
+      }
+    }
+  },
+  "nulls": {
+    "chance": "1 recovered pair per quire (1/k of k pairs)",
+    "placebo": "true pairing randomly permuted inside each quire",
+    "untrained": "equal weights, no fitting",
+    "dist_only": "positional distance alone"
+  },
+  "verdict": "CONFIRMED",
+  "verdict_detail": {
+    "text_all": {
+      "ZL3b": {
+        "recovered": 34,
+        "expected": 9.0,
+        "p": 1e-06,
+        "auc": 0.8357,
+        "in_sample_auc": 0.889
+      },
+      "IT2a": {
+        "recovered": 31,
+        "expected": 9.0,
+        "p": 1e-06,
+        "auc": 0.8372,
+        "in_sample_auc": 0.8849
+      }
+    },
+    "placebo": {
+      "ZL3b": 9,
+      "IT2a": 9
+    },
+    "untrained": {
+      "ZL3b": 27,
+      "IT2a": 26
+    },
+    "dist_only": {
+      "ZL3b": 14,
+      "IT2a": 14
+    }
+  }
+}

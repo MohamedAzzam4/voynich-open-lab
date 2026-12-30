@@ -1,0 +1,4466 @@
+{
+  "exp_id": "EXP-40",
+  "lane": "content-tests",
+  "claim": "Within a quire, the two halves of one physical sheet share more text than a random pairing of the same leaves, beyond scribe, dialect, reading-order distance and page length; and the shared signal decomposes into function-word (sitting/scribal) drift versus rare content vocabulary (topical sheet).",
+  "pre_registered": {
+    "sheet_confirmed": "adjusted conj coefficient > 0, p < 0.01 (ZL3b) and p < 0.05 (IT2a)",
+    "sheet_falsified": "p > 0.05 either corpus, or collapse without the innermost sheet, or collapse in the pure-quire / same-hand comparison",
+    "family_carries": "adjusted conj coefficient p < 0.0083 (Bonferroni 6 families) and positive",
+    "decomposition_verdicts": [
+      "SHARED_CONTENT",
+      "SCRIBAL_DRIFT",
+      "BOTH",
+      "NEITHER"
+    ],
+    "permutations": 5000,
+    "seed": 11,
+    "note": "thresholds fixed before the final run; a smoke run at 300 permutations had already been used to debug the script and reproduced the published per-quire table"
+  },
+  "scope": {
+    "corpora": [
+      "data/ZL3b-n.txt",
+      "data/IT2a-n.txt"
+    ],
+    "parse": "lib.ivtff DEFAULT (braces=unwrap, uncertain=glyph, alt=first)",
+    "representations": [
+      "raw (>=2 glyphs)",
+      "core (qeyi removed, >=2 glyphs)"
+    ],
+    "unit": "physical leaf ($Q quire, $B bifolio, folio number), prose loci only",
+    "min_tokens_per_leaf": 20,
+    "min_sheets_per_quire": 3,
+    "quires": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "M",
+      "T"
+    ]
+  },
+  "metrics": {
+    "replication": {
+      "ZL3b": {
+        "raw": {
+          "per_quire": {
+            "A": {
+              "obs": 0.36471,
+              "null_mean": 0.31188,
+              "null_sd": 0.03328,
+              "Z": 1.59,
+              "p": 0.12,
+              "n_null": 24,
+              "k": 4,
+              "pure": true,
+              "hands": [
+                "1"
+              ],
+              "langs": [
+                "A"
+              ],
+              "sections": [
+                "H",
+                "T"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f1",
+                    "f8"
+                  ],
+                  "cos": 0.5901,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f2",
+                    "f7"
+                  ],
+                  "cos": 0.2541,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f3",
+                    "f6"
+                  ],
+                  "cos": 0.3684,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f4",
+                    "f5"
+                  ],
+                  "cos": 0.2463,
+                  "distance": 1
+                }
+              ]
+            },
+            "B": {
+              "obs": 0.31124,
+              "null_mean": 0.33076,
+              "null_sd": 0.04485,
+              "Z": -0.44,
+              "p": 0.71429,
+              "n_null": 6,
+              "k": 3,
+              "pure": true,
+              "hands": [
+                "1"
+              ],
+              "langs": [
+                "A"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f9",
+                    "f16"
+                  ],
+                  "cos": 0.2955,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f10",
+                    "f15"
+                  ],
+                  "cos": 0.3601,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f11",
+                    "f14"
+                  ],
+                  "cos": 0.2781,
+                  "distance": 1
+                }
+              ]
+            },
+            "C": {
+              "obs": 0.40879,
+              "null_mean": 0.3206,
+              "null_sd": 0.04098,
+              "Z": 2.15,
+              "p": 0.08,
+              "n_null": 24,
+              "k": 4,
+              "pure": true,
+              "hands": [
+                "1"
+              ],
+              "langs": [
+                "A"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f17",
+                    "f24"
+                  ],
+                  "cos": 0.4547,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f18",
+                    "f23"
+                  ],
+                  "cos": 0.3674,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f19",
+                    "f22"
+                  ],
+                  "cos": 0.3933,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f20",
+                    "f21"
+                  ],
+                  "cos": 0.4198,
+                  "distance": 1
+                }
+              ]
+            },
+            "D": {
+              "obs": 0.4277,
+              "null_mean": 0.29038,
+              "null_sd": 0.09002,
+              "Z": 1.53,
+              "p": 0.2,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f25",
+                    "f32"
+                  ],
+                  "cos": 0.2577,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f26",
+                    "f31"
+                  ],
+                  "cos": 0.7046,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f27",
+                    "f30"
+                  ],
+                  "cos": 0.346,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f28",
+                    "f29"
+                  ],
+                  "cos": 0.4025,
+                  "distance": 1
+                }
+              ]
+            },
+            "E": {
+              "obs": 0.47028,
+              "null_mean": 0.3015,
+              "null_sd": 0.08448,
+              "Z": 2.0,
+              "p": 0.12,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f33",
+                    "f40"
+                  ],
+                  "cos": 0.481,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f34",
+                    "f39"
+                  ],
+                  "cos": 0.562,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f35",
+                    "f38"
+                  ],
+                  "cos": 0.3207,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f36",
+                    "f37"
+                  ],
+                  "cos": 0.5174,
+                  "distance": 1
+                }
+              ]
+            },
+            "F": {
+              "obs": 0.48078,
+              "null_mean": 0.31826,
+              "null_sd": 0.08502,
+              "Z": 1.91,
+              "p": 0.08,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2",
+                "5"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f41",
+                    "f48"
+                  ],
+                  "cos": 0.4158,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f42",
+                    "f47"
+                  ],
+                  "cos": 0.5185,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f43",
+                    "f46"
+                  ],
+                  "cos": 0.5856,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f44",
+                    "f45"
+                  ],
+                  "cos": 0.4031,
+                  "distance": 1
+                }
+              ]
+            },
+            "G": {
+              "obs": 0.4953,
+              "null_mean": 0.31618,
+              "null_sd": 0.08307,
+              "Z": 2.16,
+              "p": 0.12,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f49",
+                    "f56"
+                  ],
+                  "cos": 0.6383,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f50",
+                    "f55"
+                  ],
+                  "cos": 0.6358,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f51",
+                    "f54"
+                  ],
+                  "cos": 0.4161,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f52",
+                    "f53"
+                  ],
+                  "cos": 0.2911,
+                  "distance": 1
+                }
+              ]
+            },
+            "M": {
+              "obs": 0.40999,
+              "null_mean": 0.38412,
+              "null_sd": 0.01907,
+              "Z": 1.36,
+              "p": 0.07438,
+              "n_null": 120,
+              "k": 5,
+              "pure": true,
+              "hands": [
+                "2"
+              ],
+              "langs": [
+                "B"
+              ],
+              "sections": [
+                "B",
+                "T"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f75",
+                    "f84"
+                  ],
+                  "cos": 0.4394,
+                  "distance": 9
+                },
+                {
+                  "leaves": [
+                    "f76",
+                    "f83"
+                  ],
+                  "cos": 0.4561,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f77",
+                    "f82"
+                  ],
+                  "cos": 0.3268,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f78",
+                    "f81"
+                  ],
+                  "cos": 0.3815,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f79",
+                    "f80"
+                  ],
+                  "cos": 0.4461,
+                  "distance": 1
+                }
+              ]
+            },
+            "T": {
+              "obs": 0.37707,
+              "null_mean": 0.30625,
+              "null_sd": 0.02644,
+              "Z": 2.68,
+              "p": 0.00416,
+              "n_null": 720,
+              "k": 6,
+              "pure": false,
+              "hands": [
+                "3",
+                "@"
+              ],
+              "langs": [
+                "B"
+              ],
+              "sections": [
+                "S"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f103",
+                    "f116"
+                  ],
+                  "cos": 0.4074,
+                  "distance": 11
+                },
+                {
+                  "leaves": [
+                    "f104",
+                    "f115"
+                  ],
+                  "cos": 0.3942,
+                  "distance": 9
+                },
+                {
+                  "leaves": [
+                    "f105",
+                    "f114"
+                  ],
+                  "cos": 0.3728,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f106",
+                    "f113"
+                  ],
+                  "cos": 0.3892,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f107",
+                    "f112"
+                  ],
+                  "cos": 0.2879,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f108",
+                    "f111"
+                  ],
+                  "cos": 0.4109,
+                  "distance": 1
+                }
+              ]
+            }
+          },
+          "pooled_hand1": {
+            "obs": 0.20452,
+            "null_mean": 0.17766,
+            "null_sd": 0.01065,
+            "Z": 2.52,
+            "p": 0.0062,
+            "n_null": 5000,
+            "n_quires": 7,
+            "n_sheets": 21,
+            "quires": {
+              "A": 4,
+              "B": 3,
+              "C": 4,
+              "D": 3,
+              "E": 2,
+              "F": 2,
+              "G": 3
+            }
+          },
+          "panel_problems": [],
+          "n_quires": 9,
+          "n_positive": 8,
+          "sign_test_p": 0.01953125,
+          "published_per_quire_Z": {
+            "A": 1.62,
+            "B": -0.48,
+            "C": 2.18,
+            "D": 1.56,
+            "E": 2.04,
+            "F": 1.95,
+            "G": 2.2,
+            "M": 1.37,
+            "T": 2.69
+          },
+          "published_pooled_hand1": {
+            "obs": 0.2047,
+            "null_mean": 0.1779,
+            "Z": 2.52,
+            "p": 0.0056
+          }
+        },
+        "core": {
+          "per_quire": {
+            "A": {
+              "obs": 0.44246,
+              "null_mean": 0.36458,
+              "null_sd": 0.03108,
+              "Z": 2.51,
+              "p": 0.08,
+              "n_null": 24,
+              "k": 4,
+              "pure": true,
+              "hands": [
+                "1"
+              ],
+              "langs": [
+                "A"
+              ],
+              "sections": [
+                "H",
+                "T"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f1",
+                    "f8"
+                  ],
+                  "cos": 0.6036,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f2",
+                    "f7"
+                  ],
+                  "cos": 0.3849,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f3",
+                    "f6"
+                  ],
+                  "cos": 0.4541,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f4",
+                    "f5"
+                  ],
+                  "cos": 0.3271,
+                  "distance": 1
+                }
+              ]
+            },
+            "B": {
+              "obs": 0.45156,
+              "null_mean": 0.37784,
+              "null_sd": 0.06461,
+              "Z": 1.14,
+              "p": 0.42857,
+              "n_null": 6,
+              "k": 3,
+              "pure": true,
+              "hands": [
+                "1"
+              ],
+              "langs": [
+                "A"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f9",
+                    "f16"
+                  ],
+                  "cos": 0.4484,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f10",
+                    "f15"
+                  ],
+                  "cos": 0.4529,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f11",
+                    "f14"
+                  ],
+                  "cos": 0.4533,
+                  "distance": 1
+                }
+              ]
+            },
+            "C": {
+              "obs": 0.46763,
+              "null_mean": 0.39758,
+              "null_sd": 0.03928,
+              "Z": 1.78,
+              "p": 0.12,
+              "n_null": 24,
+              "k": 4,
+              "pure": true,
+              "hands": [
+                "1"
+              ],
+              "langs": [
+                "A"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f17",
+                    "f24"
+                  ],
+                  "cos": 0.497,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f18",
+                    "f23"
+                  ],
+                  "cos": 0.4461,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f19",
+                    "f22"
+                  ],
+                  "cos": 0.4277,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f20",
+                    "f21"
+                  ],
+                  "cos": 0.4997,
+                  "distance": 1
+                }
+              ]
+            },
+            "D": {
+              "obs": 0.44931,
+              "null_mean": 0.33862,
+              "null_sd": 0.07188,
+              "Z": 1.54,
+              "p": 0.16,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f25",
+                    "f32"
+                  ],
+                  "cos": 0.2425,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f26",
+                    "f31"
+                  ],
+                  "cos": 0.7264,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f27",
+                    "f30"
+                  ],
+                  "cos": 0.3925,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f28",
+                    "f29"
+                  ],
+                  "cos": 0.4358,
+                  "distance": 1
+                }
+              ]
+            },
+            "E": {
+              "obs": 0.50915,
+              "null_mean": 0.3276,
+              "null_sd": 0.09746,
+              "Z": 1.86,
+              "p": 0.12,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f33",
+                    "f40"
+                  ],
+                  "cos": 0.541,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f34",
+                    "f39"
+                  ],
+                  "cos": 0.6516,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f35",
+                    "f38"
+                  ],
+                  "cos": 0.3428,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f36",
+                    "f37"
+                  ],
+                  "cos": 0.5012,
+                  "distance": 1
+                }
+              ]
+            },
+            "F": {
+              "obs": 0.56754,
+              "null_mean": 0.40149,
+              "null_sd": 0.08926,
+              "Z": 1.86,
+              "p": 0.12,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2",
+                "5"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f41",
+                    "f48"
+                  ],
+                  "cos": 0.4889,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f42",
+                    "f47"
+                  ],
+                  "cos": 0.579,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f43",
+                    "f46"
+                  ],
+                  "cos": 0.673,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f44",
+                    "f45"
+                  ],
+                  "cos": 0.5293,
+                  "distance": 1
+                }
+              ]
+            },
+            "G": {
+              "obs": 0.54951,
+              "null_mean": 0.38052,
+              "null_sd": 0.08129,
+              "Z": 2.08,
+              "p": 0.08,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f49",
+                    "f56"
+                  ],
+                  "cos": 0.6091,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f50",
+                    "f55"
+                  ],
+                  "cos": 0.7206,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f51",
+                    "f54"
+                  ],
+                  "cos": 0.5266,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f52",
+                    "f53"
+                  ],
+                  "cos": 0.3417,
+                  "distance": 1
+                }
+              ]
+            },
+            "M": {
+              "obs": 0.4246,
+              "null_mean": 0.4043,
+              "null_sd": 0.01909,
+              "Z": 1.06,
+              "p": 0.17355,
+              "n_null": 120,
+              "k": 5,
+              "pure": true,
+              "hands": [
+                "2"
+              ],
+              "langs": [
+                "B"
+              ],
+              "sections": [
+                "B",
+                "T"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f75",
+                    "f84"
+                  ],
+                  "cos": 0.3996,
+                  "distance": 9
+                },
+                {
+                  "leaves": [
+                    "f76",
+                    "f83"
+                  ],
+                  "cos": 0.5072,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f77",
+                    "f82"
+                  ],
+                  "cos": 0.383,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f78",
+                    "f81"
+                  ],
+                  "cos": 0.3729,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f79",
+                    "f80"
+                  ],
+                  "cos": 0.4603,
+                  "distance": 1
+                }
+              ]
+            },
+            "T": {
+              "obs": 0.38237,
+              "null_mean": 0.32824,
+              "null_sd": 0.02085,
+              "Z": 2.6,
+              "p": 0.00971,
+              "n_null": 720,
+              "k": 6,
+              "pure": false,
+              "hands": [
+                "3",
+                "@"
+              ],
+              "langs": [
+                "B"
+              ],
+              "sections": [
+                "S"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f103",
+                    "f116"
+                  ],
+                  "cos": 0.3227,
+                  "distance": 11
+                },
+                {
+                  "leaves": [
+                    "f104",
+                    "f115"
+                  ],
+                  "cos": 0.3942,
+                  "distance": 9
+                },
+                {
+                  "leaves": [
+                    "f105",
+                    "f114"
+                  ],
+                  "cos": 0.4031,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f106",
+                    "f113"
+                  ],
+                  "cos": 0.4257,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f107",
+                    "f112"
+                  ],
+                  "cos": 0.2911,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f108",
+                    "f111"
+                  ],
+                  "cos": 0.4574,
+                  "distance": 1
+                }
+              ]
+            }
+          },
+          "pooled_hand1": {
+            "obs": 0.26967,
+            "null_mean": 0.23269,
+            "null_sd": 0.0113,
+            "Z": 3.27,
+            "p": 0.0002,
+            "n_null": 5000,
+            "n_quires": 7,
+            "n_sheets": 21,
+            "quires": {
+              "A": 4,
+              "B": 3,
+              "C": 4,
+              "D": 3,
+              "E": 2,
+              "F": 2,
+              "G": 3
+            }
+          },
+          "panel_problems": [],
+          "n_quires": 9,
+          "n_positive": 9,
+          "sign_test_p": 0.001953125,
+          "published_per_quire_Z": {
+            "A": 2.58,
+            "B": 1.24,
+            "C": 1.82,
+            "D": 1.57,
+            "E": 1.9,
+            "F": 1.9,
+            "G": 2.12,
+            "M": 1.08,
+            "T": 2.62
+          },
+          "published_pooled_hand1": {
+            "obs": 0.2696,
+            "null_mean": 0.2327,
+            "Z": 3.26,
+            "p": 0.0004
+          }
+        }
+      },
+      "IT2a": {
+        "raw": {
+          "per_quire": {
+            "A": {
+              "obs": 0.35713,
+              "null_mean": 0.30881,
+              "null_sd": 0.03671,
+              "Z": 1.32,
+              "p": 0.16,
+              "n_null": 24,
+              "k": 4,
+              "pure": true,
+              "hands": [
+                "1"
+              ],
+              "langs": [
+                "A"
+              ],
+              "sections": [
+                "H",
+                "T"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f1",
+                    "f8"
+                  ],
+                  "cos": 0.5834,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f2",
+                    "f7"
+                  ],
+                  "cos": 0.2364,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f3",
+                    "f6"
+                  ],
+                  "cos": 0.374,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f4",
+                    "f5"
+                  ],
+                  "cos": 0.2347,
+                  "distance": 1
+                }
+              ]
+            },
+            "B": {
+              "obs": 0.34367,
+              "null_mean": 0.32139,
+              "null_sd": 0.0468,
+              "Z": 0.48,
+              "p": 0.57143,
+              "n_null": 6,
+              "k": 3,
+              "pure": true,
+              "hands": [
+                "1"
+              ],
+              "langs": [
+                "A"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f9",
+                    "f16"
+                  ],
+                  "cos": 0.333,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f10",
+                    "f15"
+                  ],
+                  "cos": 0.3703,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f11",
+                    "f14"
+                  ],
+                  "cos": 0.3278,
+                  "distance": 1
+                }
+              ]
+            },
+            "C": {
+              "obs": 0.42185,
+              "null_mean": 0.32203,
+              "null_sd": 0.04241,
+              "Z": 2.35,
+              "p": 0.08,
+              "n_null": 24,
+              "k": 4,
+              "pure": true,
+              "hands": [
+                "1"
+              ],
+              "langs": [
+                "A"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f17",
+                    "f24"
+                  ],
+                  "cos": 0.4417,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f18",
+                    "f23"
+                  ],
+                  "cos": 0.3727,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f19",
+                    "f22"
+                  ],
+                  "cos": 0.4202,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f20",
+                    "f21"
+                  ],
+                  "cos": 0.4528,
+                  "distance": 1
+                }
+              ]
+            },
+            "D": {
+              "obs": 0.398,
+              "null_mean": 0.27578,
+              "null_sd": 0.0873,
+              "Z": 1.4,
+              "p": 0.24,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f25",
+                    "f32"
+                  ],
+                  "cos": 0.2583,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f26",
+                    "f31"
+                  ],
+                  "cos": 0.6858,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f27",
+                    "f30"
+                  ],
+                  "cos": 0.2615,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f28",
+                    "f29"
+                  ],
+                  "cos": 0.3863,
+                  "distance": 1
+                }
+              ]
+            },
+            "E": {
+              "obs": 0.46887,
+              "null_mean": 0.31061,
+              "null_sd": 0.08301,
+              "Z": 1.91,
+              "p": 0.12,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f33",
+                    "f40"
+                  ],
+                  "cos": 0.5047,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f34",
+                    "f39"
+                  ],
+                  "cos": 0.5818,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f35",
+                    "f38"
+                  ],
+                  "cos": 0.275,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f36",
+                    "f37"
+                  ],
+                  "cos": 0.5139,
+                  "distance": 1
+                }
+              ]
+            },
+            "F": {
+              "obs": 0.48504,
+              "null_mean": 0.322,
+              "null_sd": 0.07965,
+              "Z": 2.05,
+              "p": 0.08,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2",
+                "5"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f41",
+                    "f48"
+                  ],
+                  "cos": 0.4318,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f42",
+                    "f47"
+                  ],
+                  "cos": 0.5319,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f43",
+                    "f46"
+                  ],
+                  "cos": 0.5936,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f44",
+                    "f45"
+                  ],
+                  "cos": 0.3828,
+                  "distance": 1
+                }
+              ]
+            },
+            "G": {
+              "obs": 0.4633,
+              "null_mean": 0.29954,
+              "null_sd": 0.0768,
+              "Z": 2.13,
+              "p": 0.12,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f49",
+                    "f56"
+                  ],
+                  "cos": 0.6122,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f50",
+                    "f55"
+                  ],
+                  "cos": 0.5985,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f51",
+                    "f54"
+                  ],
+                  "cos": 0.3942,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f52",
+                    "f53"
+                  ],
+                  "cos": 0.2483,
+                  "distance": 1
+                }
+              ]
+            },
+            "M": {
+              "obs": 0.41646,
+              "null_mean": 0.39124,
+              "null_sd": 0.0213,
+              "Z": 1.18,
+              "p": 0.1405,
+              "n_null": 120,
+              "k": 5,
+              "pure": true,
+              "hands": [
+                "2"
+              ],
+              "langs": [
+                "B"
+              ],
+              "sections": [
+                "B",
+                "T"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f75",
+                    "f84"
+                  ],
+                  "cos": 0.3986,
+                  "distance": 9
+                },
+                {
+                  "leaves": [
+                    "f76",
+                    "f83"
+                  ],
+                  "cos": 0.4877,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f77",
+                    "f82"
+                  ],
+                  "cos": 0.3395,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f78",
+                    "f81"
+                  ],
+                  "cos": 0.4139,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f79",
+                    "f80"
+                  ],
+                  "cos": 0.4426,
+                  "distance": 1
+                }
+              ]
+            },
+            "T": {
+              "obs": 0.38268,
+              "null_mean": 0.30762,
+              "null_sd": 0.02745,
+              "Z": 2.73,
+              "p": 0.00416,
+              "n_null": 720,
+              "k": 6,
+              "pure": false,
+              "hands": [
+                "3",
+                "@"
+              ],
+              "langs": [
+                "B"
+              ],
+              "sections": [
+                "S"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f103",
+                    "f116"
+                  ],
+                  "cos": 0.4224,
+                  "distance": 11
+                },
+                {
+                  "leaves": [
+                    "f104",
+                    "f115"
+                  ],
+                  "cos": 0.4126,
+                  "distance": 9
+                },
+                {
+                  "leaves": [
+                    "f105",
+                    "f114"
+                  ],
+                  "cos": 0.3584,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f106",
+                    "f113"
+                  ],
+                  "cos": 0.3973,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f107",
+                    "f112"
+                  ],
+                  "cos": 0.2931,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f108",
+                    "f111"
+                  ],
+                  "cos": 0.4122,
+                  "distance": 1
+                }
+              ]
+            }
+          },
+          "pooled_hand1": {
+            "obs": 0.20612,
+            "null_mean": 0.17762,
+            "null_sd": 0.01079,
+            "Z": 2.64,
+            "p": 0.004,
+            "n_null": 5000,
+            "n_quires": 7,
+            "n_sheets": 21,
+            "quires": {
+              "A": 4,
+              "B": 3,
+              "C": 4,
+              "D": 3,
+              "E": 2,
+              "F": 2,
+              "G": 3
+            }
+          },
+          "panel_problems": [],
+          "n_quires": 9,
+          "n_positive": 9,
+          "sign_test_p": 0.001953125,
+          "published_per_quire_Z": {
+            "A": 1.32,
+            "B": 0.51,
+            "C": 2.39,
+            "D": 1.43,
+            "E": 1.95,
+            "F": 2.1,
+            "G": 2.18,
+            "M": 1.18,
+            "T": 2.74
+          },
+          "published_pooled_hand1": {
+            "obs": 0.2062,
+            "null_mean": 0.1777,
+            "Z": 2.64,
+            "p": 0.0036
+          }
+        },
+        "core": {
+          "per_quire": {
+            "A": {
+              "obs": 0.4201,
+              "null_mean": 0.36363,
+              "null_sd": 0.02503,
+              "Z": 2.26,
+              "p": 0.08,
+              "n_null": 24,
+              "k": 4,
+              "pure": true,
+              "hands": [
+                "1"
+              ],
+              "langs": [
+                "A"
+              ],
+              "sections": [
+                "H",
+                "T"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f1",
+                    "f8"
+                  ],
+                  "cos": 0.5896,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f2",
+                    "f7"
+                  ],
+                  "cos": 0.3397,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f3",
+                    "f6"
+                  ],
+                  "cos": 0.4343,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f4",
+                    "f5"
+                  ],
+                  "cos": 0.3168,
+                  "distance": 1
+                }
+              ]
+            },
+            "B": {
+              "obs": 0.42164,
+              "null_mean": 0.35163,
+              "null_sd": 0.06553,
+              "Z": 1.07,
+              "p": 0.42857,
+              "n_null": 6,
+              "k": 3,
+              "pure": true,
+              "hands": [
+                "1"
+              ],
+              "langs": [
+                "A"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f9",
+                    "f16"
+                  ],
+                  "cos": 0.4162,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f10",
+                    "f15"
+                  ],
+                  "cos": 0.3624,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f11",
+                    "f14"
+                  ],
+                  "cos": 0.4863,
+                  "distance": 1
+                }
+              ]
+            },
+            "C": {
+              "obs": 0.47508,
+              "null_mean": 0.38584,
+              "null_sd": 0.04017,
+              "Z": 2.22,
+              "p": 0.12,
+              "n_null": 24,
+              "k": 4,
+              "pure": true,
+              "hands": [
+                "1"
+              ],
+              "langs": [
+                "A"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f17",
+                    "f24"
+                  ],
+                  "cos": 0.4842,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f18",
+                    "f23"
+                  ],
+                  "cos": 0.4668,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f19",
+                    "f22"
+                  ],
+                  "cos": 0.4495,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f20",
+                    "f21"
+                  ],
+                  "cos": 0.4998,
+                  "distance": 1
+                }
+              ]
+            },
+            "D": {
+              "obs": 0.40978,
+              "null_mean": 0.30604,
+              "null_sd": 0.06912,
+              "Z": 1.5,
+              "p": 0.24,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f25",
+                    "f32"
+                  ],
+                  "cos": 0.2655,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f26",
+                    "f31"
+                  ],
+                  "cos": 0.7123,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f27",
+                    "f30"
+                  ],
+                  "cos": 0.2845,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f28",
+                    "f29"
+                  ],
+                  "cos": 0.3768,
+                  "distance": 1
+                }
+              ]
+            },
+            "E": {
+              "obs": 0.50922,
+              "null_mean": 0.34289,
+              "null_sd": 0.09614,
+              "Z": 1.73,
+              "p": 0.12,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f33",
+                    "f40"
+                  ],
+                  "cos": 0.5732,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f34",
+                    "f39"
+                  ],
+                  "cos": 0.6771,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f35",
+                    "f38"
+                  ],
+                  "cos": 0.3111,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f36",
+                    "f37"
+                  ],
+                  "cos": 0.4755,
+                  "distance": 1
+                }
+              ]
+            },
+            "F": {
+              "obs": 0.57501,
+              "null_mean": 0.39469,
+              "null_sd": 0.09193,
+              "Z": 1.96,
+              "p": 0.12,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2",
+                "5"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f41",
+                    "f48"
+                  ],
+                  "cos": 0.5378,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f42",
+                    "f47"
+                  ],
+                  "cos": 0.5639,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f43",
+                    "f46"
+                  ],
+                  "cos": 0.6837,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f44",
+                    "f45"
+                  ],
+                  "cos": 0.5146,
+                  "distance": 1
+                }
+              ]
+            },
+            "G": {
+              "obs": 0.52292,
+              "null_mean": 0.37326,
+              "null_sd": 0.07502,
+              "Z": 1.99,
+              "p": 0.12,
+              "n_null": 24,
+              "k": 4,
+              "pure": false,
+              "hands": [
+                "1",
+                "2"
+              ],
+              "langs": [
+                "A",
+                "B"
+              ],
+              "sections": [
+                "H"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f49",
+                    "f56"
+                  ],
+                  "cos": 0.5694,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f50",
+                    "f55"
+                  ],
+                  "cos": 0.6949,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f51",
+                    "f54"
+                  ],
+                  "cos": 0.4968,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f52",
+                    "f53"
+                  ],
+                  "cos": 0.3306,
+                  "distance": 1
+                }
+              ]
+            },
+            "M": {
+              "obs": 0.41005,
+              "null_mean": 0.37924,
+              "null_sd": 0.02121,
+              "Z": 1.45,
+              "p": 0.1405,
+              "n_null": 120,
+              "k": 5,
+              "pure": true,
+              "hands": [
+                "2"
+              ],
+              "langs": [
+                "B"
+              ],
+              "sections": [
+                "B",
+                "T"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f75",
+                    "f84"
+                  ],
+                  "cos": 0.3643,
+                  "distance": 9
+                },
+                {
+                  "leaves": [
+                    "f76",
+                    "f83"
+                  ],
+                  "cos": 0.5347,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f77",
+                    "f82"
+                  ],
+                  "cos": 0.4097,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f78",
+                    "f81"
+                  ],
+                  "cos": 0.3251,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f79",
+                    "f80"
+                  ],
+                  "cos": 0.4165,
+                  "distance": 1
+                }
+              ]
+            },
+            "T": {
+              "obs": 0.3747,
+              "null_mean": 0.31252,
+              "null_sd": 0.02203,
+              "Z": 2.82,
+              "p": 0.00416,
+              "n_null": 720,
+              "k": 6,
+              "pure": false,
+              "hands": [
+                "3",
+                "@"
+              ],
+              "langs": [
+                "B"
+              ],
+              "sections": [
+                "S"
+              ],
+              "null_how": "exact",
+              "pairs": [
+                {
+                  "leaves": [
+                    "f103",
+                    "f116"
+                  ],
+                  "cos": 0.3693,
+                  "distance": 11
+                },
+                {
+                  "leaves": [
+                    "f104",
+                    "f115"
+                  ],
+                  "cos": 0.3775,
+                  "distance": 9
+                },
+                {
+                  "leaves": [
+                    "f105",
+                    "f114"
+                  ],
+                  "cos": 0.364,
+                  "distance": 7
+                },
+                {
+                  "leaves": [
+                    "f106",
+                    "f113"
+                  ],
+                  "cos": 0.4292,
+                  "distance": 5
+                },
+                {
+                  "leaves": [
+                    "f107",
+                    "f112"
+                  ],
+                  "cos": 0.2634,
+                  "distance": 3
+                },
+                {
+                  "leaves": [
+                    "f108",
+                    "f111"
+                  ],
+                  "cos": 0.4448,
+                  "distance": 1
+                }
+              ]
+            }
+          },
+          "pooled_hand1": {
+            "obs": 0.26123,
+            "null_mean": 0.2286,
+            "null_sd": 0.01062,
+            "Z": 3.07,
+            "p": 0.0006,
+            "n_null": 5000,
+            "n_quires": 7,
+            "n_sheets": 21,
+            "quires": {
+              "A": 4,
+              "B": 3,
+              "C": 4,
+              "D": 3,
+              "E": 2,
+              "F": 2,
+              "G": 3
+            }
+          },
+          "panel_problems": [],
+          "n_quires": 9,
+          "n_positive": 9,
+          "sign_test_p": 0.001953125,
+          "published_per_quire_Z": {
+            "A": 2.29,
+            "B": 1.17,
+            "C": 2.29,
+            "D": 1.53,
+            "E": 1.77,
+            "F": 2.0,
+            "G": 2.03,
+            "M": 1.46,
+            "T": 2.82
+          },
+          "published_pooled_hand1": {
+            "obs": 0.261,
+            "null_mean": 0.2284,
+            "Z": 3.04,
+            "p": 0.001
+          }
+        }
+      }
+    },
+    "confounds": {
+      "ZL3b": {
+        "raw": {
+          "distance_profile": [
+            {
+              "distance": 1,
+              "n_pairs": 67,
+              "mean_cos": 0.3095,
+              "n_conjugate": 9,
+              "conj_cos": 0.3795
+            },
+            {
+              "distance": 2,
+              "n_pairs": 58,
+              "mean_cos": 0.2989,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 3,
+              "n_pairs": 49,
+              "mean_cos": 0.2953,
+              "n_conjugate": 9,
+              "conj_cos": 0.3844
+            },
+            {
+              "distance": 4,
+              "n_pairs": 40,
+              "mean_cos": 0.2761,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 5,
+              "n_pairs": 31,
+              "mean_cos": 0.3712,
+              "n_conjugate": 9,
+              "conj_cos": 0.4504
+            },
+            {
+              "distance": 6,
+              "n_pairs": 22,
+              "mean_cos": 0.3149,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 7,
+              "n_pairs": 14,
+              "mean_cos": 0.3976,
+              "n_conjugate": 8,
+              "conj_cos": 0.4583
+            },
+            {
+              "distance": 8,
+              "n_pairs": 6,
+              "mean_cos": 0.324,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 9,
+              "n_pairs": 4,
+              "mean_cos": 0.2874,
+              "n_conjugate": 2,
+              "conj_cos": 0.4168
+            },
+            {
+              "distance": 10,
+              "n_pairs": 2,
+              "mean_cos": 0.2161,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 11,
+              "n_pairs": 1,
+              "mean_cos": 0.4074,
+              "n_conjugate": 1,
+              "conj_cos": 0.4074
+            }
+          ],
+          "unadjusted": {
+            "conj_coef": 0.12307,
+            "null_mean": 0.01207,
+            "null_sd": 0.02208,
+            "Z": 5.03,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.28844,
+              "conj": 0.12307,
+              "q:B": 0.02992,
+              "q:C": 0.00639,
+              "q:D": -0.03185,
+              "q:E": -0.01716,
+              "q:F": -0.01607,
+              "q:G": -0.01358,
+              "q:M": 0.07583,
+              "q:T": 0.00314
+            }
+          },
+          "distance": {
+            "conj_coef": 0.12152,
+            "null_mean": 0.00525,
+            "null_sd": 0.02312,
+            "Z": 5.03,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.28508,
+              "conj": 0.12152,
+              "distance": 0.00119,
+              "q:B": 0.03081,
+              "q:C": 0.00639,
+              "q:D": -0.03185,
+              "q:E": -0.01716,
+              "q:F": -0.01607,
+              "q:G": -0.01358,
+              "q:M": 0.07499,
+              "q:T": 0.00147
+            }
+          },
+          "distance_hand_section_length": {
+            "conj_coef": 0.08001,
+            "null_mean": -0.00051,
+            "null_sd": 0.01663,
+            "Z": 4.84,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "distance",
+              "same_hand",
+              "same_section",
+              "len_diff",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.24959,
+              "conj": 0.08001,
+              "distance": 0.00217,
+              "same_hand": 0.13224,
+              "same_section": -0.08864,
+              "len_diff": -0.06333,
+              "q:B": 0.04077,
+              "q:C": 0.01072,
+              "q:D": 0.03419,
+              "q:E": 0.08006,
+              "q:F": 0.09194,
+              "q:G": 0.054,
+              "q:M": 0.0654,
+              "q:T": 0.02856
+            }
+          },
+          "pure_quires_distance": {
+            "conj_coef": 0.04222,
+            "null_mean": -0.00652,
+            "null_sd": 0.01991,
+            "Z": 2.45,
+            "p": 0.0092,
+            "n_pairs": 116,
+            "n_conj": 16,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.28079,
+              "conj": 0.04222,
+              "distance": 0.0064,
+              "q:B": 0.03881,
+              "q:C": 0.00639,
+              "q:M": 0.069
+            }
+          },
+          "mixed_quires_distance_hand": {
+            "conj_coef": 0.11203,
+            "null_mean": 0.00185,
+            "null_sd": 0.02538,
+            "Z": 4.34,
+            "p": 0.0002,
+            "n_pairs": 178,
+            "n_conj": 22,
+            "covariates": [
+              "distance",
+              "same_hand",
+              "len_diff",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.20115,
+              "conj": 0.11203,
+              "distance": 0.00103,
+              "same_hand": 0.12383,
+              "len_diff": -0.07374,
+              "q:E": 0.04669,
+              "q:F": 0.05603,
+              "q:G": 0.02006,
+              "q:T": -0.00039
+            }
+          },
+          "no_innermost_sheet": {
+            "conj_coef": 0.07609,
+            "null_mean": -0.00262,
+            "null_sd": 0.0163,
+            "Z": 4.83,
+            "p": 0.0002,
+            "n_pairs": 163,
+            "n_conj": 11,
+            "covariates": [
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.28774,
+              "conj": 0.07609,
+              "q:C": 0.0241,
+              "q:D": -0.02417,
+              "q:E": -0.02444,
+              "q:F": -0.0174,
+              "q:G": -0.00946,
+              "q:M": 0.09179,
+              "q:T": 0.01794
+            }
+          },
+          "no_innermost_quires": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "M",
+            "T"
+          ],
+          "conjugate_cos_by_distance": {
+            "innermost_d1_mean": 0.3795,
+            "outer_mean": 0.4283,
+            "n_inner": 9,
+            "n_outer": 29
+          }
+        },
+        "core": {
+          "distance_profile": [
+            {
+              "distance": 1,
+              "n_pairs": 67,
+              "mean_cos": 0.3572,
+              "n_conjugate": 9,
+              "conj_cos": 0.4451
+            },
+            {
+              "distance": 2,
+              "n_pairs": 58,
+              "mean_cos": 0.3426,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 3,
+              "n_pairs": 49,
+              "mean_cos": 0.3373,
+              "n_conjugate": 9,
+              "conj_cos": 0.4371
+            },
+            {
+              "distance": 4,
+              "n_pairs": 40,
+              "mean_cos": 0.3187,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 5,
+              "n_pairs": 31,
+              "mean_cos": 0.4149,
+              "n_conjugate": 9,
+              "conj_cos": 0.5295
+            },
+            {
+              "distance": 6,
+              "n_pairs": 22,
+              "mean_cos": 0.3649,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 7,
+              "n_pairs": 14,
+              "mean_cos": 0.4333,
+              "n_conjugate": 8,
+              "conj_cos": 0.4865
+            },
+            {
+              "distance": 8,
+              "n_pairs": 6,
+              "mean_cos": 0.3365,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 9,
+              "n_pairs": 4,
+              "mean_cos": 0.2992,
+              "n_conjugate": 2,
+              "conj_cos": 0.3969
+            },
+            {
+              "distance": 10,
+              "n_pairs": 2,
+              "mean_cos": 0.2272,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 11,
+              "n_pairs": 1,
+              "mean_cos": 0.3227,
+              "n_conjugate": 1,
+              "conj_cos": 0.3227
+            }
+          ],
+          "unadjusted": {
+            "conj_coef": 0.12736,
+            "null_mean": 0.01334,
+            "null_sd": 0.02212,
+            "Z": 5.16,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.34476,
+              "conj": 0.12736,
+              "q:B": 0.01103,
+              "q:C": 0.03181,
+              "q:D": -0.03908,
+              "q:E": -0.04917,
+              "q:F": 0.01591,
+              "q:G": -0.01525,
+              "q:M": 0.0377,
+              "q:T": -0.03745
+            }
+          },
+          "distance": {
+            "conj_coef": 0.12676,
+            "null_mean": 0.00734,
+            "null_sd": 0.02316,
+            "Z": 5.16,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.34347,
+              "conj": 0.12676,
+              "distance": 0.00046,
+              "q:B": 0.01137,
+              "q:C": 0.03181,
+              "q:D": -0.03908,
+              "q:E": -0.04917,
+              "q:F": 0.01591,
+              "q:G": -0.01525,
+              "q:M": 0.03738,
+              "q:T": -0.0381
+            }
+          },
+          "distance_hand_section_length": {
+            "conj_coef": 0.08547,
+            "null_mean": 0.00144,
+            "null_sd": 0.0167,
+            "Z": 5.03,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "distance",
+              "same_hand",
+              "same_section",
+              "len_diff",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.32214,
+              "conj": 0.08547,
+              "distance": 0.00138,
+              "same_hand": 0.12449,
+              "same_section": -0.08415,
+              "len_diff": -0.08351,
+              "q:B": 0.01675,
+              "q:C": 0.0292,
+              "q:D": 0.0176,
+              "q:E": 0.04295,
+              "q:F": 0.11419,
+              "q:G": 0.04342,
+              "q:M": 0.02252,
+              "q:T": -0.0184
+            }
+          },
+          "pure_quires_distance": {
+            "conj_coef": 0.06245,
+            "null_mean": -0.00837,
+            "null_sd": 0.02154,
+            "Z": 3.29,
+            "p": 0.0002,
+            "n_pairs": 116,
+            "n_conj": 16,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.33521,
+              "conj": 0.06245,
+              "distance": 0.00627,
+              "q:B": 0.01892,
+              "q:C": 0.03181,
+              "q:M": 0.03146
+            }
+          },
+          "mixed_quires_distance_hand": {
+            "conj_coef": 0.10749,
+            "null_mean": 0.00619,
+            "null_sd": 0.02492,
+            "Z": 4.06,
+            "p": 0.0002,
+            "n_pairs": 178,
+            "n_conj": 22,
+            "covariates": [
+              "distance",
+              "same_hand",
+              "len_diff",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.26241,
+              "conj": 0.10749,
+              "distance": -2e-05,
+              "same_hand": 0.11853,
+              "len_diff": -0.09371,
+              "q:E": 0.02666,
+              "q:F": 0.09563,
+              "q:G": 0.02607,
+              "q:T": -0.03154
+            }
+          },
+          "no_innermost_sheet": {
+            "conj_coef": 0.08148,
+            "null_mean": -0.00369,
+            "null_sd": 0.01633,
+            "Z": 5.22,
+            "p": 0.0002,
+            "n_pairs": 163,
+            "n_conj": 11,
+            "covariates": [
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.3324,
+              "conj": 0.08148,
+              "q:C": 0.0541,
+              "q:D": -0.02598,
+              "q:E": -0.04759,
+              "q:F": 0.04342,
+              "q:G": 0.00546,
+              "q:M": 0.06507,
+              "q:T": -0.0065
+            }
+          },
+          "no_innermost_quires": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "M",
+            "T"
+          ],
+          "conjugate_cos_by_distance": {
+            "innermost_d1_mean": 0.4451,
+            "outer_mean": 0.4727,
+            "n_inner": 9,
+            "n_outer": 29
+          }
+        }
+      },
+      "IT2a": {
+        "raw": {
+          "distance_profile": [
+            {
+              "distance": 1,
+              "n_pairs": 67,
+              "mean_cos": 0.3079,
+              "n_conjugate": 9,
+              "conj_cos": 0.3779
+            },
+            {
+              "distance": 2,
+              "n_pairs": 58,
+              "mean_cos": 0.2977,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 3,
+              "n_pairs": 49,
+              "mean_cos": 0.2909,
+              "n_conjugate": 9,
+              "conj_cos": 0.3773
+            },
+            {
+              "distance": 4,
+              "n_pairs": 40,
+              "mean_cos": 0.278,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 5,
+              "n_pairs": 31,
+              "mean_cos": 0.3695,
+              "n_conjugate": 9,
+              "conj_cos": 0.453
+            },
+            {
+              "distance": 6,
+              "n_pairs": 22,
+              "mean_cos": 0.3161,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 7,
+              "n_pairs": 14,
+              "mean_cos": 0.3983,
+              "n_conjugate": 8,
+              "conj_cos": 0.4598
+            },
+            {
+              "distance": 8,
+              "n_pairs": 6,
+              "mean_cos": 0.3236,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 9,
+              "n_pairs": 4,
+              "mean_cos": 0.2761,
+              "n_conjugate": 2,
+              "conj_cos": 0.4056
+            },
+            {
+              "distance": 10,
+              "n_pairs": 2,
+              "mean_cos": 0.2211,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 11,
+              "n_pairs": 1,
+              "mean_cos": 0.4224,
+              "n_conjugate": 1,
+              "conj_cos": 0.4224
+            }
+          ],
+          "unadjusted": {
+            "conj_coef": 0.12376,
+            "null_mean": 0.01238,
+            "null_sd": 0.02144,
+            "Z": 5.2,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.28818,
+              "conj": 0.12376,
+              "q:B": 0.02109,
+              "q:C": 0.00765,
+              "q:D": -0.04967,
+              "q:E": -0.01427,
+              "q:F": -0.00989,
+              "q:G": -0.02634,
+              "q:M": 0.08225,
+              "q:T": 0.00468
+            }
+          },
+          "distance": {
+            "conj_coef": 0.12237,
+            "null_mean": 0.00571,
+            "null_sd": 0.02245,
+            "Z": 5.2,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.28516,
+              "conj": 0.12237,
+              "distance": 0.00107,
+              "q:B": 0.02188,
+              "q:C": 0.00765,
+              "q:D": -0.04967,
+              "q:E": -0.01427,
+              "q:F": -0.00989,
+              "q:G": -0.02634,
+              "q:M": 0.08149,
+              "q:T": 0.00318
+            }
+          },
+          "distance_hand_section_length": {
+            "conj_coef": 0.08455,
+            "null_mean": 0.00039,
+            "null_sd": 0.01661,
+            "Z": 5.07,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "distance",
+              "same_hand",
+              "same_section",
+              "len_diff",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.25308,
+              "conj": 0.08455,
+              "distance": 0.00194,
+              "same_hand": 0.1224,
+              "same_section": -0.08526,
+              "len_diff": -0.05548,
+              "q:B": 0.03243,
+              "q:C": 0.01368,
+              "q:D": 0.01316,
+              "q:E": 0.07685,
+              "q:F": 0.09131,
+              "q:G": 0.03829,
+              "q:M": 0.0737,
+              "q:T": 0.03031
+            }
+          },
+          "pure_quires_distance": {
+            "conj_coef": 0.05574,
+            "null_mean": -0.00482,
+            "null_sd": 0.02117,
+            "Z": 2.86,
+            "p": 0.0036,
+            "n_pairs": 116,
+            "n_conj": 16,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.2862,
+              "conj": 0.05574,
+              "distance": 0.0039,
+              "q:B": 0.02757,
+              "q:C": 0.00765,
+              "q:M": 0.07749
+            }
+          },
+          "mixed_quires_distance_hand": {
+            "conj_coef": 0.10913,
+            "null_mean": 0.0024,
+            "null_sd": 0.02497,
+            "Z": 4.27,
+            "p": 0.0002,
+            "n_pairs": 178,
+            "n_conj": 22,
+            "covariates": [
+              "distance",
+              "same_hand",
+              "len_diff",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.18351,
+              "conj": 0.10913,
+              "distance": 0.00194,
+              "same_hand": 0.11592,
+              "len_diff": -0.06581,
+              "q:E": 0.06477,
+              "q:F": 0.07693,
+              "q:G": 0.02547,
+              "q:T": 0.02002
+            }
+          },
+          "no_innermost_sheet": {
+            "conj_coef": 0.06919,
+            "null_mean": -0.00408,
+            "null_sd": 0.01662,
+            "Z": 4.41,
+            "p": 0.0002,
+            "n_pairs": 163,
+            "n_conj": 11,
+            "covariates": [
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.28916,
+              "conj": 0.06919,
+              "q:C": 0.0296,
+              "q:D": -0.04554,
+              "q:E": -0.02818,
+              "q:F": -0.0106,
+              "q:G": -0.02731,
+              "q:M": 0.10054,
+              "q:T": 0.01993
+            }
+          },
+          "no_innermost_quires": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "M",
+            "T"
+          ],
+          "conjugate_cos_by_distance": {
+            "innermost_d1_mean": 0.3779,
+            "outer_mean": 0.4271,
+            "n_inner": 9,
+            "n_outer": 29
+          }
+        },
+        "core": {
+          "distance_profile": [
+            {
+              "distance": 1,
+              "n_pairs": 67,
+              "mean_cos": 0.3414,
+              "n_conjugate": 9,
+              "conj_cos": 0.4291
+            },
+            {
+              "distance": 2,
+              "n_pairs": 58,
+              "mean_cos": 0.3317,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 3,
+              "n_pairs": 49,
+              "mean_cos": 0.3207,
+              "n_conjugate": 9,
+              "conj_cos": 0.4012
+            },
+            {
+              "distance": 4,
+              "n_pairs": 40,
+              "mean_cos": 0.3118,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 5,
+              "n_pairs": 31,
+              "mean_cos": 0.4024,
+              "n_conjugate": 9,
+              "conj_cos": 0.5233
+            },
+            {
+              "distance": 6,
+              "n_pairs": 22,
+              "mean_cos": 0.3558,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 7,
+              "n_pairs": 14,
+              "mean_cos": 0.4195,
+              "n_conjugate": 8,
+              "conj_cos": 0.4898
+            },
+            {
+              "distance": 8,
+              "n_pairs": 6,
+              "mean_cos": 0.3151,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 9,
+              "n_pairs": 4,
+              "mean_cos": 0.2815,
+              "n_conjugate": 2,
+              "conj_cos": 0.3709
+            },
+            {
+              "distance": 10,
+              "n_pairs": 2,
+              "mean_cos": 0.2174,
+              "n_conjugate": 0,
+              "conj_cos": null
+            },
+            {
+              "distance": 11,
+              "n_pairs": 1,
+              "mean_cos": 0.3693,
+              "n_conjugate": 1,
+              "conj_cos": 0.3693
+            }
+          ],
+          "unadjusted": {
+            "conj_coef": 0.12654,
+            "null_mean": 0.01344,
+            "null_sd": 0.02178,
+            "Z": 5.19,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.34601,
+              "conj": 0.12654,
+              "q:B": -0.01024,
+              "q:C": 0.01257,
+              "q:D": -0.06904,
+              "q:E": -0.0408,
+              "q:F": 0.00099,
+              "q:G": -0.02516,
+              "q:M": 0.01721,
+              "q:T": -0.05247
+            }
+          },
+          "distance": {
+            "conj_coef": 0.1247,
+            "null_mean": 0.00624,
+            "null_sd": 0.02281,
+            "Z": 5.19,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.34201,
+              "conj": 0.1247,
+              "distance": 0.00142,
+              "q:B": -0.00918,
+              "q:C": 0.01257,
+              "q:D": -0.06904,
+              "q:E": -0.0408,
+              "q:F": 0.00099,
+              "q:G": -0.02516,
+              "q:M": 0.0162,
+              "q:T": -0.05446
+            }
+          },
+          "distance_hand_section_length": {
+            "conj_coef": 0.08658,
+            "null_mean": 0.00097,
+            "null_sd": 0.01653,
+            "Z": 5.18,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "distance",
+              "same_hand",
+              "same_section",
+              "len_diff",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.31282,
+              "conj": 0.08658,
+              "distance": 0.00219,
+              "same_hand": 0.12426,
+              "same_section": -0.0897,
+              "len_diff": -0.05573,
+              "q:B": 0.00292,
+              "q:C": 0.01926,
+              "q:D": -0.00555,
+              "q:E": 0.0522,
+              "q:F": 0.10414,
+              "q:G": 0.04023,
+              "q:M": 0.00751,
+              "q:T": -0.02661
+            }
+          },
+          "pure_quires_distance": {
+            "conj_coef": 0.06471,
+            "null_mean": -0.00862,
+            "null_sd": 0.02142,
+            "Z": 3.42,
+            "p": 0.0004,
+            "n_pairs": 116,
+            "n_conj": 16,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.34106,
+              "conj": 0.06471,
+              "distance": 0.0046,
+              "q:B": -0.00364,
+              "q:C": 0.01257,
+              "q:M": 0.01218
+            }
+          },
+          "mixed_quires_distance_hand": {
+            "conj_coef": 0.10567,
+            "null_mean": 0.0056,
+            "null_sd": 0.02448,
+            "Z": 4.09,
+            "p": 0.0002,
+            "n_pairs": 178,
+            "n_conj": 22,
+            "covariates": [
+              "distance",
+              "same_hand",
+              "len_diff",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.2198,
+              "conj": 0.10567,
+              "distance": 0.00211,
+              "same_hand": 0.11926,
+              "len_diff": -0.06408,
+              "q:E": 0.0588,
+              "q:F": 0.10888,
+              "q:G": 0.04606,
+              "q:T": -0.01868
+            }
+          },
+          "no_innermost_sheet": {
+            "conj_coef": 0.07281,
+            "null_mean": -0.00377,
+            "null_sd": 0.01752,
+            "Z": 4.37,
+            "p": 0.0002,
+            "n_pairs": 163,
+            "n_conj": 11,
+            "covariates": [
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.34114,
+              "conj": 0.07281,
+              "q:C": 0.03458,
+              "q:D": -0.06635,
+              "q:E": -0.05221,
+              "q:F": 0.01374,
+              "q:G": -0.01288,
+              "q:M": 0.03604,
+              "q:T": -0.03041
+            }
+          },
+          "no_innermost_quires": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "M",
+            "T"
+          ],
+          "conjugate_cos_by_distance": {
+            "innermost_d1_mean": 0.4291,
+            "outer_mean": 0.4603,
+            "n_inner": 9,
+            "n_outer": 29
+          }
+        }
+      }
+    },
+    "decomposition": {
+      "function_words_50": [
+        "daiin",
+        "chedy",
+        "ol",
+        "shedy",
+        "aiin",
+        "qokeedy",
+        "chol",
+        "chey",
+        "qokain",
+        "qokedy",
+        "qokeey",
+        "or",
+        "ar",
+        "qokaiin",
+        "shey",
+        "dar",
+        "dy",
+        "dain",
+        "okaiin",
+        "al",
+        "chor",
+        "qokal",
+        "shol",
+        "dal",
+        "cheey",
+        "qol",
+        "chy",
+        "otedy",
+        "okeey",
+        "okain",
+        "chckhy",
+        "otaiin",
+        "qoky",
+        "qokar",
+        "cheol",
+        "lchedy",
+        "sho",
+        "sheey",
+        "chdy",
+        "okal",
+        "okeedy",
+        "otar",
+        "okedy",
+        "ain",
+        "cthy",
+        "saiin",
+        "okar",
+        "qokey",
+        "otal",
+        "oteey"
+      ],
+      "families": {
+        "all_words_tfidf": {
+          "auc_conj_vs_nonconj": 0.6107,
+          "n_conj": 38,
+          "n_nonconj": 256,
+          "adjusted_distance": {
+            "conj_coef": 0.06266,
+            "null_mean": 0.00287,
+            "null_sd": 0.01127,
+            "Z": 5.31,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.16309,
+              "conj": 0.06266,
+              "distance": -0.0002,
+              "q:B": 0.03765,
+              "q:C": 0.00642,
+              "q:D": -0.05152,
+              "q:E": -0.0303,
+              "q:F": -0.03154,
+              "q:G": -0.04196,
+              "q:M": 0.28324,
+              "q:T": 0.1996
+            }
+          }
+        },
+        "function_words_50": {
+          "auc_conj_vs_nonconj": 0.779,
+          "n_conj": 38,
+          "n_nonconj": 256,
+          "adjusted_distance": {
+            "conj_coef": 0.17599,
+            "null_mean": 0.01991,
+            "null_sd": 0.03101,
+            "Z": 5.03,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.70375,
+              "conj": 0.17599,
+              "distance": -0.00532,
+              "q:B": 0.07826,
+              "q:C": -0.07901,
+              "q:D": -0.19073,
+              "q:E": -0.17592,
+              "q:F": -0.27427,
+              "q:G": -0.16042,
+              "q:M": 0.07656,
+              "q:T": 0.02707
+            }
+          }
+        },
+        "content_df10": {
+          "auc_conj_vs_nonconj": 0.6112,
+          "n_conj": 38,
+          "n_nonconj": 256,
+          "adjusted_distance": {
+            "conj_coef": 0.03847,
+            "null_mean": 0.00186,
+            "null_sd": 0.00725,
+            "Z": 5.05,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.04444,
+              "conj": 0.03847,
+              "distance": -0.00215,
+              "q:B": 0.01845,
+              "q:C": 0.02407,
+              "q:D": 0.00827,
+              "q:E": -0.00084,
+              "q:F": 0.00273,
+              "q:G": 0.01367,
+              "q:M": 0.10942,
+              "q:T": 0.12596
+            }
+          }
+        },
+        "content_df5": {
+          "auc_conj_vs_nonconj": 0.5583,
+          "n_conj": 38,
+          "n_nonconj": 256,
+          "adjusted_distance": {
+            "conj_coef": 0.0196,
+            "null_mean": 0.00118,
+            "null_sd": 0.00585,
+            "Z": 3.15,
+            "p": 0.0006,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.02924,
+              "conj": 0.0196,
+              "distance": -0.00127,
+              "q:B": 0.00868,
+              "q:C": -0.00254,
+              "q:D": -0.00774,
+              "q:E": -0.01215,
+              "q:F": -0.00723,
+              "q:G": 0.0051,
+              "q:M": 0.05531,
+              "q:T": 0.07754
+            }
+          }
+        },
+        "letter_3gram": {
+          "auc_conj_vs_nonconj": 0.7745,
+          "n_conj": 38,
+          "n_nonconj": 256,
+          "adjusted_distance": {
+            "conj_coef": 0.11988,
+            "null_mean": 0.01181,
+            "null_sd": 0.02031,
+            "Z": 5.32,
+            "p": 0.0002,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.83397,
+              "conj": 0.11988,
+              "distance": -0.00144,
+              "q:B": 0.0229,
+              "q:C": -0.04545,
+              "q:D": -0.1529,
+              "q:E": -0.09787,
+              "q:F": -0.16875,
+              "q:G": -0.11479,
+              "q:M": 0.08544,
+              "q:T": 0.04992
+            }
+          }
+        },
+        "word_length_profile": {
+          "auc_conj_vs_nonconj": 0.5952,
+          "n_conj": 38,
+          "n_nonconj": 256,
+          "adjusted_distance": {
+            "conj_coef": 0.00885,
+            "null_mean": 0.00276,
+            "null_sd": 0.00494,
+            "Z": 1.23,
+            "p": 0.11538,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.97142,
+              "conj": 0.00885,
+              "distance": -0.0009,
+              "q:B": -0.00081,
+              "q:C": 0.00189,
+              "q:D": -0.0678,
+              "q:E": -0.01147,
+              "q:F": -0.0186,
+              "q:G": -0.0289,
+              "q:M": 0.01166,
+              "q:T": 0.01296
+            }
+          }
+        },
+        "length_similarity": {
+          "auc_conj_vs_nonconj": 0.6163,
+          "n_conj": 38,
+          "n_nonconj": 256,
+          "adjusted_distance": {
+            "conj_coef": 0.09618,
+            "null_mean": 0.01703,
+            "null_sd": 0.02833,
+            "Z": 2.79,
+            "p": 0.0044,
+            "n_pairs": 294,
+            "n_conj": 38,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.57312,
+              "conj": 0.09618,
+              "distance": -0.00447,
+              "q:B": 0.22816,
+              "q:C": 0.278,
+              "q:D": 0.19837,
+              "q:E": 0.00721,
+              "q:F": 0.13221,
+              "q:G": 0.17402,
+              "q:M": 0.19263,
+              "q:T": 0.22287
+            }
+          }
+        }
+      },
+      "families_pure_quires": {
+        "all_words_tfidf": {
+          "auc_conj_vs_nonconj": 0.565,
+          "n_conj": 16,
+          "n_nonconj": 100,
+          "adjusted_distance": {
+            "conj_coef": 0.02431,
+            "null_mean": -0.00335,
+            "null_sd": 0.00976,
+            "Z": 2.83,
+            "p": 0.0032,
+            "n_pairs": 116,
+            "n_conj": 16,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.15945,
+              "conj": 0.02431,
+              "distance": 0.00284,
+              "q:B": 0.04187,
+              "q:C": 0.00642,
+              "q:M": 0.28
+            }
+          }
+        },
+        "function_words_50": {
+          "auc_conj_vs_nonconj": 0.8237,
+          "n_conj": 16,
+          "n_nonconj": 100,
+          "adjusted_distance": {
+            "conj_coef": 0.12455,
+            "null_mean": 0.01243,
+            "null_sd": 0.03037,
+            "Z": 3.69,
+            "p": 0.0002,
+            "n_pairs": 116,
+            "n_conj": 16,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.70069,
+              "conj": 0.12455,
+              "distance": -0.00185,
+              "q:B": 0.08351,
+              "q:C": -0.07901,
+              "q:M": 0.07261
+            }
+          }
+        },
+        "content_df10": {
+          "auc_conj_vs_nonconj": 0.5687,
+          "n_conj": 16,
+          "n_nonconj": 100,
+          "adjusted_distance": {
+            "conj_coef": 0.02159,
+            "null_mean": -0.00225,
+            "null_sd": 0.00948,
+            "Z": 2.51,
+            "p": 0.0044,
+            "n_pairs": 116,
+            "n_conj": 16,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.04134,
+              "conj": 0.02159,
+              "distance": -0.00031,
+              "q:B": 0.02064,
+              "q:C": 0.02407,
+              "q:M": 0.10765
+            }
+          }
+        },
+        "content_df5": {
+          "auc_conj_vs_nonconj": 0.5513,
+          "n_conj": 16,
+          "n_nonconj": 100,
+          "adjusted_distance": {
+            "conj_coef": 0.01102,
+            "null_mean": -0.00251,
+            "null_sd": 0.00997,
+            "Z": 1.36,
+            "p": 0.08598,
+            "n_pairs": 116,
+            "n_conj": 16,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.02521,
+              "conj": 0.01102,
+              "distance": 0.00049,
+              "q:B": 0.01034,
+              "q:C": -0.00254,
+              "q:M": 0.05387
+            }
+          }
+        },
+        "letter_3gram": {
+          "auc_conj_vs_nonconj": 0.71,
+          "n_conj": 16,
+          "n_nonconj": 100,
+          "adjusted_distance": {
+            "conj_coef": 0.05412,
+            "null_mean": 0.00211,
+            "null_sd": 0.01329,
+            "Z": 3.91,
+            "p": 0.0002,
+            "n_pairs": 116,
+            "n_conj": 16,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.83378,
+              "conj": 0.05412,
+              "distance": 0.00176,
+              "q:B": 0.02879,
+              "q:C": -0.04545,
+              "q:M": 0.08122
+            }
+          }
+        },
+        "word_length_profile": {
+          "auc_conj_vs_nonconj": 0.6412,
+          "n_conj": 16,
+          "n_nonconj": 100,
+          "adjusted_distance": {
+            "conj_coef": 0.00702,
+            "null_mean": -0.00014,
+            "null_sd": 0.00322,
+            "Z": 2.22,
+            "p": 0.0124,
+            "n_pairs": 116,
+            "n_conj": 16,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.96811,
+              "conj": 0.00702,
+              "distance": 0.00029,
+              "q:B": 9e-05,
+              "q:C": 0.00189,
+              "q:M": 0.01081
+            }
+          }
+        },
+        "length_similarity": {
+          "auc_conj_vs_nonconj": 0.6244,
+          "n_conj": 16,
+          "n_nonconj": 100,
+          "adjusted_distance": {
+            "conj_coef": 0.09672,
+            "null_mean": 0.01091,
+            "null_sd": 0.04145,
+            "Z": 2.07,
+            "p": 0.02519,
+            "n_pairs": 116,
+            "n_conj": 16,
+            "covariates": [
+              "distance",
+              "quire FE"
+            ],
+            "n_perm": 5000,
+            "seed": 11,
+            "coef_table": {
+              "const": 0.56533,
+              "conj": 0.09672,
+              "distance": -0.0019,
+              "q:B": 0.22984,
+              "q:C": 0.278,
+              "q:M": 0.19093
+            }
+          }
+        }
+      },
+      "label_model_all_quires": {
+        "betas": {
+          "const": {
+            "beta": 0.0493,
+            "Z": 2.73,
+            "p": 0.0034
+          },
+          "distance": {
+            "beta": 0.0312,
+            "Z": -2.73,
+            "p": 0.9968
+          },
+          "all_words_tfidf": {
+            "beta": 0.0078,
+            "Z": 0.72,
+            "p": 0.2404
+          },
+          "function_words_50": {
+            "beta": 0.0369,
+            "Z": 1.02,
+            "p": 0.1544
+          },
+          "content_df10": {
+            "beta": 0.0306,
+            "Z": 1.34,
+            "p": 0.093
+          },
+          "content_df5": {
+            "beta": -0.0041,
+            "Z": -0.39,
+            "p": 0.6501
+          },
+          "letter_3gram": {
+            "beta": 0.0948,
+            "Z": 3.02,
+            "p": 0.0012
+          },
+          "word_length_profile": {
+            "beta": -0.002,
+            "Z": -0.46,
+            "p": 0.6733
+          },
+          "length_similarity": {
+            "beta": 0.0288,
+            "Z": 1.21,
+            "p": 0.1196
+          }
+        },
+        "family_correlations": {
+          "all_words_tfidf~function_words_50": 0.53,
+          "all_words_tfidf~content_df10": 0.686,
+          "all_words_tfidf~content_df5": 0.517,
+          "all_words_tfidf~letter_3gram": 0.662,
+          "all_words_tfidf~word_length_profile": 0.29,
+          "all_words_tfidf~length_similarity": 0.124,
+          "function_words_50~content_df10": 0.38,
+          "function_words_50~content_df5": 0.236,
+          "function_words_50~letter_3gram": 0.779,
+          "function_words_50~word_length_profile": 0.389,
+          "function_words_50~length_similarity": 0.138,
+          "content_df10~content_df5": 0.685,
+          "content_df10~letter_3gram": 0.434,
+          "content_df10~word_length_profile": 0.245,
+          "content_df10~length_similarity": 0.252,
+          "content_df5~letter_3gram": 0.303,
+          "content_df5~word_length_profile": 0.255,
+          "content_df5~length_similarity": 0.201,
+          "letter_3gram~word_length_profile": 0.23,
+          "letter_3gram~length_similarity": 0.061,
+          "word_length_profile~length_similarity": 0.108
+        },
+        "n_pairs": 294
+      },
+      "label_model_pure_quires": {
+        "betas": {
+          "const": {
+            "beta": 0.0567,
+            "Z": 2.78,
+            "p": 0.003
+          },
+          "distance": {
+            "beta": 0.0287,
+            "Z": -2.78,
+            "p": 0.9972
+          },
+          "all_words_tfidf": {
+            "beta": -0.0249,
+            "Z": -0.36,
+            "p": 0.6531
+          },
+          "function_words_50": {
+            "beta": 0.0595,
+            "Z": 1.07,
+            "p": 0.1454
+          },
+          "content_df10": {
+            "beta": 0.0732,
+            "Z": 1.51,
+            "p": 0.0672
+          },
+          "content_df5": {
+            "beta": -0.0318,
+            "Z": -0.79,
+            "p": 0.7856
+          },
+          "letter_3gram": {
+            "beta": 0.098,
+            "Z": 2.57,
+            "p": 0.0042
+          },
+          "word_length_profile": {
+            "beta": 0.04,
+            "Z": 1.53,
+            "p": 0.0678
+          },
+          "length_similarity": {
+            "beta": 0.0295,
+            "Z": 0.78,
+            "p": 0.226
+          }
+        },
+        "family_correlations": {
+          "all_words_tfidf~function_words_50": 0.272,
+          "all_words_tfidf~content_df10": 0.615,
+          "all_words_tfidf~content_df5": 0.438,
+          "all_words_tfidf~letter_3gram": 0.418,
+          "all_words_tfidf~word_length_profile": 0.244,
+          "all_words_tfidf~length_similarity": -0.027,
+          "function_words_50~content_df10": 0.128,
+          "function_words_50~content_df5": 0.071,
+          "function_words_50~letter_3gram": 0.663,
+          "function_words_50~word_length_profile": 0.272,
+          "function_words_50~length_similarity": 0.129,
+          "content_df10~content_df5": 0.719,
+          "content_df10~letter_3gram": 0.148,
+          "content_df10~word_length_profile": 0.146,
+          "content_df10~length_similarity": 0.226,
+          "content_df5~letter_3gram": 0.121,
+          "content_df5~word_length_profile": 0.165,
+          "content_df5~length_similarity": 0.241,
+          "letter_3gram~word_length_profile": 0.078,
+          "letter_3gram~length_similarity": -0.024,
+          "word_length_profile~length_similarity": -0.001
+        },
+        "n_pairs": 116
+      }
+    },
+    "sensitivity": {
+      "ZL3b": {
+        "raw:tfidf_min2_max0.85": {
+          "obs": 0.20452,
+          "null_mean": 0.17763,
+          "null_sd": 0.01073,
+          "Z": 2.51,
+          "p": 0.0075,
+          "n_null": 2000,
+          "vocab": 644
+        },
+        "raw:tfidf_min3_max0.85": {
+          "obs": 0.25318,
+          "null_mean": 0.22461,
+          "null_sd": 0.01303,
+          "Z": 2.19,
+          "p": 0.01499,
+          "n_null": 2000,
+          "vocab": 375
+        },
+        "raw:tfidf_min5_max0.85": {
+          "obs": 0.3264,
+          "null_mean": 0.29153,
+          "null_sd": 0.01565,
+          "Z": 2.23,
+          "p": 0.01299,
+          "n_null": 2000,
+          "vocab": 203
+        },
+        "raw:tfidf_min2_max0.65": {
+          "obs": 0.17951,
+          "null_mean": 0.15288,
+          "null_sd": 0.01071,
+          "Z": 2.49,
+          "p": 0.007,
+          "n_null": 2000,
+          "vocab": 636
+        },
+        "raw:tfidf_min10_max0.85": {
+          "obs": 0.45578,
+          "null_mean": 0.40955,
+          "null_sd": 0.01714,
+          "Z": 2.7,
+          "p": 0.0025,
+          "n_null": 2000,
+          "vocab": 85
+        },
+        "raw:binary_presence": {
+          "obs": 0.26834,
+          "null_mean": 0.25014,
+          "null_sd": 0.00975,
+          "Z": 1.87,
+          "p": 0.03248,
+          "n_null": 2000,
+          "vocab": 644
+        },
+        "core:tfidf_min2_max0.85": {
+          "obs": 0.26967,
+          "null_mean": 0.23269,
+          "null_sd": 0.01134,
+          "Z": 3.26,
+          "p": 0.0005,
+          "n_null": 2000,
+          "vocab": 439
+        },
+        "core:tfidf_min3_max0.85": {
+          "obs": 0.31105,
+          "null_mean": 0.27038,
+          "null_sd": 0.01286,
+          "Z": 3.16,
+          "p": 0.0005,
+          "n_null": 2000,
+          "vocab": 297
+        },
+        "core:tfidf_min5_max0.85": {
+          "obs": 0.36921,
+          "null_mean": 0.3266,
+          "null_sd": 0.01471,
+          "Z": 2.9,
+          "p": 0.0005,
+          "n_null": 2000,
+          "vocab": 184
+        },
+        "core:tfidf_min2_max0.65": {
+          "obs": 0.22831,
+          "null_mean": 0.19062,
+          "null_sd": 0.01183,
+          "Z": 3.19,
+          "p": 0.0005,
+          "n_null": 2000,
+          "vocab": 427
+        },
+        "core:tfidf_min10_max0.85": {
+          "obs": 0.49301,
+          "null_mean": 0.44325,
+          "null_sd": 0.01707,
+          "Z": 2.92,
+          "p": 0.0005,
+          "n_null": 2000,
+          "vocab": 86
+        },
+        "core:binary_presence": {
+          "obs": 0.34885,
+          "null_mean": 0.32487,
+          "null_sd": 0.00911,
+          "Z": 2.63,
+          "p": 0.003,
+          "n_null": 2000,
+          "vocab": 439
+        }
+      },
+      "IT2a": {
+        "raw:tfidf_min2_max0.85": {
+          "obs": 0.20612,
+          "null_mean": 0.17758,
+          "null_sd": 0.01087,
+          "Z": 2.63,
+          "p": 0.005,
+          "n_null": 2000,
+          "vocab": 636
+        },
+        "raw:tfidf_min3_max0.85": {
+          "obs": 0.2541,
+          "null_mean": 0.22027,
+          "null_sd": 0.01289,
+          "Z": 2.62,
+          "p": 0.004,
+          "n_null": 2000,
+          "vocab": 384
+        },
+        "raw:tfidf_min5_max0.85": {
+          "obs": 0.32886,
+          "null_mean": 0.28535,
+          "null_sd": 0.01508,
+          "Z": 2.89,
+          "p": 0.0015,
+          "n_null": 2000,
+          "vocab": 212
+        },
+        "raw:tfidf_min2_max0.65": {
+          "obs": 0.17617,
+          "null_mean": 0.14857,
+          "null_sd": 0.01081,
+          "Z": 2.55,
+          "p": 0.005,
+          "n_null": 2000,
+          "vocab": 627
+        },
+        "raw:tfidf_min10_max0.85": {
+          "obs": 0.45899,
+          "null_mean": 0.4085,
+          "null_sd": 0.01848,
+          "Z": 2.73,
+          "p": 0.0035,
+          "n_null": 2000,
+          "vocab": 87
+        },
+        "raw:binary_presence": {
+          "obs": 0.27289,
+          "null_mean": 0.25275,
+          "null_sd": 0.00971,
+          "Z": 2.07,
+          "p": 0.01999,
+          "n_null": 2000,
+          "vocab": 636
+        },
+        "core:tfidf_min2_max0.85": {
+          "obs": 0.26123,
+          "null_mean": 0.22866,
+          "null_sd": 0.01066,
+          "Z": 3.05,
+          "p": 0.001,
+          "n_null": 2000,
+          "vocab": 441
+        },
+        "core:tfidf_min3_max0.85": {
+          "obs": 0.30501,
+          "null_mean": 0.26781,
+          "null_sd": 0.0122,
+          "Z": 3.05,
+          "p": 0.001,
+          "n_null": 2000,
+          "vocab": 296
+        },
+        "core:tfidf_min5_max0.85": {
+          "obs": 0.36069,
+          "null_mean": 0.31895,
+          "null_sd": 0.01415,
+          "Z": 2.95,
+          "p": 0.0015,
+          "n_null": 2000,
+          "vocab": 193
+        },
+        "core:tfidf_min2_max0.65": {
+          "obs": 0.2263,
+          "null_mean": 0.1927,
+          "null_sd": 0.01121,
+          "Z": 3.0,
+          "p": 0.001,
+          "n_null": 2000,
+          "vocab": 431
+        },
+        "core:tfidf_min10_max0.85": {
+          "obs": 0.49229,
+          "null_mean": 0.44538,
+          "null_sd": 0.01631,
+          "Z": 2.88,
+          "p": 0.002,
+          "n_null": 2000,
+          "vocab": 83
+        },
+        "core:binary_presence": {
+          "obs": 0.34081,
+          "null_mean": 0.31862,
+          "null_sd": 0.00905,
+          "Z": 2.45,
+          "p": 0.0045,
+          "n_null": 2000,
+          "vocab": 441
+        }
+      }
+    },
+    "decomposition_carriers_ZL3b": {
+      "all_words_tfidf": {
+        "ZL3b_p": 0.0002,
+        "ZL3b_coef": 0.06266,
+        "ZL3b_auc": 0.6107,
+        "pure_p": 0.0032,
+        "beta_p": 0.2404,
+        "beta": 0.0078
+      },
+      "function_words_50": {
+        "ZL3b_p": 0.0002,
+        "ZL3b_coef": 0.17599,
+        "ZL3b_auc": 0.779,
+        "pure_p": 0.0002,
+        "beta_p": 0.1544,
+        "beta": 0.0369
+      },
+      "content_df10": {
+        "ZL3b_p": 0.0002,
+        "ZL3b_coef": 0.03847,
+        "ZL3b_auc": 0.6112,
+        "pure_p": 0.0044,
+        "beta_p": 0.093,
+        "beta": 0.0306
+      },
+      "content_df5": {
+        "ZL3b_p": 0.0006,
+        "ZL3b_coef": 0.0196,
+        "ZL3b_auc": 0.5583,
+        "pure_p": 0.08598,
+        "beta_p": 0.6501,
+        "beta": -0.0041
+      },
+      "letter_3gram": {
+        "ZL3b_p": 0.0002,
+        "ZL3b_coef": 0.11988,
+        "ZL3b_auc": 0.7745,
+        "pure_p": 0.0002,
+        "beta_p": 0.0012,
+        "beta": 0.0948
+      },
+      "word_length_profile": {
+        "ZL3b_p": 0.11538,
+        "ZL3b_coef": 0.00885,
+        "ZL3b_auc": 0.5952,
+        "pure_p": 0.0124,
+        "beta_p": 0.6733,
+        "beta": -0.002
+      },
+      "length_similarity": {
+        "ZL3b_p": 0.0044,
+        "ZL3b_coef": 0.09618,
+        "ZL3b_auc": 0.6163,
+        "pure_p": 0.02519,
+        "beta_p": 0.1196,
+        "beta": 0.0288
+      }
+    },
+    "decomposition_carriers_marginal": [
+      "all_words_tfidf",
+      "function_words_50",
+      "content_df10",
+      "content_df5",
+      "letter_3gram",
+      "length_similarity"
+    ],
+    "decomposition_carriers_joint": [
+      "letter_3gram"
+    ],
+    "decomposition_verdict": "SCRIBAL_DRIFT",
+    "decomposition_verdict_marginal_rule": "BOTH"
+  },
+  "nulls": {
+    "per_quire": "exact k! bijections (k <= 6) / Monte-Carlo 5,000 within quire",
+    "pooled_hand1": "5,000 within-quire bijections, seed 11",
+    "adjusted": "5,000 random bijections per quire, OLS with quire fixed effects",
+    "sensitivity": "2,000 within-quire bijections, seed 11/12"
+  },
+  "verdict": "CONFIRMED",
+  "verdict_detail": {
+    "adjusted_conj_coef": {
+      "ZL3b": {
+        "conj_coef": 0.08001,
+        "null_mean": -0.00051,
+        "null_sd": 0.01663,
+        "Z": 4.84,
+        "p": 0.0002,
+        "n_pairs": 294,
+        "n_conj": 38,
+        "covariates": [
+          "distance",
+          "same_hand",
+          "same_section",
+          "len_diff",
+          "quire FE"
+        ],
+        "n_perm": 5000,
+        "seed": 11,
+        "coef_table": {
+          "const": 0.24959,
+          "conj": 0.08001,
+          "distance": 0.00217,
+          "same_hand": 0.13224,
+          "same_section": -0.08864,
+          "len_diff": -0.06333,
+          "q:B": 0.04077,
+          "q:C": 0.01072,
+          "q:D": 0.03419,
+          "q:E": 0.08006,
+          "q:F": 0.09194,
+          "q:G": 0.054,
+          "q:M": 0.0654,
+          "q:T": 0.02856
+        }
+      },
+      "IT2a": {
+        "conj_coef": 0.08455,
+        "null_mean": 0.00039,
+        "null_sd": 0.01661,
+        "Z": 5.07,
+        "p": 0.0002,
+        "n_pairs": 294,
+        "n_conj": 38,
+        "covariates": [
+          "distance",
+          "same_hand",
+          "same_section",
+          "len_diff",
+          "quire FE"
+        ],
+        "n_perm": 5000,
+        "seed": 11,
+        "coef_table": {
+          "const": 0.25308,
+          "conj": 0.08455,
+          "distance": 0.00194,
+          "same_hand": 0.1224,
+          "same_section": -0.08526,
+          "len_diff": -0.05548,
+          "q:B": 0.03243,
+          "q:C": 0.01368,
+          "q:D": 0.01316,
+          "q:E": 0.07685,
+          "q:F": 0.09131,
+          "q:G": 0.03829,
+          "q:M": 0.0737,
+          "q:T": 0.03031
+        }
+      }
+    },
+    "no_innermost_sheet": {
+      "ZL3b": {
+        "conj_coef": 0.07609,
+        "null_mean": -0.00262,
+        "null_sd": 0.0163,
+        "Z": 4.83,
+        "p": 0.0002,
+        "n_pairs": 163,
+        "n_conj": 11,
+        "covariates": [
+          "quire FE"
+        ],
+        "n_perm": 5000,
+        "seed": 11,
+        "coef_table": {
+          "const": 0.28774,
+          "conj": 0.07609,
+          "q:C": 0.0241,
+          "q:D": -0.02417,
+          "q:E": -0.02444,
+          "q:F": -0.0174,
+          "q:G": -0.00946,
+          "q:M": 0.09179,
+          "q:T": 0.01794
+        }
+      },
+      "IT2a": {
+        "conj_coef": 0.06919,
+        "null_mean": -0.00408,
+        "null_sd": 0.01662,
+        "Z": 4.41,
+        "p": 0.0002,
+        "n_pairs": 163,
+        "n_conj": 11,
+        "covariates": [
+          "quire FE"
+        ],
+        "n_perm": 5000,
+        "seed": 11,
+        "coef_table": {
+          "const": 0.28916,
+          "conj": 0.06919,
+          "q:C": 0.0296,
+          "q:D": -0.04554,
+          "q:E": -0.02818,
+          "q:F": -0.0106,
+          "q:G": -0.02731,
+          "q:M": 0.10054,
+          "q:T": 0.01993
+        }
+      }
+    },
+    "pure_quires": {
+      "ZL3b": {
+        "conj_coef": 0.04222,
+        "null_mean": -0.00652,
+        "null_sd": 0.01991,
+        "Z": 2.45,
+        "p": 0.0092,
+        "n_pairs": 116,
+        "n_conj": 16,
+        "covariates": [
+          "distance",
+          "quire FE"
+        ],
+        "n_perm": 5000,
+        "seed": 11,
+        "coef_table": {
+          "const": 0.28079,
+          "conj": 0.04222,
+          "distance": 0.0064,
+          "q:B": 0.03881,
+          "q:C": 0.00639,
+          "q:M": 0.069
+        }
+      },
+      "IT2a": {
+        "conj_coef": 0.05574,
+        "null_mean": -0.00482,
+        "null_sd": 0.02117,
+        "Z": 2.86,
+        "p": 0.0036,
+        "n_pairs": 116,
+        "n_conj": 16,
+        "covariates": [
+          "distance",
+          "quire FE"
+        ],
+        "n_perm": 5000,
+        "seed": 11,
+        "coef_table": {
+          "const": 0.2862,
+          "conj": 0.05574,
+          "distance": 0.0039,
+          "q:B": 0.02757,
+          "q:C": 0.00765,
+          "q:M": 0.07749
+        }
+      }
+    },
+    "n_positive_quires": {
+      "ZL3b": {
+        "raw": 8,
+        "core": 9
+      },
+      "IT2a": {
+        "raw": 9,
+        "core": 9
+      }
+    },
+    "decomposition_verdict": "SCRIBAL_DRIFT",
+    "decomposition_verdict_marginal_rule": "BOTH",
+    "joint_carriers": [
+      "letter_3gram"
+    ]
+  },
+  "seeds": {
+    "smoke": 3,
+    "main": 11,
+    "band": [
+      3,
+      5,
+      11,
+      13,
+      17
+    ],
+    "permutations": 5000
+  },
+  "code_sha": "801b42fae94d4494",
+  "notes": "Published numbers are carried in replication.*.published_* for row-by-row comparison. The innermost sheet of every quire pairs two textually adjacent leaves, so it is the pair most likely to look \"conjugate\" for trivial continuity reasons; no_innermost_sheet and conjugate_cos_by_distance report what happens without it."
+}
