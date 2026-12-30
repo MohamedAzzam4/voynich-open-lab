@@ -21,13 +21,16 @@ The page-association statistic that both earlier labs used as evidence of topica
 is confounded: it is dominated by how much vocabulary pages share, and it cannot be nulled by
 permutation without destroying the structure the null is meant to hold fixed.
 
-The section layer is not reproducible at all. Real pages separate by section at 0.817 on a
-held-out-quire split where a section-free generator of the same arrangement statistics
-reaches 0.561. The gap survives restricting to one hand (0.905 against 0.714) and the control
-carries no section information in any of its channels (0.268, inside the null band). That is
-the branch's one positive result about content, and it is content in the weak sense:
-page-level structure the arrangement model does not contain. Whether it is subject matter,
-register or something else is not decided here.
+The section layer looked like the one positive result about content, and then the layout
+control took it apart. Real pages separate by section at 0.817 on a held-out-quire split
+where a section-free generator reaches 0.561, and the gap survives restricting to one hand
+(0.905 against 0.714). But page geometry alone, eight transcription-level features with no
+words in them, classifies sections at 0.905, exactly what the fifteen word features reach,
+and once the geometry component is regressed out of the word features the real pages fall to
+the majority baseline (0.500) while the control falls to 0.262. So the Hand-2 section
+separation is layout, not content, unless the geometry proxies are carrying lexical
+information of their own. That is the open question the branch hands on, and the test that
+settles it is a physical measurement of margins from the page images.
 
 ---
 
@@ -110,15 +113,29 @@ vocabularies disjoint, so the null overshoots to 0.41 bits against the real 0.24
 boundary MI collapses. Between-page vocabulary sharing is therefore a named confound in every
 topic number on this branch. (`EXP-59`, `EXP-60`)
 
-**3. The section layer is not reproducible, and that is a positive result.** Real pages
-separate by section at 0.817 on a held-out-quire split (CI 0.732 to 0.902) where the
-section-free generator reaches 0.561; gap +0.256 (CI +0.134 to +0.378); permutation null 95th
-percentile 0.440; majority baseline 0.390. Restricted to Hand 2, one hand and one dialect, it
-still holds: 0.905 against a control at 0.714, gap +0.190 (CI +0.071 to +0.333). And the
-control does not leak: the generator's five per-page channels predict section at 0.268,
-below the null mean of 0.352. The cross-corpus transfer version failed (0.512, inside the
-null band), which is what a training corpus with no section signal should do. (`EXP-61`,
-`EXP-62`, `EXP-63`, `EXP-64`)
+**3. The section result survives scribes and then falls to layout.** Real pages separate by
+section at 0.817 on a held-out-quire split (CI 0.732 to 0.902) where the section-free
+generator reaches 0.561; gap +0.256 (CI +0.134 to +0.378); permutation null 95th percentile
+0.440; majority baseline 0.390. Restricted to Hand 2 it still holds: 0.905 against a control
+at 0.714, gap +0.190 (CI +0.071 to +0.333). The control does not leak: the generator's five
+per-page channels predict section at 0.268, below the null mean of 0.352. (`EXP-62`,
+`EXP-63`, `EXP-64`)
+
+Then the layout control. Kummervold reports that word choice in this manuscript is driven by
+page geometry, so a page classifier could separate sections on layout alone. On the same
+Hand-2 population, eight transcription-level geometry features (line count, characters per
+line mean and sd, short-line share, first and last line length, drawing interruptions,
+recto/verso) classify sections at 0.905, the same as the fifteen word features. With the
+geometry component regressed out of the word features on each training fold, the real pages
+fall to 0.500, the majority baseline, and the control to 0.262. By the pre-registered rule
+that is INCONCLUSIVE, because the gap against the control stays at +0.238 while the absolute
+accuracy falls below 0.75. The substantive reading is that the Hand-2 section separation is
+layout. (`EXP-65`)
+
+The caveat that keeps this from being final: the geometry features are transcription-level
+proxies, and characters per line is partly a function of the words. The regression may remove
+lexical information along with the layout. A physical measurement of margins and headroom
+from the IIIF images, which the branch already pins, is the test that settles it.
 
 ---
 
@@ -132,6 +149,8 @@ null band), which is what a training corpus with no section signal should do. (`
 - The "topical source sheet" reading of bifolio symmetry: the halves of a sheet share
   orthography, not content.
 - The generator target: below 0.65 on both protocols, in four rounds.
+- The section result as evidence of content: the layout control removes it (EXP-65), and the
+  remaining question is whether the geometry proxies are carrying lexical information.
 - The earlier labs' ExMI of 0.374, which this branch's definition puts at 0.248.
 
 ---
