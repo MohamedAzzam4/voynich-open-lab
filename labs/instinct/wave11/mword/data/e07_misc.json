@@ -1,0 +1,75 @@
+{
+ "transcription": "ZL",
+ "family": {
+  "am": {
+   "types": 162,
+   "tokens": 468,
+   "line_final": 376,
+   "rate": 0.803419
+  },
+  "om": {
+   "types": 27,
+   "tokens": 47,
+   "line_final": 41,
+   "rate": 0.87234
+  },
+  "im": {
+   "types": 20,
+   "tokens": 26,
+   "line_final": 18,
+   "rate": 0.692308
+  },
+  "ym": {
+   "types": 2,
+   "tokens": 2,
+   "line_final": 2,
+   "rate": 1.0
+  },
+  "lm": {
+   "types": 2,
+   "tokens": 2,
+   "line_final": 2,
+   "rate": 1.0
+  },
+  "gm": {
+   "types": 1,
+   "tokens": 1,
+   "line_final": 1,
+   "rate": 1.0
+  },
+  "dm": {
+   "types": 1,
+   "tokens": 1,
+   "line_final": 1,
+   "rate": 1.0
+  }
+ },
+ "family_share": {
+  "am": 0.855576,
+  "om": 0.085923,
+  "im": 0.047532,
+  "ym": 0.003656,
+  "lm": 0.003656,
+  "gm": 0.001828,
+  "dm": 0.001828
+ },
+ "wave9_class": {
+  "types": 803,
+  "m_types_in_class": 185,
+  "m_share_of_class": 0.230386,
+  "class_share_of_line_ends": 0.518443,
+  "m_share_of_line_ends": 0.180786
+ },
+ "length": {
+  "m_mean": 4.526906,
+  "other_mean": 4.805542,
+  "m_hapax_share": 0.280269,
+  "other_hapax_share": 0.239485
+ },
+ "mixed_use": {
+  "types": 27,
+  "tokens": 288,
+  "tokens_line_final": 213,
+  "tokens_interior": 75
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "A": {
+  "lines": 1557,
+  "tokens": 11330,
+  "types": 3261,
+  "m_types": 162,
+  "m_tokens": 331,
+  "m_line_final": 171,
+  "rate": 0.516616,
+  "baseline": 0.137423,
+  "lift": 3.759321,
+  "lines_with_one": 212,
+  "ending_at_it": 141,
+  "one_rate": 0.665094,
+  "hapax_share": 0.703704
+ },
+ "B": {
+  "lines": 2467,
+  "tokens": 23143,
+  "types": 4823,
+  "m_types": 217,
+  "m_tokens": 552,
+  "m_line_final": 446,
+  "rate": 0.807971,
+  "baseline": 0.106598,
+  "lift": 7.5796,
+  "lines_with_one": 481,
+  "ending_at_it": 418,
+  "one_rate": 0.869023,
+  "hapax_share": 0.718894
+ }
+}
