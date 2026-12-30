@@ -84,6 +84,12 @@ DEFAULTS = {
     # so the licence is a property of the suffix, not of the final glyph)
     "end_class": {"dy": 1.98, "ey": 1.68, "ed": 1.67, "y": 1.12},
     "fit_page_h2": 1,
+    # round 4: the boundary structure comes from a sampled table, not multipliers
+    "boundary_sampler": 1,
+    "table_eps": 0.12,
+    # round 4: the closing word is drawn from a width-matched pool of its own
+    "close_draw": 1,
+    "close_tol": 2,
     # not in the R11 file; the reserved-queue emission rate that the report's
     # "rare types each used once, 15 % also open to the normal channel" implies
     "p_rare": 0.14,
@@ -144,6 +150,38 @@ class VoynichGen:
                 marg = (p2.get(f2, 0) + 0.5) / (tot2 + 0.5 * len(p2))
                 lift[li, i] = cond / marg
         self.lift = lift ** p["lift_exp"]
+
+        # ---- boundary class table (round 4) ---------------------------------
+        # P(first-two-letters class | last letter of previous word), estimated from the
+        # manuscript's within-line pairs. Sampling this replaces the hand-set sandhi
+        # multipliers, which round 3 measured costing 0.058 of AUC.
+        classes = {}
+        cls_of = np.zeros(n, dtype=int)
+        for i, f2 in enumerate(self.first2):
+            if f2 not in classes:
+                classes[f2] = len(classes)
+            cls_of[i] = classes[f2]
+        self.cls_of = cls_of
+        ncls = len(classes)
+        marg = np.zeros(ncls)
+        tab = np.zeros((26, ncls))
+        for i in range(n):
+            marg[cls_of[i]] += counts[self.types[i]]
+        marg /= marg.sum()
+        for a, b in pairs:
+            li = LIDX.get(a[-1])
+            if li is None:
+                continue
+            tab[li, classes[b[:2]]] += 1
+        eps = p["table_eps"]
+        for li in range(26):
+            row = tab[li]
+            tot = row.sum()
+            cond = row / tot if tot else marg
+            tab[li] = (1 - eps) * cond + eps * marg
+        self.class_tab = tab
+        self.class_marg = marg
+        self.cls_members = [np.where(cls_of == c)[0] for c in range(ncls)]
 
         # ---- successor table for the collocation channel ---------------------
         succ = defaultdict(Counter)
@@ -377,9 +415,36 @@ class VoynichGen:
                         w_vec = w_vec * np.exp(-p["fit_exp"] * over
                                                - p["fit_bonus"] * under)
 
+                    w_vec = np.nan_to_num(w_vec, nan=0.0, posinf=0.0, neginf=0.0)
                     pick = None
                     if reserved and rng.random() < p["p_rare"]:
                         pick = reserved.pop()
+                    elif p["close_draw"] and len(words) >= p["min_remaining"] and remaining <= p["close_window"]:
+                        lo = max(1.0, remaining - p["close_tol"])
+                        cand = np.where((self.lens <= remaining) & (self.lens >= lo)
+                                        & (self.pool_mask > 0))[0]
+                        if len(cand) == 0:
+                            cand = np.where((self.lens <= remaining) & (self.pool_mask > 0))[0]
+                        if len(cand):
+                            cw = w_vec[cand]
+                            s_c = cw.sum()
+                            if not np.isfinite(s_c) or s_c <= 0:
+                                cw = np.ones(len(cand))
+                                s_c = cw.sum()
+                            pick = int(rng.choice(cand, p=cw / s_c))
+                    elif p["boundary_sampler"] and prev is not None:
+                        tab = self.class_tab[LIDX[prev[-1]]]
+                        c = int(rng.choice(len(tab), p=tab))
+                        members = self.cls_members[c]
+                        cw = np.nan_to_num(w_vec[members], nan=0.0, posinf=0.0, neginf=0.0)
+                        s_c = cw.sum()
+                        if not np.isfinite(s_c) or s_c <= 0:
+                            cw = page_w[members]
+                            s_c = cw.sum()
+                            if not np.isfinite(s_c) or s_c <= 0:
+                                cw = np.ones(len(members))
+                                s_c = cw.sum()
+                        pick = int(members[rng.choice(len(members), p=cw / s_c)])
                     elif prev is not None and self.idx[prev] in self.succ and rng.random() < p["p_pair"]:
                         ix, pr = self.succ[self.idx[prev]]
                         pick = int(ix[rng.choice(len(ix), p=pr)])
@@ -398,5 +463,7 @@ class VoynichGen:
                     used += len(word) + 1
                     line_mult[pick] = p["repeat_mult"]
                     prev = self.types[pick]
+                    if p["close_draw"] and remaining <= p["close_window"] and len(words) >= p["min_remaining"]:
+                        break
                 lines.append(words)
         return lines
