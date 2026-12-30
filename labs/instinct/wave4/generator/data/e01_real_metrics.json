@@ -1,0 +1,234 @@
+{
+ "compare": {
+  "H1": {
+   "IT2a": 3.859458,
+   "ZL3b": 3.8602
+  },
+  "H2": {
+   "IT2a": 1.947029,
+   "ZL3b": 1.930956
+  },
+  "H2_boundary": {
+   "IT2a": 2.004814,
+   "ZL3b": 2.0007
+  },
+  "IoC": {
+   "IT2a": 0.076729,
+   "ZL3b": 0.076713
+  },
+  "MPD_corpus": {
+   "IT2a": 0.826971,
+   "ZL3b": 0.819614
+  },
+  "MPD_page": {
+   "IT2a": 0.615108,
+   "ZL3b": 0.615632
+  },
+  "boundary_MI": {
+   "IT2a": 0.244794,
+   "ZL3b": 0.260865
+  },
+  "crossline_y_before_o_pct": {
+   "IT2a": 38.432836,
+   "ZL3b": 39.700375
+  },
+  "crossline_y_before_qo_pct": {
+   "IT2a": 44.918033,
+   "ZL3b": 45.098039
+  },
+  "daiin": {
+   "IT2a": 311,
+   "ZL3b": 305
+  },
+  "glyph_variety": {
+   "IT2a": 0.915584,
+   "ZL3b": 0.917477
+  },
+  "h1_gap": {
+   "IT2a": 0.066449,
+   "ZL3b": 0.067508
+  },
+  "hapax_share": {
+   "IT2a": 0.671784,
+   "ZL3b": 0.681733
+  },
+  "lag1_repeat_pct": {
+   "IT2a": 0.923561,
+   "ZL3b": 0.91894
+  },
+  "len_sd": {
+   "IT2a": 1.682926,
+   "ZL3b": 1.7794
+  },
+  "line_final_baseline": {
+   "IT2a": 0.108054,
+   "ZL3b": 0.106598
+  },
+  "linefill_corr": {
+   "IT2a": -0.222631,
+   "ZL3b": -0.221112
+  },
+  "mean_word_len": {
+   "IT2a": 5.157567,
+   "ZL3b": 5.085987
+  },
+  "page_H2_mean": {
+   "IT2a": 1.763845,
+   "ZL3b": 1.744256
+  },
+  "page_H2_sd": {
+   "IT2a": 0.127217,
+   "ZL3b": 0.125303
+  },
+  "page_letter_tvd": {
+   "IT2a": 0.119996,
+   "ZL3b": 0.120178
+  },
+  "page_max_count": {
+   "IT2a": 11.256098,
+   "ZL3b": 11.292683
+  },
+  "page_top3_share": {
+   "IT2a": 0.105968,
+   "ZL3b": 0.106227
+  },
+  "q_share": {
+   "IT2a": 18.245553,
+   "ZL3b": 18.005444
+  },
+  "rep3": {
+   "IT2a": 93,
+   "ZL3b": 110
+  },
+  "rep4": {
+   "IT2a": 2,
+   "ZL3b": 1
+  },
+  "tokens": {
+   "IT2a": 22822,
+   "ZL3b": 23143
+  },
+  "top10_share": {
+   "IT2a": 14.643765,
+   "ZL3b": 14.686946
+  },
+  "ttr": {
+   "IT2a": 0.2112,
+   "ZL3b": 0.2084
+  },
+  "types": {
+   "IT2a": 4820,
+   "ZL3b": 4823
+  },
+  "y_before_o_pct": {
+   "IT2a": 38.151466,
+   "ZL3b": 38.043037
+  },
+  "y_before_qo_pct": {
+   "IT2a": 78.007968,
+   "ZL3b": 78.101803
+  }
+ },
+ "it2a": {
+  "H1": 3.859458,
+  "H2": 1.947029,
+  "H2_boundary": 2.004814,
+  "IoC": 0.076729,
+  "MPD_corpus": 0.826971,
+  "MPD_page": 0.615108,
+  "boundary_MI": 0.244794,
+  "crossline_y_before_o_pct": 38.432836,
+  "crossline_y_before_qo_pct": 44.918033,
+  "daiin": 311,
+  "glyph_variety": 0.915584,
+  "h1_gap": 0.066449,
+  "hapax_share": 0.671784,
+  "lag1_repeat_pct": 0.923561,
+  "len_sd": 1.682926,
+  "line_final_baseline": 0.108054,
+  "line_final_endings": {
+   "am": 0.8,
+   "an": 0.282609,
+   "ls": 0.466667,
+   "ly": 0.528889,
+   "om": 0.87931,
+   "ry": 0.674419
+  },
+  "line_final_endings_n": {
+   "am": 470,
+   "an": 46,
+   "ls": 45,
+   "ly": 225,
+   "om": 58,
+   "ry": 129
+  },
+  "linefill_corr": -0.222631,
+  "mean_word_len": 5.157567,
+  "page_H2_mean": 1.763845,
+  "page_H2_sd": 0.127217,
+  "page_letter_tvd": 0.119996,
+  "page_max_count": 11.256098,
+  "page_top3_share": 0.105968,
+  "q_share": 18.245553,
+  "rep3": 93,
+  "rep4": 2,
+  "tokens": 22822,
+  "top10_share": 14.643765,
+  "ttr": 0.2112,
+  "types": 4820,
+  "y_before_o_pct": 38.151466,
+  "y_before_qo_pct": 78.007968
+ },
+ "it2a_pages": 82,
+ "it2a_tokens": 22822,
+ "zl3b": {
+  "H1": 3.8602,
+  "H2": 1.930956,
+  "H2_boundary": 2.0007,
+  "IoC": 0.076713,
+  "MPD_corpus": 0.819614,
+  "MPD_page": 0.615632,
+  "boundary_MI": 0.260865,
+  "crossline_y_before_o_pct": 39.700375,
+  "crossline_y_before_qo_pct": 45.098039,
+  "daiin": 305,
+  "glyph_variety": 0.917477,
+  "h1_gap": 0.067508,
+  "hapax_share": 0.681733,
+  "lag1_repeat_pct": 0.91894,
+  "len_sd": 1.7794,
+  "line_final_baseline": 0.106598,
+  "line_final_endings": {
+   "am": 0.803419,
+   "an": 0.285714,
+   "ls": 0.470588,
+   "ly": 0.537037,
+   "om": 0.87234,
+   "ry": 0.677966
+  },
+  "line_final_endings_n": {
+   "am": 468,
+   "an": 42,
+   "ls": 51,
+   "ly": 216,
+   "om": 47,
+   "ry": 118
+  },
+  "linefill_corr": -0.221112,
+  "mean_word_len": 5.085987,
+  "page_H2_mean": 1.744256,
+  "page_H2_sd": 0.125303,
+  "page_letter_tvd": 0.120178,
+  "page_max_count": 11.292683,
+  "page_top3_share": 0.106227,
+  "q_share": 18.005444,
+  "rep3": 110,
+  "rep4": 1,
+  "tokens": 23143,
+  "top10_share": 14.686946,
+  "ttr": 0.2084,
+  "types": 4823,
+  "y_before_o_pct": 38.043037,
+  "y_before_qo_pct": 78.101803
+ }
+}

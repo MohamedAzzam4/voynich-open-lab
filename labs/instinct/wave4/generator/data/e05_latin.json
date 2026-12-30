@@ -1,0 +1,778 @@
+{
+ "G0_no_inventory": {
+  "auc": {
+   "max": 0.6643,
+   "mean": 0.653,
+   "min": 0.6464,
+   "n_pages": 197,
+   "n_splits": 20,
+   "sd": 0.0054,
+   "single_feature_auc": {
+    "H1_letters": 0.5221,
+    "H2_boundary": 0.5615,
+    "MPD_page": 0.5469,
+    "TTR": 0.5694,
+    "bigram_per_char": 0.5116,
+    "count_sd": 0.5744,
+    "glyph_variety": 0.5469,
+    "hapax_share": 0.5312,
+    "lag1_repeat": 0.5203,
+    "len_entropy": 0.5126,
+    "mean_len": 0.5202,
+    "mean_y_per_word": 0.5,
+    "q_share": 0.5079,
+    "sd_len": 0.5259,
+    "top10_share": 0.5841
+   }
+  },
+  "seeds": [
+   {
+    "H1": 3.99141,
+    "H2": 3.141153,
+    "H2_boundary": 3.293273,
+    "IoC": 0.072794,
+    "MPD_corpus": 0.346063,
+    "MPD_page": 0.110204,
+    "boundary_MI": 0.052723,
+    "crossline_y_before_o_pct": 0.0,
+    "crossline_y_before_qo_pct": null,
+    "daiin": 0,
+    "glyph_variety": 0.873061,
+    "h1_gap": 0.026215,
+    "hapax_share": 0.373368,
+    "lag1_repeat_pct": 0.004672,
+    "len_sd": 2.925063,
+    "line_final_baseline": 0.093554,
+    "line_final_endings": {
+     "am": 0.031201,
+     "an": 0.0,
+     "ls": null,
+     "ly": null,
+     "om": null,
+     "ry": null
+    },
+    "line_final_endings_n": {
+     "am": 641,
+     "an": 1,
+     "ls": 0,
+     "ly": 0,
+     "om": 0,
+     "ry": 0
+    },
+    "linefill_corr": -0.024085,
+    "mean_word_len": 6.248052,
+    "page_H2_mean": 2.837792,
+    "page_H2_sd": 0.099811,
+    "page_letter_tvd": 0.071303,
+    "page_max_count": 4.055838,
+    "page_top3_share": 0.084048,
+    "q_share": 4.603591,
+    "rep3": 5,
+    "rep4": 0,
+    "tokens": 23612,
+    "top10_share": 11.595799,
+    "ttr": 0.214044,
+    "types": 5054,
+    "y_before_o_pct": 0.0,
+    "y_before_qo_pct": null
+   },
+   {
+    "H1": 3.990582,
+    "H2": 3.13768,
+    "H2_boundary": 3.292395,
+    "IoC": 0.072871,
+    "MPD_corpus": 0.326619,
+    "MPD_page": 0.107793,
+    "boundary_MI": 0.053604,
+    "crossline_y_before_o_pct": 0.0,
+    "crossline_y_before_qo_pct": null,
+    "daiin": 0,
+    "glyph_variety": 0.870992,
+    "h1_gap": 0.028783,
+    "hapax_share": 0.369668,
+    "lag1_repeat_pct": 0.004672,
+    "len_sd": 2.920047,
+    "line_final_baseline": 0.093427,
+    "line_final_endings": {
+     "am": 0.039933,
+     "an": 0.0,
+     "ls": null,
+     "ly": null,
+     "om": null,
+     "ry": null
+    },
+    "line_final_endings_n": {
+     "am": 601,
+     "an": 1,
+     "ls": 0,
+     "ly": 0,
+     "om": 0,
+     "ry": 0
+    },
+    "linefill_corr": -0.070989,
+    "mean_word_len": 6.299085,
+    "page_H2_mean": 2.834085,
+    "page_H2_sd": 0.099277,
+    "page_letter_tvd": 0.074796,
+    "page_max_count": 3.827411,
+    "page_top3_share": 0.080045,
+    "q_share": 4.629002,
+    "rep3": 0,
+    "rep4": 0,
+    "tokens": 23612,
+    "top10_share": 11.303574,
+    "ttr": 0.214467,
+    "types": 5064,
+    "y_before_o_pct": 0.0,
+    "y_before_qo_pct": null
+   },
+   {
+    "H1": 3.992469,
+    "H2": 3.139339,
+    "H2_boundary": 3.292867,
+    "IoC": 0.072795,
+    "MPD_corpus": 0.336294,
+    "MPD_page": 0.109161,
+    "boundary_MI": 0.054156,
+    "crossline_y_before_o_pct": 0.0,
+    "crossline_y_before_qo_pct": null,
+    "daiin": 0,
+    "glyph_variety": 0.872876,
+    "h1_gap": 0.028052,
+    "hapax_share": 0.366489,
+    "lag1_repeat_pct": 0.009354,
+    "len_sd": 2.933348,
+    "line_final_baseline": 0.094444,
+    "line_final_endings": {
+     "am": 0.020443,
+     "an": 0.0,
+     "ls": null,
+     "ly": null,
+     "om": null,
+     "ry": null
+    },
+    "line_final_endings_n": {
+     "am": 587,
+     "an": 1,
+     "ls": 0,
+     "ly": 0,
+     "om": 0,
+     "ry": 0
+    },
+    "linefill_corr": -0.052042,
+    "mean_word_len": 6.271133,
+    "page_H2_mean": 2.835882,
+    "page_H2_sd": 0.098925,
+    "page_letter_tvd": 0.072894,
+    "page_max_count": 4.091371,
+    "page_top3_share": 0.084029,
+    "q_share": 4.501948,
+    "rep3": 6,
+    "rep4": 0,
+    "tokens": 23612,
+    "top10_share": 11.672031,
+    "ttr": 0.214594,
+    "types": 5067,
+    "y_before_o_pct": 0.0,
+    "y_before_qo_pct": null
+   }
+  ],
+  "sigma": 0.206812,
+  "table": {
+   "H1": {
+    "gen": 3.991487,
+    "real": 3.994618,
+    "sd": 0.000772
+   },
+   "H2": {
+    "gen": 3.139391,
+    "real": 3.150187,
+    "sd": 0.001418
+   },
+   "H2_boundary": {
+    "gen": 3.292845,
+    "real": 3.303242,
+    "sd": 0.000359
+   },
+   "IoC": {
+    "gen": 0.07282,
+    "real": 0.07264,
+    "sd": 3.6e-05
+   },
+   "MPD_corpus": {
+    "gen": 0.336325,
+    "real": 0.3694,
+    "sd": 0.007938
+   },
+   "MPD_page": {
+    "gen": 0.109053,
+    "real": 0.117772,
+    "sd": 0.000987
+   },
+   "boundary_MI": {
+    "gen": 0.053494,
+    "real": 0.04569,
+    "sd": 0.00059
+   },
+   "crossline_y_before_o_pct": {
+    "gen": 0.0,
+    "real": 0.0,
+    "sd": 0.0
+   },
+   "crossline_y_before_qo_pct": {
+    "gen": null,
+    "real": null,
+    "sd": null
+   },
+   "daiin": {
+    "gen": 0,
+    "real": 0,
+    "sd": 0.0
+   },
+   "glyph_variety": {
+    "gen": 0.87231,
+    "real": 0.875228,
+    "sd": 0.000935
+   },
+   "h1_gap": {
+    "gen": 0.027683,
+    "real": 0.025748,
+    "sd": 0.00108
+   },
+   "hapax_share": {
+    "gen": 0.369842,
+    "real": 0.614202,
+    "sd": 0.002811
+   },
+   "lag1_repeat_pct": {
+    "gen": 0.006232,
+    "real": 0.0,
+    "sd": 0.002207
+   },
+   "len_sd": {
+    "gen": 2.926153,
+    "real": 2.921592,
+    "sd": 0.005485
+   },
+   "line_final_baseline": {
+    "gen": 0.093808,
+    "real": 0.052135,
+    "sd": 0.000452
+   },
+   "line_final_endings": {
+    "am": {
+     "gen": 0.030526,
+     "real": 0.009788,
+     "sd": 0.007971
+    },
+    "an": {
+     "gen": 0.0,
+     "real": 0.0,
+     "sd": 0.0
+    }
+   },
+   "linefill_corr": {
+    "gen": -0.049039,
+    "real": 0.14218,
+    "sd": 0.019266
+   },
+   "mean_word_len": {
+    "gen": 6.272757,
+    "real": 6.203625,
+    "sd": 0.020866
+   },
+   "page_H2_mean": {
+    "gen": 2.835919,
+    "real": 2.811757,
+    "sd": 0.001514
+   },
+   "page_H2_sd": {
+    "gen": 0.099338,
+    "real": 0.102147,
+    "sd": 0.000364
+   },
+   "page_letter_tvd": {
+    "gen": 0.072998,
+    "real": 0.067069,
+    "sd": 0.001428
+   },
+   "page_max_count": {
+    "gen": 3.99154,
+    "real": 4.416244,
+    "sd": 0.11696
+   },
+   "page_top3_share": {
+    "gen": 0.082707,
+    "real": 0.089526,
+    "sd": 0.001883
+   },
+   "q_share": {
+    "gen": 4.578181,
+    "real": 4.629002,
+    "sd": 0.054894
+   },
+   "rep3": {
+    "gen": 3.666667,
+    "real": 245,
+    "sd": 2.624669
+   },
+   "rep4": {
+    "gen": 0,
+    "real": 30,
+    "sd": 0.0
+   },
+   "tokens": {
+    "gen": 23612,
+    "real": 23612,
+    "sd": 0.0
+   },
+   "top10_share": {
+    "gen": 11.523801,
+    "real": 12.307301,
+    "sd": 0.158803
+   },
+   "ttr": {
+    "gen": 0.214368,
+    "real": 0.28926,
+    "sd": 0.000235
+   },
+   "types": {
+    "gen": 5061.666667,
+    "real": 6830,
+    "sd": 5.557777
+   },
+   "y_before_o_pct": {
+    "gen": 0.0,
+    "real": 0.0,
+    "sd": 0.0
+   },
+   "y_before_qo_pct": {
+    "gen": null,
+    "real": null,
+    "sd": null
+   }
+  }
+ },
+ "G1_full": {
+  "auc": {
+   "max": 0.6782,
+   "mean": 0.6305,
+   "min": 0.5596,
+   "n_pages": 197,
+   "n_splits": 20,
+   "sd": 0.0404,
+   "single_feature_auc": {
+    "H1_letters": 0.5238,
+    "H2_boundary": 0.5212,
+    "MPD_page": 0.6221,
+    "TTR": 0.6137,
+    "bigram_per_char": 0.5064,
+    "count_sd": 0.5999,
+    "glyph_variety": 0.5486,
+    "hapax_share": 0.5798,
+    "lag1_repeat": 0.5102,
+    "len_entropy": 0.5103,
+    "mean_len": 0.5926,
+    "mean_y_per_word": 0.5026,
+    "q_share": 0.6128,
+    "sd_len": 0.5832,
+    "top10_share": 0.6355
+   }
+  },
+  "seeds": [
+   {
+    "H1": 3.993374,
+    "H2": 3.135629,
+    "H2_boundary": 3.286189,
+    "IoC": 0.072527,
+    "MPD_corpus": 0.368699,
+    "MPD_page": 0.09835,
+    "boundary_MI": 0.048355,
+    "crossline_y_before_o_pct": 0.0,
+    "crossline_y_before_qo_pct": null,
+    "daiin": 0,
+    "glyph_variety": 0.872994,
+    "h1_gap": 0.028202,
+    "hapax_share": 0.771102,
+    "lag1_repeat_pct": 0.004675,
+    "len_sd": 2.905144,
+    "line_final_baseline": 0.09402,
+    "line_final_endings": {
+     "am": 0.025554,
+     "an": 0.0,
+     "ls": null,
+     "ly": null,
+     "om": null,
+     "ry": null
+    },
+    "line_final_endings_n": {
+     "am": 587,
+     "an": 1,
+     "ls": 0,
+     "ly": 0,
+     "om": 0,
+     "ry": 0
+    },
+    "linefill_corr": -0.060784,
+    "mean_word_len": 6.357869,
+    "page_H2_mean": 2.822866,
+    "page_H2_sd": 0.11068,
+    "page_letter_tvd": 0.072105,
+    "page_max_count": 3.954315,
+    "page_top3_share": 0.081096,
+    "q_share": 3.845502,
+    "rep3": 5,
+    "rep4": 0,
+    "tokens": 23612,
+    "top10_share": 10.68101,
+    "ttr": 0.289006,
+    "types": 6824,
+    "y_before_o_pct": 0.0,
+    "y_before_qo_pct": null
+   },
+   {
+    "H1": 3.993968,
+    "H2": 3.135057,
+    "H2_boundary": 3.286447,
+    "IoC": 0.072377,
+    "MPD_corpus": 0.369084,
+    "MPD_page": 0.100376,
+    "boundary_MI": 0.051472,
+    "crossline_y_before_o_pct": 0.0,
+    "crossline_y_before_qo_pct": null,
+    "daiin": 0,
+    "glyph_variety": 0.874459,
+    "h1_gap": 0.025661,
+    "hapax_share": 0.775678,
+    "lag1_repeat_pct": 0.009364,
+    "len_sd": 2.891114,
+    "line_final_baseline": 0.09546,
+    "line_final_endings": {
+     "am": 0.025168,
+     "an": 0.0,
+     "ls": null,
+     "ly": null,
+     "om": null,
+     "ry": null
+    },
+    "line_final_endings_n": {
+     "am": 596,
+     "an": 1,
+     "ls": 0,
+     "ly": 0,
+     "om": 0,
+     "ry": 0
+    },
+    "linefill_corr": -0.056404,
+    "mean_word_len": 6.359648,
+    "page_H2_mean": 2.827574,
+    "page_H2_sd": 0.114216,
+    "page_letter_tvd": 0.070173,
+    "page_max_count": 3.756345,
+    "page_top3_share": 0.078477,
+    "q_share": 3.811621,
+    "rep3": 4,
+    "rep4": 0,
+    "tokens": 23612,
+    "top10_share": 10.68948,
+    "ttr": 0.289048,
+    "types": 6825,
+    "y_before_o_pct": 0.0,
+    "y_before_qo_pct": null
+   },
+   {
+    "H1": 3.994465,
+    "H2": 3.137282,
+    "H2_boundary": 3.290695,
+    "IoC": 0.072494,
+    "MPD_corpus": 0.368166,
+    "MPD_page": 0.103208,
+    "boundary_MI": 0.04797,
+    "crossline_y_before_o_pct": 0.0,
+    "crossline_y_before_qo_pct": null,
+    "daiin": 0,
+    "glyph_variety": 0.872767,
+    "h1_gap": 0.026341,
+    "hapax_share": 0.777664,
+    "lag1_repeat_pct": 0.004668,
+    "len_sd": 2.889721,
+    "line_final_baseline": 0.092792,
+    "line_final_endings": {
+     "am": 0.021776,
+     "an": 0.0,
+     "ls": null,
+     "ly": null,
+     "om": null,
+     "ry": null
+    },
+    "line_final_endings_n": {
+     "am": 597,
+     "an": 1,
+     "ls": 0,
+     "ly": 0,
+     "om": 0,
+     "ry": 0
+    },
+    "linefill_corr": -0.034165,
+    "mean_word_len": 6.342834,
+    "page_H2_mean": 2.82812,
+    "page_H2_sd": 0.108483,
+    "page_letter_tvd": 0.071303,
+    "page_max_count": 3.832487,
+    "page_top3_share": 0.079574,
+    "q_share": 3.739624,
+    "rep3": 2,
+    "rep4": 0,
+    "tokens": 23612,
+    "top10_share": 10.757242,
+    "ttr": 0.288963,
+    "types": 6823,
+    "y_before_o_pct": 0.0,
+    "y_before_qo_pct": null
+   }
+  ],
+  "sigma": 0.206812,
+  "table": {
+   "H1": {
+    "gen": 3.993936,
+    "real": 3.994618,
+    "sd": 0.000446
+   },
+   "H2": {
+    "gen": 3.135989,
+    "real": 3.150187,
+    "sd": 0.000944
+   },
+   "H2_boundary": {
+    "gen": 3.287777,
+    "real": 3.303242,
+    "sd": 0.002066
+   },
+   "IoC": {
+    "gen": 0.072466,
+    "real": 0.07264,
+    "sd": 6.4e-05
+   },
+   "MPD_corpus": {
+    "gen": 0.36865,
+    "real": 0.3694,
+    "sd": 0.000376
+   },
+   "MPD_page": {
+    "gen": 0.100645,
+    "real": 0.117772,
+    "sd": 0.001992
+   },
+   "boundary_MI": {
+    "gen": 0.049266,
+    "real": 0.04569,
+    "sd": 0.001568
+   },
+   "crossline_y_before_o_pct": {
+    "gen": 0.0,
+    "real": 0.0,
+    "sd": 0.0
+   },
+   "crossline_y_before_qo_pct": {
+    "gen": null,
+    "real": null,
+    "sd": null
+   },
+   "daiin": {
+    "gen": 0,
+    "real": 0,
+    "sd": 0.0
+   },
+   "glyph_variety": {
+    "gen": 0.873406,
+    "real": 0.875228,
+    "sd": 0.00075
+   },
+   "h1_gap": {
+    "gen": 0.026735,
+    "real": 0.025748,
+    "sd": 0.001074
+   },
+   "hapax_share": {
+    "gen": 0.774814,
+    "real": 0.614202,
+    "sd": 0.002747
+   },
+   "lag1_repeat_pct": {
+    "gen": 0.006236,
+    "real": 0.0,
+    "sd": 0.002212
+   },
+   "len_sd": {
+    "gen": 2.895326,
+    "real": 2.921592,
+    "sd": 0.006965
+   },
+   "line_final_baseline": {
+    "gen": 0.094091,
+    "real": 0.052135,
+    "sd": 0.00109
+   },
+   "line_final_endings": {
+    "am": {
+     "gen": 0.024166,
+     "real": 0.009788,
+     "sd": 0.001697
+    },
+    "an": {
+     "gen": 0.0,
+     "real": 0.0,
+     "sd": 0.0
+    }
+   },
+   "linefill_corr": {
+    "gen": -0.050451,
+    "real": 0.14218,
+    "sd": 0.011654
+   },
+   "mean_word_len": {
+    "gen": 6.35345,
+    "real": 6.203625,
+    "sd": 0.007542
+   },
+   "page_H2_mean": {
+    "gen": 2.826187,
+    "real": 2.811757,
+    "sd": 0.002358
+   },
+   "page_H2_sd": {
+    "gen": 0.111126,
+    "real": 0.102147,
+    "sd": 0.002362
+   },
+   "page_letter_tvd": {
+    "gen": 0.071194,
+    "real": 0.067069,
+    "sd": 0.000792
+   },
+   "page_max_count": {
+    "gen": 3.847716,
+    "real": 4.416244,
+    "sd": 0.081535
+   },
+   "page_top3_share": {
+    "gen": 0.079716,
+    "real": 0.089526,
+    "sd": 0.001074
+   },
+   "q_share": {
+    "gen": 3.798916,
+    "real": 4.629002,
+    "sd": 0.044148
+   },
+   "rep3": {
+    "gen": 3.666667,
+    "real": 245,
+    "sd": 1.247219
+   },
+   "rep4": {
+    "gen": 0,
+    "real": 30,
+    "sd": 0.0
+   },
+   "tokens": {
+    "gen": 23612,
+    "real": 23612,
+    "sd": 0.0
+   },
+   "top10_share": {
+    "gen": 10.709244,
+    "real": 12.307301,
+    "sd": 0.034116
+   },
+   "ttr": {
+    "gen": 0.289006,
+    "real": 0.28926,
+    "sd": 3.5e-05
+   },
+   "types": {
+    "gen": 6824,
+    "real": 6830,
+    "sd": 0.816497
+   },
+   "y_before_o_pct": {
+    "gen": 0.0,
+    "real": 0.0,
+    "sd": 0.0
+   },
+   "y_before_qo_pct": {
+    "gen": null,
+    "real": null,
+    "sd": null
+   }
+  }
+ },
+ "n_pages": 198,
+ "real": {
+  "H1": 3.994618,
+  "H2": 3.150187,
+  "H2_boundary": 3.303242,
+  "IoC": 0.07264,
+  "MPD_corpus": 0.3694,
+  "MPD_page": 0.117772,
+  "boundary_MI": 0.04569,
+  "crossline_y_before_o_pct": 0.0,
+  "crossline_y_before_qo_pct": null,
+  "daiin": 0,
+  "glyph_variety": 0.875228,
+  "h1_gap": 0.025748,
+  "hapax_share": 0.614202,
+  "lag1_repeat_pct": 0.0,
+  "len_sd": 2.921592,
+  "line_final_baseline": 0.052135,
+  "line_final_endings": {
+   "am": 0.009788,
+   "an": 0.0,
+   "ls": null,
+   "ly": null,
+   "om": null,
+   "ry": null
+  },
+  "line_final_endings_n": {
+   "am": 613,
+   "an": 3,
+   "ls": 0,
+   "ly": 0,
+   "om": 0,
+   "ry": 0
+  },
+  "linefill_corr": 0.14218,
+  "mean_word_len": 6.203625,
+  "page_H2_mean": 2.811757,
+  "page_H2_sd": 0.102147,
+  "page_letter_tvd": 0.067069,
+  "page_max_count": 4.416244,
+  "page_top3_share": 0.089526,
+  "q_share": 4.629002,
+  "rep3": 245,
+  "rep4": 30,
+  "tokens": 23612,
+  "top10_share": 12.307301,
+  "ttr": 0.28926,
+  "types": 6830,
+  "y_before_o_pct": 0.0,
+  "y_before_qo_pct": null
+ },
+ "sanity_halfsplit": {
+  "mean": 0.5094,
+  "sd": 0.0305,
+  "values": [
+   0.5005,
+   0.4722,
+   0.5053,
+   0.5229,
+   0.4674,
+   0.5309,
+   0.5055,
+   0.5029,
+   0.5042,
+   0.5823
+  ]
+ },
+ "tokens": 23612
+}

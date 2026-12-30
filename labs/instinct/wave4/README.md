@@ -6,7 +6,7 @@ Three lanes run in parallel on 30 December 2026, each with its own report, runna
 | --- | --- | --- |
 | C | [mechanism/](mechanism/README.md) | What produces the sandhi, and do the other lab's newest claims reproduce? |
 | B | [labels/](labels/README.md) | Does the jar-label effect generalise beyond 40 loci? |
-| A | `generator/` | Can a generator built from the confirmed rules be told apart from the real text? |
+| A | [generator/](generator/README.md) | Can a generator built from the confirmed rules be told apart from the real text? |
 
 ## What wave 4 changes
 

@@ -1,0 +1,351 @@
+{
+ "auc": {
+  "max": 0.6258,
+  "mean": 0.543,
+  "min": 0.4711,
+  "n_pages": 82,
+  "n_splits": 20,
+  "sd": 0.0405,
+  "single_feature_auc": {
+   "H1_letters": 0.6069,
+   "H2_boundary": 0.6859,
+   "MPD_page": 0.6082,
+   "TTR": 0.5716,
+   "bigram_per_char": 0.5564,
+   "count_sd": 0.5901,
+   "glyph_variety": 0.5034,
+   "hapax_share": 0.5103,
+   "lag1_repeat": 0.5066,
+   "len_entropy": 0.6275,
+   "mean_len": 0.5039,
+   "mean_y_per_word": 0.5467,
+   "q_share": 0.5753,
+   "sd_len": 0.6043,
+   "top10_share": 0.651
+  }
+ },
+ "feature_auc_ranked": [
+  [
+   "H2_boundary",
+   0.6859
+  ],
+  [
+   "top10_share",
+   0.651
+  ],
+  [
+   "len_entropy",
+   0.6275
+  ],
+  [
+   "MPD_page",
+   0.6082
+  ],
+  [
+   "H1_letters",
+   0.6069
+  ],
+  [
+   "sd_len",
+   0.6043
+  ],
+  [
+   "count_sd",
+   0.5901
+  ],
+  [
+   "q_share",
+   0.5753
+  ],
+  [
+   "TTR",
+   0.5716
+  ],
+  [
+   "bigram_per_char",
+   0.5564
+  ],
+  [
+   "mean_y_per_word",
+   0.5467
+  ],
+  [
+   "hapax_share",
+   0.5103
+  ],
+  [
+   "lag1_repeat",
+   0.5066
+  ],
+  [
+   "mean_len",
+   0.5039
+  ],
+  [
+   "glyph_variety",
+   0.5034
+  ]
+ ],
+ "gap": {
+  "H1": {
+   "gen": 3.872041,
+   "real": 3.8602,
+   "rel": 0.003067
+  },
+  "H2": {
+   "gen": 1.991298,
+   "real": 1.930956,
+   "rel": 0.03125
+  },
+  "H2_boundary": {
+   "gen": 2.05275,
+   "real": 2.000699,
+   "rel": 0.026016
+  },
+  "IoC": {
+   "gen": 0.075812,
+   "real": 0.076713,
+   "rel": -0.011742
+  },
+  "MPD_corpus": {
+   "gen": 0.812706,
+   "real": 0.819614,
+   "rel": -0.008429
+  },
+  "MPD_page": {
+   "gen": 0.580287,
+   "real": 0.615632,
+   "rel": -0.057412
+  },
+  "boundary_MI": {
+   "gen": 0.246532,
+   "real": 0.260865,
+   "rel": -0.054943
+  },
+  "crossline_y_before_o_pct": {
+   "gen": 47.717842,
+   "real": 39.700375,
+   "rel": 0.201949
+  },
+  "crossline_y_before_qo_pct": {
+   "gen": 45.065789,
+   "real": 45.098039,
+   "rel": -0.000715
+  },
+  "daiin": {
+   "gen": 285,
+   "real": 305,
+   "rel": -0.065574
+  },
+  "glyph_variety": {
+   "gen": 0.91903,
+   "real": 0.917477,
+   "rel": 0.001693
+  },
+  "h1_gap": {
+   "gen": 0.065032,
+   "real": 0.067508,
+   "rel": -0.036684
+  },
+  "hapax_share": {
+   "gen": 0.476588,
+   "real": 0.681733,
+   "rel": -0.300917
+  },
+  "lag1_repeat_pct": {
+   "gen": 0.966629,
+   "real": 0.91894,
+   "rel": 0.051896
+  },
+  "len_sd": {
+   "gen": 1.837532,
+   "real": 1.7794,
+   "rel": 0.032669
+  },
+  "line_final_baseline": {
+   "gen": 0.110444,
+   "real": 0.106598,
+   "rel": 0.036076
+  },
+  "linefill_corr": {
+   "gen": -0.141104,
+   "real": -0.221112,
+   "rel": 0.361841
+  },
+  "mean_word_len": {
+   "gen": 5.062049,
+   "real": 5.085987,
+   "rel": -0.004707
+  },
+  "page_H2_mean": {
+   "gen": 1.814271,
+   "real": 1.744256,
+   "rel": 0.04014
+  },
+  "page_H2_sd": {
+   "gen": 0.115121,
+   "real": 0.125303,
+   "rel": -0.081263
+  },
+  "page_letter_tvd": {
+   "gen": 0.108713,
+   "real": 0.120178,
+   "rel": -0.095405
+  },
+  "page_max_count": {
+   "gen": 9.695122,
+   "real": 11.292683,
+   "rel": -0.141469
+  },
+  "page_top3_share": {
+   "gen": 0.090357,
+   "real": 0.106227,
+   "rel": -0.149403
+  },
+  "q_share": {
+   "gen": 16.752366,
+   "real": 18.005444,
+   "rel": -0.069594
+  },
+  "rep3": {
+   "gen": 27,
+   "real": 110,
+   "rel": -0.754545
+  },
+  "rep4": {
+   "gen": 0,
+   "real": 1,
+   "rel": -1.0
+  },
+  "tokens": {
+   "gen": 23143,
+   "real": 23143,
+   "rel": 0.0
+  },
+  "top10_share": {
+   "gen": 13.26535,
+   "real": 14.686946,
+   "rel": -0.096793
+  },
+  "ttr": {
+   "gen": 0.170721,
+   "real": 0.2084,
+   "rel": -0.1808
+  },
+  "types": {
+   "gen": 3951,
+   "real": 4823,
+   "rel": -0.1808
+  },
+  "y_before_o_pct": {
+   "gen": 35.62,
+   "real": 38.043037,
+   "rel": -0.063692
+  },
+  "y_before_qo_pct": {
+   "gen": 75.177708,
+   "real": 78.101803,
+   "rel": -0.03744
+  }
+ },
+ "pooled_gen": {
+  "H1": 3.872041,
+  "H2": 1.991298,
+  "H2_boundary": 2.05275,
+  "IoC": 0.075812,
+  "MPD_corpus": 0.812706,
+  "MPD_page": 0.580287,
+  "boundary_MI": 0.246532,
+  "crossline_y_before_o_pct": 47.717842,
+  "crossline_y_before_qo_pct": 45.065789,
+  "daiin": 285,
+  "glyph_variety": 0.91903,
+  "h1_gap": 0.065032,
+  "hapax_share": 0.476588,
+  "lag1_repeat_pct": 0.966629,
+  "len_sd": 1.837532,
+  "line_final_baseline": 0.110444,
+  "line_final_endings": {
+   "am": 0.484979,
+   "an": 0.245283,
+   "ls": 0.27957,
+   "ly": 0.317797,
+   "om": 0.288889,
+   "ry": 0.318681
+  },
+  "line_final_endings_n": {
+   "am": 466,
+   "an": 53,
+   "ls": 93,
+   "ly": 236,
+   "om": 45,
+   "ry": 91
+  },
+  "linefill_corr": -0.141104,
+  "mean_word_len": 5.062049,
+  "page_H2_mean": 1.814271,
+  "page_H2_sd": 0.115121,
+  "page_letter_tvd": 0.108713,
+  "page_max_count": 9.695122,
+  "page_top3_share": 0.090357,
+  "q_share": 16.752366,
+  "rep3": 27,
+  "rep4": 0,
+  "tokens": 23143,
+  "top10_share": 13.26535,
+  "ttr": 0.170721,
+  "types": 3951,
+  "y_before_o_pct": 35.62,
+  "y_before_qo_pct": 75.177708
+ },
+ "pooled_real": {
+  "H1": 3.8602,
+  "H2": 1.930956,
+  "H2_boundary": 2.000699,
+  "IoC": 0.076713,
+  "MPD_corpus": 0.819614,
+  "MPD_page": 0.615632,
+  "boundary_MI": 0.260865,
+  "crossline_y_before_o_pct": 39.700375,
+  "crossline_y_before_qo_pct": 45.098039,
+  "daiin": 305,
+  "glyph_variety": 0.917477,
+  "h1_gap": 0.067508,
+  "hapax_share": 0.681733,
+  "lag1_repeat_pct": 0.91894,
+  "len_sd": 1.7794,
+  "line_final_baseline": 0.106598,
+  "line_final_endings": {
+   "am": 0.803419,
+   "an": 0.285714,
+   "ls": 0.470588,
+   "ly": 0.537037,
+   "om": 0.87234,
+   "ry": 0.677966
+  },
+  "line_final_endings_n": {
+   "am": 468,
+   "an": 42,
+   "ls": 51,
+   "ly": 216,
+   "om": 47,
+   "ry": 118
+  },
+  "linefill_corr": -0.221112,
+  "mean_word_len": 5.085987,
+  "page_H2_mean": 1.744256,
+  "page_H2_sd": 0.125303,
+  "page_letter_tvd": 0.120178,
+  "page_max_count": 11.292683,
+  "page_top3_share": 0.106227,
+  "q_share": 18.005444,
+  "rep3": 110,
+  "rep4": 1,
+  "tokens": 23143,
+  "top10_share": 14.686946,
+  "ttr": 0.2084,
+  "types": 4823,
+  "y_before_o_pct": 38.043037,
+  "y_before_qo_pct": 78.101803
+ }
+}
