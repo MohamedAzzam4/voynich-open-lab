@@ -103,6 +103,14 @@ separable from the real text at AUC 1.000, a global i.i.d. draw at 0.952 / 0.879
 0.78 is real distance from a trivial process, and the plateau is a statement about this
 generator family. (`EXP-44`, `EXP-53`, `EXP-54`, `EXP-55`, `EXP-56`)
 
+Then the mechanism the family was missing. Kummervold reports the scribes stopping mid-word at
+the wrapped right margin, which is exactly the line-fill/word-length coupling the branch had
+diagnosed and never modelled. With margin truncation added and pre-registered, five fresh
+seeds give A15 0.7989 and B15 0.8257, worse than round 3 on both protocols; line fill moves
+from -0.05 to -0.104, a third of the way to the real -0.197, and boundary MI falls below its
+gate. The mechanism is real, it is now in the generator, and it does not break the plateau.
+The negative result is stronger for having survived it. (`EXP-66`)
+
 **2. The page-association statistic is confounded.** Excess word-to-folio topic information
 on this branch is 0.2483 bits on the 87-page Currier B prose set, not the 0.374 the earlier
 labs published, so their number cannot be carried across. Against a generator matched as
