@@ -1,0 +1,8 @@
+variant,types,types_gap_pct,features_separated,page_auc,page_auc_sd,boundary_MI,sandhi_qo,sandhi_o,sandhi_gap,cross_qo,cross_o,lag1_pct,line_fill,H1,H2,IoC,families_separated
+"B0 baseline (wave-4 rules, rare band spent once)",4812,-0.23,7,0.59,0.032,0.2384,0.7967,0.4064,39.02,0.4918,0.5227,0.984,-0.167,3.8388,1.9045,0.07893,"breadth,inventory,repetition"
+M1 exact count multiset,4796,-0.56,2,0.707,0.015,0.2399,0.7576,0.3868,37.08,0.4298,0.4659,1.058,-0.1312,3.8599,1.9297,0.07672,"breadth,inventory"
+M1b counts + page-local rare band,4802,-0.44,6,0.776,0.026,0.2315,0.7757,0.3801,39.56,0.3958,0.44,1.06,-0.1212,3.8598,1.9299,0.07673,"breadth,inventory,repetition"
+M2 phrase stock only (x1.00),3402,-29.46,9,0.801,0.027,0.2387,0.7804,0.4018,37.86,0.4389,0.5138,1.063,-0.1227,3.8423,1.928,0.07855,"breadth,concentration,inventory,repetition"
+M2x counts + locality + stock,4803,-0.41,6,0.762,0.01,0.231,0.7621,0.3731,38.9,0.4694,0.4383,1.07,-0.1445,3.8597,1.9299,0.07674,"breadth,inventory,repetition"
+"M3 section vocabulary (alpha_sec=5000, measured)",4816,-0.15,7,0.565,0.034,0.2524,0.7888,0.3938,39.5,0.5051,0.4609,1.166,-0.1607,3.8453,1.9166,0.07828,"breadth,inventory,repetition"
+M3b section vocabulary (alpha_sec=0),4818,-0.1,9,0.729,0.03,0.2371,0.784,0.399,38.5,0.5381,0.5327,1.078,-0.0761,3.8464,1.9104,0.07819,"breadth,concentration,inventory,repetition"

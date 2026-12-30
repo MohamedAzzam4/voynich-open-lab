@@ -1,0 +1,92 @@
+variant,family,feature,real,candidate,gap_pct,gap_over_band,separated
+"B0 baseline (wave-4 rules, rare band spent once)",inventory,types,4823,4812,-0.23,-0.11,
+"B0 baseline (wave-4 rules, rare band spent once)",inventory,hapax_share,0.681733,0.843932,23.79,32.73,yes
+"B0 baseline (wave-4 rules, rare band spent once)",inventory,hapax_token_share,0.142073,0.175474,23.51,6.02,yes
+"B0 baseline (wave-4 rules, rare band spent once)",inventory,growth,1.216063,0.380831,-68.68,-14.46,yes
+"B0 baseline (wave-4 rules, rare band spent once)",inventory,zipf_slope,-1.066932,-1.344266,25.99,-10.43,yes
+"B0 baseline (wave-4 rules, rare band spent once)",concentration,top10_share,14.686946,14.518429,-1.15,-0.26,
+"B0 baseline (wave-4 rules, rare band spent once)",concentration,top100_share,48.865748,48.619453,-0.5,-0.2,
+"B0 baseline (wave-4 rules, rare band spent once)",concentration,count_dispersion,4.391489,4.338524,-1.21,-0.88,
+"B0 baseline (wave-4 rules, rare band spent once)",repetition,rep3,110,32,-70.91,-16.97,yes
+"B0 baseline (wave-4 rules, rare band spent once)",repetition,rep3_token_share,0.013169,0.003528,-73.21,-8.24,yes
+"B0 baseline (wave-4 rules, rare band spent once)",repetition,distinct3_per_token,0.781835,0.782483,0.08,0.16,
+"B0 baseline (wave-4 rules, rare band spent once)",breadth,type_page_breadth,3.019075,2.955943,-2.09,-1.77,
+"B0 baseline (wave-4 rules, rare band spent once)",breadth,single_page_type_share,0.686295,0.848296,23.61,36.0,yes
+M1 exact count multiset,inventory,types,4823,4796,-0.56,-0.26,
+M1 exact count multiset,inventory,hapax_share,0.681733,0.675771,-0.87,-1.2,
+M1 exact count multiset,inventory,hapax_token_share,0.142073,0.140042,-1.43,-0.37,
+M1 exact count multiset,inventory,growth,1.216063,4.069159,234.62,49.4,yes
+M1 exact count multiset,inventory,zipf_slope,-1.066932,-1.066526,-0.04,0.02,
+M1 exact count multiset,concentration,top10_share,14.686946,14.686946,0,0,
+M1 exact count multiset,concentration,top100_share,48.865748,48.865748,0,0,
+M1 exact count multiset,concentration,count_dispersion,4.391489,4.378631,-0.29,-0.21,
+M1 exact count multiset,repetition,rep3,110,154,40.0,9.57,
+M1 exact count multiset,repetition,rep3_token_share,0.013169,0.017822,35.33,3.98,
+M1 exact count multiset,repetition,distinct3_per_token,0.781835,0.773452,-1.07,-2.08,
+M1 exact count multiset,breadth,type_page_breadth,3.019075,2.825688,-6.41,-5.43,yes
+M1 exact count multiset,breadth,single_page_type_share,0.686295,0.705796,2.84,4.33,
+M1b counts + page-local rare band,inventory,types,4823,4802,-0.44,-0.2,
+M1b counts + page-local rare band,inventory,hapax_share,0.681733,0.678051,-0.54,-0.74,
+M1b counts + page-local rare band,inventory,hapax_token_share,0.142073,0.14069,-0.97,-0.25,
+M1b counts + page-local rare band,inventory,growth,1.216063,7.228616,494.43,104.1,yes
+M1b counts + page-local rare band,inventory,zipf_slope,-1.066932,-1.066619,-0.03,0.01,
+M1b counts + page-local rare band,concentration,top10_share,14.686946,14.686946,0,0,
+M1b counts + page-local rare band,concentration,top100_share,48.865748,48.865748,0,0,
+M1b counts + page-local rare band,concentration,count_dispersion,4.391489,4.381579,-0.23,-0.16,
+M1b counts + page-local rare band,repetition,rep3,110,182,65.45,15.67,yes
+M1b counts + page-local rare band,repetition,rep3_token_share,0.013169,0.021778,65.37,7.36,yes
+M1b counts + page-local rare band,repetition,distinct3_per_token,0.781835,0.768699,-1.68,-3.26,yes
+M1b counts + page-local rare band,breadth,type_page_breadth,3.019075,2.66514,-11.72,-9.93,yes
+M1b counts + page-local rare band,breadth,single_page_type_share,0.686295,0.745731,8.66,13.21,yes
+M2 phrase stock only (x1.00),inventory,types,4823,3402,-29.46,-13.72,yes
+M2 phrase stock only (x1.00),inventory,hapax_share,0.681733,0.363022,-46.75,-64.32,yes
+M2 phrase stock only (x1.00),inventory,hapax_token_share,0.142073,0.053364,-62.44,-15.98,yes
+M2 phrase stock only (x1.00),inventory,growth,1.216063,1.196555,-1.6,-0.34,
+M2 phrase stock only (x1.00),inventory,zipf_slope,-1.066932,-0.973282,-8.78,3.52,yes
+M2 phrase stock only (x1.00),concentration,top10_share,14.686946,15.136326,3.06,0.68,
+M2 phrase stock only (x1.00),concentration,top100_share,48.865748,48.463898,-0.82,-0.33,
+M2 phrase stock only (x1.00),concentration,count_dispersion,4.391489,3.671372,-16.4,-11.92,yes
+M2 phrase stock only (x1.00),repetition,rep3,110,37,-66.36,-15.88,yes
+M2 phrase stock only (x1.00),repetition,rep3_token_share,0.013169,0.004248,-67.75,-7.63,yes
+M2 phrase stock only (x1.00),repetition,distinct3_per_token,0.781835,0.771421,-1.33,-2.59,
+M2 phrase stock only (x1.00),breadth,type_page_breadth,3.019075,4.24515,40.61,34.4,yes
+M2 phrase stock only (x1.00),breadth,single_page_type_share,0.686295,0.385362,-43.85,-66.88,yes
+M2x counts + locality + stock,inventory,types,4823,4803,-0.41,-0.19,
+M2x counts + locality + stock,inventory,hapax_share,0.681733,0.677701,-0.59,-0.81,
+M2x counts + locality + stock,inventory,hapax_token_share,0.142073,0.140647,-1.0,-0.26,
+M2x counts + locality + stock,inventory,growth,1.216063,7.385827,507.36,106.83,yes
+M2x counts + locality + stock,inventory,zipf_slope,-1.066932,-1.066665,-0.03,0.01,
+M2x counts + locality + stock,concentration,top10_share,14.686946,14.686946,0,0,
+M2x counts + locality + stock,concentration,top100_share,48.865748,48.865748,0,0,
+M2x counts + locality + stock,concentration,count_dispersion,4.391489,4.381995,-0.22,-0.16,
+M2x counts + locality + stock,repetition,rep3,110,181,64.55,15.45,yes
+M2x counts + locality + stock,repetition,rep3_token_share,0.013169,0.021609,64.08,7.22,yes
+M2x counts + locality + stock,repetition,distinct3_per_token,0.781835,0.768872,-1.66,-3.22,yes
+M2x counts + locality + stock,breadth,type_page_breadth,3.019075,2.682698,-11.14,-9.44,yes
+M2x counts + locality + stock,breadth,single_page_type_share,0.686295,0.743702,8.36,12.76,yes
+"M3 section vocabulary (alpha_sec=5000, measured)",inventory,types,4823,4816,-0.15,-0.07,
+"M3 section vocabulary (alpha_sec=5000, measured)",inventory,hapax_share,0.681733,0.840947,23.35,32.13,yes
+"M3 section vocabulary (alpha_sec=5000, measured)",inventory,hapax_token_share,0.142073,0.174999,23.18,5.93,yes
+"M3 section vocabulary (alpha_sec=5000, measured)",inventory,growth,1.216063,0.288669,-76.26,-16.06,yes
+"M3 section vocabulary (alpha_sec=5000, measured)",inventory,zipf_slope,-1.066932,-1.334409,25.07,-10.06,yes
+"M3 section vocabulary (alpha_sec=5000, measured)",concentration,top10_share,14.686946,13.948062,-5.03,-1.13,
+"M3 section vocabulary (alpha_sec=5000, measured)",concentration,top100_share,48.865748,48.230566,-1.3,-0.52,
+"M3 section vocabulary (alpha_sec=5000, measured)",concentration,count_dispersion,4.391489,4.269349,-2.78,-2.02,
+"M3 section vocabulary (alpha_sec=5000, measured)",repetition,rep3,110,29,-73.64,-17.62,yes
+"M3 section vocabulary (alpha_sec=5000, measured)",repetition,rep3_token_share,0.013169,0.003271,-75.16,-8.46,yes
+"M3 section vocabulary (alpha_sec=5000, measured)",repetition,distinct3_per_token,0.781835,0.777989,-0.49,-0.96,
+"M3 section vocabulary (alpha_sec=5000, measured)",breadth,type_page_breadth,3.019075,3.024709,0.19,0.16,
+"M3 section vocabulary (alpha_sec=5000, measured)",breadth,single_page_type_share,0.686295,0.847591,23.5,35.85,yes
+M3b section vocabulary (alpha_sec=0),inventory,types,4823,4818,-0.1,-0.05,
+M3b section vocabulary (alpha_sec=0),inventory,hapax_share,0.681733,0.842466,23.58,32.44,yes
+M3b section vocabulary (alpha_sec=0),inventory,hapax_token_share,0.142073,0.175388,23.45,6.0,yes
+M3b section vocabulary (alpha_sec=0),inventory,growth,1.216063,0.998526,-17.89,-3.77,yes
+M3b section vocabulary (alpha_sec=0),inventory,zipf_slope,-1.066932,-1.345036,26.07,-10.46,yes
+M3b section vocabulary (alpha_sec=0),concentration,top10_share,14.686946,13.632632,-7.18,-1.61,
+M3b section vocabulary (alpha_sec=0),concentration,top100_share,48.865748,47.737977,-2.31,-0.91,
+M3b section vocabulary (alpha_sec=0),concentration,count_dispersion,4.391489,4.18105,-4.79,-3.48,yes
+M3b section vocabulary (alpha_sec=0),repetition,rep3,110,18,-83.64,-20.02,yes
+M3b section vocabulary (alpha_sec=0),repetition,rep3_token_share,0.013169,0.002153,-83.65,-9.42,yes
+M3b section vocabulary (alpha_sec=0),repetition,distinct3_per_token,0.781835,0.72186,-7.67,-14.89,yes
+M3b section vocabulary (alpha_sec=0),breadth,type_page_breadth,3.019075,2.993358,-0.85,-0.72,
+M3b section vocabulary (alpha_sec=0),breadth,single_page_type_share,0.686295,0.848485,23.63,36.05,yes

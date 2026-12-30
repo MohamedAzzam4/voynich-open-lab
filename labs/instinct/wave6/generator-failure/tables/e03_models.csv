@@ -1,0 +1,13 @@
+model,types,types_gap_pct,features_separated,page_auc,boundary_MI,sandhi_qo,sandhi_o,lag1_pct,line_fill,families_separated
+"A0 baseline (stationary table, rare band once)",4812,-0.23,7,0.59,0.2384,0.7967,0.4064,0.984,-0.167,"breadth,inventory,repetition"
+P1 writer with a topic and a lexicon (alpha=1000000.00),3424,-29.01,9,0.781,0.2535,0.7599,0.3811,1.005,-0.1458,"breadth,concentration,inventory,repetition"
+P1b topic + within-page reuse (boost 1),3216,-33.32,7,0.849,0.2485,0.768,0.373,1.057,-0.156,"breadth,concentration,inventory"
+P1b topic + within-page reuse (boost 2),3066,-36.43,9,0.968,0.2465,0.7679,0.3685,1.343,-0.1547,"breadth,concentration,inventory,repetition"
+P2 copyist with a source (source counts + copy noise 0.02),4733,-1.87,5,0.685,0.2299,0.7525,0.3865,1.024,-0.1238,"breadth,inventory"
+P2 copyist with a source (source counts + copy noise 0.05),4681,-2.94,5,0.647,0.2184,0.7386,0.3859,0.966,-0.1313,"breadth,concentration,inventory"
+"P2b copyist, no noise (the source itself)",4796,-0.56,2,0.707,0.2399,0.7576,0.3868,1.058,-0.1312,"breadth,inventory"
+"P3 cipher with a state (homophonic x2, state = previous last symbol)",5386,11.67,11,0.942,0.0708,0.1629,0.0914,0.853,-0.1481,"breadth,concentration,inventory,repetition"
+P4 table-lookup procedure (deterministic cycle),4812,-0.23,9,0.952,0.0788,0.4579,0.47,0.0,-0.017,"breadth,inventory,repetition"
+LATIN L0 baseline,6825,-0.07,9,,0.0502,nan,0.0,0.009,-0.0062,"breadth,concentration,inventory,repetition"
+LATIN L1 exact count multiset,6830,0.0,4,,0.0535,nan,0.0,0.009,-0.0527,"inventory,repetition"
+LATIN L2 topic writer (alpha=1000000.00),5088,-25.51,11,,0.0508,nan,0.0,0.005,-0.042,"breadth,concentration,inventory,repetition"
