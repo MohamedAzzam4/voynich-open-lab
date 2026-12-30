@@ -1,0 +1,457 @@
+{
+ "real": {
+  "endings": {
+   "lines": 2467,
+   "tokens": 23143,
+   "line_final": 2467,
+   "baseline": 0.106598,
+   "per": {
+    "am": {
+     "total": 468,
+     "final": 376,
+     "interior": 92,
+     "rate": 0.803419,
+     "lf_share": 0.152412,
+     "in_share": 0.00445,
+     "contrast": 34.252904
+    },
+    "om": {
+     "total": 47,
+     "final": 41,
+     "interior": 6,
+     "rate": 0.87234,
+     "lf_share": 0.016619,
+     "in_share": 0.00029,
+     "contrast": 57.270369
+    },
+    "ry": {
+     "total": 118,
+     "final": 80,
+     "interior": 38,
+     "rate": 0.677966,
+     "lf_share": 0.032428,
+     "in_share": 0.001838,
+     "contrast": 17.644273
+    },
+    "ly": {
+     "total": 216,
+     "final": 116,
+     "interior": 100,
+     "rate": 0.537037,
+     "lf_share": 0.047021,
+     "in_share": 0.004837,
+     "contrast": 9.721994
+    },
+    "ls": {
+     "total": 51,
+     "final": 24,
+     "interior": 27,
+     "rate": 0.470588,
+     "lf_share": 0.009728,
+     "in_share": 0.001306,
+     "contrast": 7.449804
+    },
+    "an": {
+     "total": 42,
+     "final": 12,
+     "interior": 30,
+     "rate": 0.285714,
+     "lf_share": 0.004864,
+     "in_share": 0.001451,
+     "contrast": 3.352412
+    }
+   }
+  },
+  "mi": {
+   "interior": {
+    "mi": 0.264587,
+    "n": 18224,
+    "perm_mean": 0.012161,
+    "perm_sd": 0.000811,
+    "excess": 0.252425,
+    "excess_z": 311.404284
+   },
+   "final": {
+    "mi": 0.314915,
+    "n": 2452,
+    "perm_mean": 0.056614,
+    "perm_sd": 0.00487,
+    "excess": 0.2583,
+    "excess_z": 53.038746
+   },
+   "final_minus_interior_excess": 0.005875
+  },
+  "fill": {
+   "n": 2452,
+   "slope": -0.026577,
+   "r": -0.221112,
+   "sd_total": 15.136288,
+   "sd_rest": 15.438012,
+   "sd_ratio": 0.980456
+  }
+ },
+ "shuffle_global": {
+  "endings": {
+   "lines": 2467,
+   "tokens": 23143,
+   "line_final": 2467,
+   "baseline": 0.106598,
+   "per": {
+    "am": {
+     "total": 468,
+     "final": 50,
+     "interior": 418,
+     "rate": 0.106838,
+     "lf_share": 0.020268,
+     "in_share": 0.020217,
+     "contrast": 1.002516
+    },
+    "om": {
+     "total": 47,
+     "final": 6,
+     "interior": 41,
+     "rate": 0.12766,
+     "lf_share": 0.002432,
+     "in_share": 0.001983,
+     "contrast": 1.226492
+    },
+    "ry": {
+     "total": 118,
+     "final": 13,
+     "interior": 105,
+     "rate": 0.110169,
+     "lf_share": 0.00527,
+     "in_share": 0.005078,
+     "contrast": 1.037651
+    },
+    "ly": {
+     "total": 216,
+     "final": 19,
+     "interior": 197,
+     "rate": 0.087963,
+     "lf_share": 0.007702,
+     "in_share": 0.009528,
+     "contrast": 0.808323
+    },
+    "ls": {
+     "total": 51,
+     "final": 3,
+     "interior": 48,
+     "rate": 0.058824,
+     "lf_share": 0.001216,
+     "in_share": 0.002322,
+     "contrast": 0.523814
+    },
+    "an": {
+     "total": 42,
+     "final": 5,
+     "interior": 37,
+     "rate": 0.119048,
+     "lf_share": 0.002027,
+     "in_share": 0.00179,
+     "contrast": 1.132572
+    }
+   }
+  },
+  "mi": {
+   "interior": {
+    "mi": 0.014023,
+    "n": 18224,
+    "perm_mean": 0.012919,
+    "perm_sd": 0.000885,
+    "excess": 0.001104,
+    "excess_z": 1.247343
+   },
+   "final": {
+    "mi": 0.055935,
+    "n": 2452,
+    "perm_mean": 0.060492,
+    "perm_sd": 0.005033,
+    "excess": -0.004557,
+    "excess_z": -0.905383
+   },
+   "final_minus_interior_excess": -0.005661
+  },
+  "fill": {
+   "n": 2452,
+   "slope": 0.004643,
+   "r": 0.044261,
+   "sd_total": 16.861179,
+   "sd_rest": 16.692667,
+   "sd_ratio": 1.010095
+  }
+ },
+ "shuffle_within_lines": {
+  "endings": {
+   "lines": 2467,
+   "tokens": 23143,
+   "line_final": 2467,
+   "baseline": 0.106598,
+   "per": {
+    "am": {
+     "total": 468,
+     "final": 40,
+     "interior": 428,
+     "rate": 0.08547,
+     "lf_share": 0.016214,
+     "in_share": 0.0207,
+     "contrast": 0.783274
+    },
+    "om": {
+     "total": 47,
+     "final": 6,
+     "interior": 41,
+     "rate": 0.12766,
+     "lf_share": 0.002432,
+     "in_share": 0.001983,
+     "contrast": 1.226492
+    },
+    "ry": {
+     "total": 118,
+     "final": 20,
+     "interior": 98,
+     "rate": 0.169492,
+     "lf_share": 0.008107,
+     "in_share": 0.00474,
+     "contrast": 1.710414
+    },
+    "ly": {
+     "total": 216,
+     "final": 19,
+     "interior": 197,
+     "rate": 0.087963,
+     "lf_share": 0.007702,
+     "in_share": 0.009528,
+     "contrast": 0.808323
+    },
+    "ls": {
+     "total": 51,
+     "final": 8,
+     "interior": 43,
+     "rate": 0.156863,
+     "lf_share": 0.003243,
+     "in_share": 0.00208,
+     "contrast": 1.559261
+    },
+    "an": {
+     "total": 42,
+     "final": 3,
+     "interior": 39,
+     "rate": 0.071429,
+     "lf_share": 0.001216,
+     "in_share": 0.001886,
+     "contrast": 0.644695
+    }
+   }
+  },
+  "mi": {
+   "interior": {
+    "mi": 0.022783,
+    "n": 18224,
+    "perm_mean": 0.013496,
+    "perm_sd": 0.000921,
+    "excess": 0.009287,
+    "excess_z": 10.08769
+   },
+   "final": {
+    "mi": 0.08441,
+    "n": 2452,
+    "perm_mean": 0.064428,
+    "perm_sd": 0.005056,
+    "excess": 0.019981,
+    "excess_z": 3.952313
+   },
+   "final_minus_interior_excess": 0.010694
+  },
+  "fill": {
+   "n": 2452,
+   "slope": -0.0101,
+   "r": -0.087989,
+   "sd_total": 15.136288,
+   "sd_rest": 15.189727,
+   "sd_ratio": 0.996482
+  }
+ },
+ "unigram_draw": {
+  "endings": {
+   "lines": 2467,
+   "tokens": 23143,
+   "line_final": 2467,
+   "baseline": 0.106598,
+   "per": {
+    "am": {
+     "total": 500,
+     "final": 53,
+     "interior": 447,
+     "rate": 0.106,
+     "lf_share": 0.021484,
+     "in_share": 0.021619,
+     "contrast": 0.993724
+    },
+    "om": {
+     "total": 39,
+     "final": 6,
+     "interior": 33,
+     "rate": 0.153846,
+     "lf_share": 0.002432,
+     "in_share": 0.001596,
+     "contrast": 1.523824
+    },
+    "ry": {
+     "total": 128,
+     "final": 12,
+     "interior": 116,
+     "rate": 0.09375,
+     "lf_share": 0.004864,
+     "in_share": 0.00561,
+     "contrast": 0.867003
+    },
+    "ly": {
+     "total": 195,
+     "final": 24,
+     "interior": 171,
+     "rate": 0.123077,
+     "lf_share": 0.009728,
+     "in_share": 0.00827,
+     "contrast": 1.176285
+    },
+    "ls": {
+     "total": 50,
+     "final": 6,
+     "interior": 44,
+     "rate": 0.12,
+     "lf_share": 0.002432,
+     "in_share": 0.002128,
+     "contrast": 1.142868
+    },
+    "an": {
+     "total": 38,
+     "final": 5,
+     "interior": 33,
+     "rate": 0.131579,
+     "lf_share": 0.002027,
+     "in_share": 0.001596,
+     "contrast": 1.269853
+    }
+   }
+  },
+  "mi": {
+   "interior": {
+    "mi": 0.014423,
+    "n": 18224,
+    "perm_mean": 0.013349,
+    "perm_sd": 0.000807,
+    "excess": 0.001074,
+    "excess_z": 1.330918
+   },
+   "final": {
+    "mi": 0.063126,
+    "n": 2452,
+    "perm_mean": 0.064508,
+    "perm_sd": 0.005395,
+    "excess": -0.001382,
+    "excess_z": -0.256147
+   },
+   "final_minus_interior_excess": -0.002456
+  },
+  "fill": {
+   "n": 2452,
+   "slope": 0.000574,
+   "r": 0.00529,
+   "sd_total": 16.826415,
+   "sd_rest": 16.718698,
+   "sd_ratio": 1.006443
+  }
+ },
+ "random_breaks": {
+  "endings": {
+   "lines": 2633,
+   "tokens": 23143,
+   "line_final": 2633,
+   "baseline": 0.113771,
+   "per": {
+    "am": {
+     "total": 468,
+     "final": 70,
+     "interior": 398,
+     "rate": 0.149573,
+     "lf_share": 0.026586,
+     "in_share": 0.019405,
+     "contrast": 1.370029
+    },
+    "om": {
+     "total": 47,
+     "final": 5,
+     "interior": 42,
+     "rate": 0.106383,
+     "lf_share": 0.001899,
+     "in_share": 0.002048,
+     "contrast": 0.927333
+    },
+    "ry": {
+     "total": 118,
+     "final": 18,
+     "interior": 100,
+     "rate": 0.152542,
+     "lf_share": 0.006836,
+     "in_share": 0.004876,
+     "contrast": 1.402127
+    },
+    "ly": {
+     "total": 216,
+     "final": 32,
+     "interior": 184,
+     "rate": 0.148148,
+     "lf_share": 0.012153,
+     "in_share": 0.008971,
+     "contrast": 1.354712
+    },
+    "ls": {
+     "total": 51,
+     "final": 8,
+     "interior": 43,
+     "rate": 0.156863,
+     "lf_share": 0.003038,
+     "in_share": 0.002097,
+     "contrast": 1.449227
+    },
+    "an": {
+     "total": 42,
+     "final": 6,
+     "interior": 36,
+     "rate": 0.142857,
+     "lf_share": 0.002279,
+     "in_share": 0.001755,
+     "contrast": 1.298266
+    }
+   }
+  },
+  "mi": {
+   "interior": {
+    "mi": 0.246622,
+    "n": 17917,
+    "perm_mean": 0.013347,
+    "perm_sd": 0.000906,
+    "excess": 0.233274,
+    "excess_z": 257.611065
+   },
+   "final": {
+    "mi": 0.265137,
+    "n": 2593,
+    "perm_mean": 0.055436,
+    "perm_sd": 0.004603,
+    "excess": 0.209701,
+    "excess_z": 45.556993
+   },
+   "final_minus_interior_excess": -0.023573
+  },
+  "fill": {
+   "n": 2593,
+   "slope": -0.010978,
+   "r": -0.098995,
+   "sd_total": 15.403996,
+   "sd_rest": 15.478928,
+   "sd_ratio": 0.995159
+  }
+ }
+}

@@ -49,6 +49,7 @@ The transcription-robustness, key-test, line-final, and generator-verification r
 The rule-built generator, the line-scoped sandhi mechanism, the widened label net, the phrase-reuse residual and the corpus-level discriminator are in [wave4/](wave4/README.md) and [wave5/](wave5/README.md).
 What the corpus-level verdict actually detects, and the real-language comparison of the corpus fingerprint with its between-language null, are in [wave6/](wave6/README.md).
 The stateful-model hunt, the genre control that withdraws the repetition anomaly, and the working model of the line-scoped state are in [wave7/](wave7/README.md).
+The line-final sub-lexicon, the refutation of the line-final premise, and the closure of the homophonic cipher are in [wave8/](wave8/README.md).
 
 The transcriptions are already in this repository at `data/ZL3b-n.txt` (Zandbergen-Landini, EVA, IVTFF 2.0) and `data/IT2a-n.txt` (Takahashi). Nothing here needs to download them again.
 

@@ -1,0 +1,1481 @@
+{
+ "real_ZL3b": {
+  "leak": {
+   "am": {
+    "interior_tokens": 92,
+    "interior_types": 46,
+    "interior_from_hapax": 21,
+    "interior_bands": {
+     "2-3": 8,
+     "1": 21,
+     "11+": 5,
+     "4-10": 12
+    },
+    "final_tokens": 376,
+    "final_types": 141,
+    "final_from_rare": 146,
+    "final_bands": {
+     "2-3": 26,
+     "11+": 5,
+     "4-10": 19,
+     "1": 91
+    }
+   },
+   "om": {
+    "interior_tokens": 6,
+    "interior_types": 6,
+    "interior_from_hapax": 5,
+    "interior_bands": {
+     "1": 5,
+     "11+": 1
+    },
+    "final_tokens": 41,
+    "final_types": 22,
+    "final_from_rare": 27,
+    "final_bands": {
+     "1": 14,
+     "11+": 1,
+     "2-3": 6,
+     "4-10": 1
+    }
+   },
+   "ry": {
+    "interior_tokens": 38,
+    "interior_types": 31,
+    "interior_from_hapax": 23,
+    "interior_bands": {
+     "1": 23,
+     "11+": 2,
+     "4-10": 3,
+     "2-3": 3
+    },
+    "final_tokens": 80,
+    "final_types": 38,
+    "final_from_rare": 38,
+    "final_bands": {
+     "11+": 3,
+     "4-10": 3,
+     "2-3": 7,
+     "1": 25
+    }
+   },
+   "ly": {
+    "interior_tokens": 100,
+    "interior_types": 48,
+    "interior_from_hapax": 28,
+    "interior_bands": {
+     "2-3": 10,
+     "1": 28,
+     "11+": 5,
+     "4-10": 5
+    },
+    "final_tokens": 116,
+    "final_types": 43,
+    "final_from_rare": 38,
+    "final_bands": {
+     "11+": 5,
+     "4-10": 4,
+     "2-3": 8,
+     "1": 26
+    }
+   },
+   "ls": {
+    "interior_tokens": 27,
+    "interior_types": 16,
+    "interior_from_hapax": 13,
+    "interior_bands": {
+     "1": 13,
+     "11+": 1,
+     "4-10": 2
+    },
+    "final_tokens": 24,
+    "final_types": 14,
+    "final_from_rare": 13,
+    "final_bands": {
+     "4-10": 2,
+     "2-3": 1,
+     "1": 10,
+     "11+": 1
+    }
+   },
+   "an": {
+    "interior_tokens": 30,
+    "interior_types": 20,
+    "interior_from_hapax": 14,
+    "interior_bands": {
+     "1": 14,
+     "4-10": 1,
+     "2-3": 5
+    },
+    "final_tokens": 12,
+    "final_types": 12,
+    "final_from_rare": 11,
+    "final_bands": {
+     "1": 9,
+     "4-10": 1,
+     "2-3": 2
+    }
+   }
+  },
+  "length": {
+   "length_dist": {
+    "1": 43,
+    "2": 244,
+    "3": 366,
+    "4": 468,
+    "5": 528,
+    "6": 427,
+    "7": 215,
+    "8": 103,
+    "9": 47,
+    "10": 14,
+    "11": 8,
+    "12": 4
+   },
+   "p_am": {
+    "1": 0.0,
+    "2": 0.184426,
+    "3": 0.139344,
+    "4": 0.209402,
+    "5": 0.155303,
+    "6": 0.131148,
+    "7": 0.106977,
+    "8": 0.135922,
+    "9": 0.06383
+   }
+  },
+  "klass": {
+   "types": 4823,
+   "tokens": 23143,
+   "line_final": 2467,
+   "cut_0.5": {
+    "types": 803,
+    "type_share": 0.166494,
+    "tokens": 1516,
+    "token_share": 0.065506,
+    "final_tokens": 1279,
+    "final_slot_share": 0.518443
+   },
+   "cut_0.9": {
+    "types": 671,
+    "type_share": 0.139125,
+    "tokens": 801,
+    "token_share": 0.034611,
+    "final_tokens": 800,
+    "final_slot_share": 0.324281
+   },
+   "cut_1.0": {
+    "types": 670,
+    "type_share": 0.138918,
+    "tokens": 790,
+    "token_share": 0.034136,
+    "final_tokens": 790,
+    "final_slot_share": 0.320227
+   },
+   "only_line_final": {
+    "types": 670,
+    "tokens": 790,
+    "final_slots": 0.320227
+   },
+   "ending_am": {
+    "types": 162,
+    "types_lf_leaning": 141,
+    "final_tokens_from_rare": 146,
+    "final_tokens": 376
+   },
+   "ending_om": {
+    "types": 27,
+    "types_lf_leaning": 22,
+    "final_tokens_from_rare": 27,
+    "final_tokens": 41
+   },
+   "ending_ry": {
+    "types": 61,
+    "types_lf_leaning": 37,
+    "final_tokens_from_rare": 38,
+    "final_tokens": 80
+   },
+   "ending_ly": {
+    "types": 76,
+    "types_lf_leaning": 37,
+    "final_tokens_from_rare": 38,
+    "final_tokens": 116
+   },
+   "ending_ls": {
+    "types": 27,
+    "types_lf_leaning": 12,
+    "final_tokens_from_rare": 13,
+    "final_tokens": 24
+   },
+   "ending_an": {
+    "types": 29,
+    "types_lf_leaning": 10,
+    "final_tokens_from_rare": 11,
+    "final_tokens": 12
+   }
+  }
+ },
+ "real_IT2a": {
+  "leak": {
+   "am": {
+    "interior_tokens": 94,
+    "interior_types": 47,
+    "interior_from_hapax": 20,
+    "interior_bands": {
+     "2-3": 10,
+     "1": 20,
+     "11+": 5,
+     "4-10": 12
+    },
+    "final_tokens": 376,
+    "final_types": 136,
+    "final_from_rare": 146,
+    "final_bands": {
+     "2-3": 30,
+     "11+": 6,
+     "1": 84,
+     "4-10": 16
+    }
+   },
+   "om": {
+    "interior_tokens": 7,
+    "interior_types": 6,
+    "interior_from_hapax": 5,
+    "interior_bands": {
+     "11+": 1,
+     "1": 5
+    },
+    "final_tokens": 51,
+    "final_types": 25,
+    "final_from_rare": 28,
+    "final_bands": {
+     "4-10": 3,
+     "1": 15,
+     "2-3": 6,
+     "11+": 1
+    }
+   },
+   "ry": {
+    "interior_tokens": 42,
+    "interior_types": 32,
+    "interior_from_hapax": 24,
+    "interior_bands": {
+     "1": 24,
+     "4-10": 5,
+     "11+": 1,
+     "2-3": 2
+    },
+    "final_tokens": 87,
+    "final_types": 41,
+    "final_from_rare": 41,
+    "final_bands": {
+     "4-10": 5,
+     "11+": 2,
+     "1": 28,
+     "2-3": 6
+    }
+   },
+   "ly": {
+    "interior_tokens": 106,
+    "interior_types": 49,
+    "interior_from_hapax": 31,
+    "interior_bands": {
+     "2-3": 8,
+     "1": 31,
+     "11+": 6,
+     "4-10": 4
+    },
+    "final_tokens": 119,
+    "final_types": 40,
+    "final_from_rare": 38,
+    "final_bands": {
+     "11+": 6,
+     "4-10": 3,
+     "2-3": 8,
+     "1": 23
+    }
+   },
+   "ls": {
+    "interior_tokens": 24,
+    "interior_types": 17,
+    "interior_from_hapax": 12,
+    "interior_bands": {
+     "1": 12,
+     "2-3": 3,
+     "4-10": 2
+    },
+    "final_tokens": 21,
+    "final_types": 15,
+    "final_from_rare": 14,
+    "final_bands": {
+     "1": 10,
+     "2-3": 3,
+     "4-10": 2
+    }
+   },
+   "an": {
+    "interior_tokens": 33,
+    "interior_types": 20,
+    "interior_from_hapax": 13,
+    "interior_bands": {
+     "1": 13,
+     "4-10": 2,
+     "2-3": 5
+    },
+    "final_tokens": 13,
+    "final_types": 12,
+    "final_from_rare": 10,
+    "final_bands": {
+     "1": 9,
+     "4-10": 2,
+     "2-3": 1
+    }
+   }
+  },
+  "length": {
+   "length_dist": {
+    "1": 29,
+    "2": 262,
+    "3": 372,
+    "4": 478,
+    "5": 534,
+    "6": 427,
+    "7": 214,
+    "8": 94,
+    "9": 39,
+    "10": 8,
+    "11": 4,
+    "12": 4,
+    "13": 1
+   },
+   "p_am": {
+    "2": 0.171756,
+    "3": 0.155914,
+    "4": 0.211297,
+    "5": 0.149813,
+    "6": 0.131148,
+    "7": 0.098131,
+    "8": 0.117021,
+    "9": 0.051282
+   }
+  },
+  "klass": {
+   "types": 4820,
+   "tokens": 22822,
+   "line_final": 2466,
+   "cut_0.5": {
+    "types": 771,
+    "type_share": 0.159959,
+    "tokens": 1541,
+    "token_share": 0.067523,
+    "final_tokens": 1276,
+    "final_slot_share": 0.517437
+   },
+   "cut_0.9": {
+    "types": 629,
+    "type_share": 0.130498,
+    "tokens": 769,
+    "token_share": 0.033696,
+    "final_tokens": 768,
+    "final_slot_share": 0.311436
+   },
+   "cut_1.0": {
+    "types": 628,
+    "type_share": 0.13029,
+    "tokens": 758,
+    "token_share": 0.033214,
+    "final_tokens": 758,
+    "final_slot_share": 0.30738
+   },
+   "only_line_final": {
+    "types": 628,
+    "tokens": 758,
+    "final_slots": 0.30738
+   },
+   "ending_am": {
+    "types": 156,
+    "types_lf_leaning": 135,
+    "final_tokens_from_rare": 146,
+    "final_tokens": 376
+   },
+   "ending_om": {
+    "types": 30,
+    "types_lf_leaning": 25,
+    "final_tokens_from_rare": 28,
+    "final_tokens": 51
+   },
+   "ending_ry": {
+    "types": 65,
+    "types_lf_leaning": 40,
+    "final_tokens_from_rare": 41,
+    "final_tokens": 87
+   },
+   "ending_ly": {
+    "types": 76,
+    "types_lf_leaning": 35,
+    "final_tokens_from_rare": 38,
+    "final_tokens": 119
+   },
+   "ending_ls": {
+    "types": 27,
+    "types_lf_leaning": 13,
+    "final_tokens_from_rare": 14,
+    "final_tokens": 21
+   },
+   "ending_an": {
+    "types": 29,
+    "types_lf_leaning": 10,
+    "final_tokens_from_rare": 10,
+    "final_tokens": 13
+   }
+  }
+ },
+ "base": {
+  "leak": {
+   "am": {
+    "interior_tokens": 220,
+    "interior_types": 135,
+    "interior_from_hapax": 119,
+    "interior_bands": {
+     "11+": 7,
+     "1": 119,
+     "4-10": 6,
+     "2-3": 3
+    },
+    "final_tokens": 196,
+    "final_types": 37,
+    "final_from_rare": 25,
+    "final_bands": {
+     "11+": 8,
+     "4-10": 7,
+     "1": 20,
+     "2-3": 2
+    }
+   },
+   "om": {
+    "interior_tokens": 28,
+    "interior_types": 22,
+    "interior_from_hapax": 21,
+    "interior_bands": {
+     "1": 21,
+     "4-10": 1
+    },
+    "final_tokens": 5,
+    "final_types": 5,
+    "final_from_rare": 4,
+    "final_bands": {
+     "1": 4,
+     "4-10": 1
+    }
+   },
+   "ry": {
+    "interior_tokens": 72,
+    "interior_types": 54,
+    "interior_from_hapax": 49,
+    "interior_bands": {
+     "1": 49,
+     "4-10": 4,
+     "2-3": 1
+    },
+    "final_tokens": 15,
+    "final_types": 10,
+    "final_from_rare": 7,
+    "final_bands": {
+     "1": 7,
+     "4-10": 3
+    }
+   },
+   "ly": {
+    "interior_tokens": 143,
+    "interior_types": 74,
+    "interior_from_hapax": 64,
+    "interior_bands": {
+     "1": 64,
+     "11+": 3,
+     "4-10": 6,
+     "2-3": 1
+    },
+    "final_tokens": 60,
+    "final_types": 9,
+    "final_from_rare": 2,
+    "final_bands": {
+     "1": 2,
+     "11+": 3,
+     "4-10": 4
+    }
+   },
+   "ls": {
+    "interior_tokens": 37,
+    "interior_types": 23,
+    "interior_from_hapax": 20,
+    "interior_bands": {
+     "1": 20,
+     "4-10": 2,
+     "11+": 1
+    },
+    "final_tokens": 13,
+    "final_types": 7,
+    "final_from_rare": 4,
+    "final_bands": {
+     "1": 4,
+     "11+": 1,
+     "4-10": 2
+    }
+   },
+   "an": {
+    "interior_tokens": 32,
+    "interior_types": 27,
+    "interior_from_hapax": 26,
+    "interior_bands": {
+     "1": 26,
+     "4-10": 1
+    },
+    "final_tokens": 2,
+    "final_types": 2,
+    "final_from_rare": 2,
+    "final_bands": {
+     "1": 2
+    }
+   }
+  },
+  "length": {
+   "length_dist": {
+    "1": 180,
+    "2": 228,
+    "3": 310,
+    "4": 361,
+    "5": 399,
+    "6": 411,
+    "7": 331,
+    "8": 177,
+    "9": 64,
+    "10": 26,
+    "11": 13,
+    "12": 5
+   },
+   "p_am": {
+    "1": 0.0,
+    "2": 0.02193,
+    "3": 0.077419,
+    "4": 0.168975,
+    "5": 0.197995,
+    "6": 0.036496,
+    "7": 0.018127,
+    "8": 0.016949,
+    "9": 0.015625
+   }
+  },
+  "klass": {
+   "types": 4812,
+   "tokens": 23143,
+   "line_final": 2505,
+   "cut_0.5": {
+    "types": 296,
+    "type_share": 0.061513,
+    "tokens": 857,
+    "token_share": 0.037031,
+    "final_tokens": 674,
+    "final_slot_share": 0.269062
+   },
+   "cut_0.9": {
+    "types": 249,
+    "type_share": 0.051746,
+    "tokens": 300,
+    "token_share": 0.012963,
+    "final_tokens": 298,
+    "final_slot_share": 0.118962
+   },
+   "cut_1.0": {
+    "types": 247,
+    "type_share": 0.05133,
+    "tokens": 273,
+    "token_share": 0.011796,
+    "final_tokens": 273,
+    "final_slot_share": 0.108982
+   },
+   "only_line_final": {
+    "types": 247,
+    "tokens": 273,
+    "final_slots": 0.108982
+   },
+   "ending_am": {
+    "types": 159,
+    "types_lf_leaning": 36,
+    "final_tokens_from_rare": 25,
+    "final_tokens": 196
+   },
+   "ending_om": {
+    "types": 26,
+    "types_lf_leaning": 4,
+    "final_tokens_from_rare": 4,
+    "final_tokens": 5
+   },
+   "ending_ry": {
+    "types": 61,
+    "types_lf_leaning": 8,
+    "final_tokens_from_rare": 7,
+    "final_tokens": 15
+   },
+   "ending_ly": {
+    "types": 76,
+    "types_lf_leaning": 4,
+    "final_tokens_from_rare": 2,
+    "final_tokens": 60
+   },
+   "ending_ls": {
+    "types": 27,
+    "types_lf_leaning": 5,
+    "final_tokens_from_rare": 4,
+    "final_tokens": 13
+   },
+   "ending_an": {
+    "types": 29,
+    "types_lf_leaning": 2,
+    "final_tokens_from_rare": 2,
+    "final_tokens": 2
+   }
+  }
+ },
+ "joint": {
+  "leak": {
+   "am": {
+    "interior_tokens": 193,
+    "interior_types": 116,
+    "interior_from_hapax": 58,
+    "interior_bands": {
+     "1": 58,
+     "11+": 6,
+     "4-10": 12,
+     "2-3": 40
+    },
+    "final_tokens": 340,
+    "final_types": 103,
+    "final_from_rare": 106,
+    "final_bands": {
+     "4-10": 20,
+     "2-3": 56,
+     "11+": 7,
+     "1": 20
+    }
+   },
+   "om": {
+    "interior_tokens": 28,
+    "interior_types": 17,
+    "interior_from_hapax": 10,
+    "interior_bands": {
+     "11+": 1,
+     "1": 10,
+     "2-3": 6
+    },
+    "final_tokens": 35,
+    "final_types": 17,
+    "final_from_rare": 23,
+    "final_bands": {
+     "2-3": 12,
+     "4-10": 1,
+     "11+": 1,
+     "1": 3
+    }
+   },
+   "ry": {
+    "interior_tokens": 66,
+    "interior_types": 52,
+    "interior_from_hapax": 34,
+    "interior_bands": {
+     "11+": 3,
+     "2-3": 12,
+     "4-10": 3,
+     "1": 34
+    },
+    "final_tokens": 78,
+    "final_types": 26,
+    "final_from_rare": 26,
+    "final_bands": {
+     "4-10": 4,
+     "1": 5,
+     "11+": 3,
+     "2-3": 14
+    }
+   },
+   "ly": {
+    "interior_tokens": 122,
+    "interior_types": 69,
+    "interior_from_hapax": 46,
+    "interior_bands": {
+     "1": 46,
+     "11+": 5,
+     "2-3": 14,
+     "4-10": 4
+    },
+    "final_tokens": 106,
+    "final_types": 28,
+    "final_from_rare": 25,
+    "final_bands": {
+     "11+": 5,
+     "4-10": 3,
+     "2-3": 15,
+     "1": 5
+    }
+   },
+   "ls": {
+    "interior_tokens": 49,
+    "interior_types": 24,
+    "interior_from_hapax": 19,
+    "interior_bands": {
+     "11+": 2,
+     "1": 19,
+     "4-10": 1,
+     "2-3": 2
+    },
+    "final_tokens": 17,
+    "final_types": 8,
+    "final_from_rare": 9,
+    "final_bands": {
+     "11+": 2,
+     "2-3": 5,
+     "4-10": 1
+    }
+   },
+   "an": {
+    "interior_tokens": 25,
+    "interior_types": 22,
+    "interior_from_hapax": 19,
+    "interior_bands": {
+     "4-10": 1,
+     "1": 19,
+     "2-3": 2
+    },
+    "final_tokens": 14,
+    "final_types": 10,
+    "final_from_rare": 12,
+    "final_bands": {
+     "1": 4,
+     "4-10": 1,
+     "2-3": 5
+    }
+   }
+  },
+  "length": {
+   "length_dist": {
+    "1": 59,
+    "2": 248,
+    "3": 359,
+    "4": 426,
+    "5": 518,
+    "6": 466,
+    "7": 283,
+    "8": 119,
+    "9": 53,
+    "10": 14,
+    "11": 6,
+    "12": 1
+   },
+   "p_am": {
+    "1": 0.0,
+    "2": 0.133065,
+    "3": 0.175487,
+    "4": 0.176056,
+    "5": 0.160232,
+    "6": 0.098712,
+    "7": 0.088339,
+    "8": 0.092437,
+    "9": 0.037736
+   }
+  },
+  "klass": {
+   "types": 4820,
+   "tokens": 23143,
+   "line_final": 2552,
+   "cut_0.5": {
+    "types": 626,
+    "type_share": 0.129876,
+    "tokens": 1648,
+    "token_share": 0.071209,
+    "final_tokens": 1250,
+    "final_slot_share": 0.489812
+   },
+   "cut_0.9": {
+    "types": 351,
+    "type_share": 0.072822,
+    "tokens": 628,
+    "token_share": 0.027136,
+    "final_tokens": 624,
+    "final_slot_share": 0.244514
+   },
+   "cut_1.0": {
+    "types": 348,
+    "type_share": 0.072199,
+    "tokens": 579,
+    "token_share": 0.025018,
+    "final_tokens": 579,
+    "final_slot_share": 0.226881
+   },
+   "only_line_final": {
+    "types": 348,
+    "tokens": 579,
+    "final_slots": 0.226881
+   },
+   "ending_am": {
+    "types": 162,
+    "types_lf_leaning": 101,
+    "final_tokens_from_rare": 106,
+    "final_tokens": 340
+   },
+   "ending_om": {
+    "types": 27,
+    "types_lf_leaning": 16,
+    "final_tokens_from_rare": 23,
+    "final_tokens": 35
+   },
+   "ending_ry": {
+    "types": 61,
+    "types_lf_leaning": 26,
+    "final_tokens_from_rare": 26,
+    "final_tokens": 78
+   },
+   "ending_ly": {
+    "types": 76,
+    "types_lf_leaning": 25,
+    "final_tokens_from_rare": 25,
+    "final_tokens": 106
+   },
+   "ending_ls": {
+    "types": 27,
+    "types_lf_leaning": 5,
+    "final_tokens_from_rare": 9,
+    "final_tokens": 17
+   },
+   "ending_an": {
+    "types": 29,
+    "types_lf_leaning": 9,
+    "final_tokens_from_rare": 12,
+    "final_tokens": 14
+   }
+  }
+ },
+ "stock": {
+  "leak": {
+   "am": {
+    "interior_tokens": 166,
+    "interior_types": 83,
+    "interior_from_hapax": 68,
+    "interior_bands": {
+     "1": 68,
+     "2-3": 4,
+     "11+": 7,
+     "4-10": 4
+    },
+    "final_tokens": 220,
+    "final_types": 92,
+    "final_from_rare": 87,
+    "final_bands": {
+     "1": 75,
+     "11+": 7,
+     "2-3": 6,
+     "4-10": 4
+    }
+   },
+   "om": {
+    "interior_tokens": 13,
+    "interior_types": 10,
+    "interior_from_hapax": 9,
+    "interior_bands": {
+     "1": 9,
+     "4-10": 1
+    },
+    "final_tokens": 16,
+    "final_types": 16,
+    "final_from_rare": 16,
+    "final_bands": {
+     "1": 16
+    }
+   },
+   "ry": {
+    "interior_tokens": 48,
+    "interior_types": 37,
+    "interior_from_hapax": 32,
+    "interior_bands": {
+     "2-3": 1,
+     "1": 32,
+     "11+": 1,
+     "4-10": 3
+    },
+    "final_tokens": 43,
+    "final_types": 27,
+    "final_from_rare": 23,
+    "final_bands": {
+     "4-10": 3,
+     "1": 23,
+     "11+": 1
+    }
+   },
+   "ly": {
+    "interior_tokens": 113,
+    "interior_types": 52,
+    "interior_from_hapax": 42,
+    "interior_bands": {
+     "1": 42,
+     "11+": 5,
+     "4-10": 3,
+     "2-3": 2
+    },
+    "final_tokens": 89,
+    "final_types": 32,
+    "final_from_rare": 25,
+    "final_bands": {
+     "11+": 5,
+     "1": 24,
+     "2-3": 1,
+     "4-10": 2
+    }
+   },
+   "ls": {
+    "interior_tokens": 29,
+    "interior_types": 21,
+    "interior_from_hapax": 18,
+    "interior_bands": {
+     "1": 18,
+     "4-10": 2,
+     "2-3": 1
+    },
+    "final_tokens": 17,
+    "final_types": 9,
+    "final_from_rare": 8,
+    "final_bands": {
+     "1": 6,
+     "4-10": 2,
+     "2-3": 1
+    }
+   },
+   "an": {
+    "interior_tokens": 26,
+    "interior_types": 22,
+    "interior_from_hapax": 21,
+    "interior_bands": {
+     "1": 21,
+     "4-10": 1
+    },
+    "final_tokens": 11,
+    "final_types": 8,
+    "final_from_rare": 7,
+    "final_bands": {
+     "4-10": 1,
+     "1": 7
+    }
+   }
+  },
+  "length": {
+   "length_dist": {
+    "1": 205,
+    "2": 297,
+    "3": 356,
+    "4": 376,
+    "5": 449,
+    "6": 421,
+    "7": 323,
+    "8": 176,
+    "9": 78,
+    "10": 23,
+    "11": 6,
+    "12": 5
+   },
+   "p_am": {
+    "1": 0.0,
+    "2": 0.020202,
+    "3": 0.089888,
+    "4": 0.154255,
+    "5": 0.138085,
+    "6": 0.085511,
+    "7": 0.052632,
+    "8": 0.045455,
+    "9": 0.0
+   }
+  },
+  "klass": {
+   "types": 4817,
+   "tokens": 23143,
+   "line_final": 2715,
+   "cut_0.5": {
+    "types": 641,
+    "type_share": 0.13307,
+    "tokens": 1201,
+    "token_share": 0.051895,
+    "final_tokens": 1017,
+    "final_slot_share": 0.374586
+   },
+   "cut_0.9": {
+    "types": 595,
+    "type_share": 0.123521,
+    "tokens": 639,
+    "token_share": 0.027611,
+    "final_tokens": 639,
+    "final_slot_share": 0.235359
+   },
+   "cut_1.0": {
+    "types": 595,
+    "type_share": 0.123521,
+    "tokens": 639,
+    "token_share": 0.027611,
+    "final_tokens": 639,
+    "final_slot_share": 0.235359
+   },
+   "only_line_final": {
+    "types": 595,
+    "tokens": 639,
+    "final_slots": 0.235359
+   },
+   "ending_am": {
+    "types": 162,
+    "types_lf_leaning": 90,
+    "final_tokens_from_rare": 87,
+    "final_tokens": 220
+   },
+   "ending_om": {
+    "types": 26,
+    "types_lf_leaning": 16,
+    "final_tokens_from_rare": 16,
+    "final_tokens": 16
+   },
+   "ending_ry": {
+    "types": 61,
+    "types_lf_leaning": 27,
+    "final_tokens_from_rare": 23,
+    "final_tokens": 43
+   },
+   "ending_ly": {
+    "types": 76,
+    "types_lf_leaning": 28,
+    "final_tokens_from_rare": 25,
+    "final_tokens": 89
+   },
+   "ending_ls": {
+    "types": 27,
+    "types_lf_leaning": 8,
+    "final_tokens_from_rare": 8,
+    "final_tokens": 17
+   },
+   "ending_an": {
+    "types": 29,
+    "types_lf_leaning": 7,
+    "final_tokens_from_rare": 7,
+    "final_tokens": 11
+   }
+  }
+ },
+ "stockclass": {
+  "leak": {
+   "am": {
+    "interior_tokens": 21,
+    "interior_types": 21,
+    "interior_from_hapax": 21,
+    "interior_bands": {
+     "1": 21
+    },
+    "final_tokens": 157,
+    "final_types": 91,
+    "final_from_rare": 88,
+    "final_bands": {
+     "4-10": 6,
+     "1": 79,
+     "11+": 2,
+     "2-3": 4
+    }
+   },
+   "om": {
+    "interior_tokens": 5,
+    "interior_types": 5,
+    "interior_from_hapax": 5,
+    "interior_bands": {
+     "1": 5
+    },
+    "final_tokens": 20,
+    "final_types": 18,
+    "final_from_rare": 20,
+    "final_bands": {
+     "1": 17,
+     "2-3": 1
+    }
+   },
+   "ry": {
+    "interior_tokens": 22,
+    "interior_types": 22,
+    "interior_from_hapax": 22,
+    "interior_bands": {
+     "1": 22
+    },
+    "final_tokens": 27,
+    "final_types": 27,
+    "final_from_rare": 27,
+    "final_bands": {
+     "1": 27
+    }
+   },
+   "ly": {
+    "interior_tokens": 71,
+    "interior_types": 38,
+    "interior_from_hapax": 32,
+    "interior_bands": {
+     "1": 32,
+     "4-10": 4,
+     "2-3": 1,
+     "11+": 1
+    },
+    "final_tokens": 77,
+    "final_types": 30,
+    "final_from_rare": 26,
+    "final_bands": {
+     "11+": 2,
+     "2-3": 1,
+     "4-10": 3,
+     "1": 24
+    }
+   },
+   "ls": {
+    "interior_tokens": 24,
+    "interior_types": 15,
+    "interior_from_hapax": 13,
+    "interior_bands": {
+     "1": 13,
+     "4-10": 1,
+     "11+": 1
+    },
+    "final_tokens": 16,
+    "final_types": 11,
+    "final_from_rare": 9,
+    "final_bands": {
+     "1": 9,
+     "4-10": 1,
+     "11+": 1
+    }
+   },
+   "an": {
+    "interior_tokens": 21,
+    "interior_types": 19,
+    "interior_from_hapax": 18,
+    "interior_bands": {
+     "1": 18,
+     "4-10": 1
+    },
+    "final_tokens": 11,
+    "final_types": 8,
+    "final_from_rare": 7,
+    "final_bands": {
+     "1": 7,
+     "4-10": 1
+    }
+   }
+  },
+  "length": {
+   "length_dist": {
+    "1": 210,
+    "2": 366,
+    "3": 433,
+    "4": 660,
+    "5": 921,
+    "6": 896,
+    "7": 560,
+    "8": 231,
+    "9": 66,
+    "10": 25,
+    "11": 6,
+    "12": 5,
+    "13": 1
+   },
+   "p_am": {
+    "1": 0.0,
+    "2": 0.02459,
+    "3": 0.057737,
+    "4": 0.065152,
+    "5": 0.031488,
+    "6": 0.021205,
+    "7": 0.028571,
+    "8": 0.051948,
+    "9": 0.030303
+   }
+  },
+  "klass": {
+   "types": 4597,
+   "tokens": 23143,
+   "line_final": 4380,
+   "cut_0.5": {
+    "types": 723,
+    "type_share": 0.157276,
+    "tokens": 1086,
+    "token_share": 0.046926,
+    "final_tokens": 975,
+    "final_slot_share": 0.222603
+   },
+   "cut_0.9": {
+    "types": 687,
+    "type_share": 0.149445,
+    "tokens": 823,
+    "token_share": 0.035562,
+    "final_tokens": 823,
+    "final_slot_share": 0.1879
+   },
+   "cut_1.0": {
+    "types": 687,
+    "type_share": 0.149445,
+    "tokens": 823,
+    "token_share": 0.035562,
+    "final_tokens": 823,
+    "final_slot_share": 0.1879
+   },
+   "only_line_final": {
+    "types": 687,
+    "tokens": 823,
+    "final_slots": 0.1879
+   },
+   "ending_am": {
+    "types": 112,
+    "types_lf_leaning": 91,
+    "final_tokens_from_rare": 88,
+    "final_tokens": 157
+   },
+   "ending_om": {
+    "types": 23,
+    "types_lf_leaning": 18,
+    "final_tokens_from_rare": 20,
+    "final_tokens": 20
+   },
+   "ending_ry": {
+    "types": 49,
+    "types_lf_leaning": 27,
+    "final_tokens_from_rare": 27,
+    "final_tokens": 27
+   },
+   "ending_ly": {
+    "types": 65,
+    "types_lf_leaning": 27,
+    "final_tokens_from_rare": 26,
+    "final_tokens": 77
+   },
+   "ending_ls": {
+    "types": 24,
+    "types_lf_leaning": 10,
+    "final_tokens_from_rare": 9,
+    "final_tokens": 16
+   },
+   "ending_an": {
+    "types": 26,
+    "types_lf_leaning": 8,
+    "final_tokens_from_rare": 7,
+    "final_tokens": 11
+   }
+  }
+ },
+ "fix": {
+  "leak": {
+   "am": {
+    "interior_tokens": 161,
+    "interior_types": 122,
+    "interior_from_hapax": 93,
+    "interior_bands": {
+     "11+": 7,
+     "1": 93,
+     "2-3": 19,
+     "4-10": 3
+    },
+    "final_tokens": 234,
+    "final_types": 63,
+    "final_from_rare": 72,
+    "final_bands": {
+     "4-10": 12,
+     "2-3": 34,
+     "1": 10,
+     "11+": 7
+    }
+   },
+   "om": {
+    "interior_tokens": 21,
+    "interior_types": 21,
+    "interior_from_hapax": 15,
+    "interior_bands": {
+     "1": 15,
+     "2-3": 6
+    },
+    "final_tokens": 10,
+    "final_types": 10,
+    "final_from_rare": 10,
+    "final_bands": {
+     "1": 4,
+     "2-3": 6
+    }
+   },
+   "ry": {
+    "interior_tokens": 56,
+    "interior_types": 52,
+    "interior_from_hapax": 45,
+    "interior_bands": {
+     "1": 45,
+     "2-3": 6,
+     "4-10": 1
+    },
+    "final_tokens": 37,
+    "final_types": 14,
+    "final_from_rare": 11,
+    "final_bands": {
+     "4-10": 6,
+     "2-3": 6,
+     "1": 2
+    }
+   },
+   "ly": {
+    "interior_tokens": 112,
+    "interior_types": 68,
+    "interior_from_hapax": 54,
+    "interior_bands": {
+     "4-10": 4,
+     "1": 54,
+     "2-3": 7,
+     "11+": 3
+    },
+    "final_tokens": 78,
+    "final_types": 19,
+    "final_from_rare": 18,
+    "final_bands": {
+     "4-10": 4,
+     "11+": 3,
+     "2-3": 10,
+     "1": 2
+    }
+   },
+   "ls": {
+    "interior_tokens": 25,
+    "interior_types": 20,
+    "interior_from_hapax": 17,
+    "interior_bands": {
+     "11+": 1,
+     "1": 17,
+     "2-3": 1,
+     "4-10": 1
+    },
+    "final_tokens": 27,
+    "final_types": 9,
+    "final_from_rare": 10,
+    "final_bands": {
+     "1": 1,
+     "4-10": 2,
+     "11+": 1,
+     "2-3": 5
+    }
+   },
+   "an": {
+    "interior_tokens": 34,
+    "interior_types": 28,
+    "interior_from_hapax": 25,
+    "interior_bands": {
+     "4-10": 2,
+     "1": 25,
+     "2-3": 1
+    },
+    "final_tokens": 8,
+    "final_types": 4,
+    "final_from_rare": 2,
+    "final_bands": {
+     "4-10": 2,
+     "1": 1,
+     "2-3": 1
+    }
+   }
+  },
+  "length": {
+   "length_dist": {
+    "1": 215,
+    "2": 307,
+    "3": 329,
+    "4": 396,
+    "5": 409,
+    "6": 421,
+    "7": 330,
+    "8": 201,
+    "9": 73,
+    "10": 27,
+    "11": 13,
+    "12": 1,
+    "13": 1
+   },
+   "p_am": {
+    "1": 0.0,
+    "2": 0.039088,
+    "3": 0.091185,
+    "4": 0.118687,
+    "5": 0.161369,
+    "6": 0.061758,
+    "7": 0.084848,
+    "8": 0.094527,
+    "9": 0.041096
+   }
+  },
+  "klass": {
+   "types": 4690,
+   "tokens": 23143,
+   "line_final": 2723,
+   "cut_0.5": {
+    "types": 468,
+    "type_share": 0.099787,
+    "tokens": 1620,
+    "token_share": 0.07,
+    "final_tokens": 1272,
+    "final_slot_share": 0.467132
+   },
+   "cut_0.9": {
+    "types": 281,
+    "type_share": 0.059915,
+    "tokens": 528,
+    "token_share": 0.022815,
+    "final_tokens": 525,
+    "final_slot_share": 0.192802
+   },
+   "cut_1.0": {
+    "types": 278,
+    "type_share": 0.059275,
+    "tokens": 492,
+    "token_share": 0.021259,
+    "final_tokens": 492,
+    "final_slot_share": 0.180683
+   },
+   "only_line_final": {
+    "types": 278,
+    "tokens": 492,
+    "final_slots": 0.180683
+   },
+   "ending_am": {
+    "types": 156,
+    "types_lf_leaning": 62,
+    "final_tokens_from_rare": 72,
+    "final_tokens": 234
+   },
+   "ending_om": {
+    "types": 25,
+    "types_lf_leaning": 10,
+    "final_tokens_from_rare": 10,
+    "final_tokens": 10
+   },
+   "ending_ry": {
+    "types": 60,
+    "types_lf_leaning": 12,
+    "final_tokens_from_rare": 11,
+    "final_tokens": 37
+   },
+   "ending_ly": {
+    "types": 74,
+    "types_lf_leaning": 16,
+    "final_tokens_from_rare": 18,
+    "final_tokens": 78
+   },
+   "ending_ls": {
+    "types": 26,
+    "types_lf_leaning": 9,
+    "final_tokens_from_rare": 10,
+    "final_tokens": 27
+   },
+   "ending_an": {
+    "types": 29,
+    "types_lf_leaning": 3,
+    "final_tokens_from_rare": 2,
+    "final_tokens": 8
+   }
+  }
+ }
+}
