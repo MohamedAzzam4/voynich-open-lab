@@ -1,0 +1,364 @@
+{
+ "corr": {
+  "ratio_vs_alphabet": -0.02718,
+  "ratio_vs_hapax": -0.92325,
+  "ratio_vs_meanlen": -0.21204,
+  "ratio_vs_types": -0.7843
+ },
+ "heldout": {
+  "gen": {
+   "1": {
+    "mean": 2615.33333,
+    "n": 3,
+    "sd": 9.39267
+   },
+   "10": {
+    "mean": 12,
+    "n": 3,
+    "sd": 0.8165
+   },
+   "11": {
+    "mean": 17,
+    "n": 3,
+    "sd": 2.16025
+   },
+   "12": {
+    "mean": 15,
+    "n": 3,
+    "sd": 2.44949
+   },
+   "13+": {
+    "mean": 135,
+    "n": 3,
+    "sd": 2.94392
+   },
+   "2": {
+    "mean": 358.33333,
+    "n": 3,
+    "sd": 23.79542
+   },
+   "3": {
+    "mean": 147.33333,
+    "n": 3,
+    "sd": 1.69967
+   },
+   "4": {
+    "mean": 81.66667,
+    "n": 3,
+    "sd": 6.3421
+   },
+   "5": {
+    "mean": 49.33333,
+    "n": 3,
+    "sd": 5.4365
+   },
+   "6": {
+    "mean": 33.33333,
+    "n": 3,
+    "sd": 6.18241
+   },
+   "7": {
+    "mean": 35.66667,
+    "n": 3,
+    "sd": 3.68179
+   },
+   "8": {
+    "mean": 26,
+    "n": 3,
+    "sd": 1.63299
+   },
+   "9": {
+    "mean": 21,
+    "n": 3,
+    "sd": 6.16441
+   },
+   "doubleton_share": {
+    "mean": 0.10098,
+    "n": 3,
+    "sd": 0.00606
+   },
+   "hapax_share": {
+    "mean": 0.73735,
+    "n": 3,
+    "sd": 0.00268
+   },
+   "r21": {
+    "mean": 0.13698,
+    "n": 3,
+    "sd": 0.00867
+   },
+   "tokens": {
+    "mean": 12056,
+    "n": 3,
+    "sd": 0.0
+   },
+   "top100_share": {
+    "mean": 0.48629,
+    "n": 3,
+    "sd": 0.00239
+   },
+   "top10_share": {
+    "mean": 0.14869,
+    "n": 3,
+    "sd": 0.00204
+   },
+   "tripleton_share": {
+    "mean": 0.04154,
+    "n": 3,
+    "sd": 0.00021
+   },
+   "types": {
+    "mean": 3547,
+    "n": 3,
+    "sd": 23.62202
+   }
+  },
+  "ratio": 1.14567,
+  "test_pages": 41,
+  "test_tokens": 12056,
+  "test_types": 3096,
+  "train_pages": 41
+ },
+ "relation": [
+  {
+   "alphabet": 36,
+   "corpus": "arabic",
+   "hapax": 0.65004,
+   "iid": 0.73399,
+   "mean_len": 4.18481,
+   "ratio": 1.69785,
+   "tokens": 23143,
+   "types": 6778
+  },
+  {
+   "alphabet": 27,
+   "corpus": "english_herbal",
+   "hapax": 0.44728,
+   "iid": 0.8118,
+   "mean_len": 4.1966,
+   "ratio": 3.41022,
+   "tokens": 23143,
+   "types": 2779
+  },
+  {
+   "alphabet": 42,
+   "corpus": "english_index",
+   "hapax": 0.61412,
+   "iid": 0.75194,
+   "mean_len": 4.60541,
+   "ratio": 2.13007,
+   "tokens": 23143,
+   "types": 5297
+  },
+  {
+   "alphabet": 26,
+   "corpus": "english_law",
+   "hapax": 0.52961,
+   "iid": 0.77279,
+   "mean_len": 4.50711,
+   "ratio": 2.79097,
+   "tokens": 23143,
+   "types": 3631
+  },
+  {
+   "alphabet": 28,
+   "corpus": "english_med",
+   "hapax": 0.44129,
+   "iid": 0.8061,
+   "mean_len": 4.47163,
+   "ratio": 3.73645,
+   "tokens": 23143,
+   "types": 2785
+  },
+  {
+   "alphabet": 28,
+   "corpus": "english_pp",
+   "hapax": 0.47826,
+   "iid": 0.79242,
+   "mean_len": 4.40526,
+   "ratio": 3.2527,
+   "tokens": 23143,
+   "types": 3059
+  },
+  {
+   "alphabet": 40,
+   "corpus": "english_recipes",
+   "hapax": 0.35532,
+   "iid": 0.83537,
+   "mean_len": 4.67662,
+   "ratio": 5.82095,
+   "tokens": 23143,
+   "types": 1804
+  },
+  {
+   "alphabet": 33,
+   "corpus": "english_recipes2",
+   "hapax": 0.53345,
+   "iid": 0.76948,
+   "mean_len": 4.40146,
+   "ratio": 2.97249,
+   "tokens": 23143,
+   "types": 3453
+  },
+  {
+   "alphabet": 26,
+   "corpus": "english_tech",
+   "hapax": 0.43307,
+   "iid": 0.80978,
+   "mean_len": 4.27222,
+   "ratio": 3.8305,
+   "tokens": 23143,
+   "types": 2413
+  },
+  {
+   "alphabet": 32,
+   "corpus": "german_effi",
+   "hapax": 0.6275,
+   "iid": 0.74841,
+   "mean_len": 4.76027,
+   "ratio": 2.47205,
+   "tokens": 23143,
+   "types": 4400
+  },
+  {
+   "alphabet": 108,
+   "corpus": "german_pharm",
+   "hapax": 0.62386,
+   "iid": 0.74877,
+   "mean_len": 5.57257,
+   "ratio": 2.1625,
+   "tokens": 23143,
+   "types": 6277
+  },
+  {
+   "alphabet": 30,
+   "corpus": "german_prozess",
+   "hapax": 0.59339,
+   "iid": 0.75722,
+   "mean_len": 4.93411,
+   "ratio": 2.70417,
+   "tokens": 23143,
+   "types": 4053
+  },
+  {
+   "alphabet": 26,
+   "corpus": "german_recipes",
+   "hapax": 0.51767,
+   "iid": 0.77847,
+   "mean_len": 5.49013,
+   "ratio": 3.89692,
+   "tokens": 23143,
+   "types": 3056
+  },
+  {
+   "alphabet": 35,
+   "corpus": "hebrew",
+   "hapax": 0.61898,
+   "iid": 0.74655,
+   "mean_len": 3.87162,
+   "ratio": 1.63431,
+   "tokens": 23143,
+   "types": 5934
+  },
+  {
+   "alphabet": 30,
+   "corpus": "italian",
+   "hapax": 0.60118,
+   "iid": 0.76595,
+   "mean_len": 4.47453,
+   "ratio": 2.22815,
+   "tokens": 23143,
+   "types": 4576
+  },
+  {
+   "alphabet": 31,
+   "corpus": "italian_recipes",
+   "hapax": 0.53443,
+   "iid": 0.77124,
+   "mean_len": 4.79782,
+   "ratio": 2.92365,
+   "tokens": 23143,
+   "types": 3602
+  },
+  {
+   "alphabet": 24,
+   "corpus": "latin_agri",
+   "hapax": 0.67587,
+   "iid": 0.72701,
+   "mean_len": 5.87063,
+   "ratio": 1.72845,
+   "tokens": 23143,
+   "types": 8330
+  },
+  {
+   "alphabet": 23,
+   "corpus": "latin_arch",
+   "hapax": 0.65216,
+   "iid": 0.73779,
+   "mean_len": 6.10137,
+   "ratio": 1.98951,
+   "tokens": 23143,
+   "types": 6960
+  },
+  {
+   "alphabet": 23,
+   "corpus": "latin_caesar",
+   "hapax": 0.61388,
+   "iid": 0.74959,
+   "mean_len": 6.19984,
+   "ratio": 2.13958,
+   "tokens": 23143,
+   "types": 6713
+  },
+  {
+   "alphabet": 25,
+   "corpus": "latin_conf",
+   "hapax": 0.64799,
+   "iid": 0.74077,
+   "mean_len": 5.27036,
+   "ratio": 2.24306,
+   "tokens": 23143,
+   "types": 5443
+  },
+  {
+   "alphabet": 24,
+   "corpus": "latin_law",
+   "hapax": 0.5095,
+   "iid": 0.79389,
+   "mean_len": 5.53524,
+   "ratio": 2.89046,
+   "tokens": 23143,
+   "types": 4318
+  },
+  {
+   "alphabet": 24,
+   "corpus": "latin_nat",
+   "hapax": 0.74071,
+   "iid": 0.70747,
+   "mean_len": 6.00536,
+   "ratio": 1.58124,
+   "tokens": 23143,
+   "types": 9657
+  },
+  {
+   "alphabet": 33,
+   "corpus": "spanish",
+   "hapax": 0.63792,
+   "iid": 0.74365,
+   "mean_len": 4.33967,
+   "ratio": 2.13879,
+   "tokens": 23143,
+   "types": 4568
+  },
+  {
+   "alphabet": 24,
+   "corpus": "voynich",
+   "hapax": 0.68173,
+   "iid": 0.73937,
+   "mean_len": 4.61418,
+   "ratio": 1.22372,
+   "tokens": 23143,
+   "types": 4823
+  }
+ ]
+}
