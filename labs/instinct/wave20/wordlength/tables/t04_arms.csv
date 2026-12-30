@@ -1,0 +1,12 @@
+source,arm,len_pos
+wave12/joint/data/e01_instrument.json,real,1.6643
+wave12/joint/data/e02_S2.json,S2,1.6676
+wave12/joint/data/e02_S4.json,S4,1.2032
+wave14/boundary/data/e03_generate.json,S4_w14,1.2032
+wave14/boundary/data/e03_generate.json,F1_w14,1.202
+wave14/boundary/data/e03_generate.json,F2_w14,1.2344
+wave14/boundary/data/e03_generate.json,F3_w14,1.2056
+wave14/boundary/data/e03_generate.json,F2_heldout_w14,1.2514
+wave14/boundary/data/e03_generate.json,F2_cross_w14,1.2408
+wave14/boundary/data/e07_open.json,e07_open_real,1.6643
+wave14/boundary/data/e07_open.json,e07_open_best,1.2344
