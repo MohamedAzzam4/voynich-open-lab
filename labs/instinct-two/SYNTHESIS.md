@@ -155,7 +155,55 @@ from the IIIF images, which the branch already pins, is the test that settles it
 
 ---
 
-## 5. What is left, and what would close it
+## 5. What the 2026 literature changes
+
+A comparison against the published work of 2026 (kept in the branch's reading notes) moves
+three things.
+
+**Where the field agrees with us.** Four independent groups now report the line as a closed
+unit, the junction rule resetting at the line break, immediate repetition not being avoided,
+and the page-association statistic being confounded by copying. Kummervold's eleven
+functional sign classes and 24-link transition graph are a finer description of what this
+branch measures as a 17-cell junction table; his boundary-memory reset is our cross-line
+collapse; his "combinatorial grammar without lexical conservation" is our "small rule table,
+not syntax". Our numbers are coarser but they were reached independently.
+
+**Two of our exclusions are too strong.** Zhang and Sheng fit two-key ciphers, and ciphers
+that encode only word classes, as well as copying does, so "verbose cipher" cannot be ruled
+out in general; what the branch may say is that a codebook with one key, and the specific
+generator families it tested, are excluded. And `EXP-58`'s codebook inference is
+underdetermined: Chunaev's copy-transform process produces distance-decaying vocabulary
+sharing with no table at all, so the branch compared two producers where there are three
+(a table redrawn per section, a copying process, and continuous drift). The fix needs no new
+data: run all three through the same measure and see which reproduces the -0.052 slope and
+the near/distant asymmetry.
+
+**The bifolio result is a production statistic, not Voynich evidence.** Greshko finds the
+conjugate-adjacency signal in gibberish as well as in meaningful text, which supports the
+production reading and simultaneously means the statistic cannot argue for mis-binding. And
+Rodríguez Morales's preregistered estimate in twelve known nested Castilian volumes is
++0.048 with an interval of -0.087 to +0.165, which contains our +0.080. Until the same
+measure is run on known nested codices at our power, +0.080 is what ordinary nested
+manuscripts may well do. What remains Voynich-specific is the collation recovery, not the
+coefficient.
+
+One more, smaller: if Jeffares is right that Voynichese has no short function words in the
+linguistic sense, then the branch's "function-word profile" is a convenience bucket of
+frequent short tokens, and the sentence that attributes part of the bifolio effect to a
+function-word layer should say so.
+
+**The next round the literature implies, in order of what it settles.** First, the
+generator with right-margin truncation: Kummervold reports the scribe stopping mid-word at
+the margin, which is a mechanism for the line-fill wall that our generator does not have at
+all, and if it drops the plateau below 0.65 the branch's central negative result changes
+meaning. Second, a physical measurement of page geometry from the pinned IIIF images, to
+settle `EXP-65` without text-derived proxies. Third, the three-producer head-to-head on the
+`EXP-58` measure. Fourth, the bifolio statistic on known nested codices. Fifth, whether a
+jar label predicts its page, which is the one test of meaning the branch left open.
+
+---
+
+## 6. What is left, and what would close it
 
 **The gap is register versus meaning.** Section structure is real and not scribal, but
 "section" in this manuscript bundles subject matter, register and illustration program. A
@@ -184,7 +232,7 @@ content.
 
 ---
 
-## 6. Limitations, stated plainly
+## 7. Limitations, stated plainly
 
 - Not one word is read. Everything above is about statistics and production.
 - The section result rests on 82 Currier B prose pages in three sections. The hand-stratified
@@ -208,7 +256,7 @@ content.
 
 ---
 
-## 7. Where the numbers live
+## 8. Where the numbers live
 
 | Lane | Experiments | Result files |
 | --- | --- | --- |
