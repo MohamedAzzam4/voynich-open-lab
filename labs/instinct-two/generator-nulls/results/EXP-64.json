@@ -1,0 +1,33 @@
+{
+  "exp_id": "EXP-64",
+  "lane": "gen",
+  "claim": "E8: do the generator's own per-page channels predict section? If they do, E6/E7's control is invalid.",
+  "pre_registered": "labs/instinct-two/gen/PRE_REGISTRATION-E8.md (committed before the run)",
+  "scope": {
+    "corpus": "data/ZL3b-n.txt Currier B prose, 82 pages in three sections",
+    "features": "the generator's five per-page draws: regime exponent, letter-mix sd used, target H2, dominant-word mean frequency rank, dominant-word mean length",
+    "split": "5-fold grouped by quire, pooled out-of-fold"
+  },
+  "metrics": {
+    "channel_accuracy": 0.2682926829268293,
+    "majority": 0.3902439024390244,
+    "perm_null_mean": 0.35225609756097565,
+    "perm_null_p95": 0.4518292682926827,
+    "n_pages": 82
+  },
+  "nulls": {
+    "permutation_split": {
+      "n": 200,
+      "seed": 11,
+      "mean": 0.35225609756097565,
+      "p95": 0.4518292682926827
+    }
+  },
+  "verdict": "CONTROL VALID - the generator's per-page channels carry no section information",
+  "seeds": {
+    "generator": 41,
+    "permutation": 11
+  },
+  "code_sha": "gen.py page_params recording at the EXP-64 commit",
+  "notes": "Channel accuracy 0.268 against a permutation null mean 0.352 and p95 0.452, and below the 0.390 majority: the generator's own per-page draws do not predict section, so the generator is a valid section-free control for E6/E7. The per-page H2 target is drawn from the real per-page distribution without regard to which page it belongs to, the regime exponent and dominant words are drawn by frequency, and the letter-mix sd adapts to the page's own generated H2, so no channel has a route to section."
+}

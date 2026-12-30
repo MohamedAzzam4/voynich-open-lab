@@ -533,3 +533,39 @@ Read with E6, the result is that section structure in the real text is neither a
 of the arrangement statistics nor of scribal hand, at the resolution these 15 features
 have. What it does not distinguish is register from meaning: the sections differ in subject
 matter, and a word-statistics classifier will see that difference whatever its cause.
+
+## 20. E8 (EXP-64) — register control: the generator's channels carry no section
+
+`PRE_REGISTRATION-E8.md`. E6 and E7 treat the generator as a section-free control; this
+run tests that instead of asserting it. The five per-page quantities the generator draws
+(concentration regime, letter-mix strength actually used, target H2, dominant words'
+mean frequency rank and mean length) were recorded at build time and put through the same
+cross-quire classifier.
+
+| | accuracy |
+| --- | --- |
+| generator channels → section | **0.268** |
+| permutation null | mean 0.352, p95 0.452 |
+| majority baseline | 0.390 |
+
+**Verdict: CONTROL VALID.** The channels do not predict section; the accuracy sits below
+the null's mean and below the majority baseline, which is what a classifier on noise looks
+like. No per-page draw has a route to section by construction — the H2 target is drawn
+from the real per-page distribution without regard to which page it belongs to, the regime
+exponent and the dominant words are drawn by frequency, and the letter-mix strength adapts
+to the page's own generated H2.
+
+So the E6/E7 gap is a comparison between a corpus with no section information in any of
+its channels and the real manuscript, and the gap is not a control artefact.
+
+## Where the lane stands
+
+| experiment | question | result |
+| --- | --- | --- |
+| EXP-44…51 | can a constraint-set generator reach AUC 0.65? | no: plateau 0.71–0.78, boundary is the line-fill/length coupling |
+| EXP-59 (E3) | does the real text carry more topic structure than a matched generator? | +0.026 bits, inside the generator's seed spread; no verdict (line-fill gate) |
+| EXP-60 (E4) | can a repeat-preserving null be built by permutation? | no: the swap null overshoots to 0.40 against 0.248; ExMI is sharing-dominated |
+| EXP-61 (E5) | does a section classifier transfer across corpora? | no (0.512, inside the null band), but real 0.878 against synthetic 0.512 within-corpus |
+| EXP-62 (E6) | does section structure survive a held-out-quire split? | **yes: 0.817 against control 0.561, gap +0.256 [+0.134, +0.378]** |
+| EXP-63 (E7) | is that just scribes? | **no: one hand, 0.905 against 0.714, gap +0.190 [+0.071, +0.333]** |
+| EXP-64 (E8) | is the control leaking section? | no: 0.268, inside/below the null band |
