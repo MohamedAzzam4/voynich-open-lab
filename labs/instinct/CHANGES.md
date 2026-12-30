@@ -504,3 +504,121 @@ Nothing here is a decipherment.
    §0 was outside this wave's blocks again. Wave 22 adds a resampling null for the tilt, which is
    also not in §0.4's list, and it is named where it is used (§1.20, Appendix B) rather than
    counted there.
+
+---
+
+## 8. Wave 23: the boundary term at B's own size, and the seven withdrawals
+
+Base: branch `Instinct`, head `e05f7bb6342b7907faac0d0cd112b849e7c5c8e1`. The document was headed
+"after wave 22" and is now headed "after wave 23". Every entry below names the sentence by its old
+section and its content, the wave that forced the change, and what the document says now.
+Sentences are identified, not quoted verbatim, so nothing here can drift out of sync with the
+source text.
+
+Nothing here is a decipherment.
+
+---
+
+### 8.1 Structural changes
+
+| change | forced by |
+|---|---|
+| Title "after wave 22" becomes "after wave 23", and the second paragraph now says the document was updated after wave 23, which fitted the boundary term at section B's own size, closed the in-line boundary mutual information at fourteen of fifteen, and found the closing to be a smoothing effect rather than a structural fact about the text. | wave 23 |
+| New §1.21 (the in-line boundary MI closes at B's own size, and the closing is smoothing), with a nine-row table and paragraphs on the population quantity, the weight the criterion does not pick, the Dirichlet family, the size control, context width, the fifteen, the assertion against the held-out information, and what does not move. | wave 23 lane A, §2-§8 |
+| §1.3's table gains three rows: the boundary term fitted at B's own size, where the floor sits at that size, and context width at that size. The paragraph under the table gains one sentence pointing at §1.21. | wave 23 lane A, §2, §3, §5 |
+| §1.18's closing paragraph: "the ceiling is thirteen" becomes "the cap's own ceiling is thirteen", and one sentence is added for wave 23's fourteen. | wave 23 lane A, §7 |
+| §1.19's ceiling row now reads thirteen for the cap alone and fourteen once a boundary term fitted at B's size is added, and the paragraph on the six arms says none of them is that arm. | wave 23 lane A, §7 |
+| §2 gains six rows: the pairs are too few, the shortfall is the stream's size, wave 14's smoothing family was adequate, context width does not pay at B's size, the ceiling is thirteen, and the closure is identified by the branch's criterion. The existing nine-glyph-cap row is scoped to "the cap's ceiling". | wave 23 lane A, §3-§8 |
+| §3.1's boundary form term row gains the B-size arm, the two-glyph result and the Dirichlet family, with wave 23's files named as sources. | wave 23 lane A, §3-§5 |
+| §3.2 gains one row: the weight at which the in-line MI closes. | wave 23 lane A, §4, §5, §9 |
+| §3.3: five places where the data cannot choose become six, the sixth being a Jelinek-Mercer weight above the likelihood optimum or a Dirichlet prior at it. | wave 23 lane A, §4, §9 |
+| §4: the preamble says what wave 23 answered and what replaced it; §4.3 is replaced by an arm that holds all fifteen at once; §4.1 gains wave 23's length-position ratio under the table arms; §4.5 gains the answer for the boundary table. | wave 23 |
+| §5 gains a sixth table, §5.6, with seven rows and a closing sentence that nothing in waves 4 to 14 is withdrawn; the section preamble names six tables. Two rows of §5.5 gain pointers to it. | wave 23 lane A, §6, §8 |
+| §6: twenty-five disagreements become twenty-seven, and 6.26 and 6.27 are new. 6.24 gains one sentence saying wave 23's fourteen and wave 22's thirteen are not in conflict. | wave 23 |
+| §8: eight items become nine. Item 1 is replaced by the arm that holds all fifteen, a new item 2 is the overrule of the closure's weight, items 2 to 8 renumber to 3 to 9, and item 6 gains the boundary table's answer. | wave 23 |
+| §0, §7, the appendices and the other rows of §5.1 to §5.5 are untouched. | none |
+
+---
+
+### 8.2 Sentences removed, corrected, narrowed or reattributed
+
+| old section | the sentence, identified | forced by | what it says now |
+|---|---|---|---|
+| §1.18 | "the ceiling is thirteen" in the paragraph withdrawing "one parameter closes the gap" | wave 23 lane A, §7 | "the cap's own ceiling is thirteen", and one sentence added: wave 23 put a boundary term fitted at B's size beside the cap, closed the in-line MI and raised the ceiling to fourteen at the cost of the type count. Source: `wave23/boundaryfit §7`; `tables/t05_counts.csv`. |
+| §1.19 | table row "the ceiling on the fifteen: thirteen, reached by six arms" | wave 23 lane A, §7, §8 | Thirteen for the cap alone, fourteen once a boundary term fitted at B's size is added, and the paragraph on the six arms says none of them is that arm. Source: `tables/t05_counts.csv`, `tables/t04_profile.csv`. |
+| §1.19 | the paragraph on the six arms, ending "a pass count is a summary and not the verdict" | wave 23 lane A, §7 | Extended with the sentence above; the six arms and their pass counts are unchanged. |
+| §2 | no rows for the six wave 23 measurements | wave 23 lane A, §3-§8 | Six rows added, each with the number that kills the hypothesis. |
+| §2 | row "The nine-glyph cap holds the fifteen standing measurements at once: the ceiling is thirteen of fifteen at any bound" | wave 23 lane A, §7 | Scoped: "the cap's ceiling is thirteen of fifteen at any bound". Wave 23's fourteen is not the cap's. |
+| §3.1 | row "The boundary form term ... two and three glyphs of context add information (0.240, 0.244) but generate less MI" | wave 23 lane A, §3-§5 | Extended: fitted at B's own size at a weight of 0.95 the table generates 0.2748 to 0.2873 against a floor of 0.2716 where the imported one-glyph table read 0.196 to 0.198; two glyphs of context at that size read higher again, 0.2385 against 0.1963; a Dirichlet prior crosses the same floor at a better held-out cross-entropy than the best weight of wave 14's family. Source: `wave23/boundaryfit §3-§5`; `data/e05_lamarms.json`, `data/e06_size.json`. |
+| §3.2 | no row for the weight the closure needs | wave 23 lane A, §4, §5, §9 | Row added: the floor is crossed between 0.90, where the table reads 0.2524 and fails, and 0.95, where it reads 0.2786 at a cost of 0.0053 bits per pair; two defensible estimators differ by 0.027 against a 0.02 gap, and what is missing is an estimator whose criterion and assertion agree. |
+| §3.3 | "Five places where the data cannot choose" | wave 23 lane A, §4, §9 | Six. The sixth is a Jelinek-Mercer weight above the likelihood optimum or a Dirichlet prior at it: 0.2786 generated against 0.2625, the Dirichlet 0.0136 bits better on held-out cross-entropy with one seed over the floor against two. |
+| §4 | the preamble ending "Items 4.1 to 4.5 are what those waves left" | wave 23 | Extended: wave 23 answered §4.3, so the boundary term leaves the list with the ceiling at fourteen, and the item it leaves in its place is which of the type count and the doubleton the record keeps; §4.5 moved from a statement about the stream to a statement about the smoothing. |
+| §4.3 | "**A boundary term fitted at B's size.** ... What is open is whether a table fitted at B's size, rather than at the corpus's, closes it" | wave 23 lane A, §7, §8 | Answered and replaced by "**An arm that holds all fifteen at once**": the arm at 0.95 holds fourteen on two seeds and thirteen on the third, the type count is 1,633 against a ceiling of 1,571, the cap at nine buys the types back at 1,520 to 1,577 and opens the doubleton at 0.1048 to 0.1309, and the closure is not settled because it sits at a weight the criterion does not pick. Source: `wave23/boundaryfit §7, §8`; `tables/t04_profile.csv`, `tables/t05_counts.csv`, `data/e07_caps.json`. |
+| §4.1 | the paragraph ending "which the branch does not have (§1.19, §5.5)" | wave 23 lane A, §7 | Extended: wave 23's boundary arms pay the same price from the other side, 1.533 at weight 0.95 and 1.651 with the cap at nine, against B's 2.140 and inside the band. |
+| §4.5 | "The estimator's sweep is written and partly run" | wave 23 lane A, §6 | Extended: wave 23 answered it for the boundary table and for that table only, since four times the data makes a worse model of B (0.1956 to 0.2108 against 0.2524 to 0.2786). |
+| §5.5 | the row replacing wave 14's 81 per cent, which ended "at B's size the finer table does not beat the coarser one" | wave 23 lane A, §5, §6 | Kept as wave 22's record and both halves withdrawn: fitted at B's size the table reads 88 per cent at a weight of 0.95, and two glyphs of context beat one. Pointer to §5.6. |
+| §5.5 | the row closing wave 21's open item 2, which replaced it with the boundary term at B's size | wave 23 lane A, §7, §8 | Kept, with a pointer: wave 23 answered that one too, and §4.3 now carries the arm that would hold all fifteen. |
+| new §1.21 | no section | wave 23 lane A, §2-§8 | The full result: B's 0.3161 raw and 0.2911 corrected against a floor of 0.2716 that is 93 per cent of the corrected value; the arm at 0.95 reading 0.2748, 0.2873 and 0.2737; the same table at the criterion's weight reading a mean of 0.2524; the Dirichlet family at 2.8176 held-out cross-entropy and 0.2633 asserted; the corpus-fitted table at 0.1956 to 0.2108; two glyphs of context at 0.2470 held-out and 0.2385 generated; and fourteen of fifteen with the type count as the cost. Source: `wave23/boundaryfit §2-§8`; `data/e0*.json`, `tables/t0*.csv`. |
+| §5.6 | no table | wave 23 lane A, §8 | Seven rows, one per withdrawal: the ceiling of thirteen becomes fourteen; wave 22's open item 1 is answered and the measurement is not identified; the finer-table claim is scoped to the one-glyph import; the 62 per cent figure is withdrawn as a statement about the fit; the top-ten attribution is widened; wave 14's "mutual information on generated text is a property of the model" stands with its warning scoped to weight 1.00; and the sample size is withdrawn as the reason, since the corpus-fitted table is worse at B's size. Closing sentence: nothing in waves 4 to 14 is withdrawn. |
+| §6 | "Twenty-five disagreements are on the record" | wave 23 | Twenty-seven. |
+| §6.24 | the paragraph ending "Wave 22 stands." | wave 23 lane A, §7 | One sentence added: wave 23 raised the ceiling to fourteen with a boundary term beside the cap and left the cap's own count where wave 22 put it, so the two numbers are not in conflict and both are current. |
+| §6.26 | no entry | wave 23 lane A, §4, §5, §9 | The weight that closes the in-line MI: the criterion peaks at 0.90 and the floor is crossed at 0.95; both numbers stand, neither is withdrawn, and the measurement is recorded as unidentified. The Dirichlet arm shows it is not one family's quirk. Lesson: a closure the fit does not choose is a statement about the estimator until a second family reaches the same place at a better likelihood. |
+| §6.27 | no entry | wave 23 lane A, §3, §6 | Context width: wave 14 stands at corpus size, where one glyph was the better arm, and wave 23 stands at B's size, where two are; what is withdrawn is wave 22's inference that the smaller sample is what costs the information. Lesson: an import carries the fitted table and not the fit's context distribution. |
+| §8 item 1 | "**Fit a boundary term at B's size** ... whether a table fitted where the protocol is scored, rather than at 23,143 tokens, closes it" | wave 23 lane A, §7, §8 | Replaced by "**Hold all fifteen at once, or say which of the two measurements the record keeps**", with the type count 1,633 against 1,571, the cap at 1,520 to 1,577 opening the doubleton at 0.1048 to 0.1309, and no arm in either wave holding both. |
+| §8 | no item for the closure's weight | wave 23 lane A, §4, §9 | New item 2, "**Overrule the weight the in-line closure sits at**", and the remaining items renumber 3 to 9. |
+| §8 item 5 | "**Run the breadth estimator's sample-size sweep**" | wave 23 lane A, §6 | Extended: wave 23 answers it for the boundary table and not for the breadth estimator, where four times the data is worse. |
+
+---
+
+### 8.3 Notes for whoever pushes this
+
+1. **The lane's two type-count ranges do not agree, and the document quotes neither.** Wave 23's
+   summary says the table arms read "1,606 to 1,655" types against a band ceiling of 1,571; the
+   lane's §7 says "1,606 to 1,687". The document quotes the per-arm values from the lane's own
+   table instead, 1,633 at weight 0.95, 1,641 at 0.90 and 1,636 for the Dirichlet arm, so the
+   disagreement does not enter the text. No cause is asserted for the difference.
+2. **Seven withdrawals, and four of them correct wave 22's own prose.** The ceiling of thirteen
+   (§5.6 row 1), the finer-table claim at B's size (row 3), the 62 per cent figure (row 4) and the
+   attribution of the top-ten mass (row 5) are wave 22 sentences. Row 2 answers wave 22's open item
+   rather than correcting a sentence, row 6 scopes wave 14's warning, and row 7 withdraws wave 22's
+   named cause rather than a sentence of its prose. That is the count the wave summary reports and
+   the document keeps it in that shape.
+3. **Nothing was softened.** "The ceiling is thirteen" is kept as the cap's own number and raised
+   to fourteen only for the arm that carries the boundary term, which is what the lane says; the
+   finer-table sentence is kept as true of the import and withdrawn as a statement about context
+   width; the 62 per cent figure is kept as a correct measurement of a table fitted at corpus size
+   and withdrawn as a statement about the fit; wave 14's sentence about generated MI is kept and its
+   warning scoped. The cap's positive results, the type count, the hapax share, the page measure and
+   the type-discovery slope, are untouched.
+4. **The closure's weight is the lane's central judgement and the document does not present it as
+   settled.** §1.21 gives 0.95 as the weight that crosses the floor with the 0.90 failure beside it,
+   §3.2, §3.3, §5.6 and §6.26 all record that the measurement is not identified, §4.3 repeats it,
+   and §8 item 2 makes overruling it the branch's second task. A reader who requires the likelihood
+   optimum will read the measurement as failing at 0.2524, which is what the lane says.
+5. **The 0.027 and the arithmetic.** The lane states that two defensible estimators differ by 0.027
+   and the document quotes it. The three-seed means are 0.2786 and 0.2524, a difference of 0.0262,
+   and the asserted values at the two weights are 0.2812 and 0.2499, a difference of 0.0313. Either
+   figure is larger than the 0.02 gap, so the document keeps the lane's number and the conclusion
+   does not depend on which of the three is used.
+6. **Every number is quoted from a wave 23 lane README or its data file**, not derived here.
+   Spot-checked against the tables: `boundaryfit/tables/t02_smoothing_B.csv` (0.90 held-out MI
+   0.2341, cross-entropy 2.8312, asserted 0.2499; 0.95 at 0.2288, 2.8365, 0.2812; 1.00 at −0.0309,
+   3.0962, 0.3161), `t02b_width_B.csv` (0.2310 / 2.8343 / 0.1950 at k=1, 0.2470 / 2.8183 / 0.2372
+   at k=2), `t04_profile.csv` (in-line MI 0.279, top-ten 0.240, types 1,633, doubleton 0.111,
+   length-position 1.533 at weight 0.95), `t05_counts.csv` (14 / 14 / 13 at 0.95, 14 / 13 / 14 at
+   cap 9, 14 / 13 / 12 for the Dirichlet), `t06_size.csv` (corpus fit at 2.8702 / 0.1726 / 0.1956
+   and 2.8627 / 0.1936 / 0.2108, B fit at 2.8312 / 0.2499 / 0.2524 and 2.8365 / 0.2812 / 0.2786,
+   Dirichlet at 2.8176 / 0.2633 / 0.2625), `data/e05_lamarms.json` (0.2748, 0.2873, 0.2737 and
+   0.2334, 0.2626, 0.2612), `data/e01_bdiag.json` (0.3161, 0.2911, null 0.0250, z 138.2).
+7. **Length.** The document is 32,643 words against 28,600. The growth is the new §1.21 of about
+   900 words, six falsified rows, the seven-row ledger, two disagreements, a §4 and §8 rework and
+   the pointers in §1.3, §1.18, §1.19, §3.1, §3.2 and §5.5. Nothing was cut, because the length
+   question is with the user; the options in the earlier notes stand if it is reopened.
+8. **What was not touched, and why.** The wave's blocks were the title and opening, §1 to §6 and
+   §8. §0 and §7 are unchanged, and Appendix A has no wave 23 row: the lane's files are named in
+   §1.21 and §5.6 instead, so nothing is unreachable, but the appendix's table is one lane short of
+   the record. §0.4 is also still one null short, carried from the wave 19, 20, 21 and 22 notes.
+9. **One check the lane did not run and the document does not claim.** Wave 14 verified its
+   corpus-level statements on IT2a and found the fraction closed the same, 81 against 80 per cent.
+   Wave 23 generates on ZL only and does not repeat that check at B's size, so no sentence here says
+   the B-size closure holds on the second transcription.
